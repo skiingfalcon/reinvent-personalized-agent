@@ -1,0 +1,5108 @@
+[
+  {
+    "listing_id": "SG-001",
+    "region": "sg",
+    "address": "42 Victoria Street, Toa Payoh",
+    "price": 386000,
+    "type": "Executive HDB",
+    "bedrooms": 1,
+    "commute_mins": 28,
+    "match_score": 69,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "Energy efficient",
+      "First home"
+    ],
+    "school_rating": "Top",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Raffles Institution",
+      "type": "secondary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Holland Village MRT",
+      "walk_mins": 9
+    },
+    "parking": "street",
+    "garden_sqm": 0,
+    "build_year": 1998,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "SG-002",
+    "region": "sg",
+    "address": "34 Station Walk, Toa Payoh",
+    "price": 368000,
+    "type": "HDB 5-room",
+    "bedrooms": 1,
+    "commute_mins": 15,
+    "match_score": 66,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Energy efficient",
+      "Modern"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Henry Park Primary",
+      "type": "primary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Tampines MRT",
+      "walk_mins": 3
+    },
+    "parking": "garage",
+    "garden_sqm": 15,
+    "build_year": 1895,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 1",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "SG-003",
+    "region": "sg",
+    "address": "13 Church Place, Toa Payoh",
+    "price": 470000,
+    "type": "Cluster house",
+    "bedrooms": 2,
+    "commute_mins": 21,
+    "match_score": 94,
+    "tags": [
+      "Within budget",
+      "Near station",
+      "Character",
+      "Parking"
+    ],
+    "school_rating": "Average",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Nanyang Primary",
+      "type": "primary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Ang Mo Kio MRT",
+      "walk_mins": 16
+    },
+    "parking": "garage",
+    "garden_sqm": 80,
+    "build_year": 1942,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "SG-004",
+    "region": "sg",
+    "address": "61 Victoria Terrace, Toa Payoh",
+    "price": 522000,
+    "type": "Walk-up apartment",
+    "bedrooms": 3,
+    "commute_mins": 13,
+    "match_score": 74,
+    "tags": [
+      "Parking",
+      "Character",
+      "Quiet street"
+    ],
+    "school_rating": "Average",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Anglo-Chinese School",
+      "type": "secondary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Jurong East MRT",
+      "walk_mins": 3
+    },
+    "parking": "underground",
+    "garden_sqm": 60,
+    "build_year": 1912,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 2",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "SG-005",
+    "region": "sg",
+    "address": "49 Park Terrace, Toa Payoh",
+    "price": 661000,
+    "type": "Landed terrace",
+    "bedrooms": 3,
+    "commute_mins": 14,
+    "match_score": 98,
+    "tags": [
+      "Above budget",
+      "Schools",
+      "Quiet street",
+      "Parking"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Raffles Institution",
+      "type": "secondary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Clementi MRT",
+      "walk_mins": 15
+    },
+    "parking": "street",
+    "garden_sqm": 150,
+    "build_year": 2003,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "SG-006",
+    "region": "sg",
+    "address": "52 Albert Avenue, Toa Payoh",
+    "price": 634000,
+    "type": "Landed terrace",
+    "bedrooms": 3,
+    "commute_mins": 43,
+    "match_score": 97,
+    "tags": [
+      "Above budget",
+      "Schools",
+      "Quiet street",
+      "Garden"
+    ],
+    "school_rating": "Top",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Nanyang Primary",
+      "type": "primary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Buona Vista MRT",
+      "walk_mins": 18
+    },
+    "parking": "driveway",
+    "garden_sqm": 150,
+    "build_year": 2021,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "SG-007",
+    "region": "sg",
+    "address": "116 Hill Street, Toa Payoh",
+    "price": 930000,
+    "type": "Good Class Bungalow",
+    "bedrooms": 5,
+    "commute_mins": 16,
+    "match_score": 84,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Period features",
+      "Views"
+    ],
+    "school_rating": "Top",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Henry Park Primary",
+      "type": "primary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Buona Vista MRT",
+      "walk_mins": 8
+    },
+    "parking": "street",
+    "garden_sqm": 150,
+    "build_year": 1938,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "SG-008",
+    "region": "sg",
+    "address": "75 Station Crescent, Toa Payoh",
+    "price": 904000,
+    "type": "Good Class Bungalow",
+    "bedrooms": 4,
+    "commute_mins": 35,
+    "match_score": 93,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Garden",
+      "Period features"
+    ],
+    "school_rating": "Average",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Nanyang Primary",
+      "type": "primary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Tampines MRT",
+      "walk_mins": 18
+    },
+    "parking": "street",
+    "garden_sqm": 150,
+    "build_year": 1996,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "SG-009",
+    "region": "sg",
+    "address": "64 Park Street, Punggol",
+    "price": 303000,
+    "type": "HDB 5-room",
+    "bedrooms": 2,
+    "commute_mins": 21,
+    "match_score": 69,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Compact",
+      "First home"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Henry Park Primary",
+      "type": "primary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Toa Payoh MRT",
+      "walk_mins": 12
+    },
+    "parking": "underground",
+    "garden_sqm": 15,
+    "build_year": 1957,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "SG-010",
+    "region": "sg",
+    "address": "99 Park Crescent, Punggol",
+    "price": 330000,
+    "type": "HDB 5-room",
+    "bedrooms": 1,
+    "commute_mins": 24,
+    "match_score": 75,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "Low maintenance",
+      "First home"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Hwa Chong Institution",
+      "type": "secondary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Toa Payoh MRT",
+      "walk_mins": 6
+    },
+    "parking": "underground",
+    "garden_sqm": 0,
+    "build_year": 1920,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "SG-011",
+    "region": "sg",
+    "address": "98 Oak Crescent, Punggol",
+    "price": 427000,
+    "type": "Cluster house",
+    "bedrooms": 2,
+    "commute_mins": 24,
+    "match_score": 90,
+    "tags": [
+      "Within budget",
+      "Near station",
+      "Character",
+      "Quiet street"
+    ],
+    "school_rating": "Top",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Ai Tong School",
+      "type": "primary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Ang Mo Kio MRT",
+      "walk_mins": 13
+    },
+    "parking": "garage",
+    "garden_sqm": 60,
+    "build_year": 1970,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "SG-012",
+    "region": "sg",
+    "address": "10 Park Drive, Punggol",
+    "price": 406000,
+    "type": "Executive condo",
+    "bedrooms": 3,
+    "commute_mins": 6,
+    "match_score": 85,
+    "tags": [
+      "Within budget",
+      "Quiet street",
+      "Near station",
+      "Parking"
+    ],
+    "school_rating": "Average",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Ai Tong School",
+      "type": "primary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Bedok MRT",
+      "walk_mins": 13
+    },
+    "parking": "garage",
+    "garden_sqm": 80,
+    "build_year": 2000,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "SG-013",
+    "region": "sg",
+    "address": "76 Meadow Lane, Punggol",
+    "price": 517000,
+    "type": "Semi-detached",
+    "bedrooms": 3,
+    "commute_mins": 22,
+    "match_score": 77,
+    "tags": [
+      "Above budget",
+      "Schools",
+      "Parking",
+      "Garden"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Ai Tong School",
+      "type": "primary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Tampines MRT",
+      "walk_mins": 6
+    },
+    "parking": null,
+    "garden_sqm": 100,
+    "build_year": 1992,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "SG-014",
+    "region": "sg",
+    "address": "26 Queens Lane, Punggol",
+    "price": 567000,
+    "type": "Landed terrace",
+    "bedrooms": 3,
+    "commute_mins": 49,
+    "match_score": 66,
+    "tags": [
+      "Above budget",
+      "Parking",
+      "Garage",
+      "Schools"
+    ],
+    "school_rating": "Top",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Ai Tong School",
+      "type": "primary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Toa Payoh MRT",
+      "walk_mins": 9
+    },
+    "parking": null,
+    "garden_sqm": 150,
+    "build_year": 1985,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "SG-015",
+    "region": "sg",
+    "address": "103 Church Walk, Punggol",
+    "price": 774000,
+    "type": "Good Class Bungalow",
+    "bedrooms": 4,
+    "commute_mins": 37,
+    "match_score": 94,
+    "tags": [
+      "Above budget",
+      "Period features",
+      "Views",
+      "Garden"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Ai Tong School",
+      "type": "primary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Jurong East MRT",
+      "walk_mins": 12
+    },
+    "parking": "underground",
+    "garden_sqm": 250,
+    "build_year": 1928,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "SG-016",
+    "region": "sg",
+    "address": "55 Queens Street, Punggol",
+    "price": 780000,
+    "type": "Detached house",
+    "bedrooms": 5,
+    "commute_mins": 34,
+    "match_score": 79,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Period features",
+      "Pool"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CHIJ St Nicholas",
+      "type": "secondary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Orchard MRT",
+      "walk_mins": 12
+    },
+    "parking": "underground",
+    "garden_sqm": 400,
+    "build_year": 1963,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 1",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "SG-017",
+    "region": "sg",
+    "address": "26 Park Lane, Queenstown",
+    "price": 426000,
+    "type": "HDB 5-room",
+    "bedrooms": 1,
+    "commute_mins": 16,
+    "match_score": 92,
+    "tags": [
+      "Within budget",
+      "First home",
+      "Modern",
+      "Compact"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Nanyang Primary",
+      "type": "primary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Orchard MRT",
+      "walk_mins": 7
+    },
+    "parking": "street",
+    "garden_sqm": 10,
+    "build_year": 1935,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "SG-018",
+    "region": "sg",
+    "address": "65 Hill Close, Queenstown",
+    "price": 443000,
+    "type": "Shoebox condo",
+    "bedrooms": 1,
+    "commute_mins": 18,
+    "match_score": 72,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Low maintenance",
+      "Compact"
+    ],
+    "school_rating": "Top",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CHIJ St Nicholas",
+      "type": "secondary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Orchard MRT",
+      "walk_mins": 17
+    },
+    "parking": "street",
+    "garden_sqm": 15,
+    "build_year": 1910,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 2",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "SG-019",
+    "region": "sg",
+    "address": "46 Victoria Place, Queenstown",
+    "price": 558000,
+    "type": "Walk-up apartment",
+    "bedrooms": 2,
+    "commute_mins": 37,
+    "match_score": 69,
+    "tags": [
+      "Within budget",
+      "Period features",
+      "Garden",
+      "Quiet street"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Ai Tong School",
+      "type": "primary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Tampines MRT",
+      "walk_mins": 6
+    },
+    "parking": "underground",
+    "garden_sqm": 80,
+    "build_year": 1956,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "SG-020",
+    "region": "sg",
+    "address": "111 Cambridge Lane, Queenstown",
+    "price": 598000,
+    "type": "Condo",
+    "bedrooms": 3,
+    "commute_mins": 20,
+    "match_score": 91,
+    "tags": [
+      "Quiet street",
+      "Parking",
+      "Near station"
+    ],
+    "school_rating": "Top",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Anglo-Chinese School",
+      "type": "secondary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Holland Village MRT",
+      "walk_mins": 7
+    },
+    "parking": "garage",
+    "garden_sqm": 20,
+    "build_year": 1924,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 2",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "SG-021",
+    "region": "sg",
+    "address": "4 Elm Terrace, Queenstown",
+    "price": 724000,
+    "type": "Penthouse",
+    "bedrooms": 3,
+    "commute_mins": 36,
+    "match_score": 74,
+    "tags": [
+      "Above budget",
+      "Renovated",
+      "Garage",
+      "Quiet street"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Henry Park Primary",
+      "type": "primary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Clementi MRT",
+      "walk_mins": 14
+    },
+    "parking": null,
+    "garden_sqm": 60,
+    "build_year": 2018,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "SG-022",
+    "region": "sg",
+    "address": "61 Mill Lane, Queenstown",
+    "price": 687000,
+    "type": "Freehold condo",
+    "bedrooms": 3,
+    "commute_mins": 31,
+    "match_score": 85,
+    "tags": [
+      "Above budget",
+      "Schools",
+      "Quiet street",
+      "Renovated"
+    ],
+    "school_rating": "Average",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Nanyang Primary",
+      "type": "primary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Bishan MRT",
+      "walk_mins": 17
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 150,
+    "build_year": 1973,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "SG-023",
+    "region": "sg",
+    "address": "43 Meadow Terrace, Queenstown",
+    "price": 926000,
+    "type": "Detached house",
+    "bedrooms": 4,
+    "commute_mins": 19,
+    "match_score": 98,
+    "tags": [
+      "Above budget",
+      "Period features",
+      "Garden",
+      "Garage"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Nanyang Primary",
+      "type": "primary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Bishan MRT",
+      "walk_mins": 12
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 400,
+    "build_year": 1948,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "SG-024",
+    "region": "sg",
+    "address": "25 Oxford Close, Queenstown",
+    "price": 979000,
+    "type": "Detached house",
+    "bedrooms": 4,
+    "commute_mins": 16,
+    "match_score": 93,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Pool",
+      "Views"
+    ],
+    "school_rating": "Top",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Raffles Institution",
+      "type": "secondary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Ang Mo Kio MRT",
+      "walk_mins": 10
+    },
+    "parking": "garage",
+    "garden_sqm": 400,
+    "build_year": 1947,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 1",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "SG-025",
+    "region": "sg",
+    "address": "59 Station Avenue, Bishan",
+    "price": 433000,
+    "type": "Executive HDB",
+    "bedrooms": 2,
+    "commute_mins": 36,
+    "match_score": 83,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Modern",
+      "Low maintenance"
+    ],
+    "school_rating": "Top",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Rosyth School",
+      "type": "primary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Bishan MRT",
+      "walk_mins": 11
+    },
+    "parking": "driveway",
+    "garden_sqm": 0,
+    "build_year": 1958,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 1",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "SG-026",
+    "region": "sg",
+    "address": "48 Station Street, Bishan",
+    "price": 482000,
+    "type": "HDB 4-room",
+    "bedrooms": 1,
+    "commute_mins": 48,
+    "match_score": 75,
+    "tags": [
+      "Within budget",
+      "First home",
+      "Low maintenance",
+      "Modern"
+    ],
+    "school_rating": "Average",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Henry Park Primary",
+      "type": "primary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Orchard MRT",
+      "walk_mins": 14
+    },
+    "parking": "underground",
+    "garden_sqm": 0,
+    "build_year": 1937,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "SG-027",
+    "region": "sg",
+    "address": "119 Forest Close, Bishan",
+    "price": 566000,
+    "type": "Executive condo",
+    "bedrooms": 2,
+    "commute_mins": 29,
+    "match_score": 69,
+    "tags": [
+      "Within budget",
+      "Parking",
+      "Character",
+      "Garden"
+    ],
+    "school_rating": "Top",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CHIJ St Nicholas",
+      "type": "secondary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Tampines MRT",
+      "walk_mins": 13
+    },
+    "parking": "garage",
+    "garden_sqm": 60,
+    "build_year": 1915,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "SG-028",
+    "region": "sg",
+    "address": "57 Queens Street, Bishan",
+    "price": 629000,
+    "type": "Executive condo",
+    "bedrooms": 2,
+    "commute_mins": 42,
+    "match_score": 85,
+    "tags": [
+      "Parking",
+      "Character",
+      "Near station"
+    ],
+    "school_rating": "Top",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Henry Park Primary",
+      "type": "primary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Buona Vista MRT",
+      "walk_mins": 5
+    },
+    "parking": "underground",
+    "garden_sqm": 20,
+    "build_year": 1910,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "SG-029",
+    "region": "sg",
+    "address": "75 River Street, Bishan",
+    "price": 695000,
+    "type": "Semi-detached",
+    "bedrooms": 4,
+    "commute_mins": 39,
+    "match_score": 83,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Garden",
+      "Schools"
+    ],
+    "school_rating": "Top",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Rosyth School",
+      "type": "primary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Ang Mo Kio MRT",
+      "walk_mins": 13
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 200,
+    "build_year": 1906,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "SG-030",
+    "region": "sg",
+    "address": "2 River Avenue, Bishan",
+    "price": 820000,
+    "type": "Penthouse",
+    "bedrooms": 4,
+    "commute_mins": 45,
+    "match_score": 80,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Quiet street",
+      "Garage"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Nanyang Primary",
+      "type": "primary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Clementi MRT",
+      "walk_mins": 11
+    },
+    "parking": "garage",
+    "garden_sqm": 150,
+    "build_year": 1936,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 1",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "SG-031",
+    "region": "sg",
+    "address": "83 Harbour Terrace, Bishan",
+    "price": 894000,
+    "type": "Penthouse duplex",
+    "bedrooms": 4,
+    "commute_mins": 42,
+    "match_score": 98,
+    "tags": [
+      "Above budget",
+      "Gated",
+      "Garage",
+      "Views"
+    ],
+    "school_rating": "Top",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Nanyang Primary",
+      "type": "primary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Holland Village MRT",
+      "walk_mins": 6
+    },
+    "parking": "garage",
+    "garden_sqm": 400,
+    "build_year": 1990,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "SG-032",
+    "region": "sg",
+    "address": "99 High Street, Bishan",
+    "price": 986000,
+    "type": "Waterfront villa",
+    "bedrooms": 4,
+    "commute_mins": 34,
+    "match_score": 85,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Views",
+      "Pool"
+    ],
+    "school_rating": "Average",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Hwa Chong Institution",
+      "type": "secondary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Toa Payoh MRT",
+      "walk_mins": 14
+    },
+    "parking": "garage",
+    "garden_sqm": 400,
+    "build_year": 1969,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "SG-033",
+    "region": "sg",
+    "address": "115 Park Place, Tampines",
+    "price": 313000,
+    "type": "HDB 5-room",
+    "bedrooms": 2,
+    "commute_mins": 45,
+    "match_score": 75,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Low maintenance",
+      "First home"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CHIJ St Nicholas",
+      "type": "secondary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Toa Payoh MRT",
+      "walk_mins": 8
+    },
+    "parking": null,
+    "garden_sqm": 15,
+    "build_year": 1908,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 2",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "SG-034",
+    "region": "sg",
+    "address": "14 Forest Lane, Tampines",
+    "price": 369000,
+    "type": "Executive HDB",
+    "bedrooms": 1,
+    "commute_mins": 10,
+    "match_score": 70,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "Modern",
+      "Energy efficient"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Nanyang Primary",
+      "type": "primary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Holland Village MRT",
+      "walk_mins": 11
+    },
+    "parking": "street",
+    "garden_sqm": 10,
+    "build_year": 1993,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "SG-035",
+    "region": "sg",
+    "address": "72 Meadow Walk, Tampines",
+    "price": 419000,
+    "type": "Walk-up apartment",
+    "bedrooms": 3,
+    "commute_mins": 20,
+    "match_score": 77,
+    "tags": [
+      "Within budget",
+      "Garden",
+      "Character",
+      "Parking"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Henry Park Primary",
+      "type": "primary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Tampines MRT",
+      "walk_mins": 7
+    },
+    "parking": "street",
+    "garden_sqm": 80,
+    "build_year": 2012,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 1",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "SG-036",
+    "region": "sg",
+    "address": "69 Station Place, Tampines",
+    "price": 496000,
+    "type": "Cluster house",
+    "bedrooms": 3,
+    "commute_mins": 28,
+    "match_score": 79,
+    "tags": [
+      "Garden",
+      "Parking",
+      "Character"
+    ],
+    "school_rating": "Average",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Ai Tong School",
+      "type": "primary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Buona Vista MRT",
+      "walk_mins": 14
+    },
+    "parking": "driveway",
+    "garden_sqm": 40,
+    "build_year": 2021,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "SG-037",
+    "region": "sg",
+    "address": "73 Oak Lane, Tampines",
+    "price": 583000,
+    "type": "Freehold condo",
+    "bedrooms": 4,
+    "commute_mins": 9,
+    "match_score": 96,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Schools",
+      "Parking"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Anglo-Chinese School",
+      "type": "secondary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Orchard MRT",
+      "walk_mins": 4
+    },
+    "parking": "underground",
+    "garden_sqm": 60,
+    "build_year": 1914,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "SG-038",
+    "region": "sg",
+    "address": "32 Park Close, Tampines",
+    "price": 582000,
+    "type": "Landed terrace",
+    "bedrooms": 4,
+    "commute_mins": 39,
+    "match_score": 76,
+    "tags": [
+      "Above budget",
+      "Quiet street",
+      "Garden",
+      "Views"
+    ],
+    "school_rating": "Top",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Ai Tong School",
+      "type": "primary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Orchard MRT",
+      "walk_mins": 14
+    },
+    "parking": "underground",
+    "garden_sqm": 100,
+    "build_year": 2006,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "SG-039",
+    "region": "sg",
+    "address": "34 High Crescent, Tampines",
+    "price": 690000,
+    "type": "Penthouse duplex",
+    "bedrooms": 5,
+    "commute_mins": 13,
+    "match_score": 79,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Garage",
+      "Pool"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Ai Tong School",
+      "type": "primary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Ang Mo Kio MRT",
+      "walk_mins": 12
+    },
+    "parking": "underground",
+    "garden_sqm": 250,
+    "build_year": 1900,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 1",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "SG-040",
+    "region": "sg",
+    "address": "25 River Close, Tampines",
+    "price": 846000,
+    "type": "Good Class Bungalow",
+    "bedrooms": 4,
+    "commute_mins": 15,
+    "match_score": 76,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Pool",
+      "Gated"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Raffles Institution",
+      "type": "secondary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Jurong East MRT",
+      "walk_mins": 3
+    },
+    "parking": "street",
+    "garden_sqm": 250,
+    "build_year": 1968,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "SG-041",
+    "region": "sg",
+    "address": "25 Mill Close, Marine Parade",
+    "price": 961000,
+    "type": "Shoebox condo",
+    "bedrooms": 1,
+    "commute_mins": 44,
+    "match_score": 86,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "Compact",
+      "Low maintenance"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Raffles Institution",
+      "type": "secondary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Jurong East MRT",
+      "walk_mins": 12
+    },
+    "parking": "underground",
+    "garden_sqm": 0,
+    "build_year": 2020,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 1",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "SG-042",
+    "region": "sg",
+    "address": "97 High Walk, Marine Parade",
+    "price": 1032000,
+    "type": "HDB 4-room",
+    "bedrooms": 2,
+    "commute_mins": 20,
+    "match_score": 83,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "Compact",
+      "Low maintenance"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Rosyth School",
+      "type": "primary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Buona Vista MRT",
+      "walk_mins": 4
+    },
+    "parking": "street",
+    "garden_sqm": 0,
+    "build_year": 1994,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "SG-043",
+    "region": "sg",
+    "address": "40 Meadow Close, Marine Parade",
+    "price": 1275000,
+    "type": "Cluster house",
+    "bedrooms": 3,
+    "commute_mins": 11,
+    "match_score": 76,
+    "tags": [
+      "Within budget",
+      "Character",
+      "Period features",
+      "Near station"
+    ],
+    "school_rating": "Average",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Ai Tong School",
+      "type": "primary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Jurong East MRT",
+      "walk_mins": 15
+    },
+    "parking": "driveway",
+    "garden_sqm": 20,
+    "build_year": 1892,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "SG-044",
+    "region": "sg",
+    "address": "92 River Drive, Marine Parade",
+    "price": 1463000,
+    "type": "Cluster house",
+    "bedrooms": 3,
+    "commute_mins": 37,
+    "match_score": 78,
+    "tags": [
+      "Parking",
+      "Garden",
+      "Period features"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Anglo-Chinese School",
+      "type": "secondary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Jurong East MRT",
+      "walk_mins": 4
+    },
+    "parking": "underground",
+    "garden_sqm": 40,
+    "build_year": 1883,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "SG-045",
+    "region": "sg",
+    "address": "27 Bay Lane, Marine Parade",
+    "price": 1792000,
+    "type": "Freehold condo",
+    "bedrooms": 3,
+    "commute_mins": 16,
+    "match_score": 65,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Parking",
+      "Views"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CHIJ St Nicholas",
+      "type": "secondary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Buona Vista MRT",
+      "walk_mins": 15
+    },
+    "parking": "garage",
+    "garden_sqm": 200,
+    "build_year": 1976,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "SG-046",
+    "region": "sg",
+    "address": "88 Victoria Crescent, Marine Parade",
+    "price": 1681000,
+    "type": "Freehold condo",
+    "bedrooms": 4,
+    "commute_mins": 47,
+    "match_score": 83,
+    "tags": [
+      "Above budget",
+      "Parking",
+      "Schools",
+      "Garden"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Henry Park Primary",
+      "type": "primary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Bishan MRT",
+      "walk_mins": 6
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 100,
+    "build_year": 1946,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "SG-047",
+    "region": "sg",
+    "address": "31 Forest Crescent, Marine Parade",
+    "price": 2421000,
+    "type": "Detached house",
+    "bedrooms": 4,
+    "commute_mins": 38,
+    "match_score": 88,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Garage",
+      "Gated"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Raffles Institution",
+      "type": "secondary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Tampines MRT",
+      "walk_mins": 6
+    },
+    "parking": "underground",
+    "garden_sqm": 150,
+    "build_year": 1916,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 2",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "SG-048",
+    "region": "sg",
+    "address": "65 Kings Avenue, Marine Parade",
+    "price": 2564000,
+    "type": "Detached house",
+    "bedrooms": 4,
+    "commute_mins": 14,
+    "match_score": 76,
+    "tags": [
+      "Above budget",
+      "Pool",
+      "Garage",
+      "Garden"
+    ],
+    "school_rating": "Average",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Ai Tong School",
+      "type": "primary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Clementi MRT",
+      "walk_mins": 14
+    },
+    "parking": "street",
+    "garden_sqm": 400,
+    "build_year": 1965,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "SG-049",
+    "region": "sg",
+    "address": "49 Meadow Road, Bukit Timah",
+    "price": 1598000,
+    "type": "Executive HDB",
+    "bedrooms": 1,
+    "commute_mins": 12,
+    "match_score": 68,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "First home",
+      "Compact"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Nanyang Primary",
+      "type": "primary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Bedok MRT",
+      "walk_mins": 8
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 0,
+    "build_year": 1910,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "SG-050",
+    "region": "sg",
+    "address": "37 Oxford Street, Bukit Timah",
+    "price": 1586000,
+    "type": "HDB 4-room",
+    "bedrooms": 2,
+    "commute_mins": 33,
+    "match_score": 81,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "First home",
+      "Compact"
+    ],
+    "school_rating": "Top",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Henry Park Primary",
+      "type": "primary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Tampines MRT",
+      "walk_mins": 14
+    },
+    "parking": "driveway",
+    "garden_sqm": 15,
+    "build_year": 1885,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "SG-051",
+    "region": "sg",
+    "address": "42 Mill Crescent, Bukit Timah",
+    "price": 1884000,
+    "type": "Cluster house",
+    "bedrooms": 3,
+    "commute_mins": 18,
+    "match_score": 98,
+    "tags": [
+      "Within budget",
+      "Near station",
+      "Period features",
+      "Quiet street"
+    ],
+    "school_rating": "Top",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CHIJ St Nicholas",
+      "type": "secondary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Bedok MRT",
+      "walk_mins": 17
+    },
+    "parking": "street",
+    "garden_sqm": 80,
+    "build_year": 1935,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 2",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "SG-052",
+    "region": "sg",
+    "address": "44 Park Walk, Bukit Timah",
+    "price": 2293000,
+    "type": "Walk-up apartment",
+    "bedrooms": 3,
+    "commute_mins": 18,
+    "match_score": 89,
+    "tags": [
+      "Quiet street",
+      "Period features",
+      "Character"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CHIJ St Nicholas",
+      "type": "secondary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Ang Mo Kio MRT",
+      "walk_mins": 6
+    },
+    "parking": "garage",
+    "garden_sqm": 20,
+    "build_year": 1926,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "SG-053",
+    "region": "sg",
+    "address": "101 Church Avenue, Bukit Timah",
+    "price": 2590000,
+    "type": "Penthouse",
+    "bedrooms": 4,
+    "commute_mins": 14,
+    "match_score": 66,
+    "tags": [
+      "Above budget",
+      "Renovated",
+      "Views",
+      "Parking"
+    ],
+    "school_rating": "Top",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CHIJ St Nicholas",
+      "type": "secondary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Toa Payoh MRT",
+      "walk_mins": 10
+    },
+    "parking": null,
+    "garden_sqm": 60,
+    "build_year": 1964,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "SG-054",
+    "region": "sg",
+    "address": "116 Park Street, Bukit Timah",
+    "price": 2619000,
+    "type": "Penthouse",
+    "bedrooms": 3,
+    "commute_mins": 44,
+    "match_score": 91,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Views",
+      "Parking"
+    ],
+    "school_rating": "Top",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Ai Tong School",
+      "type": "primary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Holland Village MRT",
+      "walk_mins": 18
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 60,
+    "build_year": 1984,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "SG-055",
+    "region": "sg",
+    "address": "58 River Road, Bukit Timah",
+    "price": 3633000,
+    "type": "Waterfront villa",
+    "bedrooms": 5,
+    "commute_mins": 11,
+    "match_score": 87,
+    "tags": [
+      "Above budget",
+      "Pool",
+      "Gated",
+      "Garage"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Raffles Institution",
+      "type": "secondary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Ang Mo Kio MRT",
+      "walk_mins": 18
+    },
+    "parking": null,
+    "garden_sqm": 250,
+    "build_year": 1974,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "SG-056",
+    "region": "sg",
+    "address": "67 River Road, Tiong Bahru",
+    "price": 526000,
+    "type": "HDB 5-room",
+    "bedrooms": 1,
+    "commute_mins": 50,
+    "match_score": 85,
+    "tags": [
+      "Within budget",
+      "First home",
+      "Energy efficient",
+      "Compact"
+    ],
+    "school_rating": "Top",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Nanyang Primary",
+      "type": "primary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Toa Payoh MRT",
+      "walk_mins": 3
+    },
+    "parking": null,
+    "garden_sqm": 10,
+    "build_year": 1941,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "SG-057",
+    "region": "sg",
+    "address": "89 Oxford Lane, Tiong Bahru",
+    "price": 585000,
+    "type": "Executive HDB",
+    "bedrooms": 1,
+    "commute_mins": 26,
+    "match_score": 86,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "Energy efficient",
+      "Compact"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Raffles Institution",
+      "type": "secondary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Ang Mo Kio MRT",
+      "walk_mins": 3
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 15,
+    "build_year": 1988,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "SG-058",
+    "region": "sg",
+    "address": "9 Meadow Street, Tiong Bahru",
+    "price": 744000,
+    "type": "Walk-up apartment",
+    "bedrooms": 3,
+    "commute_mins": 10,
+    "match_score": 80,
+    "tags": [
+      "Within budget",
+      "Garden",
+      "Parking",
+      "Near station"
+    ],
+    "school_rating": "Top",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Rosyth School",
+      "type": "primary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Bishan MRT",
+      "walk_mins": 6
+    },
+    "parking": null,
+    "garden_sqm": 20,
+    "build_year": 1882,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "SG-059",
+    "region": "sg",
+    "address": "92 Oxford Avenue, Tiong Bahru",
+    "price": 683000,
+    "type": "Cluster house",
+    "bedrooms": 2,
+    "commute_mins": 50,
+    "match_score": 85,
+    "tags": [
+      "Within budget",
+      "Garden",
+      "Near station",
+      "Quiet street"
+    ],
+    "school_rating": "Average",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Anglo-Chinese School",
+      "type": "secondary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Buona Vista MRT",
+      "walk_mins": 8
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 40,
+    "build_year": 1929,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "SG-060",
+    "region": "sg",
+    "address": "24 Kings Place, Tiong Bahru",
+    "price": 916000,
+    "type": "Penthouse",
+    "bedrooms": 3,
+    "commute_mins": 16,
+    "match_score": 75,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Parking",
+      "Quiet street"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Raffles Institution",
+      "type": "secondary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Bishan MRT",
+      "walk_mins": 9
+    },
+    "parking": "underground",
+    "garden_sqm": 60,
+    "build_year": 1955,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 1",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "SG-061",
+    "region": "sg",
+    "address": "11 Oak Terrace, Tiong Bahru",
+    "price": 959000,
+    "type": "Penthouse",
+    "bedrooms": 4,
+    "commute_mins": 38,
+    "match_score": 70,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Renovated",
+      "Views"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Raffles Institution",
+      "type": "secondary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Clementi MRT",
+      "walk_mins": 8
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 60,
+    "build_year": 1972,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "SG-062",
+    "region": "sg",
+    "address": "113 Albert Terrace, Tiong Bahru",
+    "price": 1129000,
+    "type": "Waterfront villa",
+    "bedrooms": 5,
+    "commute_mins": 36,
+    "match_score": 90,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Period features",
+      "Gated"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Hwa Chong Institution",
+      "type": "secondary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Tampines MRT",
+      "walk_mins": 9
+    },
+    "parking": "garage",
+    "garden_sqm": 600,
+    "build_year": 1995,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "SG-063",
+    "region": "sg",
+    "address": "61 Queens Street, Tiong Bahru",
+    "price": 1282000,
+    "type": "Good Class Bungalow",
+    "bedrooms": 4,
+    "commute_mins": 30,
+    "match_score": 86,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Period features",
+      "Gated"
+    ],
+    "school_rating": "Top",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Ai Tong School",
+      "type": "primary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Orchard MRT",
+      "walk_mins": 8
+    },
+    "parking": null,
+    "garden_sqm": 600,
+    "build_year": 2007,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "SG-064",
+    "region": "sg",
+    "address": "103 Bay Drive, Clementi",
+    "price": 349000,
+    "type": "Shoebox condo",
+    "bedrooms": 2,
+    "commute_mins": 36,
+    "match_score": 96,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "Energy efficient",
+      "First home"
+    ],
+    "school_rating": "Top",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Raffles Institution",
+      "type": "secondary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Toa Payoh MRT",
+      "walk_mins": 5
+    },
+    "parking": "driveway",
+    "garden_sqm": 10,
+    "build_year": 1920,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "SG-065",
+    "region": "sg",
+    "address": "89 Albert Drive, Clementi",
+    "price": 388000,
+    "type": "HDB 4-room",
+    "bedrooms": 1,
+    "commute_mins": 49,
+    "match_score": 95,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Energy efficient",
+      "Low maintenance"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Anglo-Chinese School",
+      "type": "secondary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Toa Payoh MRT",
+      "walk_mins": 5
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 15,
+    "build_year": 1967,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "SG-066",
+    "region": "sg",
+    "address": "9 Oxford Terrace, Clementi",
+    "price": 542000,
+    "type": "Walk-up apartment",
+    "bedrooms": 2,
+    "commute_mins": 41,
+    "match_score": 77,
+    "tags": [
+      "Within budget",
+      "Period features",
+      "Parking",
+      "Character"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Rosyth School",
+      "type": "primary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Orchard MRT",
+      "walk_mins": 6
+    },
+    "parking": "underground",
+    "garden_sqm": 80,
+    "build_year": 1916,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "SG-067",
+    "region": "sg",
+    "address": "32 Bay Crescent, Clementi",
+    "price": 515000,
+    "type": "Condo",
+    "bedrooms": 3,
+    "commute_mins": 22,
+    "match_score": 65,
+    "tags": [
+      "Within budget",
+      "Near station",
+      "Parking",
+      "Garden"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Ai Tong School",
+      "type": "primary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Tampines MRT",
+      "walk_mins": 9
+    },
+    "parking": "driveway",
+    "garden_sqm": 20,
+    "build_year": 1932,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "SG-068",
+    "region": "sg",
+    "address": "91 Harbour Close, Clementi",
+    "price": 608000,
+    "type": "Semi-detached",
+    "bedrooms": 4,
+    "commute_mins": 33,
+    "match_score": 83,
+    "tags": [
+      "Above budget",
+      "Renovated",
+      "Garage",
+      "Garden"
+    ],
+    "school_rating": "Top",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CHIJ St Nicholas",
+      "type": "secondary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Jurong East MRT",
+      "walk_mins": 17
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 150,
+    "build_year": 1912,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "SG-069",
+    "region": "sg",
+    "address": "114 Elm Walk, Clementi",
+    "price": 638000,
+    "type": "Landed terrace",
+    "bedrooms": 3,
+    "commute_mins": 29,
+    "match_score": 73,
+    "tags": [
+      "Above budget",
+      "Parking",
+      "Garage",
+      "Quiet street"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Raffles Institution",
+      "type": "secondary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Bedok MRT",
+      "walk_mins": 15
+    },
+    "parking": null,
+    "garden_sqm": 150,
+    "build_year": 1897,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "SG-070",
+    "region": "sg",
+    "address": "105 Harbour Drive, Clementi",
+    "price": 885000,
+    "type": "Detached house",
+    "bedrooms": 5,
+    "commute_mins": 10,
+    "match_score": 75,
+    "tags": [
+      "Above budget",
+      "Pool",
+      "Period features",
+      "Garden"
+    ],
+    "school_rating": "Top",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CHIJ St Nicholas",
+      "type": "secondary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Toa Payoh MRT",
+      "walk_mins": 18
+    },
+    "parking": "driveway",
+    "garden_sqm": 150,
+    "build_year": 1938,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "SG-071",
+    "region": "sg",
+    "address": "86 Valley Crescent, Clementi",
+    "price": 832000,
+    "type": "Detached house",
+    "bedrooms": 4,
+    "commute_mins": 19,
+    "match_score": 69,
+    "tags": [
+      "Above budget",
+      "Pool",
+      "Architect-designed",
+      "Gated"
+    ],
+    "school_rating": "Top",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Anglo-Chinese School",
+      "type": "secondary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Ang Mo Kio MRT",
+      "walk_mins": 13
+    },
+    "parking": "street",
+    "garden_sqm": 150,
+    "build_year": 1889,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "SG-072",
+    "region": "sg",
+    "address": "43 Albert Drive, Ang Mo Kio",
+    "price": 301000,
+    "type": "HDB 4-room",
+    "bedrooms": 2,
+    "commute_mins": 14,
+    "match_score": 81,
+    "tags": [
+      "Within budget",
+      "First home",
+      "Modern",
+      "Energy efficient"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Raffles Institution",
+      "type": "secondary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Holland Village MRT",
+      "walk_mins": 11
+    },
+    "parking": null,
+    "garden_sqm": 15,
+    "build_year": 1953,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "SG-073",
+    "region": "sg",
+    "address": "28 Oak Walk, Ang Mo Kio",
+    "price": 364000,
+    "type": "Shoebox condo",
+    "bedrooms": 1,
+    "commute_mins": 29,
+    "match_score": 84,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "Modern",
+      "First home"
+    ],
+    "school_rating": "Top",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Nanyang Primary",
+      "type": "primary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Buona Vista MRT",
+      "walk_mins": 12
+    },
+    "parking": "street",
+    "garden_sqm": 15,
+    "build_year": 1926,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "SG-074",
+    "region": "sg",
+    "address": "36 Victoria Road, Ang Mo Kio",
+    "price": 496000,
+    "type": "Cluster house",
+    "bedrooms": 3,
+    "commute_mins": 36,
+    "match_score": 93,
+    "tags": [
+      "Within budget",
+      "Garden",
+      "Quiet street",
+      "Near station"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Rosyth School",
+      "type": "primary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Jurong East MRT",
+      "walk_mins": 10
+    },
+    "parking": "underground",
+    "garden_sqm": 20,
+    "build_year": 2025,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "SG-075",
+    "region": "sg",
+    "address": "113 Park Terrace, Ang Mo Kio",
+    "price": 478000,
+    "type": "Executive condo",
+    "bedrooms": 3,
+    "commute_mins": 31,
+    "match_score": 65,
+    "tags": [
+      "Within budget",
+      "Character",
+      "Parking",
+      "Near station"
+    ],
+    "school_rating": "Top",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Raffles Institution",
+      "type": "secondary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Clementi MRT",
+      "walk_mins": 6
+    },
+    "parking": null,
+    "garden_sqm": 40,
+    "build_year": 1940,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "SG-076",
+    "region": "sg",
+    "address": "85 Queens Avenue, Ang Mo Kio",
+    "price": 577000,
+    "type": "Freehold condo",
+    "bedrooms": 3,
+    "commute_mins": 9,
+    "match_score": 83,
+    "tags": [
+      "Above budget",
+      "Schools",
+      "Renovated",
+      "Views"
+    ],
+    "school_rating": "Average",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CHIJ St Nicholas",
+      "type": "secondary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Bedok MRT",
+      "walk_mins": 4
+    },
+    "parking": "garage",
+    "garden_sqm": 60,
+    "build_year": 1931,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "SG-077",
+    "region": "sg",
+    "address": "59 Valley Terrace, Ang Mo Kio",
+    "price": 671000,
+    "type": "Penthouse",
+    "bedrooms": 3,
+    "commute_mins": 41,
+    "match_score": 75,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Renovated",
+      "Garden"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CHIJ St Nicholas",
+      "type": "secondary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Jurong East MRT",
+      "walk_mins": 10
+    },
+    "parking": "underground",
+    "garden_sqm": 60,
+    "build_year": 1975,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "SG-078",
+    "region": "sg",
+    "address": "114 Albert Street, Ang Mo Kio",
+    "price": 764000,
+    "type": "Waterfront villa",
+    "bedrooms": 5,
+    "commute_mins": 34,
+    "match_score": 87,
+    "tags": [
+      "Above budget",
+      "Architect-designed",
+      "Period features",
+      "Pool"
+    ],
+    "school_rating": "Average",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Ai Tong School",
+      "type": "primary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Clementi MRT",
+      "walk_mins": 18
+    },
+    "parking": "garage",
+    "garden_sqm": 400,
+    "build_year": 1995,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "SG-079",
+    "region": "sg",
+    "address": "95 Albert Drive, Ang Mo Kio",
+    "price": 836000,
+    "type": "Detached house",
+    "bedrooms": 4,
+    "commute_mins": 49,
+    "match_score": 96,
+    "tags": [
+      "Above budget",
+      "Period features",
+      "Gated",
+      "Garden"
+    ],
+    "school_rating": "Top",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CHIJ St Nicholas",
+      "type": "secondary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Bishan MRT",
+      "walk_mins": 6
+    },
+    "parking": "driveway",
+    "garden_sqm": 250,
+    "build_year": 1975,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 1",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "SG-080",
+    "region": "sg",
+    "address": "106 Valley Drive, Holland Village",
+    "price": 1139000,
+    "type": "Executive HDB",
+    "bedrooms": 2,
+    "commute_mins": 14,
+    "match_score": 71,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "Compact",
+      "Modern"
+    ],
+    "school_rating": "Top",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Henry Park Primary",
+      "type": "primary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Orchard MRT",
+      "walk_mins": 18
+    },
+    "parking": null,
+    "garden_sqm": 10,
+    "build_year": 1884,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "SG-081",
+    "region": "sg",
+    "address": "82 Meadow Close, Holland Village",
+    "price": 1218000,
+    "type": "HDB 4-room",
+    "bedrooms": 1,
+    "commute_mins": 32,
+    "match_score": 67,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "Energy efficient",
+      "Low maintenance"
+    ],
+    "school_rating": "Average",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Ai Tong School",
+      "type": "primary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Bedok MRT",
+      "walk_mins": 12
+    },
+    "parking": "garage",
+    "garden_sqm": 0,
+    "build_year": 1888,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "SG-082",
+    "region": "sg",
+    "address": "93 Harbour Avenue, Holland Village",
+    "price": 1538000,
+    "type": "Cluster house",
+    "bedrooms": 2,
+    "commute_mins": 48,
+    "match_score": 89,
+    "tags": [
+      "Within budget",
+      "Period features",
+      "Garden",
+      "Near station"
+    ],
+    "school_rating": "Average",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Rosyth School",
+      "type": "primary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Orchard MRT",
+      "walk_mins": 4
+    },
+    "parking": "driveway",
+    "garden_sqm": 20,
+    "build_year": 1941,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 1",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "SG-083",
+    "region": "sg",
+    "address": "33 Station Close, Holland Village",
+    "price": 1707000,
+    "type": "Cluster house",
+    "bedrooms": 3,
+    "commute_mins": 48,
+    "match_score": 98,
+    "tags": [
+      "Within budget",
+      "Garden",
+      "Quiet street",
+      "Parking"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Anglo-Chinese School",
+      "type": "secondary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Holland Village MRT",
+      "walk_mins": 17
+    },
+    "parking": "street",
+    "garden_sqm": 60,
+    "build_year": 1995,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "SG-084",
+    "region": "sg",
+    "address": "29 Meadow Place, Holland Village",
+    "price": 2085000,
+    "type": "Landed terrace",
+    "bedrooms": 3,
+    "commute_mins": 17,
+    "match_score": 96,
+    "tags": [
+      "Above budget",
+      "Schools",
+      "Views",
+      "Parking"
+    ],
+    "school_rating": "Top",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Rosyth School",
+      "type": "primary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Tampines MRT",
+      "walk_mins": 3
+    },
+    "parking": "underground",
+    "garden_sqm": 150,
+    "build_year": 1993,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "SG-085",
+    "region": "sg",
+    "address": "12 Cambridge Lane, Holland Village",
+    "price": 2120000,
+    "type": "Freehold condo",
+    "bedrooms": 4,
+    "commute_mins": 6,
+    "match_score": 95,
+    "tags": [
+      "Above budget",
+      "Schools",
+      "Garden",
+      "Garage"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Ai Tong School",
+      "type": "primary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Jurong East MRT",
+      "walk_mins": 16
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 60,
+    "build_year": 1942,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "SG-086",
+    "region": "sg",
+    "address": "96 Oak Crescent, Holland Village",
+    "price": 2637000,
+    "type": "Detached house",
+    "bedrooms": 5,
+    "commute_mins": 35,
+    "match_score": 88,
+    "tags": [
+      "Above budget",
+      "Period features",
+      "Garden",
+      "Garage"
+    ],
+    "school_rating": "Top",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Nanyang Primary",
+      "type": "primary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Ang Mo Kio MRT",
+      "walk_mins": 6
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 250,
+    "build_year": 1883,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "SG-087",
+    "region": "sg",
+    "address": "86 Hill Street, Holland Village",
+    "price": 3227000,
+    "type": "Good Class Bungalow",
+    "bedrooms": 4,
+    "commute_mins": 35,
+    "match_score": 74,
+    "tags": [
+      "Above budget",
+      "Pool",
+      "Garage",
+      "Garden"
+    ],
+    "school_rating": "Top",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Henry Park Primary",
+      "type": "primary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Buona Vista MRT",
+      "walk_mins": 18
+    },
+    "parking": "garage",
+    "garden_sqm": 250,
+    "build_year": 2011,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "SG-088",
+    "region": "sg",
+    "address": "96 River Street, Woodlands",
+    "price": 264000,
+    "type": "Shoebox condo",
+    "bedrooms": 2,
+    "commute_mins": 8,
+    "match_score": 97,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Low maintenance",
+      "Modern"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CHIJ St Nicholas",
+      "type": "secondary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Orchard MRT",
+      "walk_mins": 15
+    },
+    "parking": "underground",
+    "garden_sqm": 10,
+    "build_year": 1920,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "SG-089",
+    "region": "sg",
+    "address": "118 River Lane, Woodlands",
+    "price": 261000,
+    "type": "HDB 4-room",
+    "bedrooms": 2,
+    "commute_mins": 40,
+    "match_score": 97,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "Energy efficient",
+      "Low maintenance"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Nanyang Primary",
+      "type": "primary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Ang Mo Kio MRT",
+      "walk_mins": 14
+    },
+    "parking": "garage",
+    "garden_sqm": 15,
+    "build_year": 2023,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "SG-090",
+    "region": "sg",
+    "address": "106 Hill Place, Woodlands",
+    "price": 331000,
+    "type": "Walk-up apartment",
+    "bedrooms": 3,
+    "commute_mins": 21,
+    "match_score": 91,
+    "tags": [
+      "Within budget",
+      "Character",
+      "Near station",
+      "Parking"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Hwa Chong Institution",
+      "type": "secondary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Clementi MRT",
+      "walk_mins": 10
+    },
+    "parking": "driveway",
+    "garden_sqm": 60,
+    "build_year": 1988,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 2",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "SG-091",
+    "region": "sg",
+    "address": "51 Queens Terrace, Woodlands",
+    "price": 388000,
+    "type": "Walk-up apartment",
+    "bedrooms": 3,
+    "commute_mins": 34,
+    "match_score": 94,
+    "tags": [
+      "Parking",
+      "Quiet street",
+      "Character"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Anglo-Chinese School",
+      "type": "secondary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Bishan MRT",
+      "walk_mins": 10
+    },
+    "parking": "driveway",
+    "garden_sqm": 80,
+    "build_year": 1917,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 2",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "SG-092",
+    "region": "sg",
+    "address": "56 Albert Crescent, Woodlands",
+    "price": 437000,
+    "type": "Semi-detached",
+    "bedrooms": 3,
+    "commute_mins": 21,
+    "match_score": 72,
+    "tags": [
+      "Above budget",
+      "Parking",
+      "Garage",
+      "Garden"
+    ],
+    "school_rating": "Top",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Rosyth School",
+      "type": "primary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Tampines MRT",
+      "walk_mins": 16
+    },
+    "parking": "street",
+    "garden_sqm": 60,
+    "build_year": 1911,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "SG-093",
+    "region": "sg",
+    "address": "30 Forest Drive, Woodlands",
+    "price": 501000,
+    "type": "Landed terrace",
+    "bedrooms": 3,
+    "commute_mins": 48,
+    "match_score": 82,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Renovated",
+      "Garage"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CHIJ St Nicholas",
+      "type": "secondary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Buona Vista MRT",
+      "walk_mins": 4
+    },
+    "parking": "driveway",
+    "garden_sqm": 200,
+    "build_year": 1940,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "SG-094",
+    "region": "sg",
+    "address": "79 Park Street, Woodlands",
+    "price": 621000,
+    "type": "Detached house",
+    "bedrooms": 4,
+    "commute_mins": 15,
+    "match_score": 79,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Gated",
+      "Garage"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Nanyang Primary",
+      "type": "primary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Holland Village MRT",
+      "walk_mins": 18
+    },
+    "parking": null,
+    "garden_sqm": 600,
+    "build_year": 1880,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "SG-095",
+    "region": "sg",
+    "address": "3 Hill Terrace, Pasir Ris",
+    "price": 300000,
+    "type": "HDB 5-room",
+    "bedrooms": 1,
+    "commute_mins": 33,
+    "match_score": 89,
+    "tags": [
+      "Within budget",
+      "First home",
+      "Modern",
+      "Compact"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Anglo-Chinese School",
+      "type": "secondary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Bedok MRT",
+      "walk_mins": 3
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 15,
+    "build_year": 1932,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "SG-096",
+    "region": "sg",
+    "address": "58 Oxford Road, Pasir Ris",
+    "price": 328000,
+    "type": "Shoebox condo",
+    "bedrooms": 1,
+    "commute_mins": 25,
+    "match_score": 87,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "Low maintenance",
+      "Energy efficient"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Ai Tong School",
+      "type": "primary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Bedok MRT",
+      "walk_mins": 10
+    },
+    "parking": "garage",
+    "garden_sqm": 15,
+    "build_year": 1885,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "SG-097",
+    "region": "sg",
+    "address": "98 Church Drive, Pasir Ris",
+    "price": 444000,
+    "type": "Condo",
+    "bedrooms": 3,
+    "commute_mins": 22,
+    "match_score": 75,
+    "tags": [
+      "Within budget",
+      "Parking",
+      "Near station",
+      "Quiet street"
+    ],
+    "school_rating": "Top",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Ai Tong School",
+      "type": "primary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Clementi MRT",
+      "walk_mins": 8
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 80,
+    "build_year": 2021,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "SG-098",
+    "region": "sg",
+    "address": "37 River Walk, Pasir Ris",
+    "price": 440000,
+    "type": "Walk-up apartment",
+    "bedrooms": 2,
+    "commute_mins": 32,
+    "match_score": 92,
+    "tags": [
+      "Within budget",
+      "Character",
+      "Parking",
+      "Garden"
+    ],
+    "school_rating": "Top",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Hwa Chong Institution",
+      "type": "secondary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Ang Mo Kio MRT",
+      "walk_mins": 16
+    },
+    "parking": "street",
+    "garden_sqm": 20,
+    "build_year": 1884,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 2",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "SG-099",
+    "region": "sg",
+    "address": "51 Park Street, Pasir Ris",
+    "price": 501000,
+    "type": "Freehold condo",
+    "bedrooms": 3,
+    "commute_mins": 40,
+    "match_score": 68,
+    "tags": [
+      "Above budget",
+      "Parking",
+      "Garden",
+      "Garage"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Ai Tong School",
+      "type": "primary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Ang Mo Kio MRT",
+      "walk_mins": 8
+    },
+    "parking": "street",
+    "garden_sqm": 60,
+    "build_year": 1913,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 2",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "SG-100",
+    "region": "sg",
+    "address": "87 Valley Crescent, Pasir Ris",
+    "price": 569000,
+    "type": "Landed terrace",
+    "bedrooms": 4,
+    "commute_mins": 50,
+    "match_score": 90,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Schools",
+      "Parking"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Nanyang Primary",
+      "type": "primary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Buona Vista MRT",
+      "walk_mins": 4
+    },
+    "parking": "garage",
+    "garden_sqm": 200,
+    "build_year": 2013,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "SG-101",
+    "region": "sg",
+    "address": "48 Albert Road, Pasir Ris",
+    "price": 759000,
+    "type": "Penthouse duplex",
+    "bedrooms": 5,
+    "commute_mins": 13,
+    "match_score": 96,
+    "tags": [
+      "Above budget",
+      "Gated",
+      "Views",
+      "Garden"
+    ],
+    "school_rating": "Top",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Raffles Institution",
+      "type": "secondary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Buona Vista MRT",
+      "walk_mins": 14
+    },
+    "parking": null,
+    "garden_sqm": 400,
+    "build_year": 1935,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "SG-102",
+    "region": "sg",
+    "address": "54 Kings Road, Pasir Ris",
+    "price": 870000,
+    "type": "Detached house",
+    "bedrooms": 4,
+    "commute_mins": 6,
+    "match_score": 74,
+    "tags": [
+      "Above budget",
+      "Pool",
+      "Gated",
+      "Architect-designed"
+    ],
+    "school_rating": "Average",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Henry Park Primary",
+      "type": "primary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Tampines MRT",
+      "walk_mins": 18
+    },
+    "parking": null,
+    "garden_sqm": 250,
+    "build_year": 1955,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "SG-103",
+    "region": "sg",
+    "address": "96 Queens Walk, Serangoon",
+    "price": 405000,
+    "type": "Shoebox condo",
+    "bedrooms": 1,
+    "commute_mins": 7,
+    "match_score": 68,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "Modern",
+      "Energy efficient"
+    ],
+    "school_rating": "Top",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Rosyth School",
+      "type": "primary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Bishan MRT",
+      "walk_mins": 13
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 0,
+    "build_year": 1935,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "SG-104",
+    "region": "sg",
+    "address": "43 Queens Terrace, Serangoon",
+    "price": 390000,
+    "type": "Executive HDB",
+    "bedrooms": 2,
+    "commute_mins": 28,
+    "match_score": 74,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "First home",
+      "Modern"
+    ],
+    "school_rating": "Top",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Raffles Institution",
+      "type": "secondary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Jurong East MRT",
+      "walk_mins": 17
+    },
+    "parking": "street",
+    "garden_sqm": 0,
+    "build_year": 1903,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 1",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "SG-105",
+    "region": "sg",
+    "address": "110 Queens Road, Serangoon",
+    "price": 500000,
+    "type": "Condo",
+    "bedrooms": 3,
+    "commute_mins": 17,
+    "match_score": 95,
+    "tags": [
+      "Within budget",
+      "Parking",
+      "Period features",
+      "Character"
+    ],
+    "school_rating": "Top",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CHIJ St Nicholas",
+      "type": "secondary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Holland Village MRT",
+      "walk_mins": 16
+    },
+    "parking": "street",
+    "garden_sqm": 20,
+    "build_year": 1999,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "SG-106",
+    "region": "sg",
+    "address": "43 Victoria Walk, Serangoon",
+    "price": 502000,
+    "type": "Cluster house",
+    "bedrooms": 3,
+    "commute_mins": 41,
+    "match_score": 96,
+    "tags": [
+      "Within budget",
+      "Quiet street",
+      "Parking",
+      "Near station"
+    ],
+    "school_rating": "Average",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Ai Tong School",
+      "type": "primary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Toa Payoh MRT",
+      "walk_mins": 11
+    },
+    "parking": "garage",
+    "garden_sqm": 80,
+    "build_year": 1893,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "SG-107",
+    "region": "sg",
+    "address": "21 River Close, Serangoon",
+    "price": 617000,
+    "type": "Penthouse",
+    "bedrooms": 3,
+    "commute_mins": 14,
+    "match_score": 69,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Schools",
+      "Renovated"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Nanyang Primary",
+      "type": "primary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Jurong East MRT",
+      "walk_mins": 16
+    },
+    "parking": null,
+    "garden_sqm": 60,
+    "build_year": 1991,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 1",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "SG-108",
+    "region": "sg",
+    "address": "21 Albert Close, Serangoon",
+    "price": 678000,
+    "type": "Freehold condo",
+    "bedrooms": 3,
+    "commute_mins": 20,
+    "match_score": 89,
+    "tags": [
+      "Above budget",
+      "Schools",
+      "Renovated",
+      "Parking"
+    ],
+    "school_rating": "Top",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Rosyth School",
+      "type": "primary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Tampines MRT",
+      "walk_mins": 9
+    },
+    "parking": null,
+    "garden_sqm": 100,
+    "build_year": 1901,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "SG-109",
+    "region": "sg",
+    "address": "43 Elm Avenue, Serangoon",
+    "price": 889000,
+    "type": "Penthouse duplex",
+    "bedrooms": 4,
+    "commute_mins": 35,
+    "match_score": 70,
+    "tags": [
+      "Above budget",
+      "Gated",
+      "Views",
+      "Architect-designed"
+    ],
+    "school_rating": "Top",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Anglo-Chinese School",
+      "type": "secondary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Orchard MRT",
+      "walk_mins": 12
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 400,
+    "build_year": 1880,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "SG-110",
+    "region": "sg",
+    "address": "5 Albert Crescent, Serangoon",
+    "price": 1052000,
+    "type": "Penthouse duplex",
+    "bedrooms": 4,
+    "commute_mins": 44,
+    "match_score": 75,
+    "tags": [
+      "Above budget",
+      "Period features",
+      "Views",
+      "Garage"
+    ],
+    "school_rating": "Average",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Hwa Chong Institution",
+      "type": "secondary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Ang Mo Kio MRT",
+      "walk_mins": 17
+    },
+    "parking": "garage",
+    "garden_sqm": 400,
+    "build_year": 1995,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 2",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "SG-111",
+    "region": "sg",
+    "address": "17 Church Street, Katong",
+    "price": 838000,
+    "type": "Shoebox condo",
+    "bedrooms": 2,
+    "commute_mins": 18,
+    "match_score": 83,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "First home",
+      "Energy efficient"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Henry Park Primary",
+      "type": "primary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Tampines MRT",
+      "walk_mins": 7
+    },
+    "parking": "underground",
+    "garden_sqm": 0,
+    "build_year": 1961,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "SG-112",
+    "region": "sg",
+    "address": "60 Albert Crescent, Katong",
+    "price": 848000,
+    "type": "HDB 4-room",
+    "bedrooms": 2,
+    "commute_mins": 28,
+    "match_score": 93,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "First home",
+      "Energy efficient"
+    ],
+    "school_rating": "Top",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Anglo-Chinese School",
+      "type": "secondary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Bedok MRT",
+      "walk_mins": 14
+    },
+    "parking": "driveway",
+    "garden_sqm": 10,
+    "build_year": 1988,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 2",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "SG-113",
+    "region": "sg",
+    "address": "5 Cambridge Road, Katong",
+    "price": 1021000,
+    "type": "Executive condo",
+    "bedrooms": 3,
+    "commute_mins": 26,
+    "match_score": 86,
+    "tags": [
+      "Within budget",
+      "Quiet street",
+      "Near station",
+      "Period features"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Anglo-Chinese School",
+      "type": "secondary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Orchard MRT",
+      "walk_mins": 10
+    },
+    "parking": "driveway",
+    "garden_sqm": 40,
+    "build_year": 1966,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "SG-114",
+    "region": "sg",
+    "address": "43 Bay Road, Katong",
+    "price": 1219000,
+    "type": "Executive condo",
+    "bedrooms": 2,
+    "commute_mins": 38,
+    "match_score": 69,
+    "tags": [
+      "Near station",
+      "Garden",
+      "Period features"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CHIJ St Nicholas",
+      "type": "secondary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Jurong East MRT",
+      "walk_mins": 16
+    },
+    "parking": "garage",
+    "garden_sqm": 80,
+    "build_year": 1998,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "SG-115",
+    "region": "sg",
+    "address": "1 Elm Crescent, Katong",
+    "price": 1542000,
+    "type": "Penthouse",
+    "bedrooms": 4,
+    "commute_mins": 19,
+    "match_score": 69,
+    "tags": [
+      "Above budget",
+      "Quiet street",
+      "Parking",
+      "Garden"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Hwa Chong Institution",
+      "type": "secondary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Bedok MRT",
+      "walk_mins": 3
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 100,
+    "build_year": 2019,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "SG-116",
+    "region": "sg",
+    "address": "83 River Drive, Katong",
+    "price": 1588000,
+    "type": "Landed terrace",
+    "bedrooms": 3,
+    "commute_mins": 12,
+    "match_score": 66,
+    "tags": [
+      "Above budget",
+      "Quiet street",
+      "Views",
+      "Parking"
+    ],
+    "school_rating": "Top",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Henry Park Primary",
+      "type": "primary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Bedok MRT",
+      "walk_mins": 8
+    },
+    "parking": "street",
+    "garden_sqm": 60,
+    "build_year": 1946,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "SG-117",
+    "region": "sg",
+    "address": "15 Albert Terrace, Katong",
+    "price": 1879000,
+    "type": "Penthouse duplex",
+    "bedrooms": 4,
+    "commute_mins": 23,
+    "match_score": 72,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Garden",
+      "Architect-designed"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Hwa Chong Institution",
+      "type": "secondary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Jurong East MRT",
+      "walk_mins": 5
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 250,
+    "build_year": 1999,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "SG-118",
+    "region": "sg",
+    "address": "67 High Walk, Katong",
+    "price": 2201000,
+    "type": "Waterfront villa",
+    "bedrooms": 5,
+    "commute_mins": 16,
+    "match_score": 95,
+    "tags": [
+      "Above budget",
+      "Period features",
+      "Garden",
+      "Architect-designed"
+    ],
+    "school_rating": "Average",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CHIJ St Nicholas",
+      "type": "secondary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Buona Vista MRT",
+      "walk_mins": 3
+    },
+    "parking": "driveway",
+    "garden_sqm": 250,
+    "build_year": 1887,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "SG-119",
+    "region": "sg",
+    "address": "58 Oak Drive, Jurong East",
+    "price": 346000,
+    "type": "Shoebox condo",
+    "bedrooms": 1,
+    "commute_mins": 42,
+    "match_score": 87,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Modern",
+      "First home"
+    ],
+    "school_rating": "Top",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Nanyang Primary",
+      "type": "primary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Buona Vista MRT",
+      "walk_mins": 17
+    },
+    "parking": "underground",
+    "garden_sqm": 10,
+    "build_year": 1975,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 1",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "SG-120",
+    "region": "sg",
+    "address": "38 Station Road, Jurong East",
+    "price": 373000,
+    "type": "Shoebox condo",
+    "bedrooms": 1,
+    "commute_mins": 42,
+    "match_score": 68,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "First home",
+      "Modern"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Anglo-Chinese School",
+      "type": "secondary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Tampines MRT",
+      "walk_mins": 13
+    },
+    "parking": "underground",
+    "garden_sqm": 10,
+    "build_year": 1915,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 1",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "SG-121",
+    "region": "sg",
+    "address": "15 Queens Avenue, Jurong East",
+    "price": 428000,
+    "type": "Cluster house",
+    "bedrooms": 3,
+    "commute_mins": 24,
+    "match_score": 86,
+    "tags": [
+      "Within budget",
+      "Character",
+      "Near station",
+      "Parking"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Hwa Chong Institution",
+      "type": "secondary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Bedok MRT",
+      "walk_mins": 3
+    },
+    "parking": null,
+    "garden_sqm": 40,
+    "build_year": 1926,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "SG-122",
+    "region": "sg",
+    "address": "95 Mill Road, Jurong East",
+    "price": 490000,
+    "type": "Executive condo",
+    "bedrooms": 3,
+    "commute_mins": 50,
+    "match_score": 69,
+    "tags": [
+      "Period features",
+      "Garden",
+      "Character"
+    ],
+    "school_rating": "Top",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Hwa Chong Institution",
+      "type": "secondary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Jurong East MRT",
+      "walk_mins": 6
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 20,
+    "build_year": 1881,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "SG-123",
+    "region": "sg",
+    "address": "94 Park Street, Jurong East",
+    "price": 573000,
+    "type": "Landed terrace",
+    "bedrooms": 4,
+    "commute_mins": 42,
+    "match_score": 97,
+    "tags": [
+      "Above budget",
+      "Parking",
+      "Views",
+      "Quiet street"
+    ],
+    "school_rating": "Top",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Henry Park Primary",
+      "type": "primary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Bishan MRT",
+      "walk_mins": 8
+    },
+    "parking": "garage",
+    "garden_sqm": 200,
+    "build_year": 1881,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "SG-124",
+    "region": "sg",
+    "address": "79 Bay Avenue, Jurong East",
+    "price": 628000,
+    "type": "Penthouse",
+    "bedrooms": 3,
+    "commute_mins": 18,
+    "match_score": 81,
+    "tags": [
+      "Above budget",
+      "Parking",
+      "Schools",
+      "Quiet street"
+    ],
+    "school_rating": "Average",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CHIJ St Nicholas",
+      "type": "secondary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Buona Vista MRT",
+      "walk_mins": 14
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 150,
+    "build_year": 2007,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "SG-125",
+    "region": "sg",
+    "address": "74 High Road, Jurong East",
+    "price": 785000,
+    "type": "Waterfront villa",
+    "bedrooms": 4,
+    "commute_mins": 13,
+    "match_score": 72,
+    "tags": [
+      "Above budget",
+      "Architect-designed",
+      "Garden",
+      "Pool"
+    ],
+    "school_rating": "Average",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Raffles Institution",
+      "type": "secondary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Buona Vista MRT",
+      "walk_mins": 4
+    },
+    "parking": null,
+    "garden_sqm": 150,
+    "build_year": 1985,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "SG-126",
+    "region": "sg",
+    "address": "36 Elm Crescent, Bedok",
+    "price": 311000,
+    "type": "HDB 4-room",
+    "bedrooms": 2,
+    "commute_mins": 47,
+    "match_score": 81,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "Energy efficient",
+      "First home"
+    ],
+    "school_rating": "Top",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Hwa Chong Institution",
+      "type": "secondary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Tampines MRT",
+      "walk_mins": 7
+    },
+    "parking": "garage",
+    "garden_sqm": 0,
+    "build_year": 1998,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "SG-127",
+    "region": "sg",
+    "address": "83 Harbour Drive, Bedok",
+    "price": 374000,
+    "type": "Executive HDB",
+    "bedrooms": 1,
+    "commute_mins": 14,
+    "match_score": 77,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Energy efficient",
+      "Modern"
+    ],
+    "school_rating": "Average",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Hwa Chong Institution",
+      "type": "secondary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Clementi MRT",
+      "walk_mins": 16
+    },
+    "parking": "driveway",
+    "garden_sqm": 0,
+    "build_year": 2002,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "SG-128",
+    "region": "sg",
+    "address": "3 Meadow Avenue, Bedok",
+    "price": 461000,
+    "type": "Cluster house",
+    "bedrooms": 2,
+    "commute_mins": 29,
+    "match_score": 71,
+    "tags": [
+      "Within budget",
+      "Character",
+      "Near station",
+      "Quiet street"
+    ],
+    "school_rating": "Top",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Henry Park Primary",
+      "type": "primary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Jurong East MRT",
+      "walk_mins": 6
+    },
+    "parking": "driveway",
+    "garden_sqm": 60,
+    "build_year": 1944,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "SG-129",
+    "region": "sg",
+    "address": "90 Meadow Lane, Bedok",
+    "price": 493000,
+    "type": "Executive condo",
+    "bedrooms": 2,
+    "commute_mins": 25,
+    "match_score": 77,
+    "tags": [
+      "Within budget",
+      "Period features",
+      "Parking",
+      "Quiet street"
+    ],
+    "school_rating": "Average",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CHIJ St Nicholas",
+      "type": "secondary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Holland Village MRT",
+      "walk_mins": 3
+    },
+    "parking": "garage",
+    "garden_sqm": 60,
+    "build_year": 2024,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "SG-130",
+    "region": "sg",
+    "address": "30 Elm Crescent, Bedok",
+    "price": 588000,
+    "type": "Penthouse",
+    "bedrooms": 3,
+    "commute_mins": 27,
+    "match_score": 78,
+    "tags": [
+      "Above budget",
+      "Parking",
+      "Schools",
+      "Quiet street"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Rosyth School",
+      "type": "primary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Buona Vista MRT",
+      "walk_mins": 18
+    },
+    "parking": "garage",
+    "garden_sqm": 60,
+    "build_year": 2016,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "SG-131",
+    "region": "sg",
+    "address": "119 Forest Drive, Bedok",
+    "price": 619000,
+    "type": "Penthouse",
+    "bedrooms": 3,
+    "commute_mins": 11,
+    "match_score": 72,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Garage",
+      "Quiet street"
+    ],
+    "school_rating": "Top",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Raffles Institution",
+      "type": "secondary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Clementi MRT",
+      "walk_mins": 16
+    },
+    "parking": "driveway",
+    "garden_sqm": 60,
+    "build_year": 2017,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "SG-132",
+    "region": "sg",
+    "address": "95 Meadow Avenue, Bedok",
+    "price": 838000,
+    "type": "Detached house",
+    "bedrooms": 5,
+    "commute_mins": 26,
+    "match_score": 66,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Pool",
+      "Views"
+    ],
+    "school_rating": "Average",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Nanyang Primary",
+      "type": "primary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Bishan MRT",
+      "walk_mins": 11
+    },
+    "parking": "driveway",
+    "garden_sqm": 150,
+    "build_year": 1929,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "SG-133",
+    "region": "sg",
+    "address": "107 Mill Crescent, Bedok",
+    "price": 934000,
+    "type": "Detached house",
+    "bedrooms": 4,
+    "commute_mins": 23,
+    "match_score": 69,
+    "tags": [
+      "Above budget",
+      "Period features",
+      "Garage",
+      "Garden"
+    ],
+    "school_rating": "Top",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Rosyth School",
+      "type": "primary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Orchard MRT",
+      "walk_mins": 10
+    },
+    "parking": "garage",
+    "garden_sqm": 400,
+    "build_year": 1976,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "SG-134",
+    "region": "sg",
+    "address": "58 Park Crescent, Novena",
+    "price": 1088000,
+    "type": "Shoebox condo",
+    "bedrooms": 1,
+    "commute_mins": 9,
+    "match_score": 93,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "First home",
+      "Energy efficient"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Anglo-Chinese School",
+      "type": "secondary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Bedok MRT",
+      "walk_mins": 16
+    },
+    "parking": "driveway",
+    "garden_sqm": 10,
+    "build_year": 1946,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "SG-135",
+    "region": "sg",
+    "address": "103 Kings Street, Novena",
+    "price": 1081000,
+    "type": "Executive HDB",
+    "bedrooms": 2,
+    "commute_mins": 49,
+    "match_score": 68,
+    "tags": [
+      "Within budget",
+      "First home",
+      "Energy efficient",
+      "Low maintenance"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Anglo-Chinese School",
+      "type": "secondary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Orchard MRT",
+      "walk_mins": 6
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 0,
+    "build_year": 2019,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "SG-136",
+    "region": "sg",
+    "address": "10 Valley Crescent, Novena",
+    "price": 1493000,
+    "type": "Walk-up apartment",
+    "bedrooms": 3,
+    "commute_mins": 40,
+    "match_score": 70,
+    "tags": [
+      "Within budget",
+      "Period features",
+      "Parking",
+      "Quiet street"
+    ],
+    "school_rating": "Average",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Anglo-Chinese School",
+      "type": "secondary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Ang Mo Kio MRT",
+      "walk_mins": 16
+    },
+    "parking": "driveway",
+    "garden_sqm": 20,
+    "build_year": 1997,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "SG-137",
+    "region": "sg",
+    "address": "101 Oak Close, Novena",
+    "price": 1447000,
+    "type": "Condo",
+    "bedrooms": 2,
+    "commute_mins": 25,
+    "match_score": 74,
+    "tags": [
+      "Within budget",
+      "Near station",
+      "Parking",
+      "Period features"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Anglo-Chinese School",
+      "type": "secondary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Holland Village MRT",
+      "walk_mins": 5
+    },
+    "parking": "driveway",
+    "garden_sqm": 80,
+    "build_year": 1977,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "SG-138",
+    "region": "sg",
+    "address": "6 Bay Walk, Novena",
+    "price": 2001000,
+    "type": "Landed terrace",
+    "bedrooms": 3,
+    "commute_mins": 23,
+    "match_score": 94,
+    "tags": [
+      "Above budget",
+      "Parking",
+      "Garage",
+      "Quiet street"
+    ],
+    "school_rating": "Top",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Rosyth School",
+      "type": "primary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Jurong East MRT",
+      "walk_mins": 7
+    },
+    "parking": null,
+    "garden_sqm": 200,
+    "build_year": 1892,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "SG-139",
+    "region": "sg",
+    "address": "47 Park Lane, Novena",
+    "price": 1961000,
+    "type": "Landed terrace",
+    "bedrooms": 4,
+    "commute_mins": 30,
+    "match_score": 89,
+    "tags": [
+      "Above budget",
+      "Schools",
+      "Parking",
+      "Garage"
+    ],
+    "school_rating": "Average",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CHIJ St Nicholas",
+      "type": "secondary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Holland Village MRT",
+      "walk_mins": 10
+    },
+    "parking": null,
+    "garden_sqm": 150,
+    "build_year": 2021,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "SG-140",
+    "region": "sg",
+    "address": "34 Park Lane, Novena",
+    "price": 2500000,
+    "type": "Detached house",
+    "bedrooms": 4,
+    "commute_mins": 44,
+    "match_score": 95,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Garden",
+      "Architect-designed"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Anglo-Chinese School",
+      "type": "secondary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Ang Mo Kio MRT",
+      "walk_mins": 4
+    },
+    "parking": "street",
+    "garden_sqm": 150,
+    "build_year": 2012,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "SG-141",
+    "region": "sg",
+    "address": "93 Bay Walk, Sengkang",
+    "price": 284000,
+    "type": "HDB 5-room",
+    "bedrooms": 1,
+    "commute_mins": 44,
+    "match_score": 78,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "Low maintenance",
+      "Compact"
+    ],
+    "school_rating": "Top",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Hwa Chong Institution",
+      "type": "secondary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Ang Mo Kio MRT",
+      "walk_mins": 16
+    },
+    "parking": "driveway",
+    "garden_sqm": 0,
+    "build_year": 1944,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "SG-142",
+    "region": "sg",
+    "address": "86 River Avenue, Sengkang",
+    "price": 325000,
+    "type": "Executive HDB",
+    "bedrooms": 2,
+    "commute_mins": 23,
+    "match_score": 89,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "First home",
+      "Energy efficient"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Raffles Institution",
+      "type": "secondary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Ang Mo Kio MRT",
+      "walk_mins": 10
+    },
+    "parking": "garage",
+    "garden_sqm": 0,
+    "build_year": 1951,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "SG-143",
+    "region": "sg",
+    "address": "110 Kings Lane, Sengkang",
+    "price": 427000,
+    "type": "Condo",
+    "bedrooms": 2,
+    "commute_mins": 40,
+    "match_score": 78,
+    "tags": [
+      "Within budget",
+      "Period features",
+      "Quiet street",
+      "Garden"
+    ],
+    "school_rating": "Top",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Anglo-Chinese School",
+      "type": "secondary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Clementi MRT",
+      "walk_mins": 7
+    },
+    "parking": "street",
+    "garden_sqm": 20,
+    "build_year": 1970,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 2",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "SG-144",
+    "region": "sg",
+    "address": "64 Mill Drive, Sengkang",
+    "price": 425000,
+    "type": "Condo",
+    "bedrooms": 2,
+    "commute_mins": 10,
+    "match_score": 90,
+    "tags": [
+      "Within budget",
+      "Near station",
+      "Garden",
+      "Quiet street"
+    ],
+    "school_rating": "Average",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Nanyang Primary",
+      "type": "primary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Holland Village MRT",
+      "walk_mins": 17
+    },
+    "parking": "driveway",
+    "garden_sqm": 40,
+    "build_year": 1937,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "SG-145",
+    "region": "sg",
+    "address": "15 Mill Walk, Sengkang",
+    "price": 535000,
+    "type": "Freehold condo",
+    "bedrooms": 4,
+    "commute_mins": 34,
+    "match_score": 98,
+    "tags": [
+      "Above budget",
+      "Parking",
+      "Renovated",
+      "Garden"
+    ],
+    "school_rating": "Top",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CHIJ St Nicholas",
+      "type": "secondary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Jurong East MRT",
+      "walk_mins": 3
+    },
+    "parking": "street",
+    "garden_sqm": 150,
+    "build_year": 1976,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "SG-146",
+    "region": "sg",
+    "address": "70 Kings Lane, Sengkang",
+    "price": 517000,
+    "type": "Landed terrace",
+    "bedrooms": 3,
+    "commute_mins": 30,
+    "match_score": 79,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Renovated",
+      "Garage"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Ai Tong School",
+      "type": "primary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Holland Village MRT",
+      "walk_mins": 7
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 150,
+    "build_year": 2002,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "SG-147",
+    "region": "sg",
+    "address": "120 Victoria Road, Sengkang",
+    "price": 626000,
+    "type": "Penthouse duplex",
+    "bedrooms": 4,
+    "commute_mins": 43,
+    "match_score": 73,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Gated",
+      "Architect-designed"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Anglo-Chinese School",
+      "type": "secondary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Bishan MRT",
+      "walk_mins": 17
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 400,
+    "build_year": 1984,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "SG-148",
+    "region": "sg",
+    "address": "114 Church Close, Buona Vista",
+    "price": 413000,
+    "type": "Shoebox condo",
+    "bedrooms": 2,
+    "commute_mins": 12,
+    "match_score": 66,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "Compact",
+      "Modern"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Anglo-Chinese School",
+      "type": "secondary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Bedok MRT",
+      "walk_mins": 4
+    },
+    "parking": "street",
+    "garden_sqm": 0,
+    "build_year": 1996,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "SG-149",
+    "region": "sg",
+    "address": "68 Victoria Lane, Buona Vista",
+    "price": 431000,
+    "type": "HDB 5-room",
+    "bedrooms": 1,
+    "commute_mins": 8,
+    "match_score": 67,
+    "tags": [
+      "Within budget",
+      "First home",
+      "Compact",
+      "Low maintenance"
+    ],
+    "school_rating": "Top",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CHIJ St Nicholas",
+      "type": "secondary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Jurong East MRT",
+      "walk_mins": 16
+    },
+    "parking": "street",
+    "garden_sqm": 15,
+    "build_year": 1957,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "SG-150",
+    "region": "sg",
+    "address": "89 Forest Road, Buona Vista",
+    "price": 649000,
+    "type": "Executive condo",
+    "bedrooms": 3,
+    "commute_mins": 47,
+    "match_score": 68,
+    "tags": [
+      "Within budget",
+      "Parking",
+      "Character",
+      "Garden"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Anglo-Chinese School",
+      "type": "secondary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Bedok MRT",
+      "walk_mins": 9
+    },
+    "parking": "driveway",
+    "garden_sqm": 20,
+    "build_year": 2024,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "SG-151",
+    "region": "sg",
+    "address": "75 Meadow Crescent, Buona Vista",
+    "price": 613000,
+    "type": "Executive condo",
+    "bedrooms": 3,
+    "commute_mins": 30,
+    "match_score": 80,
+    "tags": [
+      "Within budget",
+      "Quiet street",
+      "Near station",
+      "Period features"
+    ],
+    "school_rating": "Top",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CHIJ St Nicholas",
+      "type": "secondary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Holland Village MRT",
+      "walk_mins": 12
+    },
+    "parking": "driveway",
+    "garden_sqm": 60,
+    "build_year": 2024,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "SG-152",
+    "region": "sg",
+    "address": "20 Station Crescent, Buona Vista",
+    "price": 815000,
+    "type": "Landed terrace",
+    "bedrooms": 3,
+    "commute_mins": 16,
+    "match_score": 94,
+    "tags": [
+      "Above budget",
+      "Schools",
+      "Quiet street",
+      "Views"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Henry Park Primary",
+      "type": "primary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Clementi MRT",
+      "walk_mins": 16
+    },
+    "parking": null,
+    "garden_sqm": 60,
+    "build_year": 1993,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "SG-153",
+    "region": "sg",
+    "address": "44 Valley Road, Buona Vista",
+    "price": 821000,
+    "type": "Penthouse",
+    "bedrooms": 4,
+    "commute_mins": 38,
+    "match_score": 74,
+    "tags": [
+      "Above budget",
+      "Renovated",
+      "Garden",
+      "Garage"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Anglo-Chinese School",
+      "type": "secondary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Jurong East MRT",
+      "walk_mins": 12
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 100,
+    "build_year": 1971,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "SG-154",
+    "region": "sg",
+    "address": "119 Queens Avenue, Buona Vista",
+    "price": 1082000,
+    "type": "Good Class Bungalow",
+    "bedrooms": 5,
+    "commute_mins": 45,
+    "match_score": 77,
+    "tags": [
+      "Above budget",
+      "Gated",
+      "Pool",
+      "Garden"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Nanyang Primary",
+      "type": "primary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Buona Vista MRT",
+      "walk_mins": 18
+    },
+    "parking": "garage",
+    "garden_sqm": 400,
+    "build_year": 2018,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "SG-155",
+    "region": "sg",
+    "address": "65 Church Drive, Buona Vista",
+    "price": 1234000,
+    "type": "Waterfront villa",
+    "bedrooms": 4,
+    "commute_mins": 35,
+    "match_score": 70,
+    "tags": [
+      "Above budget",
+      "Period features",
+      "Pool",
+      "Architect-designed"
+    ],
+    "school_rating": "Average",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Henry Park Primary",
+      "type": "primary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Orchard MRT",
+      "walk_mins": 16
+    },
+    "parking": "street",
+    "garden_sqm": 600,
+    "build_year": 1965,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  }
+]

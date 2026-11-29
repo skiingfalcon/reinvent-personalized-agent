@@ -1,0 +1,349 @@
+/* Mobile — all responsive breakpoints */
+
+@media (width<=767px) {
+  .suburb-grid { grid-template-columns: 1fr; }
+}
+
+@media (width>=1024px) {
+  .shell {
+    flex-direction: row;
+  }
+  .shell-header {
+    z-index: 60;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+  }
+  .shell-content {
+    margin-top: 50px;
+    margin-left: 200px;
+    padding-bottom: 24px;
+  }
+  .tab-bar {
+    border-top: none;
+    border-right: 1px solid var(--border);
+    background: var(--surface);
+    -webkit-backdrop-filter: none;
+    border: none;
+    border-right: 1px solid var(--border);
+    border-radius: 0;
+    flex-direction: column;
+    gap: 4px;
+    width: 200px;
+    margin: 0;
+    padding: 16px 0;
+    position: fixed;
+    top: 50px;
+    bottom: 0;
+    left: 0;
+    overflow-y: auto;
+  }
+  .tab-item {
+    border-radius: 0;
+    flex-direction: row;
+    flex: none;
+    justify-content: flex-start;
+    gap: 10px;
+    padding: 12px 20px;
+  }
+  .tab-item.active {
+    border-left: 3px solid var(--accent);
+    background: var(--accent-glow);
+  }
+  .tab-icon svg {
+    stroke: var(--text-muted);
+    width: 18px;
+    height: 18px;
+  }
+  .tab-item.active .tab-icon svg {
+    stroke: var(--accent);
+  }
+  .tab-label {
+    color: var(--text-muted);
+    font-size: 13px;
+  }
+  .tab-item.active .tab-label {
+    color: var(--text);
+  }
+  .tab-badge {
+    margin-left: auto;
+    position: static;
+  }
+  .tab-content {
+    max-width: 1100px;
+    padding: 32px 40px;
+  }
+  .eco-grid {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+  .sim-grid {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
+  .property-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .alert-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    display: grid;
+  }
+  .alert-grid .alert-card {
+    margin-bottom: 0;
+  }
+  .stat-row {
+    max-width: 500px;
+  }
+  .chat-fab {
+    bottom: 32px;
+    right: 32px;
+  }
+  .chat-popup {
+    width: 380px;
+  }
+}
+
+@media (width>=768px) and (width<=1023px) {
+  .tab-content {
+    padding: 24px 32px;
+  }
+  .eco-grid,
+  .sim-grid {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+  .property-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .alert-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    display: grid;
+  }
+  .alert-grid .alert-card {
+    margin-bottom: 0;
+  }
+}
+
+@media (width<=767px) {
+  .shell-header {
+    padding: 12px 16px;
+  }
+  .tab-content {
+    padding: 12px;
+  }
+  .eco-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .sim-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .sim-btn {
+    padding: 10px;
+  }
+  .sim-btn strong {
+    font-size: 12px;
+  }
+  .sim-desc {
+    font-size: 10px;
+  }
+  .eco-btn {
+    padding: 10px;
+  }
+  .eco-desc {
+    font-size: 10px;
+  }
+  .section-label {
+    font-size: 0.85rem;
+  }
+  .property-grid {
+    grid-template-columns: 1fr;
+  }
+  .stat-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 8px;
+  }
+  .chat-fab {
+    width: 48px;
+    height: 48px;
+    font-size: 20px;
+    bottom: 72px;
+    right: 16px;
+  }
+  .chat-popup {
+    width: 100%;
+    left: 0;
+    right: 0;
+  }
+  .login-card {
+    width: 100%;
+    margin: 0 16px;
+  }
+  .quick-replies {
+    flex-direction: column;
+  }
+  .quick-replies .btn-outline {
+    width: 100%;
+  }
+
+  /* Cards - tighter on mobile */
+  .card {
+    padding: 14px;
+    margin-bottom: 10px;
+  }
+  [data-theme="dark"] .card > .card-row:first-child {
+    margin: -14px -14px 10px -14px;
+    padding: 12px 14px;
+  }
+  .card-row {
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+  .card-icon-lg {
+    font-size: 22px;
+  }
+
+  /* Stat cards - compact */
+  .stat-card {
+    padding: 12px;
+  }
+  .stat-card .stat-value {
+    font-size: 1.3rem;
+  }
+  .stat-card.small {
+    padding: 10px;
+  }
+  .stat-card.small .stat-value {
+    font-size: 1.1rem;
+  }
+
+  /* Property cards - show less, tighter */
+  .property-image {
+    height: 60px;
+    padding: 0 12px;
+  }
+  .property-info {
+    padding: 10px 12px;
+  }
+  .property-header strong {
+    font-size: 0.85rem;
+  }
+  .property-tags {
+    gap: 4px;
+  }
+  .property-tags .tag {
+    font-size: 10px;
+    padding: 2px 6px;
+  }
+  .property-tags .tag:nth-child(n+4) {
+    display: none;
+  }
+  .agent-insight {
+    font-size: 0.75rem;
+    padding: 8px;
+    margin-top: 8px;
+  }
+  .agent-insight p {
+    margin: 2px 0 0;
+  }
+
+  /* Suburb cards */
+  .suburb-card {
+    padding: 12px;
+  }
+
+  /* Priorities grid */
+  .priorities-grid {
+    gap: 6px;
+  }
+  .priority-label {
+    font-size: 0.75rem;
+    width: 60px;
+  }
+
+  /* Score badge */
+  .score-badge {
+    font-size: 0.85rem;
+    padding: 4px 10px;
+  }
+
+  /* Alerts */
+  .alert-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .alert-options {
+    flex-direction: column;
+    gap: 6px;
+  }
+  .alert-options .btn-outline,
+  .alert-options .btn-primary {
+    width: 100%;
+    font-size: 0.8rem;
+    padding: 8px;
+  }
+
+  /* Journey stages */
+  .signal-row {
+    padding: 6px 0;
+    font-size: 13px;
+  }
+
+  /* Finance / Dream stat rows */
+  .stat-card .stat-value {
+    font-size: 1.3rem;
+  }
+  .stat-label {
+    font-size: 0.7rem;
+  }
+  .stat-sub {
+    font-size: 0.7rem;
+  }
+
+  /* Page subtitle */
+  .page-subtitle {
+    font-size: 0.85rem;
+  }
+
+  /* Filter row */
+  .filter-row {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  /* Pill toggle */
+  .pill-toggle {
+    font-size: 0.75rem;
+  }
+
+  /* Architecture modal */
+  .arch-modal {
+    width: 100vw;
+    height: 100vh;
+    max-height: 100vh;
+    border-radius: 0;
+    padding: 16px;
+    overflow-y: auto;
+  }
+  .arch-canvas {
+    overflow-x: auto;
+    margin: 0 -16px;
+    padding: 0 16px;
+  }
+  .arch-svg {
+    min-width: 600px;
+  }
+  .arch-title {
+    font-size: 1.1rem;
+  }
+  .arch-decisions ul {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (width<=767px) {
+  .arch-btn span { display: none; }
+  .arch-btn { padding: 6px 8px; }
+}

@@ -1,0 +1,38 @@
+{
+  "mcp": {
+    "lambda": {
+      "lambdaArn": "REPLACE_WITH_MCP_LAMBDA_ARN",
+      "toolSchema": {
+        "inlinePayload": [
+          {
+            "name": "get_walk_times",
+            "description": "REPLACE_WITH_TOOL_DESCRIPTION",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "property_id": {
+                  "type": "string",
+                  "description": "Exact property listing identifier, for example UK-001."
+                },
+                "destinations": {
+                  "type": "array",
+                  "description": "Destination kinds to check. Supported values are school and station.",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "threshold_mins": {
+                  "type": "integer",
+                  "description": "Maximum walking time considered walkable. Defaults to 15 minutes."
+                }
+              },
+              "required": [
+                "property_id"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

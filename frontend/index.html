@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Housing Ecosystem</title>
+  <!-- Runtime config: written to /config.js at deploy time from the real stack
+       outputs (API URL, Cognito ids). A classic (non-module) script executes
+       BEFORE the deferred module bundle, so window.__APP_CONFIG__ is set when
+       the app boots. This replaces build-time VITE_* baking, which cannot know
+       deploy-time resource values. Absent in local dev → app falls back to
+       VITE_* env / defaults (see src/utils/config.js). -->
+  <script src="/config.js"></script>
+</head>
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+</html>

@@ -1,0 +1,1164 @@
+{
+  "br": [
+    {
+      "name": "Pinheiros",
+      "base_scores": {
+        "schools": 78,
+        "commute": 88,
+        "nature": 55,
+        "safety": 72,
+        "cafes": 95,
+        "community": 78
+      },
+      "median_price": 1200000,
+      "growth_10yr": "7.5%",
+      "days_on_market": 45,
+      "narrative": "SP trendy neighborhood with Faria Lima corridor, startups, gastronomy, and vibrant nightlife.",
+      "schools": [
+        {
+          "name": "Colégio Bandeirantes",
+          "type": "secondary",
+          "rating": "Excellent",
+          "walk_mins": 10
+        },
+        {
+          "name": "Escola Vera Cruz",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 8
+        }
+      ],
+      "stations": [
+        {
+          "name": "Faria Lima",
+          "walk_mins": 5,
+          "lines": [
+            "Metro L4 Amarela"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "7267",
+        "875P"
+      ],
+      "parking": "underground",
+      "noise_level": "moderate",
+      "flood_risk": "none",
+      "gp_surgeries": 4,
+      "supermarkets": [
+        "Pão de Açúcar",
+        "St. Marche"
+      ],
+      "parks": [
+        "Parque Villa-Lobos",
+        "Praça Victor Civita"
+      ],
+      "broadband": "fibre",
+      "demographics": "tech professionals",
+      "avg_garden_size": "none",
+      "crime_rate": "moderate"
+    },
+    {
+      "name": "Vila Madalena",
+      "base_scores": {
+        "schools": 72,
+        "commute": 85,
+        "nature": 60,
+        "safety": 70,
+        "cafes": 92,
+        "community": 82
+      },
+      "median_price": 950000,
+      "growth_10yr": "6.8%",
+      "days_on_market": 38,
+      "narrative": "SP bohemian quarter with street art, live music, and creative energy. Walk everywhere.",
+      "schools": [
+        {
+          "name": "Colégio Equipe",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 10
+        },
+        {
+          "name": "Escola Projeto Vida",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 8
+        }
+      ],
+      "stations": [
+        {
+          "name": "Vila Madalena",
+          "walk_mins": 4,
+          "lines": [
+            "Metro L2 Verde"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "875P",
+        "7411"
+      ],
+      "parking": "limited",
+      "noise_level": "moderate",
+      "flood_risk": "none",
+      "gp_surgeries": 3,
+      "supermarkets": [
+        "Pão de Açúcar",
+        "Natural da Terra"
+      ],
+      "parks": [
+        "Beco do Batman",
+        "Praça Horácio Sabino"
+      ],
+      "broadband": "fibre",
+      "demographics": "creatives and young",
+      "avg_garden_size": "none",
+      "crime_rate": "moderate"
+    },
+    {
+      "name": "Jardins",
+      "base_scores": {
+        "schools": 88,
+        "commute": 82,
+        "nature": 50,
+        "safety": 82,
+        "cafes": 88,
+        "community": 72
+      },
+      "median_price": 1800000,
+      "growth_10yr": "5.2%",
+      "days_on_market": 55,
+      "narrative": "SP most prestigious residential area — tree-lined streets, designer boutiques, top restaurants.",
+      "schools": [
+        {
+          "name": "Graded School",
+          "type": "secondary",
+          "rating": "Excellent",
+          "walk_mins": 8
+        },
+        {
+          "name": "Escola Stance Dual",
+          "type": "primary",
+          "rating": "Excellent",
+          "walk_mins": 6
+        }
+      ],
+      "stations": [
+        {
+          "name": "Oscar Freire",
+          "walk_mins": 6,
+          "lines": [
+            "Metro L4 Amarela"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "917H",
+        "6291"
+      ],
+      "parking": "underground",
+      "noise_level": "low",
+      "flood_risk": "none",
+      "gp_surgeries": 5,
+      "supermarkets": [
+        "Pão de Açúcar",
+        "Eataly"
+      ],
+      "parks": [
+        "Parque Trianon",
+        "Rua Oscar Freire"
+      ],
+      "broadband": "fibre",
+      "demographics": "affluent professionals",
+      "avg_garden_size": "small",
+      "crime_rate": "low"
+    },
+    {
+      "name": "Moema",
+      "base_scores": {
+        "schools": 82,
+        "commute": 80,
+        "nature": 72,
+        "safety": 80,
+        "cafes": 82,
+        "community": 78
+      },
+      "median_price": 1400000,
+      "growth_10yr": "5.8%",
+      "days_on_market": 42,
+      "narrative": "SP family-friendly with Ibirapuera park, excellent schools, and established residential character.",
+      "schools": [
+        {
+          "name": "Colégio Santa Cruz",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 10
+        },
+        {
+          "name": "Escola Móbile",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 6
+        }
+      ],
+      "stations": [
+        {
+          "name": "Moema",
+          "walk_mins": 5,
+          "lines": [
+            "Metro L5 Lilás"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "5119",
+        "675A"
+      ],
+      "parking": "underground",
+      "noise_level": "low",
+      "flood_risk": "none",
+      "gp_surgeries": 4,
+      "supermarkets": [
+        "Pão de Açúcar",
+        "Hirota"
+      ],
+      "parks": [
+        "Parque Ibirapuera",
+        "Praça Pereira Coutinho"
+      ],
+      "broadband": "fibre",
+      "demographics": "families",
+      "avg_garden_size": "medium",
+      "crime_rate": "low"
+    },
+    {
+      "name": "Vila Mariana",
+      "base_scores": {
+        "schools": 80,
+        "commute": 88,
+        "nature": 65,
+        "safety": 76,
+        "cafes": 78,
+        "community": 76
+      },
+      "median_price": 980000,
+      "growth_10yr": "6.2%",
+      "days_on_market": 35,
+      "narrative": "SP central with metro access, universities, and mix of apartments and traditional houses.",
+      "schools": [
+        {
+          "name": "Colégio Objetivo",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 8
+        },
+        {
+          "name": "Escola Viva",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 6
+        }
+      ],
+      "stations": [
+        {
+          "name": "Vila Mariana",
+          "walk_mins": 3,
+          "lines": [
+            "Metro L1 Azul/L5 Lilás"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "5106",
+        "4742"
+      ],
+      "parking": "mixed",
+      "noise_level": "moderate",
+      "flood_risk": "none",
+      "gp_surgeries": 3,
+      "supermarkets": [
+        "Carrefour",
+        "Dia"
+      ],
+      "parks": [
+        "Parque da Aclimação",
+        "SESC Vila Mariana"
+      ],
+      "broadband": "fibre",
+      "demographics": "mixed urban",
+      "avg_garden_size": "small",
+      "crime_rate": "moderate"
+    },
+    {
+      "name": "Tatuapé",
+      "base_scores": {
+        "schools": 75,
+        "commute": 80,
+        "nature": 62,
+        "safety": 72,
+        "cafes": 70,
+        "community": 76
+      },
+      "median_price": 650000,
+      "growth_10yr": "7.0%",
+      "days_on_market": 28,
+      "narrative": "SP east zone rising — modern towers, Anália Franco park, and growing gastronomy scene.",
+      "schools": [
+        {
+          "name": "Colégio Marista",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 8
+        },
+        {
+          "name": "Escola Carandá",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 6
+        }
+      ],
+      "stations": [
+        {
+          "name": "Tatuapé",
+          "walk_mins": 5,
+          "lines": [
+            "Metro L3 Vermelha"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "2012",
+        "3102"
+      ],
+      "parking": "underground",
+      "noise_level": "low",
+      "flood_risk": "none",
+      "gp_surgeries": 4,
+      "supermarkets": [
+        "Carrefour",
+        "Extra"
+      ],
+      "parks": [
+        "Parque Anália Franco",
+        "Parque Piqueri"
+      ],
+      "broadband": "fibre",
+      "demographics": "young families",
+      "avg_garden_size": "small",
+      "crime_rate": "low"
+    },
+    {
+      "name": "Alphaville",
+      "base_scores": {
+        "schools": 85,
+        "commute": 55,
+        "nature": 80,
+        "safety": 92,
+        "cafes": 50,
+        "community": 75
+      },
+      "median_price": 1100000,
+      "growth_10yr": "4.5%",
+      "days_on_market": 48,
+      "narrative": "SP gated community suburb — security, large homes, and car-dependent but very safe.",
+      "schools": [
+        {
+          "name": "Escola Eleva",
+          "type": "secondary",
+          "rating": "Excellent",
+          "walk_mins": 5
+        },
+        {
+          "name": "Escola Maple Bear",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 5
+        }
+      ],
+      "stations": [
+        {
+          "name": "N/A — car required",
+          "walk_mins": 0,
+          "lines": [
+            "Bus to Faria Lima 45min"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "448",
+        "479"
+      ],
+      "parking": "garages",
+      "noise_level": "very low",
+      "flood_risk": "none",
+      "gp_surgeries": 3,
+      "supermarkets": [
+        "Pão de Açúcar",
+        "Emporium"
+      ],
+      "parks": [
+        "Parque Tamboré",
+        "Parque Ecológico"
+      ],
+      "broadband": "fibre",
+      "demographics": "affluent families",
+      "avg_garden_size": "large",
+      "crime_rate": "very low"
+    },
+    {
+      "name": "Leblon",
+      "base_scores": {
+        "schools": 82,
+        "commute": 78,
+        "nature": 82,
+        "safety": 78,
+        "cafes": 90,
+        "community": 80
+      },
+      "median_price": 2200000,
+      "growth_10yr": "4.8%",
+      "days_on_market": 55,
+      "narrative": "Rio most prestigious beach neighborhood — ocean living, upscale dining, and Dois Irmãos views.",
+      "schools": [
+        {
+          "name": "Colégio Santo Agostinho",
+          "type": "secondary",
+          "rating": "Excellent",
+          "walk_mins": 8
+        },
+        {
+          "name": "Escola Parque",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 6
+        }
+      ],
+      "stations": [
+        {
+          "name": "Jardim de Alah",
+          "walk_mins": 5,
+          "lines": [
+            "Metro L4"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "523",
+        "2018"
+      ],
+      "parking": "underground/valet",
+      "noise_level": "low",
+      "flood_risk": "none",
+      "gp_surgeries": 4,
+      "supermarkets": [
+        "Zona Sul",
+        "Hortifruti"
+      ],
+      "parks": [
+        "Praia do Leblon",
+        "Parque do Penhasco Dois Irmãos"
+      ],
+      "broadband": "fibre",
+      "demographics": "affluent",
+      "avg_garden_size": "small",
+      "crime_rate": "low"
+    },
+    {
+      "name": "Botafogo",
+      "base_scores": {
+        "schools": 76,
+        "commute": 85,
+        "nature": 78,
+        "safety": 72,
+        "cafes": 88,
+        "community": 78
+      },
+      "median_price": 850000,
+      "growth_10yr": "6.5%",
+      "days_on_market": 32,
+      "narrative": "Rio bay-side neighborhood with Sugarloaf views, startup scene, and excellent metro access.",
+      "schools": [
+        {
+          "name": "Colégio São Vicente",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 10
+        },
+        {
+          "name": "Escola Eliezer",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 8
+        }
+      ],
+      "stations": [
+        {
+          "name": "Botafogo",
+          "walk_mins": 4,
+          "lines": [
+            "Metro L1/L2"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "170",
+        "583"
+      ],
+      "parking": "limited",
+      "noise_level": "moderate",
+      "flood_risk": "none",
+      "gp_surgeries": 3,
+      "supermarkets": [
+        "Zona Sul",
+        "Mundo Verde"
+      ],
+      "parks": [
+        "Praia de Botafogo",
+        "Mirante Dona Marta"
+      ],
+      "broadband": "fibre",
+      "demographics": "young professionals",
+      "avg_garden_size": "none",
+      "crime_rate": "moderate"
+    },
+    {
+      "name": "Tijuca",
+      "base_scores": {
+        "schools": 78,
+        "commute": 75,
+        "nature": 85,
+        "safety": 72,
+        "cafes": 70,
+        "community": 80
+      },
+      "median_price": 550000,
+      "growth_10yr": "5.8%",
+      "days_on_market": 30,
+      "narrative": "Rio largest urban forest neighborhood — Alto da Boa Vista, waterfalls, and traditional family area.",
+      "schools": [
+        {
+          "name": "Colégio Militar",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 8
+        },
+        {
+          "name": "Escola Sá Pereira",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 6
+        }
+      ],
+      "stations": [
+        {
+          "name": "Saens Peña",
+          "walk_mins": 5,
+          "lines": [
+            "Metro L2"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "226",
+        "233"
+      ],
+      "parking": "street/garages",
+      "noise_level": "low",
+      "flood_risk": "none",
+      "gp_surgeries": 4,
+      "supermarkets": [
+        "Extra",
+        "Guanabara"
+      ],
+      "parks": [
+        "Floresta da Tijuca",
+        "Praça Saens Peña"
+      ],
+      "broadband": "fibre",
+      "demographics": "families",
+      "avg_garden_size": "medium",
+      "crime_rate": "moderate"
+    },
+    {
+      "name": "Ipanema",
+      "base_scores": {
+        "schools": 80,
+        "commute": 80,
+        "nature": 82,
+        "safety": 76,
+        "cafes": 90,
+        "community": 76
+      },
+      "median_price": 1800000,
+      "growth_10yr": "4.2%",
+      "days_on_market": 50,
+      "narrative": "Rio iconic beach district — Garota de Ipanema, surf culture, and cosmopolitan lifestyle.",
+      "schools": [
+        {
+          "name": "Colégio Andrews",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 8
+        },
+        {
+          "name": "Escola Parque",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 6
+        }
+      ],
+      "stations": [
+        {
+          "name": "General Osório",
+          "walk_mins": 4,
+          "lines": [
+            "Metro L1"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "474",
+        "583"
+      ],
+      "parking": "underground/valet",
+      "noise_level": "moderate",
+      "flood_risk": "none",
+      "gp_surgeries": 3,
+      "supermarkets": [
+        "Zona Sul",
+        "Hortifruti"
+      ],
+      "parks": [
+        "Praia de Ipanema",
+        "Parque Garota de Ipanema"
+      ],
+      "broadband": "fibre",
+      "demographics": "affluent cosmopolitan",
+      "avg_garden_size": "none",
+      "crime_rate": "low"
+    },
+    {
+      "name": "Barra da Tijuca",
+      "base_scores": {
+        "schools": 82,
+        "commute": 60,
+        "nature": 78,
+        "safety": 80,
+        "cafes": 62,
+        "community": 68
+      },
+      "median_price": 780000,
+      "growth_10yr": "5.5%",
+      "days_on_market": 35,
+      "narrative": "Rio modern suburb with malls, condos, beaches, and car-dependent lifestyle. Miami of Rio.",
+      "schools": [
+        {
+          "name": "Escola Americana",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 6
+        },
+        {
+          "name": "Escola Eleva",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 5
+        }
+      ],
+      "stations": [
+        {
+          "name": "Jardim Oceânico",
+          "walk_mins": 10,
+          "lines": [
+            "Metro L4"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "2018",
+        "343"
+      ],
+      "parking": "garages",
+      "noise_level": "low",
+      "flood_risk": "none",
+      "gp_surgeries": 4,
+      "supermarkets": [
+        "Zona Sul",
+        "Prezunic"
+      ],
+      "parks": [
+        "Praia da Barra",
+        "Parque Olímpico"
+      ],
+      "broadband": "fibre",
+      "demographics": "families with cars",
+      "avg_garden_size": "large",
+      "crime_rate": "low"
+    },
+    {
+      "name": "Santa Teresa",
+      "base_scores": {
+        "schools": 68,
+        "commute": 72,
+        "nature": 75,
+        "safety": 62,
+        "cafes": 85,
+        "community": 88
+      },
+      "median_price": 480000,
+      "growth_10yr": "7.0%",
+      "days_on_market": 28,
+      "narrative": "Rio artistic hilltop borough with colonial houses, ateliers, and panoramic views. Bohemian charm.",
+      "schools": [
+        {
+          "name": "Escola Parque",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 15
+        },
+        {
+          "name": "CIEP Tancredo Neves",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 10
+        }
+      ],
+      "stations": [
+        {
+          "name": "N/A — bus/tram only",
+          "walk_mins": 0,
+          "lines": [
+            "Bonde/Tram to Centro"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "206",
+        "214"
+      ],
+      "parking": "very limited",
+      "noise_level": "low",
+      "flood_risk": "none",
+      "gp_surgeries": 2,
+      "supermarkets": [
+        "Mercado",
+        "Hortifruti"
+      ],
+      "parks": [
+        "Parque das Ruínas",
+        "Mirante Santa Teresa"
+      ],
+      "broadband": "partial fibre",
+      "demographics": "artists and creatives",
+      "avg_garden_size": "none",
+      "crime_rate": "moderate"
+    },
+    {
+      "name": "Campinas Centro",
+      "base_scores": {
+        "schools": 76,
+        "commute": 50,
+        "nature": 60,
+        "safety": 70,
+        "cafes": 72,
+        "community": 72
+      },
+      "median_price": 520000,
+      "growth_10yr": "6.0%",
+      "days_on_market": 30,
+      "narrative": "SP state tech hub — Unicamp, Hype Park, and growing startup ecosystem outside capital.",
+      "schools": [
+        {
+          "name": "Colégio Progresso",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 8
+        },
+        {
+          "name": "Escola Comunitária",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 6
+        }
+      ],
+      "stations": [
+        {
+          "name": "Terminal Central",
+          "walk_mins": 5,
+          "lines": [
+            "Bus to SP 90min"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "302",
+        "371"
+      ],
+      "parking": "street/garages",
+      "noise_level": "moderate",
+      "flood_risk": "none",
+      "gp_surgeries": 3,
+      "supermarkets": [
+        "Carrefour",
+        "Pão de Açúcar"
+      ],
+      "parks": [
+        "Parque Taquaral",
+        "Bosque dos Jequitibás"
+      ],
+      "broadband": "fibre",
+      "demographics": "tech professionals",
+      "avg_garden_size": "medium",
+      "crime_rate": "moderate"
+    },
+    {
+      "name": "Niterói Centro",
+      "base_scores": {
+        "schools": 74,
+        "commute": 72,
+        "nature": 78,
+        "safety": 72,
+        "cafes": 72,
+        "community": 76
+      },
+      "median_price": 450000,
+      "growth_10yr": "6.2%",
+      "days_on_market": 30,
+      "narrative": "Rio across the bay — MAC museum, ocean views, and more affordable alternative with ferry access.",
+      "schools": [
+        {
+          "name": "Colégio Pedro II",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 10
+        },
+        {
+          "name": "Escola Municipal",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 8
+        }
+      ],
+      "stations": [
+        {
+          "name": "Estação Barcas",
+          "walk_mins": 5,
+          "lines": [
+            "Ferry to Rio 20min"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "33",
+        "47"
+      ],
+      "parking": "mixed",
+      "noise_level": "moderate",
+      "flood_risk": "medium",
+      "gp_surgeries": 3,
+      "supermarkets": [
+        "Extra",
+        "Guanabara"
+      ],
+      "parks": [
+        "MAC Niterói",
+        "Praia de Icaraí"
+      ],
+      "broadband": "fibre",
+      "demographics": "commuters",
+      "avg_garden_size": "small",
+      "crime_rate": "moderate"
+    },
+    {
+      "name": "Brooklin",
+      "base_scores": {
+        "schools": 80,
+        "commute": 82,
+        "nature": 58,
+        "safety": 78,
+        "cafes": 75,
+        "community": 72
+      },
+      "median_price": 1050000,
+      "growth_10yr": "6.8%",
+      "days_on_market": 38,
+      "narrative": "SP modern business district with Berrini towers, new residential high-rises, and global feel.",
+      "schools": [
+        {
+          "name": "Colégio Porto Seguro",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 10
+        },
+        {
+          "name": "Escola Beacon",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 8
+        }
+      ],
+      "stations": [
+        {
+          "name": "Brooklin",
+          "walk_mins": 5,
+          "lines": [
+            "Metro L5 Lilás"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "5119",
+        "6232"
+      ],
+      "parking": "underground",
+      "noise_level": "moderate",
+      "flood_risk": "none",
+      "gp_surgeries": 3,
+      "supermarkets": [
+        "St. Marche",
+        "Pão de Açúcar"
+      ],
+      "parks": [
+        "Parque Burle Marx",
+        "Praça Victor Civita"
+      ],
+      "broadband": "fibre",
+      "demographics": "corporate professionals",
+      "avg_garden_size": "small",
+      "crime_rate": "low"
+    },
+    {
+      "name": "Flamengo",
+      "base_scores": {
+        "schools": 74,
+        "commute": 85,
+        "nature": 72,
+        "safety": 70,
+        "cafes": 78,
+        "community": 76
+      },
+      "median_price": 650000,
+      "growth_10yr": "5.5%",
+      "days_on_market": 32,
+      "narrative": "Rio classic neighborhood with Aterro park, bay views, and easy access to Centro and south zone.",
+      "schools": [
+        {
+          "name": "Colégio São Vicente",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 8
+        },
+        {
+          "name": "Escola Parque",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 8
+        }
+      ],
+      "stations": [
+        {
+          "name": "Flamengo",
+          "walk_mins": 4,
+          "lines": [
+            "Metro L1"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "170",
+        "422"
+      ],
+      "parking": "street",
+      "noise_level": "moderate",
+      "flood_risk": "none",
+      "gp_surgeries": 3,
+      "supermarkets": [
+        "Zona Sul",
+        "Hortifruti"
+      ],
+      "parks": [
+        "Aterro do Flamengo",
+        "Praia do Flamengo"
+      ],
+      "broadband": "fibre",
+      "demographics": "mixed urban",
+      "avg_garden_size": "small",
+      "crime_rate": "moderate"
+    },
+    {
+      "name": "Perdizes",
+      "base_scores": {
+        "schools": 80,
+        "commute": 82,
+        "nature": 62,
+        "safety": 78,
+        "cafes": 75,
+        "community": 80
+      },
+      "median_price": 880000,
+      "growth_10yr": "5.5%",
+      "days_on_market": 38,
+      "narrative": "SP traditional residential area near PUC university with tree-lined streets and established character.",
+      "schools": [
+        {
+          "name": "Colégio São Luís",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 8
+        },
+        {
+          "name": "Escola Vera Cruz",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 6
+        }
+      ],
+      "stations": [
+        {
+          "name": "Sumaré",
+          "walk_mins": 8,
+          "lines": [
+            "Metro L2 Verde"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "875P",
+        "8000"
+      ],
+      "parking": "underground",
+      "noise_level": "low",
+      "flood_risk": "none",
+      "gp_surgeries": 3,
+      "supermarkets": [
+        "Pão de Açúcar",
+        "Extra"
+      ],
+      "parks": [
+        "Parque da Água Branca",
+        "Praça Vilaboim"
+      ],
+      "broadband": "fibre",
+      "demographics": "families",
+      "avg_garden_size": "medium",
+      "crime_rate": "low"
+    },
+    {
+      "name": "Consolação",
+      "base_scores": {
+        "schools": 72,
+        "commute": 92,
+        "nature": 48,
+        "safety": 68,
+        "cafes": 85,
+        "community": 70
+      },
+      "median_price": 780000,
+      "growth_10yr": "6.0%",
+      "days_on_market": 30,
+      "narrative": "SP central with Paulista Ave adjacent, universities, cultural institutions, and urban density.",
+      "schools": [
+        {
+          "name": "Colégio São Luís",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 10
+        },
+        {
+          "name": "Escola Stance Dual",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 8
+        }
+      ],
+      "stations": [
+        {
+          "name": "Consolação",
+          "walk_mins": 3,
+          "lines": [
+            "Metro L2/L4"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "875P",
+        "908U"
+      ],
+      "parking": "underground",
+      "noise_level": "moderate",
+      "flood_risk": "none",
+      "gp_surgeries": 3,
+      "supermarkets": [
+        "Pão de Açúcar",
+        "Carrefour Express"
+      ],
+      "parks": [
+        "Praça Roosevelt",
+        "MASP/Paulista"
+      ],
+      "broadband": "fibre",
+      "demographics": "young urban",
+      "avg_garden_size": "none",
+      "crime_rate": "moderate"
+    },
+    {
+      "name": "Laranjeiras",
+      "base_scores": {
+        "schools": 76,
+        "commute": 80,
+        "nature": 78,
+        "safety": 72,
+        "cafes": 75,
+        "community": 80
+      },
+      "median_price": 580000,
+      "growth_10yr": "5.8%",
+      "days_on_market": 32,
+      "narrative": "Rio charming valley neighborhood at foot of Corcovado with leafy streets and local markets.",
+      "schools": [
+        {
+          "name": "Colégio Sion",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 8
+        },
+        {
+          "name": "Escola Oga Mitá",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 6
+        }
+      ],
+      "stations": [
+        {
+          "name": "Largo do Machado",
+          "walk_mins": 6,
+          "lines": [
+            "Metro L1"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "422",
+        "583"
+      ],
+      "parking": "limited",
+      "noise_level": "low",
+      "flood_risk": "none",
+      "gp_surgeries": 3,
+      "supermarkets": [
+        "Zona Sul",
+        "Hortifruti"
+      ],
+      "parks": [
+        "Parque Guinle",
+        "Palácio Laranjeiras"
+      ],
+      "broadband": "fibre",
+      "demographics": "middle-class families",
+      "avg_garden_size": "small",
+      "crime_rate": "moderate"
+    }
+  ]
+}

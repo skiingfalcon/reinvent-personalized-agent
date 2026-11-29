@@ -1,0 +1,61 @@
+{
+  "listings": [
+    {
+      "property_id": "PROP-001",
+      "address": "14 Ashton Lane, Keynsham, BS31 2QR",
+      "price": 295000,
+      "type": "terraced",
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "garden": true,
+      "parking": true,
+      "sqft": 850,
+      "epc_rating": "C",
+      "description": "Charming Victorian terrace with south-facing garden and off-street parking. Walking distance to Keynsham station (12 min to Bristol Temple Meads).",
+      "features": ["period_features", "garden", "parking", "quiet_street"],
+      "commute_mins": 18,
+      "listed_date": "2026-04-28",
+      "agent": "Andrews Estate Agents",
+      "valuation_estimate": 290000,
+      "local_info": {"school_rating": "Good", "crime_rate": "low", "flood_risk": "very_low"}
+    },
+    {
+      "property_id": "PROP-002",
+      "address": "Flat 7, The Maltings, Bath Road, Bristol, BS4 3EH",
+      "price": 275000,
+      "type": "flat",
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "garden": false,
+      "parking": true,
+      "sqft": 780,
+      "epc_rating": "B",
+      "description": "Modern 2-bed apartment in converted warehouse. Allocated parking. 5 min walk to Temple Meads.",
+      "features": ["modern", "parking", "city_centre"],
+      "commute_mins": 5,
+      "listed_date": "2026-05-10",
+      "agent": "CJ Hole",
+      "valuation_estimate": 278000,
+      "local_info": {"school_rating": "Requires Improvement", "crime_rate": "medium", "flood_risk": "low"}
+    },
+    {
+      "property_id": "PROP-003",
+      "address": "8 Orchard Close, Saltford, BS31 3DW",
+      "price": 315000,
+      "type": "terraced",
+      "bedrooms": 3,
+      "bathrooms": 1,
+      "garden": true,
+      "parking": true,
+      "sqft": 1050,
+      "epc_rating": "D",
+      "description": "Extended 3-bed terrace in quiet village between Bath and Bristol. Large garden, garage. Saltford station 8 min walk.",
+      "features": ["garden", "parking", "quiet_street", "garage"],
+      "commute_mins": 22,
+      "listed_date": "2026-05-01",
+      "agent": "Ocean Estate Agents",
+      "valuation_estimate": 310000,
+      "local_info": {"school_rating": "Outstanding", "crime_rate": "very_low", "flood_risk": "low"}
+    }
+  ]
+}

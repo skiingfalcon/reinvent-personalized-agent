@@ -1,0 +1,245 @@
+[
+  {
+    "date": "2026-05-28",
+    "amount": 10000,
+    "category": "salary",
+    "merchant": "RABOBANK NL",
+    "recurring": true,
+    "description": "Monthly salary",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-05-27",
+    "amount": -2500,
+    "category": "rent",
+    "merchant": "RENT PAYMENT",
+    "recurring": true,
+    "description": "Rent",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-25",
+    "amount": -200,
+    "category": "utilities",
+    "merchant": "UTILITIES",
+    "recurring": true,
+    "description": "Utilities",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-23",
+    "amount": -1500,
+    "category": "savings",
+    "merchant": "SAVINGS TRANSFER",
+    "recurring": true,
+    "description": "Monthly savings",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-08",
+    "amount": -500,
+    "category": "childcare",
+    "merchant": "BSO KINDEROPVANG",
+    "recurring": true,
+    "description": "childcare spend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-26",
+    "amount": -800,
+    "category": "groceries",
+    "merchant": "ALBERT HEIJN",
+    "recurring": false,
+    "description": "groceries spend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-25",
+    "amount": -200,
+    "category": "transport",
+    "merchant": "NS FLEX",
+    "recurring": true,
+    "description": "transport spend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-11",
+    "amount": -300,
+    "category": "kids",
+    "merchant": "HEMA/BOL.COM",
+    "recurring": false,
+    "description": "kids spend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-22",
+    "amount": -300,
+    "category": "dining",
+    "merchant": "RESTAURANT",
+    "recurring": false,
+    "description": "dining spend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-28",
+    "amount": 10000,
+    "category": "salary",
+    "merchant": "RABOBANK NL",
+    "recurring": true,
+    "description": "Monthly salary",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-04-27",
+    "amount": -2500,
+    "category": "rent",
+    "merchant": "RENT PAYMENT",
+    "recurring": true,
+    "description": "Rent",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-25",
+    "amount": -200,
+    "category": "utilities",
+    "merchant": "UTILITIES",
+    "recurring": true,
+    "description": "Utilities",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-23",
+    "amount": -1500,
+    "category": "savings",
+    "merchant": "SAVINGS TRANSFER",
+    "recurring": true,
+    "description": "Monthly savings",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-26",
+    "amount": -500,
+    "category": "childcare",
+    "merchant": "BSO KINDEROPVANG",
+    "recurring": true,
+    "description": "childcare spend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-04",
+    "amount": -800,
+    "category": "groceries",
+    "merchant": "ALBERT HEIJN",
+    "recurring": false,
+    "description": "groceries spend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-26",
+    "amount": -200,
+    "category": "transport",
+    "merchant": "NS FLEX",
+    "recurring": true,
+    "description": "transport spend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-19",
+    "amount": -300,
+    "category": "kids",
+    "merchant": "HEMA/BOL.COM",
+    "recurring": false,
+    "description": "kids spend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-24",
+    "amount": -300,
+    "category": "dining",
+    "merchant": "RESTAURANT",
+    "recurring": false,
+    "description": "dining spend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-29",
+    "amount": 10000,
+    "category": "salary",
+    "merchant": "RABOBANK NL",
+    "recurring": true,
+    "description": "Monthly salary",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-03-28",
+    "amount": -2500,
+    "category": "rent",
+    "merchant": "RENT PAYMENT",
+    "recurring": true,
+    "description": "Rent",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-26",
+    "amount": -200,
+    "category": "utilities",
+    "merchant": "UTILITIES",
+    "recurring": true,
+    "description": "Utilities",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-24",
+    "amount": -1500,
+    "category": "savings",
+    "merchant": "SAVINGS TRANSFER",
+    "recurring": true,
+    "description": "Monthly savings",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-06",
+    "amount": -500,
+    "category": "childcare",
+    "merchant": "BSO KINDEROPVANG",
+    "recurring": true,
+    "description": "childcare spend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-13",
+    "amount": -800,
+    "category": "groceries",
+    "merchant": "ALBERT HEIJN",
+    "recurring": false,
+    "description": "groceries spend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-24",
+    "amount": -200,
+    "category": "transport",
+    "merchant": "NS FLEX",
+    "recurring": true,
+    "description": "transport spend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-15",
+    "amount": -300,
+    "category": "kids",
+    "merchant": "HEMA/BOL.COM",
+    "recurring": false,
+    "description": "kids spend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-12",
+    "amount": -300,
+    "category": "dining",
+    "merchant": "RESTAURANT",
+    "recurring": false,
+    "description": "dining spend",
+    "transaction_type": "DEBIT"
+  }
+]

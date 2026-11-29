@@ -1,0 +1,1164 @@
+{
+  "es": [
+    {
+      "name": "Chamberí",
+      "base_scores": {
+        "schools": 82,
+        "commute": 92,
+        "nature": 55,
+        "safety": 80,
+        "cafes": 90,
+        "community": 78
+      },
+      "median_price": 550000,
+      "growth_10yr": "4.2%",
+      "days_on_market": 40,
+      "narrative": "Classic Madrid barrio with elegant buildings, traditional taverns, and excellent metro connections.",
+      "schools": [
+        {
+          "name": "IES Lope de Vega",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 8
+        },
+        {
+          "name": "CEIP Rufino Blanco",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 5
+        }
+      ],
+      "stations": [
+        {
+          "name": "Bilbao",
+          "walk_mins": 4,
+          "lines": [
+            "Metro 1/4"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "21",
+        "147"
+      ],
+      "parking": "underground",
+      "noise_level": "moderate",
+      "flood_risk": "none",
+      "gp_surgeries": 5,
+      "supermarkets": [
+        "Mercadona",
+        "El Corte Inglés"
+      ],
+      "parks": [
+        "Parque del Canal",
+        "Plaza de Olavide"
+      ],
+      "broadband": "fibre",
+      "demographics": "urban professionals",
+      "avg_garden_size": "none",
+      "crime_rate": "low"
+    },
+    {
+      "name": "Malasaña",
+      "base_scores": {
+        "schools": 70,
+        "commute": 95,
+        "nature": 50,
+        "safety": 72,
+        "cafes": 98,
+        "community": 75
+      },
+      "median_price": 480000,
+      "growth_10yr": "5.5%",
+      "days_on_market": 30,
+      "narrative": "Madrid hipster heart — vintage shops, rooftop bars, and creative energy. Zero-car ambitions.",
+      "schools": [
+        {
+          "name": "IES San Isidro",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 12
+        },
+        {
+          "name": "CEIP Vazquez de Mella",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 8
+        }
+      ],
+      "stations": [
+        {
+          "name": "Tribunal",
+          "walk_mins": 3,
+          "lines": [
+            "Metro 1/10"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "147",
+        "21"
+      ],
+      "parking": "very limited",
+      "noise_level": "moderate",
+      "flood_risk": "none",
+      "gp_surgeries": 3,
+      "supermarkets": [
+        "Supercor",
+        "Dia"
+      ],
+      "parks": [
+        "Plaza del Dos de Mayo",
+        "Parque del Oeste"
+      ],
+      "broadband": "fibre",
+      "demographics": "creatives and young",
+      "avg_garden_size": "none",
+      "crime_rate": "moderate"
+    },
+    {
+      "name": "Salamanca",
+      "base_scores": {
+        "schools": 90,
+        "commute": 88,
+        "nature": 52,
+        "safety": 92,
+        "cafes": 82,
+        "community": 80
+      },
+      "median_price": 750000,
+      "growth_10yr": "3.2%",
+      "days_on_market": 55,
+      "narrative": "Madrid premium district with luxury shopping, wide boulevards, and top international schools.",
+      "schools": [
+        {
+          "name": "Colegio Estudio",
+          "type": "secondary",
+          "rating": "Excellent",
+          "walk_mins": 6
+        },
+        {
+          "name": "Colegio Retamar",
+          "type": "primary",
+          "rating": "Excellent",
+          "walk_mins": 10
+        }
+      ],
+      "stations": [
+        {
+          "name": "Velazquez",
+          "walk_mins": 3,
+          "lines": [
+            "Metro 4"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "1",
+        "74"
+      ],
+      "parking": "underground",
+      "noise_level": "low",
+      "flood_risk": "none",
+      "gp_surgeries": 6,
+      "supermarkets": [
+        "El Corte Inglés",
+        "Sanchez Romero"
+      ],
+      "parks": [
+        "Parque del Retiro",
+        "Jardines del Descubrimiento"
+      ],
+      "broadband": "fibre",
+      "demographics": "affluent families",
+      "avg_garden_size": "none",
+      "crime_rate": "very low"
+    },
+    {
+      "name": "Lavapiés",
+      "base_scores": {
+        "schools": 65,
+        "commute": 90,
+        "nature": 48,
+        "safety": 62,
+        "cafes": 88,
+        "community": 82
+      },
+      "median_price": 320000,
+      "growth_10yr": "6.8%",
+      "days_on_market": 22,
+      "narrative": "Multicultural Madrid — global food, community projects, and rapidly gentrifying. Most diverse barrio.",
+      "schools": [
+        {
+          "name": "IES Cervantes",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 10
+        },
+        {
+          "name": "CEIP Lavapiés",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 5
+        }
+      ],
+      "stations": [
+        {
+          "name": "Lavapiés",
+          "walk_mins": 3,
+          "lines": [
+            "Metro 3"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "27",
+        "36"
+      ],
+      "parking": "none",
+      "noise_level": "moderate",
+      "flood_risk": "none",
+      "gp_surgeries": 3,
+      "supermarkets": [
+        "Dia",
+        "Mercado Antón Martín"
+      ],
+      "parks": [
+        "Parque del Casino",
+        "Plaza Lavapiés"
+      ],
+      "broadband": "fibre",
+      "demographics": "diverse multicultural",
+      "avg_garden_size": "none",
+      "crime_rate": "moderate"
+    },
+    {
+      "name": "Vallecas",
+      "base_scores": {
+        "schools": 72,
+        "commute": 78,
+        "nature": 65,
+        "safety": 68,
+        "cafes": 60,
+        "community": 78
+      },
+      "median_price": 195000,
+      "growth_10yr": "7.2%",
+      "days_on_market": 20,
+      "narrative": "Working-class Madrid with strong community, affordable prices, and improving metro connections.",
+      "schools": [
+        {
+          "name": "IES Vallecas",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 8
+        },
+        {
+          "name": "CEIP Palomeras",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 6
+        }
+      ],
+      "stations": [
+        {
+          "name": "Nueva Numancia",
+          "walk_mins": 5,
+          "lines": [
+            "Metro 1"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "10",
+        "54"
+      ],
+      "parking": "street",
+      "noise_level": "moderate",
+      "flood_risk": "none",
+      "gp_surgeries": 4,
+      "supermarkets": [
+        "Mercadona",
+        "Lidl"
+      ],
+      "parks": [
+        "Parque de Entrevías",
+        "Cerro del Tío Pío"
+      ],
+      "broadband": "fibre",
+      "demographics": "working families",
+      "avg_garden_size": "medium",
+      "crime_rate": "moderate"
+    },
+    {
+      "name": "Hortaleza",
+      "base_scores": {
+        "schools": 82,
+        "commute": 72,
+        "nature": 75,
+        "safety": 84,
+        "cafes": 55,
+        "community": 78
+      },
+      "median_price": 380000,
+      "growth_10yr": "4.5%",
+      "days_on_market": 35,
+      "narrative": "Northern Madrid suburb with new developments, good schools, and Hortaleza park.",
+      "schools": [
+        {
+          "name": "Colegio Virgen de la Paloma",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 7
+        },
+        {
+          "name": "CEIP Hortaleza",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 5
+        }
+      ],
+      "stations": [
+        {
+          "name": "Mar de Cristal",
+          "walk_mins": 8,
+          "lines": [
+            "Metro 4"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "72",
+        "175"
+      ],
+      "parking": "garages",
+      "noise_level": "low",
+      "flood_risk": "none",
+      "gp_surgeries": 4,
+      "supermarkets": [
+        "Mercadona",
+        "Carrefour"
+      ],
+      "parks": [
+        "Parque de Hortaleza",
+        "Pinar de Chamartín"
+      ],
+      "broadband": "fibre",
+      "demographics": "families with children",
+      "avg_garden_size": "large",
+      "crime_rate": "low"
+    },
+    {
+      "name": "Gracia",
+      "base_scores": {
+        "schools": 78,
+        "commute": 88,
+        "nature": 58,
+        "safety": 76,
+        "cafes": 95,
+        "community": 90
+      },
+      "median_price": 520000,
+      "growth_10yr": "4.8%",
+      "days_on_market": 35,
+      "narrative": "Barcelona village-within-a-city — plazas, fiestas, independent shops, and strong neighbourhood identity.",
+      "schools": [
+        {
+          "name": "Institut Vila de Gràcia",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 8
+        },
+        {
+          "name": "Escola Rius i Taulet",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 5
+        }
+      ],
+      "stations": [
+        {
+          "name": "Fontana",
+          "walk_mins": 4,
+          "lines": [
+            "Metro L3"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "22",
+        "24"
+      ],
+      "parking": "very limited",
+      "noise_level": "moderate",
+      "flood_risk": "none",
+      "gp_surgeries": 4,
+      "supermarkets": [
+        "Mercadona",
+        "Veritas"
+      ],
+      "parks": [
+        "Parc Güell",
+        "Plaça del Sol"
+      ],
+      "broadband": "fibre",
+      "demographics": "creative professionals",
+      "avg_garden_size": "none",
+      "crime_rate": "low"
+    },
+    {
+      "name": "Eixample",
+      "base_scores": {
+        "schools": 80,
+        "commute": 92,
+        "nature": 50,
+        "safety": 78,
+        "cafes": 88,
+        "community": 74
+      },
+      "median_price": 580000,
+      "growth_10yr": "3.8%",
+      "days_on_market": 42,
+      "narrative": "Barcelona iconic grid with Gaudí architecture, superblocks, and walkable urban living.",
+      "schools": [
+        {
+          "name": "Institut Jaume Balmes",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 10
+        },
+        {
+          "name": "Escola Fort Pienc",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 6
+        }
+      ],
+      "stations": [
+        {
+          "name": "Passeig de Gràcia",
+          "walk_mins": 3,
+          "lines": [
+            "Metro L2/L3/L4"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "7",
+        "54"
+      ],
+      "parking": "underground",
+      "noise_level": "moderate",
+      "flood_risk": "none",
+      "gp_surgeries": 5,
+      "supermarkets": [
+        "Mercadona",
+        "Bonpreu"
+      ],
+      "parks": [
+        "Plaça Catalunya",
+        "Jardins de la Torre de les Aigües"
+      ],
+      "broadband": "fibre",
+      "demographics": "professionals",
+      "avg_garden_size": "none",
+      "crime_rate": "low"
+    },
+    {
+      "name": "Poblenou",
+      "base_scores": {
+        "schools": 72,
+        "commute": 85,
+        "nature": 70,
+        "safety": 75,
+        "cafes": 82,
+        "community": 78
+      },
+      "median_price": 450000,
+      "growth_10yr": "6.2%",
+      "days_on_market": 28,
+      "narrative": "Barcelona tech hub (22@) with beach access, lofts, and startup culture. Fast gentrification.",
+      "schools": [
+        {
+          "name": "Institut Poblenou",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 8
+        },
+        {
+          "name": "Escola Arenal de Llevant",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 6
+        }
+      ],
+      "stations": [
+        {
+          "name": "Poblenou",
+          "walk_mins": 5,
+          "lines": [
+            "Metro L4"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "6",
+        "H16"
+      ],
+      "parking": "limited",
+      "noise_level": "moderate",
+      "flood_risk": "none",
+      "gp_surgeries": 3,
+      "supermarkets": [
+        "Mercadona",
+        "BonÀrea"
+      ],
+      "parks": [
+        "Parc del Centre del Poblenou",
+        "Platja del Bogatell"
+      ],
+      "broadband": "fibre",
+      "demographics": "tech workers",
+      "avg_garden_size": "small",
+      "crime_rate": "low"
+    },
+    {
+      "name": "Sant Gervasi",
+      "base_scores": {
+        "schools": 92,
+        "commute": 80,
+        "nature": 72,
+        "safety": 90,
+        "cafes": 75,
+        "community": 82
+      },
+      "median_price": 680000,
+      "growth_10yr": "3.0%",
+      "days_on_market": 50,
+      "narrative": "Barcelona uptown — prestigious schools, quiet streets, Tibidabo proximity. Family premium.",
+      "schools": [
+        {
+          "name": "Escola Thau",
+          "type": "secondary",
+          "rating": "Excellent",
+          "walk_mins": 5
+        },
+        {
+          "name": "Colegio Viaró",
+          "type": "primary",
+          "rating": "Excellent",
+          "walk_mins": 8
+        }
+      ],
+      "stations": [
+        {
+          "name": "Plaça Molina",
+          "walk_mins": 5,
+          "lines": [
+            "FGC L7"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "22",
+        "58"
+      ],
+      "parking": "underground",
+      "noise_level": "low",
+      "flood_risk": "none",
+      "gp_surgeries": 4,
+      "supermarkets": [
+        "El Corte Inglés",
+        "Veritas"
+      ],
+      "parks": [
+        "Turó Park",
+        "Collserola"
+      ],
+      "broadband": "fibre",
+      "demographics": "affluent families",
+      "avg_garden_size": "medium",
+      "crime_rate": "very low"
+    },
+    {
+      "name": "Sants",
+      "base_scores": {
+        "schools": 74,
+        "commute": 90,
+        "nature": 60,
+        "safety": 72,
+        "cafes": 78,
+        "community": 80
+      },
+      "median_price": 380000,
+      "growth_10yr": "4.5%",
+      "days_on_market": 30,
+      "narrative": "Working-class Barcelona neighbourhood with Sants station, local markets, and traditional character.",
+      "schools": [
+        {
+          "name": "Institut Joan Coromines",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 8
+        },
+        {
+          "name": "Escola Seat",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 6
+        }
+      ],
+      "stations": [
+        {
+          "name": "Sants Estació",
+          "walk_mins": 5,
+          "lines": [
+            "AVE/Rodalies"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "27",
+        "65"
+      ],
+      "parking": "street",
+      "noise_level": "moderate",
+      "flood_risk": "none",
+      "gp_surgeries": 3,
+      "supermarkets": [
+        "Mercadona",
+        "Lidl"
+      ],
+      "parks": [
+        "Parc de l Espanya Industrial",
+        "Jardins de la Rambla de Sants"
+      ],
+      "broadband": "fibre",
+      "demographics": "mixed local",
+      "avg_garden_size": "small",
+      "crime_rate": "moderate"
+    },
+    {
+      "name": "Sarriá",
+      "base_scores": {
+        "schools": 90,
+        "commute": 75,
+        "nature": 80,
+        "safety": 92,
+        "cafes": 68,
+        "community": 85
+      },
+      "median_price": 720000,
+      "growth_10yr": "2.8%",
+      "days_on_market": 55,
+      "narrative": "Barcelona village feel — cobbled streets, convent gardens, Collserola forest walks.",
+      "schools": [
+        {
+          "name": "Colegio La Miranda",
+          "type": "secondary",
+          "rating": "Excellent",
+          "walk_mins": 6
+        },
+        {
+          "name": "Escola Frederic Mistral",
+          "type": "primary",
+          "rating": "Excellent",
+          "walk_mins": 5
+        }
+      ],
+      "stations": [
+        {
+          "name": "Sarrià",
+          "walk_mins": 6,
+          "lines": [
+            "FGC S1/S2"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "68",
+        "130"
+      ],
+      "parking": "garages",
+      "noise_level": "very low",
+      "flood_risk": "none",
+      "gp_surgeries": 3,
+      "supermarkets": [
+        "Veritas",
+        "Condis"
+      ],
+      "parks": [
+        "Jardins de Vil·la Amèlia",
+        "Collserola"
+      ],
+      "broadband": "fibre",
+      "demographics": "established families",
+      "avg_garden_size": "large",
+      "crime_rate": "very low"
+    },
+    {
+      "name": "El Born",
+      "base_scores": {
+        "schools": 68,
+        "commute": 88,
+        "nature": 55,
+        "safety": 70,
+        "cafes": 92,
+        "community": 76
+      },
+      "median_price": 510000,
+      "growth_10yr": "4.0%",
+      "days_on_market": 38,
+      "narrative": "Medieval Barcelona quarter with boutiques, Picasso museum, and vibrant night scene.",
+      "schools": [
+        {
+          "name": "Institut Verdaguer",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 12
+        },
+        {
+          "name": "Escola Parc de la Ciutadella",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 8
+        }
+      ],
+      "stations": [
+        {
+          "name": "Jaume I",
+          "walk_mins": 4,
+          "lines": [
+            "Metro L4"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "39",
+        "45"
+      ],
+      "parking": "none",
+      "noise_level": "moderate",
+      "flood_risk": "none",
+      "gp_surgeries": 3,
+      "supermarkets": [
+        "Veritas",
+        "Condis"
+      ],
+      "parks": [
+        "Parc de la Ciutadella",
+        "Plaça del Fossar de les Moreres"
+      ],
+      "broadband": "fibre",
+      "demographics": "young urban",
+      "avg_garden_size": "none",
+      "crime_rate": "low"
+    },
+    {
+      "name": "Les Corts",
+      "base_scores": {
+        "schools": 82,
+        "commute": 82,
+        "nature": 65,
+        "safety": 82,
+        "cafes": 70,
+        "community": 76
+      },
+      "median_price": 460000,
+      "growth_10yr": "3.5%",
+      "days_on_market": 38,
+      "narrative": "Barcelona residential area near Camp Nou with university, good schools, and local markets.",
+      "schools": [
+        {
+          "name": "Institut Les Corts",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 8
+        },
+        {
+          "name": "Escola Lavínia",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 6
+        }
+      ],
+      "stations": [
+        {
+          "name": "Les Corts",
+          "walk_mins": 5,
+          "lines": [
+            "Metro L3"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "54",
+        "70"
+      ],
+      "parking": "underground",
+      "noise_level": "low",
+      "flood_risk": "none",
+      "gp_surgeries": 3,
+      "supermarkets": [
+        "Mercadona",
+        "Bonpreu"
+      ],
+      "parks": [
+        "Jardins de Can Mantega",
+        "Parc Cervantes"
+      ],
+      "broadband": "fibre",
+      "demographics": "families and students",
+      "avg_garden_size": "small",
+      "crime_rate": "low"
+    },
+    {
+      "name": "Tres Cantos",
+      "base_scores": {
+        "schools": 85,
+        "commute": 65,
+        "nature": 82,
+        "safety": 88,
+        "cafes": 55,
+        "community": 82
+      },
+      "median_price": 320000,
+      "growth_10yr": "4.0%",
+      "days_on_market": 32,
+      "narrative": "Madrid satellite town with excellent schools, green spaces, and young family focus.",
+      "schools": [
+        {
+          "name": "IES Tres Cantos",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 6
+        },
+        {
+          "name": "CEIP Ciudad de Columbia",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 5
+        }
+      ],
+      "stations": [
+        {
+          "name": "Tres Cantos",
+          "walk_mins": 5,
+          "lines": [
+            "Cercanías C4"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "712",
+        "827"
+      ],
+      "parking": "garages",
+      "noise_level": "low",
+      "flood_risk": "none",
+      "gp_surgeries": 4,
+      "supermarkets": [
+        "Mercadona",
+        "Alcampo"
+      ],
+      "parks": [
+        "Parque Central",
+        "Parque de los Alcornoques"
+      ],
+      "broadband": "fibre",
+      "demographics": "young families",
+      "avg_garden_size": "large",
+      "crime_rate": "very low"
+    },
+    {
+      "name": "Getafe",
+      "base_scores": {
+        "schools": 75,
+        "commute": 78,
+        "nature": 65,
+        "safety": 75,
+        "cafes": 58,
+        "community": 76
+      },
+      "median_price": 210000,
+      "growth_10yr": "5.2%",
+      "days_on_market": 25,
+      "narrative": "Madrid south suburb with university, affordable housing, and fast metro to centre.",
+      "schools": [
+        {
+          "name": "IES Alarnes",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 8
+        },
+        {
+          "name": "CEIP Getafe",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 6
+        }
+      ],
+      "stations": [
+        {
+          "name": "Getafe Central",
+          "walk_mins": 5,
+          "lines": [
+            "Metro 12"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "446",
+        "447"
+      ],
+      "parking": "garages",
+      "noise_level": "low",
+      "flood_risk": "none",
+      "gp_surgeries": 3,
+      "supermarkets": [
+        "Mercadona",
+        "Lidl"
+      ],
+      "parks": [
+        "Cerro de los Ángeles",
+        "Parque de la Alhóndiga"
+      ],
+      "broadband": "fibre",
+      "demographics": "commuter families",
+      "avg_garden_size": "medium",
+      "crime_rate": "moderate"
+    },
+    {
+      "name": "Alcobendas",
+      "base_scores": {
+        "schools": 82,
+        "commute": 72,
+        "nature": 70,
+        "safety": 84,
+        "cafes": 62,
+        "community": 78
+      },
+      "median_price": 360000,
+      "growth_10yr": "3.8%",
+      "days_on_market": 35,
+      "narrative": "Northern Madrid business hub with La Moraleja nearby, good schools, and modern infrastructure.",
+      "schools": [
+        {
+          "name": "Colegio Brains",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 8
+        },
+        {
+          "name": "CEIP Valdepalitos",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 6
+        }
+      ],
+      "stations": [
+        {
+          "name": "Alcobendas",
+          "walk_mins": 8,
+          "lines": [
+            "Cercanías/Metro"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "151",
+        "153"
+      ],
+      "parking": "garages",
+      "noise_level": "low",
+      "flood_risk": "none",
+      "gp_surgeries": 4,
+      "supermarkets": [
+        "El Corte Inglés",
+        "Mercadona"
+      ],
+      "parks": [
+        "Parque de Andalucía",
+        "Parque de Valdebebas"
+      ],
+      "broadband": "fibre",
+      "demographics": "professionals",
+      "avg_garden_size": "medium",
+      "crime_rate": "low"
+    },
+    {
+      "name": "Badalona",
+      "base_scores": {
+        "schools": 74,
+        "commute": 80,
+        "nature": 72,
+        "safety": 74,
+        "cafes": 68,
+        "community": 78
+      },
+      "median_price": 280000,
+      "growth_10yr": "5.0%",
+      "days_on_market": 28,
+      "narrative": "Barcelona beachside city with own identity, affordable alternative to BCN, and metro connections.",
+      "schools": [
+        {
+          "name": "Institut Badalona",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 10
+        },
+        {
+          "name": "Escola Badalona",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 6
+        }
+      ],
+      "stations": [
+        {
+          "name": "Badalona Pompeu Fabra",
+          "walk_mins": 5,
+          "lines": [
+            "Metro L2"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "B25",
+        "B30"
+      ],
+      "parking": "street",
+      "noise_level": "moderate",
+      "flood_risk": "none",
+      "gp_surgeries": 3,
+      "supermarkets": [
+        "Mercadona",
+        "BonÀrea"
+      ],
+      "parks": [
+        "Platja de Badalona",
+        "Parc de Can Solei"
+      ],
+      "broadband": "fibre",
+      "demographics": "mixed families",
+      "avg_garden_size": "small",
+      "crime_rate": "moderate"
+    },
+    {
+      "name": "Pozuelo de Alarcón",
+      "base_scores": {
+        "schools": 90,
+        "commute": 68,
+        "nature": 78,
+        "safety": 92,
+        "cafes": 58,
+        "community": 82
+      },
+      "median_price": 620000,
+      "growth_10yr": "2.5%",
+      "days_on_market": 52,
+      "narrative": "Madrid premium western suburb — top schools, green spaces, large family homes.",
+      "schools": [
+        {
+          "name": "Colegio Retamar",
+          "type": "secondary",
+          "rating": "Excellent",
+          "walk_mins": 6
+        },
+        {
+          "name": "Colegio Montfort",
+          "type": "primary",
+          "rating": "Excellent",
+          "walk_mins": 5
+        }
+      ],
+      "stations": [
+        {
+          "name": "Pozuelo",
+          "walk_mins": 10,
+          "lines": [
+            "Cercanías C10"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "656",
+        "658"
+      ],
+      "parking": "garages",
+      "noise_level": "very low",
+      "flood_risk": "none",
+      "gp_surgeries": 4,
+      "supermarkets": [
+        "El Corte Inglés",
+        "Mercadona"
+      ],
+      "parks": [
+        "Monte de Pozuelo",
+        "Parque Forestal Adolfo Suárez"
+      ],
+      "broadband": "fibre",
+      "demographics": "affluent families",
+      "avg_garden_size": "large",
+      "crime_rate": "very low"
+    },
+    {
+      "name": "Castelldefels",
+      "base_scores": {
+        "schools": 78,
+        "commute": 70,
+        "nature": 85,
+        "safety": 82,
+        "cafes": 65,
+        "community": 78
+      },
+      "median_price": 420000,
+      "growth_10yr": "4.2%",
+      "days_on_market": 38,
+      "narrative": "Barcelona beach town with Garraf park, international community, and slower pace of life.",
+      "schools": [
+        {
+          "name": "Escola Margalló",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 8
+        },
+        {
+          "name": "Escola Edumar",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 6
+        }
+      ],
+      "stations": [
+        {
+          "name": "Castelldefels",
+          "walk_mins": 8,
+          "lines": [
+            "Rodalies R2"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "L95",
+        "L96"
+      ],
+      "parking": "driveways",
+      "noise_level": "low",
+      "flood_risk": "low",
+      "gp_surgeries": 3,
+      "supermarkets": [
+        "Mercadona",
+        "Condis"
+      ],
+      "parks": [
+        "Platja de Castelldefels",
+        "Parc del Garraf"
+      ],
+      "broadband": "fibre",
+      "demographics": "international families",
+      "avg_garden_size": "large",
+      "crime_rate": "low"
+    }
+  ]
+}

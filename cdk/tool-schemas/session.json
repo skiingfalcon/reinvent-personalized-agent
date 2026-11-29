@@ -1,0 +1,79 @@
+[
+  {
+    "name": "update_session",
+    "description": "Write constraints, priorities, and trade-offs back to session state",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "session_id": {
+          "type": "string",
+          "description": "Session ID"
+        },
+        "constraints": {
+          "type": "array",
+          "description": "Constraint objects with id, label, type, value"
+        },
+        "priorities": {
+          "type": "object",
+          "description": "Priority weights"
+        },
+        "tradeoffs": {
+          "type": "array",
+          "description": "Trade-off objects: {type: drop|prefer|conditional, constraint_id, prefer, over, drop, if_met, reason}"
+        }
+      }
+    }
+  },
+  {
+    "name": "connect_open_banking",
+    "description": "Connect customer bank accounts via Open Banking. Connects only after the customer clicks Allow on the consent card; otherwise returns status consent_required and shows them the card.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "session_id": {
+          "type": "string",
+          "description": "Session ID"
+        }
+      }
+    }
+  },
+  {
+    "name": "build_life_profile",
+    "description": "Analyse spending patterns to infer lifestyle",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "session_id": {
+          "type": "string",
+          "description": "Session ID"
+        }
+      }
+    }
+  },
+  {
+    "name": "pull_suburb_data",
+    "description": "Load and score suburbs against priorities",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "session_id": {
+          "type": "string",
+          "description": "Session ID"
+        }
+      }
+    }
+  },
+  {
+    "name": "pull_properties",
+    "description": "Fetch property listings within budget",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "session_id": {
+          "type": "string",
+          "description": "Session ID"
+        }
+      }
+    }
+  }
+]

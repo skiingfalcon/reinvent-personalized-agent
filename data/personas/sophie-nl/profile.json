@@ -1,0 +1,80 @@
+{
+  "id": "sophie-nl",
+  "short_name": "Sophie",
+  "region": "nl",
+  "situation": "Family seeking more space near Utrecht schools",
+  "ob_data": {
+    "readiness": {
+      "score": 88,
+      "agent_message": "Connected via open banking. Dual income and existing equity — you're well positioned to upgrade.",
+      "signals": [
+        {
+          "type": "equity",
+          "text": "Current woning in De Pijp worth ~€520k (bought at €380k)"
+        },
+        {
+          "type": "income",
+          "text": "Both permanent contracts, studieschuld minimal"
+        }
+      ]
+    },
+    "affordability": {
+      "income": 120000,
+      "income_source": "Open Banking verified (PSD2 · dual income)",
+      "savings": 185000,
+      "savings_breakdown": [
+        {
+          "name": "Overwaarde woning",
+          "amount": 140000
+        },
+        {
+          "name": "Spaargeld",
+          "amount": 45000
+        }
+      ],
+      "borrowing_power": 540000,
+      "max_property": 680000,
+      "ltv": 72.8,
+      "monthly_payment": 2250,
+      "dti": 0.28,
+      "credit_score": 0,
+      "credit_band": "Clean (BKR)",
+      "schemes": [
+        "Overwaarde als eigen inbreng",
+        "NHG not eligible (above €435k)",
+        "Hypotheekrenteaftrek (mortgage interest deduction)"
+      ]
+    },
+    "application": {
+      "status": "ready",
+      "verified": [
+        {
+          "item": "Income: €120,000 (dual)",
+          "source": "PSD2",
+          "icon": "✓"
+        },
+        {
+          "item": "Overwaarde: €140,000",
+          "source": "Automated valuation (WOZ)",
+          "icon": "✓"
+        }
+      ]
+    },
+    "best_deal": {
+      "rate": 3.45,
+      "type": "20-year fixed (annuïteit)",
+      "monthly": 2250,
+      "total_cost": 810000,
+      "term": "30-year term",
+      "why_right": [
+        "20-year fix matches kids through school",
+        "Annuity keeps payments predictable",
+        "Hypotheekrenteaftrek maximised with annuity"
+      ],
+      "why_beats": [
+        "Best rate for 73% LTV at this term",
+        "Includes NHG-waiver rate from ABN AMRO"
+      ]
+    }
+  }
+}

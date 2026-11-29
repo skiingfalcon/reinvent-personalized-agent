@@ -1,0 +1,515 @@
+[
+  {
+    "date": "2026-03-28",
+    "amount": 4500.0,
+    "category": "salary",
+    "merchant": "L'OREAL FRANCE SA",
+    "recurring": true,
+    "description": "Claire salaire net",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-03-28",
+    "amount": 2400.0,
+    "category": "salary",
+    "merchant": "THALES GROUP SA",
+    "recurring": true,
+    "description": "Thomas salaire net",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-03-05",
+    "amount": -1450.0,
+    "category": "mortgage",
+    "merchant": "BNP PARIBAS IMMOBILIER",
+    "recurring": true,
+    "description": "Credit immobilier",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-05",
+    "amount": -280.0,
+    "category": "housing",
+    "merchant": "SYNDIC COPROPRIETE",
+    "recurring": true,
+    "description": "Charges copropriete",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-02",
+    "amount": -1500.0,
+    "category": "savings_transfer",
+    "merchant": "ASSURANCE VIE AXA",
+    "recurring": true,
+    "description": "Epargne mensuelle",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-03",
+    "amount": -650.0,
+    "category": "childcare",
+    "merchant": "CRECHE MUNICIPALE PARIS 4",
+    "recurring": true,
+    "description": "Creche 2 enfants",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-04",
+    "amount": -110.0,
+    "category": "insurance",
+    "merchant": "AXA ASSURANCE AUTO",
+    "recurring": true,
+    "description": "Auto",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-04",
+    "amount": -70.0,
+    "category": "insurance",
+    "merchant": "MAIF MRH",
+    "recurring": true,
+    "description": "Habitation",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-06",
+    "amount": -86.4,
+    "category": "transport",
+    "merchant": "NAVIGO RATP",
+    "recurring": true,
+    "description": "Pass Navigo Claire",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-06",
+    "amount": -86.4,
+    "category": "transport",
+    "merchant": "NAVIGO RATP",
+    "recurring": true,
+    "description": "Pass Navigo Thomas",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-01",
+    "amount": -5.2,
+    "category": "cafe",
+    "merchant": "MAISON PLISSON",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-04",
+    "amount": -4.2,
+    "category": "cafe",
+    "merchant": "CARETTE PARIS",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-07",
+    "amount": -5.2,
+    "category": "cafe",
+    "merchant": "CARETTE PARIS",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-10",
+    "amount": -4.2,
+    "category": "cafe",
+    "merchant": "CAFE DE FLORE",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-13",
+    "amount": -5.2,
+    "category": "cafe",
+    "merchant": "MAISON PLISSON",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-16",
+    "amount": -4.2,
+    "category": "cafe",
+    "merchant": "CARETTE PARIS",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-19",
+    "amount": -5.2,
+    "category": "cafe",
+    "merchant": "CAFE DE FLORE",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-22",
+    "amount": -4.2,
+    "category": "cafe",
+    "merchant": "MAISON PLISSON",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-25",
+    "amount": -5.2,
+    "category": "cafe",
+    "merchant": "CAFE DE FLORE",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-28",
+    "amount": 4500.0,
+    "category": "salary",
+    "merchant": "L'OREAL FRANCE SA",
+    "recurring": true,
+    "description": "Claire salaire net",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-04-28",
+    "amount": 2400.0,
+    "category": "salary",
+    "merchant": "THALES GROUP SA",
+    "recurring": true,
+    "description": "Thomas salaire net",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-04-05",
+    "amount": -1450.0,
+    "category": "mortgage",
+    "merchant": "BNP PARIBAS IMMOBILIER",
+    "recurring": true,
+    "description": "Credit immobilier",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-05",
+    "amount": -280.0,
+    "category": "housing",
+    "merchant": "SYNDIC COPROPRIETE",
+    "recurring": true,
+    "description": "Charges copropriete",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-02",
+    "amount": -1500.0,
+    "category": "savings_transfer",
+    "merchant": "ASSURANCE VIE AXA",
+    "recurring": true,
+    "description": "Epargne mensuelle",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-03",
+    "amount": -650.0,
+    "category": "childcare",
+    "merchant": "CRECHE MUNICIPALE PARIS 4",
+    "recurring": true,
+    "description": "Creche 2 enfants",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-04",
+    "amount": -110.0,
+    "category": "insurance",
+    "merchant": "AXA ASSURANCE AUTO",
+    "recurring": true,
+    "description": "Auto",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-04",
+    "amount": -70.0,
+    "category": "insurance",
+    "merchant": "MAIF MRH",
+    "recurring": true,
+    "description": "Habitation",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-06",
+    "amount": -86.4,
+    "category": "transport",
+    "merchant": "NAVIGO RATP",
+    "recurring": true,
+    "description": "Pass Navigo Claire",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-06",
+    "amount": -86.4,
+    "category": "transport",
+    "merchant": "NAVIGO RATP",
+    "recurring": true,
+    "description": "Pass Navigo Thomas",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-01",
+    "amount": -5.2,
+    "category": "cafe",
+    "merchant": "MAISON PLISSON",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-04",
+    "amount": -4.2,
+    "category": "cafe",
+    "merchant": "CAFE DE FLORE",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-07",
+    "amount": -5.2,
+    "category": "cafe",
+    "merchant": "CAFE DE FLORE",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-10",
+    "amount": -4.2,
+    "category": "cafe",
+    "merchant": "MAISON PLISSON",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-13",
+    "amount": -5.2,
+    "category": "cafe",
+    "merchant": "CAFE DE FLORE",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-16",
+    "amount": -4.2,
+    "category": "cafe",
+    "merchant": "CAFE DE FLORE",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-19",
+    "amount": -5.2,
+    "category": "cafe",
+    "merchant": "CAFE DE FLORE",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-22",
+    "amount": -4.2,
+    "category": "cafe",
+    "merchant": "MAISON PLISSON",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-25",
+    "amount": -5.2,
+    "category": "cafe",
+    "merchant": "CARETTE PARIS",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-28",
+    "amount": 4500.0,
+    "category": "salary",
+    "merchant": "L'OREAL FRANCE SA",
+    "recurring": true,
+    "description": "Claire salaire net",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-05-28",
+    "amount": 2400.0,
+    "category": "salary",
+    "merchant": "THALES GROUP SA",
+    "recurring": true,
+    "description": "Thomas salaire net",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-05-05",
+    "amount": -1450.0,
+    "category": "mortgage",
+    "merchant": "BNP PARIBAS IMMOBILIER",
+    "recurring": true,
+    "description": "Credit immobilier",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-05",
+    "amount": -280.0,
+    "category": "housing",
+    "merchant": "SYNDIC COPROPRIETE",
+    "recurring": true,
+    "description": "Charges copropriete",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-02",
+    "amount": -1500.0,
+    "category": "savings_transfer",
+    "merchant": "ASSURANCE VIE AXA",
+    "recurring": true,
+    "description": "Epargne mensuelle",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-03",
+    "amount": -650.0,
+    "category": "childcare",
+    "merchant": "CRECHE MUNICIPALE PARIS 4",
+    "recurring": true,
+    "description": "Creche 2 enfants",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-04",
+    "amount": -110.0,
+    "category": "insurance",
+    "merchant": "AXA ASSURANCE AUTO",
+    "recurring": true,
+    "description": "Auto",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-04",
+    "amount": -70.0,
+    "category": "insurance",
+    "merchant": "MAIF MRH",
+    "recurring": true,
+    "description": "Habitation",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-06",
+    "amount": -86.4,
+    "category": "transport",
+    "merchant": "NAVIGO RATP",
+    "recurring": true,
+    "description": "Pass Navigo Claire",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-06",
+    "amount": -86.4,
+    "category": "transport",
+    "merchant": "NAVIGO RATP",
+    "recurring": true,
+    "description": "Pass Navigo Thomas",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-01",
+    "amount": -5.2,
+    "category": "cafe",
+    "merchant": "CAFE DE FLORE",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-04",
+    "amount": -4.2,
+    "category": "cafe",
+    "merchant": "CARETTE PARIS",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-07",
+    "amount": -5.2,
+    "category": "cafe",
+    "merchant": "CARETTE PARIS",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-10",
+    "amount": -4.2,
+    "category": "cafe",
+    "merchant": "CAFE DE FLORE",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-13",
+    "amount": -5.2,
+    "category": "cafe",
+    "merchant": "CAFE DE FLORE",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-16",
+    "amount": -4.2,
+    "category": "cafe",
+    "merchant": "CARETTE PARIS",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-19",
+    "amount": -5.2,
+    "category": "cafe",
+    "merchant": "MAISON PLISSON",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-22",
+    "amount": -4.2,
+    "category": "cafe",
+    "merchant": "CAFE DE FLORE",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-25",
+    "amount": -5.2,
+    "category": "cafe",
+    "merchant": "CARETTE PARIS",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  }
+]

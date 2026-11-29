@@ -1,0 +1,632 @@
+[
+  {
+    "date": "2026-05-25",
+    "amount": 6250.0,
+    "category": "salary",
+    "merchant": "WESTFIELD ENGINEERING",
+    "recurring": true,
+    "description": "Monthly salary",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-05-25",
+    "amount": -78.9,
+    "category": "groceries",
+    "merchant": "TESCO BATH ROAD",
+    "recurring": false,
+    "description": "Top-up shop",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-24",
+    "amount": -65.0,
+    "category": "transport",
+    "merchant": "SHELL KEYNSHAM",
+    "recurring": false,
+    "description": "Fuel",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-21",
+    "amount": -35.0,
+    "category": "nightlife",
+    "merchant": "THE LOCK KEEPER KEYNSHAM",
+    "recurring": false,
+    "description": "Saturday evening",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-18",
+    "amount": -102.5,
+    "category": "groceries",
+    "merchant": "WAITROSE KEYNSHAM",
+    "recurring": false,
+    "description": "Weekly shop",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-17",
+    "amount": -65.0,
+    "category": "transport",
+    "merchant": "SHELL KEYNSHAM",
+    "recurring": false,
+    "description": "Fuel",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-15",
+    "amount": -8.0,
+    "category": "transport",
+    "merchant": "IMO CAR WASH",
+    "recurring": false,
+    "description": "Car wash",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-14",
+    "amount": -28.5,
+    "category": "nightlife",
+    "merchant": "THE TALBOT KEYNSHAM",
+    "recurring": false,
+    "description": "Pub lunch",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-12",
+    "amount": -65.0,
+    "category": "dining",
+    "merchant": "THE PUMP ROOM BATH",
+    "recurring": false,
+    "description": "Anniversary dinner",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-11",
+    "amount": -88.2,
+    "category": "groceries",
+    "merchant": "WAITROSE KEYNSHAM",
+    "recurring": false,
+    "description": "Weekly shop",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-10",
+    "amount": -65.0,
+    "category": "transport",
+    "merchant": "SHELL KEYNSHAM",
+    "recurring": false,
+    "description": "Fuel",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-08",
+    "amount": -45.0,
+    "category": "home",
+    "merchant": "B&Q LONGWELL GREEN",
+    "recurring": false,
+    "description": "Garden supplies",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-07",
+    "amount": -32.0,
+    "category": "nightlife",
+    "merchant": "THE LOCK KEEPER KEYNSHAM",
+    "recurring": false,
+    "description": "Friday drinks",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-06",
+    "amount": -11.99,
+    "category": "subscription",
+    "merchant": "AMAZON PRIME",
+    "recurring": true,
+    "description": "Prime membership",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-05",
+    "amount": -500.0,
+    "category": "savings_transfer",
+    "merchant": "VANGUARD ISA",
+    "recurring": true,
+    "description": "ISA contribution",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-05",
+    "amount": -48.0,
+    "category": "subscription",
+    "merchant": "SKY TV",
+    "recurring": true,
+    "description": "TV package DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-04",
+    "amount": -95.4,
+    "category": "groceries",
+    "merchant": "WAITROSE KEYNSHAM",
+    "recurring": false,
+    "description": "Weekly shop",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-03",
+    "amount": -85.0,
+    "category": "insurance",
+    "merchant": "DIRECT LINE HOME INS",
+    "recurring": true,
+    "description": "Home insurance DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-03",
+    "amount": -55.0,
+    "category": "insurance",
+    "merchant": "ADMIRAL CAR INSURANCE",
+    "recurring": true,
+    "description": "Car insurance DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-03",
+    "amount": -65.0,
+    "category": "transport",
+    "merchant": "SHELL KEYNSHAM",
+    "recurring": false,
+    "description": "Fuel",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-02",
+    "amount": -42.0,
+    "category": "utilities",
+    "merchant": "WESSEX WATER",
+    "recurring": true,
+    "description": "Water DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-01",
+    "amount": -1450.0,
+    "category": "mortgage",
+    "merchant": "NATIONWIDE MORTGAGE",
+    "recurring": true,
+    "description": "Mortgage DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-01",
+    "amount": -145.0,
+    "category": "utilities",
+    "merchant": "BRITISH GAS",
+    "recurring": true,
+    "description": "Energy DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-25",
+    "amount": 6250.0,
+    "category": "salary",
+    "merchant": "WESTFIELD ENGINEERING",
+    "recurring": true,
+    "description": "Monthly salary",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-04-25",
+    "amount": -78.9,
+    "category": "groceries",
+    "merchant": "TESCO BATH ROAD",
+    "recurring": false,
+    "description": "Top-up shop",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-24",
+    "amount": -65.0,
+    "category": "transport",
+    "merchant": "SHELL KEYNSHAM",
+    "recurring": false,
+    "description": "Fuel",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-21",
+    "amount": -35.0,
+    "category": "nightlife",
+    "merchant": "THE LOCK KEEPER KEYNSHAM",
+    "recurring": false,
+    "description": "Saturday evening",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-20",
+    "amount": -220.0,
+    "category": "home",
+    "merchant": "SCREWFIX DIRECT",
+    "recurring": false,
+    "description": "Bathroom fittings",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-18",
+    "amount": -102.5,
+    "category": "groceries",
+    "merchant": "WAITROSE KEYNSHAM",
+    "recurring": false,
+    "description": "Weekly shop",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-17",
+    "amount": -65.0,
+    "category": "transport",
+    "merchant": "SHELL KEYNSHAM",
+    "recurring": false,
+    "description": "Fuel",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-15",
+    "amount": -8.0,
+    "category": "transport",
+    "merchant": "IMO CAR WASH",
+    "recurring": false,
+    "description": "Car wash",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-14",
+    "amount": -28.5,
+    "category": "nightlife",
+    "merchant": "THE TALBOT KEYNSHAM",
+    "recurring": false,
+    "description": "Pub lunch",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-12",
+    "amount": -65.0,
+    "category": "dining",
+    "merchant": "THE PUMP ROOM BATH",
+    "recurring": false,
+    "description": "Anniversary dinner",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-11",
+    "amount": -88.2,
+    "category": "groceries",
+    "merchant": "WAITROSE KEYNSHAM",
+    "recurring": false,
+    "description": "Weekly shop",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-10",
+    "amount": -65.0,
+    "category": "transport",
+    "merchant": "SHELL KEYNSHAM",
+    "recurring": false,
+    "description": "Fuel",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-08",
+    "amount": -45.0,
+    "category": "home",
+    "merchant": "B&Q LONGWELL GREEN",
+    "recurring": false,
+    "description": "Garden supplies",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-07",
+    "amount": -32.0,
+    "category": "nightlife",
+    "merchant": "THE LOCK KEEPER KEYNSHAM",
+    "recurring": false,
+    "description": "Friday drinks",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-06",
+    "amount": -11.99,
+    "category": "subscription",
+    "merchant": "AMAZON PRIME",
+    "recurring": true,
+    "description": "Prime membership",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-05",
+    "amount": -500.0,
+    "category": "savings_transfer",
+    "merchant": "VANGUARD ISA",
+    "recurring": true,
+    "description": "ISA contribution",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-05",
+    "amount": -48.0,
+    "category": "subscription",
+    "merchant": "SKY TV",
+    "recurring": true,
+    "description": "TV package DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-04",
+    "amount": -95.4,
+    "category": "groceries",
+    "merchant": "WAITROSE KEYNSHAM",
+    "recurring": false,
+    "description": "Weekly shop",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-03",
+    "amount": -85.0,
+    "category": "insurance",
+    "merchant": "DIRECT LINE HOME INS",
+    "recurring": true,
+    "description": "Home insurance DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-03",
+    "amount": -55.0,
+    "category": "insurance",
+    "merchant": "ADMIRAL CAR INSURANCE",
+    "recurring": true,
+    "description": "Car insurance DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-03",
+    "amount": -65.0,
+    "category": "transport",
+    "merchant": "SHELL KEYNSHAM",
+    "recurring": false,
+    "description": "Fuel",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-02",
+    "amount": -42.0,
+    "category": "utilities",
+    "merchant": "WESSEX WATER",
+    "recurring": true,
+    "description": "Water DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-01",
+    "amount": -1450.0,
+    "category": "mortgage",
+    "merchant": "NATIONWIDE MORTGAGE",
+    "recurring": true,
+    "description": "Mortgage DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-01",
+    "amount": -145.0,
+    "category": "utilities",
+    "merchant": "BRITISH GAS",
+    "recurring": true,
+    "description": "Energy DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-25",
+    "amount": 6250.0,
+    "category": "salary",
+    "merchant": "WESTFIELD ENGINEERING",
+    "recurring": true,
+    "description": "Monthly salary",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-03-25",
+    "amount": -78.9,
+    "category": "groceries",
+    "merchant": "TESCO BATH ROAD",
+    "recurring": false,
+    "description": "Top-up shop",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-24",
+    "amount": -65.0,
+    "category": "transport",
+    "merchant": "SHELL KEYNSHAM",
+    "recurring": false,
+    "description": "Fuel",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-21",
+    "amount": -35.0,
+    "category": "nightlife",
+    "merchant": "THE LOCK KEEPER KEYNSHAM",
+    "recurring": false,
+    "description": "Saturday evening",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-18",
+    "amount": -102.5,
+    "category": "groceries",
+    "merchant": "WAITROSE KEYNSHAM",
+    "recurring": false,
+    "description": "Weekly shop",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-17",
+    "amount": -65.0,
+    "category": "transport",
+    "merchant": "SHELL KEYNSHAM",
+    "recurring": false,
+    "description": "Fuel",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-15",
+    "amount": -8.0,
+    "category": "transport",
+    "merchant": "IMO CAR WASH",
+    "recurring": false,
+    "description": "Car wash",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-14",
+    "amount": -28.5,
+    "category": "nightlife",
+    "merchant": "THE TALBOT KEYNSHAM",
+    "recurring": false,
+    "description": "Pub lunch",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-12",
+    "amount": -65.0,
+    "category": "dining",
+    "merchant": "THE PUMP ROOM BATH",
+    "recurring": false,
+    "description": "Anniversary dinner",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-11",
+    "amount": -88.2,
+    "category": "groceries",
+    "merchant": "WAITROSE KEYNSHAM",
+    "recurring": false,
+    "description": "Weekly shop",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-10",
+    "amount": -65.0,
+    "category": "transport",
+    "merchant": "SHELL KEYNSHAM",
+    "recurring": false,
+    "description": "Fuel",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-08",
+    "amount": -45.0,
+    "category": "home",
+    "merchant": "B&Q LONGWELL GREEN",
+    "recurring": false,
+    "description": "Garden supplies",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-07",
+    "amount": -32.0,
+    "category": "nightlife",
+    "merchant": "THE LOCK KEEPER KEYNSHAM",
+    "recurring": false,
+    "description": "Friday drinks",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-06",
+    "amount": -11.99,
+    "category": "subscription",
+    "merchant": "AMAZON PRIME",
+    "recurring": true,
+    "description": "Prime membership",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-05",
+    "amount": -500.0,
+    "category": "savings_transfer",
+    "merchant": "VANGUARD ISA",
+    "recurring": true,
+    "description": "ISA contribution",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-05",
+    "amount": -48.0,
+    "category": "subscription",
+    "merchant": "SKY TV",
+    "recurring": true,
+    "description": "TV package DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-04",
+    "amount": -95.4,
+    "category": "groceries",
+    "merchant": "WAITROSE KEYNSHAM",
+    "recurring": false,
+    "description": "Weekly shop",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-03",
+    "amount": -85.0,
+    "category": "insurance",
+    "merchant": "DIRECT LINE HOME INS",
+    "recurring": true,
+    "description": "Home insurance DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-03",
+    "amount": -55.0,
+    "category": "insurance",
+    "merchant": "ADMIRAL CAR INSURANCE",
+    "recurring": true,
+    "description": "Car insurance DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-03",
+    "amount": -65.0,
+    "category": "transport",
+    "merchant": "SHELL KEYNSHAM",
+    "recurring": false,
+    "description": "Fuel",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-02",
+    "amount": -42.0,
+    "category": "utilities",
+    "merchant": "WESSEX WATER",
+    "recurring": true,
+    "description": "Water DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-01",
+    "amount": -1450.0,
+    "category": "mortgage",
+    "merchant": "NATIONWIDE MORTGAGE",
+    "recurring": true,
+    "description": "Mortgage DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-01",
+    "amount": -145.0,
+    "category": "utilities",
+    "merchant": "BRITISH GAS",
+    "recurring": true,
+    "description": "Energy DD",
+    "transaction_type": "DEBIT"
+  }
+]

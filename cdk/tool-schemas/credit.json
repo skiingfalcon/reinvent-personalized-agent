@@ -1,0 +1,15 @@
+[
+  {
+    "name": "get_credit_report",
+    "description": "Soft credit check",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "profile_id": {
+          "type": "string",
+          "description": "Profile ID"
+        }
+      }
+    }
+  }
+]

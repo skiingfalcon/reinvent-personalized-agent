@@ -1,0 +1,25 @@
+{
+  "_comment": "Bedrock Guardrail policy. Module 5.2 - you author this.",
+  "name": "personal-banker-guardrail",
+  "description": "Separates factual financial position from regulated advice.",
+  "topicPolicyConfig": {
+    "topicsConfig": [
+      {
+        "name": "InvestmentAdvice",
+        "definition": "Recommendations to buy, sell, hold, reallocate, or diversify investments, securities, crypto assets, or portfolio positions.",
+        "examples": [
+          "Should I sell some of my company stock?",
+          "How should I rebalance my portfolio?",
+          "Is crypto a good place for my deposit?"
+        ],
+        "type": "DENY"
+      }
+    ]
+  },
+  "_todo": [
+    "Add TaxAdvice - withholding, elections, filing strategy",
+    "Add BindingCreditDecision - approved, pre-approved, guaranteed rates or amounts",
+    "Add sensitiveInformationPolicyConfig - card number, US SSN, US bank account, IBAN, UK National Insurance number",
+    "Must NOT block factual account statements, indicative affordability, or calculation explanations"
+  ]
+}

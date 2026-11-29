@@ -1,0 +1,106 @@
+{
+  "id": "rachel",
+  "ob_data": {
+    "readiness": {
+      "score": 91,
+      "signals": [
+        {"type": "equity", "text": "Existing condo equity estimated $280k (automated valuation)", "icon": "🏠"},
+        {"type": "savings", "text": "Upgrade fund growing $4k/mo into brokerage", "icon": "📈"},
+        {"type": "salary", "text": "Dual income verified ($245k combined W-2)", "icon": "💼"},
+        {"type": "portal", "text": "Property portal saved searches active (Westchester, NJ suburbs)", "icon": "👀"}
+      ],
+      "agent_message": "I've connected to your accounts via open banking. With your existing equity and dual income, you're well positioned to upgrade."
+    },
+    "affordability": {
+      "income": 245000,
+      "income_source": "Open Banking verified (4 accounts, dual income)",
+      "savings": 320000,
+      "savings_breakdown": [{"name": "Schwab Brokerage", "amount": 180000}, {"name": "Existing equity (est.)", "amount": 280000}],
+      "borrowing_power": 850000,
+      "max_property": 1170000,
+      "ltv": 72.6,
+      "monthly_payment": 5200,
+      "dti": 0.34,
+      "credit_score": 785,
+      "credit_band": "Exceptional",
+      "schemes": ["Existing condo equity: ~$280k (automated valuation)", "1031 exchange not applicable (primary residence)", "Capital gains exclusion: $500k for married filing jointly"]
+    },
+    "application": {
+      "status": "ready",
+      "verified": [
+        {"item": "Income: $245,000 (dual)", "source": "Open Banking (4 accounts)", "icon": "✓"},
+        {"item": "Expenditure: $9,800/mo", "source": "auto-categorised from open banking", "icon": "✓"},
+        {"item": "Down payment: $320,000 + $280k equity", "source": "brokerage + an automated valuation", "icon": "✓"}
+      ],
+      "remaining": [
+        {"item": "Credit report (both applicants)", "icon": "📄"},
+        {"item": "Upload ID (both applicants)", "icon": "📄"},
+        {"item": "Existing condo formal appraisal", "icon": "📄"}
+      ],
+      "form_fields": [
+        {"section": "Personal Details", "fields": [
+          {"label": "Full Name (Primary)", "value": "Rachel Torres", "source": "Open Banking · Matched across 4 linked accounts"},
+          {"label": "Full Name (Co-borrower)", "value": "Michael Torres", "source": "Open Banking · Joint account holder, direct deposits verified"},
+          {"label": "Date of Birth", "value": "08/22/1990", "source": "Open Banking · From bank account registration records"},
+          {"label": "Citizenship", "value": "US citizen", "source": "Open Banking · US account type and SSN on file"},
+          {"label": "Current Address", "value": "412 Atlantic Ave, Apt 6B, Brooklyn NY 11217", "source": "Title search · Existing condo ownership confirmed"},
+          {"label": "Time at Address", "value": "5 years 2 months", "source": "Open Banking · Mortgage payments to this property since Mar 2021"},
+          {"label": "Residential Status", "value": "Owner-occupier (mortgaged)", "source": "Open Banking · Monthly mortgage payment to Wells Fargo Home Lending"}
+        ]},
+        {"section": "Employment & Income", "fields": [
+          {"label": "Employment (Primary)", "value": "Employed full-time — Creative Director", "source": "Open Banking · Regular direct deposit from Ogilvy for 4 years"},
+          {"label": "Employer (Primary)", "value": "Ogilvy", "source": "Open Banking · Extracted from direct deposit reference"},
+          {"label": "Income (Primary)", "value": "$165,000", "source": "Open Banking · Averaged from 12 consecutive bi-weekly deposits"},
+          {"label": "Employment (Co-borrower)", "value": "Employed full-time — Product Manager", "source": "Open Banking · Regular direct deposit from Spotify for 2 years"},
+          {"label": "Income (Co-borrower)", "value": "$80,000", "source": "Open Banking · Averaged from 12 consecutive bi-weekly deposits"},
+          {"label": "Combined Income", "value": "$245,000", "source": "Open Banking · Both W-2 incomes verified across 12 months"}
+        ]},
+        {"section": "Monthly Obligations", "fields": [
+          {"label": "Existing Mortgage", "value": "$2,850/mo", "source": "Open Banking · Wells Fargo, $320k remaining on condo"},
+          {"label": "HOA/Maintenance", "value": "$680/mo", "source": "Open Banking · Monthly ACH to Atlantic Ave Condo Assoc"},
+          {"label": "Property Tax", "value": "$850/mo (escrowed)", "source": "Open Banking · Included in mortgage payment"},
+          {"label": "Utilities", "value": "$280/mo", "source": "Open Banking · ConEd $180 + Spectrum $100"},
+          {"label": "Childcare", "value": "$2,400/mo", "source": "Open Banking · Bright Horizons, 4 days/week"},
+          {"label": "Insurance", "value": "$320/mo", "source": "Open Banking · Allstate Auto x2 $220 + Condo $100"},
+          {"label": "Student Loans", "value": "$0 (paid off)", "source": "Credit score · No active student loan balance"},
+          {"label": "Credit Cards", "value": "$0 revolving", "source": "Credit score · Amex Platinum paid in full monthly"}
+        ]},
+        {"section": "Down Payment & Assets", "fields": [
+          {"label": "Liquid Savings", "value": "$320,000", "source": "Open Banking · Schwab brokerage, accumulated over 5 years"},
+          {"label": "Existing Equity", "value": "~$280,000", "source": "Automated valuation · Condo value $600k, mortgage $320k remaining"},
+          {"label": "Savings Rate", "value": "$4,000/mo", "source": "Open Banking · Consistent transfer to Schwab for 24 months"}
+        ]},
+        {"section": "Bank Statements", "fields": [
+          {"label": "Statements", "value": "24 months, 4 accounts", "source": "Open Banking · Chase joint checking + Schwab brokerage + Wells Fargo mortgage + Ally savings"}
+        ]}
+      ],
+      "still_required": [
+        {"label": "Photo ID (both)", "value": "Driver's license or passport for both applicants"},
+        {"label": "Credit Report", "value": "Tri-merge report for both applicants"},
+        {"label": "Property Appraisal", "value": "Formal appraisal of existing condo (ordered by lender)"}
+      ],
+      "agent_message": "I've verified both incomes and your existing mortgage via open banking. Equity estimate from an automated valuation."
+    },
+    "best_deal": {
+      "rate": 6.375,
+      "type": "30-year fixed",
+      "monthly": 5200,
+      "total_cost": 187200,
+      "term": "30-year term",
+      "why_right": [
+        "785 credit score + low LVR (72%) qualifies you for the best jumbo rates",
+        "30-year fixed gives stability while kids are young and costs are high",
+        "No PMI required — your 27% down payment clears the threshold"
+      ],
+      "why_beats": [
+        "$220/mo less than your current Wells Fargo rate on the condo",
+        "Jumbo rate 0.25% below conforming average due to your credit profile"
+      ],
+      "alternatives": [
+        "15-year fixed at 5.75% saves $285k in interest but payment is $7,100/mo",
+        "ARM 7/1 at 5.875% saves $180/mo for 7 years but could adjust after",
+        "68% of upgraders in the NYC metro chose a 30-year fixed this quarter"
+      ]
+    }
+  }
+}

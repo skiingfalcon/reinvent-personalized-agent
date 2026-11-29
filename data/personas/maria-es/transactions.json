@@ -1,0 +1,245 @@
+[
+  {
+    "date": "2026-05-28",
+    "amount": 7333,
+    "category": "salary",
+    "merchant": "SEAT/VOLKSWAGEN GROUP",
+    "recurring": true,
+    "description": "Monthly salary",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-05-27",
+    "amount": -1833,
+    "category": "rent",
+    "merchant": "RENT PAYMENT",
+    "recurring": true,
+    "description": "Rent",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-25",
+    "amount": -147,
+    "category": "utilities",
+    "merchant": "UTILITIES",
+    "recurring": true,
+    "description": "Utilities",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-23",
+    "amount": -1100,
+    "category": "savings",
+    "merchant": "SAVINGS TRANSFER",
+    "recurring": true,
+    "description": "Monthly savings",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-24",
+    "amount": -367,
+    "category": "childcare",
+    "merchant": "ESCOLA BRESSOL",
+    "recurring": true,
+    "description": "childcare spend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-23",
+    "amount": -660,
+    "category": "groceries",
+    "merchant": "BONPREU",
+    "recurring": false,
+    "description": "groceries spend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-04",
+    "amount": -147,
+    "category": "transport",
+    "merchant": "TMB BARCELONA",
+    "recurring": true,
+    "description": "transport spend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-03",
+    "amount": -220,
+    "category": "kids",
+    "merchant": "EL CORTE INGLES",
+    "recurring": false,
+    "description": "kids spend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-20",
+    "amount": -220,
+    "category": "dining",
+    "merchant": "RESTAURANT",
+    "recurring": false,
+    "description": "dining spend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-28",
+    "amount": 7333,
+    "category": "salary",
+    "merchant": "SEAT/VOLKSWAGEN GROUP",
+    "recurring": true,
+    "description": "Monthly salary",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-04-27",
+    "amount": -1833,
+    "category": "rent",
+    "merchant": "RENT PAYMENT",
+    "recurring": true,
+    "description": "Rent",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-25",
+    "amount": -147,
+    "category": "utilities",
+    "merchant": "UTILITIES",
+    "recurring": true,
+    "description": "Utilities",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-23",
+    "amount": -1100,
+    "category": "savings",
+    "merchant": "SAVINGS TRANSFER",
+    "recurring": true,
+    "description": "Monthly savings",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-03",
+    "amount": -367,
+    "category": "childcare",
+    "merchant": "ESCOLA BRESSOL",
+    "recurring": true,
+    "description": "childcare spend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-16",
+    "amount": -660,
+    "category": "groceries",
+    "merchant": "BONPREU",
+    "recurring": false,
+    "description": "groceries spend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-24",
+    "amount": -147,
+    "category": "transport",
+    "merchant": "TMB BARCELONA",
+    "recurring": true,
+    "description": "transport spend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-23",
+    "amount": -220,
+    "category": "kids",
+    "merchant": "EL CORTE INGLES",
+    "recurring": false,
+    "description": "kids spend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-08",
+    "amount": -220,
+    "category": "dining",
+    "merchant": "RESTAURANT",
+    "recurring": false,
+    "description": "dining spend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-29",
+    "amount": 7333,
+    "category": "salary",
+    "merchant": "SEAT/VOLKSWAGEN GROUP",
+    "recurring": true,
+    "description": "Monthly salary",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-03-28",
+    "amount": -1833,
+    "category": "rent",
+    "merchant": "RENT PAYMENT",
+    "recurring": true,
+    "description": "Rent",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-26",
+    "amount": -147,
+    "category": "utilities",
+    "merchant": "UTILITIES",
+    "recurring": true,
+    "description": "Utilities",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-24",
+    "amount": -1100,
+    "category": "savings",
+    "merchant": "SAVINGS TRANSFER",
+    "recurring": true,
+    "description": "Monthly savings",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-13",
+    "amount": -367,
+    "category": "childcare",
+    "merchant": "ESCOLA BRESSOL",
+    "recurring": true,
+    "description": "childcare spend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-25",
+    "amount": -660,
+    "category": "groceries",
+    "merchant": "BONPREU",
+    "recurring": false,
+    "description": "groceries spend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-10",
+    "amount": -147,
+    "category": "transport",
+    "merchant": "TMB BARCELONA",
+    "recurring": true,
+    "description": "transport spend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-24",
+    "amount": -220,
+    "category": "kids",
+    "merchant": "EL CORTE INGLES",
+    "recurring": false,
+    "description": "kids spend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-19",
+    "amount": -220,
+    "category": "dining",
+    "merchant": "RESTAURANT",
+    "recurring": false,
+    "description": "dining spend",
+    "transaction_type": "DEBIT"
+  }
+]

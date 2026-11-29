@@ -1,0 +1,53 @@
+{
+  "id": "tom",
+  "name": "Tom Richards",
+  "short_name": "Tom",
+  "age": 42,
+  "situation": "Remortgaging, rate expiring, property value up",
+  "max_budget": 0,
+  "readiness": null,
+  "affordability": {
+    "income": 85000,
+    "income_source": "Open Banking verified (single PAYE)",
+    "savings": 12000,
+    "savings_breakdown": [{"name": "Current Account Buffer", "amount": 12000}],
+    "borrowing_power": 382500,
+    "max_property": 0,
+    "ltv": 65,
+    "monthly_payment": 1890,
+    "dti": 1.8,
+    "credit_score": 761,
+    "credit_band": "Excellent",
+    "schemes": []
+  },
+  "application": null,
+  "journey": {
+    "current_stage": 5,
+    "stages": [
+      {"name": "Dream and Discover", "status": "complete", "detail": "Purchased 2021"},
+      {"name": "Finance and Apply", "status": "complete", "detail": "Original mortgage 2021"},
+      {"name": "Transact and Settle", "status": "complete", "detail": "Settled Sep 2021"},
+      {"name": "Protect and Insure", "status": "complete", "detail": "Buildings + Contents active"},
+      {"name": "Move and Set Up", "status": "complete", "detail": "All utilities connected"},
+      {"name": "Refinance", "status": "in_progress", "detail": "Fixed rate expires in 60 days"}
+    ],
+    "agent_message": "Your 5-year fix at 4.8% expires on 15 Jul. Your property has grown 18% since purchase. You're now at 65% LTV which unlocks better rates."
+  },
+  "alerts": [
+    {
+      "id": "alert-tom-rate",
+      "type": "rate",
+      "title": "Your fixed rate ends in 60 days",
+      "subtitle": "Current rate: 4.8% · Ends: 15 Jul 2026",
+      "highlight": "You could save £420/month by switching",
+      "data": {"property_value": 485000, "growth": "+18%", "ltv": 65, "equity": 170000},
+      "options": [
+        {"name": "2-year fix at 3.1%", "detail": "Save £420/mo · £10,080 over term"},
+        {"name": "5-year fix at 3.4%", "detail": "Save £380/mo · Rate security until 2031"},
+        {"name": "Tracker at 2.9%", "detail": "Save £450/mo · Variable, may increase"}
+      ],
+      "cta": "Switch in one click",
+      "timestamp": "2026-05-22T08:00:00Z"
+    }
+  ]
+}

@@ -1,0 +1,5197 @@
+[
+  {
+    "listing_id": "UK-001",
+    "region": "uk",
+    "address": "29 Meadow Grove, Keynsham",
+    "price": 205000,
+    "type": "Converted flat",
+    "bedrooms": 1,
+    "commute_mins": 48,
+    "match_score": 82,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "First home",
+      "Energy efficient"
+    ],
+    "school_rating": "Outstanding",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "St John's Primary",
+      "type": "primary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Bath Spa",
+      "walk_mins": 4
+    },
+    "parking": "street",
+    "garden_sqm": 0,
+    "build_year": 1988,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "quiet residential",
+    "epc_rating": "B"
+  },
+  {
+    "listing_id": "UK-002",
+    "region": "uk",
+    "address": "91 Elm Road, Keynsham",
+    "price": 263000,
+    "type": "Converted flat",
+    "bedrooms": 1,
+    "commute_mins": 27,
+    "match_score": 79,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Compact",
+      "Low maintenance"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "St Mary's Primary",
+      "type": "primary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Bath Spa",
+      "walk_mins": 4
+    },
+    "parking": null,
+    "garden_sqm": 0,
+    "build_year": 1939,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "moderate",
+    "epc_rating": "D"
+  },
+  {
+    "listing_id": "UK-003",
+    "region": "uk",
+    "address": "30 Elm Court, Keynsham",
+    "price": 321000,
+    "type": "End terrace",
+    "bedrooms": 3,
+    "commute_mins": 47,
+    "match_score": 85,
+    "tags": [
+      "Within budget",
+      "Parking",
+      "Period features",
+      "Quiet street"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Wellsway School",
+      "type": "secondary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Keynsham",
+      "walk_mins": 8
+    },
+    "parking": "driveway",
+    "garden_sqm": 40,
+    "build_year": 1896,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 2",
+    "noise": "moderate",
+    "epc_rating": "B"
+  },
+  {
+    "listing_id": "UK-004",
+    "region": "uk",
+    "address": "20 Park Drive, Keynsham",
+    "price": 339000,
+    "type": "Maisonette",
+    "bedrooms": 2,
+    "commute_mins": 20,
+    "match_score": 92,
+    "tags": [
+      "Within budget",
+      "Character",
+      "Parking",
+      "Quiet street"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Cotham School",
+      "type": "secondary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Bath Spa",
+      "walk_mins": 15
+    },
+    "parking": null,
+    "garden_sqm": 20,
+    "build_year": 1978,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby",
+    "epc_rating": "C"
+  },
+  {
+    "listing_id": "UK-005",
+    "region": "uk",
+    "address": "20 Park Way, Keynsham",
+    "price": 440000,
+    "type": "Detached house",
+    "bedrooms": 4,
+    "commute_mins": 23,
+    "match_score": 98,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Renovated",
+      "Garage"
+    ],
+    "school_rating": "Outstanding",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Fairfield High",
+      "type": "secondary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Clifton Down",
+      "walk_mins": 3
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 150,
+    "build_year": 1962,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "quiet street",
+    "epc_rating": "C"
+  },
+  {
+    "listing_id": "UK-006",
+    "region": "uk",
+    "address": "119 High Place, Keynsham",
+    "price": 451000,
+    "type": "Period conversion",
+    "bedrooms": 3,
+    "commute_mins": 10,
+    "match_score": 84,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Schools",
+      "Quiet street"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Bishop Road Primary",
+      "type": "primary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Bristol Temple Meads",
+      "walk_mins": 7
+    },
+    "parking": "underground",
+    "garden_sqm": 200,
+    "build_year": 1975,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby",
+    "epc_rating": "A"
+  },
+  {
+    "listing_id": "UK-007",
+    "region": "uk",
+    "address": "70 Meadow Street, Keynsham",
+    "price": 510000,
+    "type": "Detached villa",
+    "bedrooms": 4,
+    "commute_mins": 5,
+    "match_score": 95,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Views",
+      "Gated"
+    ],
+    "school_rating": "Outstanding",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "St John's Primary",
+      "type": "primary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Keynsham",
+      "walk_mins": 5
+    },
+    "parking": "garage",
+    "garden_sqm": 250,
+    "build_year": 1984,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet street",
+    "epc_rating": "D"
+  },
+  {
+    "listing_id": "UK-008",
+    "region": "uk",
+    "address": "32 Church Court, Bishopston",
+    "price": 299000,
+    "type": "Studio apartment",
+    "bedrooms": 1,
+    "commute_mins": 26,
+    "match_score": 93,
+    "tags": [
+      "Within budget",
+      "First home",
+      "Energy efficient",
+      "Compact"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "St John's Primary",
+      "type": "primary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Redland",
+      "walk_mins": 9
+    },
+    "parking": null,
+    "garden_sqm": 15,
+    "build_year": 1892,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "quiet street",
+    "epc_rating": "B"
+  },
+  {
+    "listing_id": "UK-009",
+    "region": "uk",
+    "address": "28 Meadow Lane, Bishopston",
+    "price": 302000,
+    "type": "Studio apartment",
+    "bedrooms": 2,
+    "commute_mins": 15,
+    "match_score": 68,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Modern",
+      "Low maintenance"
+    ],
+    "school_rating": "Requires Improvement",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Fairfield High",
+      "type": "secondary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Keynsham",
+      "walk_mins": 11
+    },
+    "parking": "driveway",
+    "garden_sqm": 15,
+    "build_year": 1894,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby",
+    "epc_rating": "B"
+  },
+  {
+    "listing_id": "UK-010",
+    "region": "uk",
+    "address": "31 Oxford Close, Bishopston",
+    "price": 386000,
+    "type": "Victorian terrace",
+    "bedrooms": 2,
+    "commute_mins": 30,
+    "match_score": 73,
+    "tags": [
+      "Within budget",
+      "Quiet street",
+      "Garden",
+      "Period features"
+    ],
+    "school_rating": "Requires Improvement",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "St John's Primary",
+      "type": "primary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Bath Spa",
+      "walk_mins": 4
+    },
+    "parking": "underground",
+    "garden_sqm": 60,
+    "build_year": 1956,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "quiet street",
+    "epc_rating": "A"
+  },
+  {
+    "listing_id": "UK-011",
+    "region": "uk",
+    "address": "34 Station Road, Bishopston",
+    "price": 436000,
+    "type": "Victorian terrace",
+    "bedrooms": 2,
+    "commute_mins": 27,
+    "match_score": 74,
+    "tags": [
+      "Within budget",
+      "Parking",
+      "Period features",
+      "Character"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "St John's Primary",
+      "type": "primary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Redland",
+      "walk_mins": 12
+    },
+    "parking": "driveway",
+    "garden_sqm": 60,
+    "build_year": 1933,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "moderate",
+    "epc_rating": "D"
+  },
+  {
+    "listing_id": "UK-012",
+    "region": "uk",
+    "address": "114 Mill Gardens, Bishopston",
+    "price": 518000,
+    "type": "Detached house",
+    "bedrooms": 4,
+    "commute_mins": 5,
+    "match_score": 67,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Schools",
+      "Quiet street"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "St Mary's Primary",
+      "type": "primary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Clifton Down",
+      "walk_mins": 8
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 60,
+    "build_year": 2021,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "quiet residential",
+    "epc_rating": "A"
+  },
+  {
+    "listing_id": "UK-013",
+    "region": "uk",
+    "address": "101 Bay Walk, Bishopston",
+    "price": 545000,
+    "type": "Detached house",
+    "bedrooms": 3,
+    "commute_mins": 27,
+    "match_score": 80,
+    "tags": [
+      "Above budget",
+      "Renovated",
+      "Parking",
+      "Views"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Fairfield High",
+      "type": "secondary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Bath Spa",
+      "walk_mins": 10
+    },
+    "parking": "street",
+    "garden_sqm": 100,
+    "build_year": 1907,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "main road nearby",
+    "epc_rating": "B"
+  },
+  {
+    "listing_id": "UK-014",
+    "region": "uk",
+    "address": "15 Queens Walk, Bishopston",
+    "price": 666000,
+    "type": "Country house",
+    "bedrooms": 4,
+    "commute_mins": 6,
+    "match_score": 76,
+    "tags": [
+      "Above budget",
+      "Gated",
+      "Garden",
+      "Views"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Redfield Edge Primary",
+      "type": "primary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Parson Street",
+      "walk_mins": 11
+    },
+    "parking": "driveway",
+    "garden_sqm": 150,
+    "build_year": 1889,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby",
+    "epc_rating": "C"
+  },
+  {
+    "listing_id": "UK-015",
+    "region": "uk",
+    "address": "65 Bay Close, Bishopston",
+    "price": 839000,
+    "type": "Barn conversion",
+    "bedrooms": 4,
+    "commute_mins": 21,
+    "match_score": 85,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Pool",
+      "Garden"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "St John's Primary",
+      "type": "secondary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Parson Street",
+      "walk_mins": 9
+    },
+    "parking": "underground",
+    "garden_sqm": 400,
+    "build_year": 1955,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "quiet residential",
+    "epc_rating": "D"
+  },
+  {
+    "listing_id": "UK-016",
+    "region": "uk",
+    "address": "37 Forest Place, Saltford",
+    "price": 267000,
+    "type": "Terraced house",
+    "bedrooms": 2,
+    "commute_mins": 23,
+    "match_score": 86,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "First home",
+      "Modern"
+    ],
+    "school_rating": "Outstanding",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Redfield Edge Primary",
+      "type": "primary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Parson Street",
+      "walk_mins": 17
+    },
+    "parking": "street",
+    "garden_sqm": 0,
+    "build_year": 1959,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet residential",
+    "epc_rating": "A"
+  },
+  {
+    "listing_id": "UK-017",
+    "region": "uk",
+    "address": "7 Kings Place, Saltford",
+    "price": 249000,
+    "type": "Studio apartment",
+    "bedrooms": 1,
+    "commute_mins": 50,
+    "match_score": 72,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "Compact",
+      "Energy efficient"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Fairfield High",
+      "type": "secondary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Nailsea & Backwell",
+      "walk_mins": 10
+    },
+    "parking": "street",
+    "garden_sqm": 15,
+    "build_year": 1998,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "very quiet",
+    "epc_rating": "C"
+  },
+  {
+    "listing_id": "UK-018",
+    "region": "uk",
+    "address": "35 Albert Way, Saltford",
+    "price": 377000,
+    "type": "Maisonette",
+    "bedrooms": 3,
+    "commute_mins": 33,
+    "match_score": 70,
+    "tags": [
+      "Within budget",
+      "Near station",
+      "Parking",
+      "Character"
+    ],
+    "school_rating": "Outstanding",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Cotham School",
+      "type": "secondary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Redland",
+      "walk_mins": 18
+    },
+    "parking": "street",
+    "garden_sqm": 20,
+    "build_year": 1939,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "quiet residential",
+    "epc_rating": "A"
+  },
+  {
+    "listing_id": "UK-019",
+    "region": "uk",
+    "address": "63 Queens Avenue, Saltford",
+    "price": 366000,
+    "type": "End terrace",
+    "bedrooms": 3,
+    "commute_mins": 31,
+    "match_score": 92,
+    "tags": [
+      "Within budget",
+      "Period features",
+      "Garden",
+      "Character"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Fairfield High",
+      "type": "secondary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Bath Spa",
+      "walk_mins": 15
+    },
+    "parking": null,
+    "garden_sqm": 80,
+    "build_year": 1979,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 1",
+    "noise": "quiet residential",
+    "epc_rating": "D"
+  },
+  {
+    "listing_id": "UK-020",
+    "region": "uk",
+    "address": "36 Bay Mews, Saltford",
+    "price": 488000,
+    "type": "Detached house",
+    "bedrooms": 3,
+    "commute_mins": 13,
+    "match_score": 81,
+    "tags": [
+      "Above budget",
+      "Schools",
+      "Garage",
+      "Parking"
+    ],
+    "school_rating": "Outstanding",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Bishop Road Primary",
+      "type": "primary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Clifton Down",
+      "walk_mins": 11
+    },
+    "parking": "garage",
+    "garden_sqm": 150,
+    "build_year": 1884,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "moderate",
+    "epc_rating": "B"
+  },
+  {
+    "listing_id": "UK-021",
+    "region": "uk",
+    "address": "22 Forest Crescent, Saltford",
+    "price": 486000,
+    "type": "Detached house",
+    "bedrooms": 3,
+    "commute_mins": 44,
+    "match_score": 72,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Garden",
+      "Quiet street"
+    ],
+    "school_rating": "Outstanding",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Broadlands Academy",
+      "type": "secondary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Redland",
+      "walk_mins": 18
+    },
+    "parking": "driveway",
+    "garden_sqm": 150,
+    "build_year": 1907,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "moderate",
+    "epc_rating": "D"
+  },
+  {
+    "listing_id": "UK-022",
+    "region": "uk",
+    "address": "106 Station Grove, Saltford",
+    "price": 592000,
+    "type": "Georgian townhouse",
+    "bedrooms": 5,
+    "commute_mins": 48,
+    "match_score": 92,
+    "tags": [
+      "Above budget",
+      "Period features",
+      "Pool",
+      "Views"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "St John's Primary",
+      "type": "primary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Bath Spa",
+      "walk_mins": 14
+    },
+    "parking": "underground",
+    "garden_sqm": 600,
+    "build_year": 1997,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "quiet residential",
+    "epc_rating": "C"
+  },
+  {
+    "listing_id": "UK-023",
+    "region": "uk",
+    "address": "109 Park Way, Saltford",
+    "price": 687000,
+    "type": "Country house",
+    "bedrooms": 5,
+    "commute_mins": 20,
+    "match_score": 96,
+    "tags": [
+      "Above budget",
+      "Gated",
+      "Pool",
+      "Period features"
+    ],
+    "school_rating": "Outstanding",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "St John's Primary",
+      "type": "primary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Montpelier",
+      "walk_mins": 10
+    },
+    "parking": "driveway",
+    "garden_sqm": 600,
+    "build_year": 1946,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "very quiet",
+    "epc_rating": "C"
+  },
+  {
+    "listing_id": "UK-024",
+    "region": "uk",
+    "address": "85 Cambridge Crescent, Bedminster",
+    "price": 200000,
+    "type": "Terraced house",
+    "bedrooms": 1,
+    "commute_mins": 40,
+    "match_score": 95,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "First home",
+      "Low maintenance"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Redfield Edge Primary",
+      "type": "primary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Nailsea & Backwell",
+      "walk_mins": 17
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 0,
+    "build_year": 1968,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 2",
+    "noise": "moderate",
+    "epc_rating": "C"
+  },
+  {
+    "listing_id": "UK-025",
+    "region": "uk",
+    "address": "30 Park Way, Bedminster",
+    "price": 219000,
+    "type": "Converted flat",
+    "bedrooms": 2,
+    "commute_mins": 17,
+    "match_score": 84,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "Energy efficient",
+      "First home"
+    ],
+    "school_rating": "Outstanding",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "St Mary's Primary",
+      "type": "primary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Bristol Temple Meads",
+      "walk_mins": 9
+    },
+    "parking": "underground",
+    "garden_sqm": 10,
+    "build_year": 2016,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet street",
+    "epc_rating": "A"
+  },
+  {
+    "listing_id": "UK-026",
+    "region": "uk",
+    "address": "10 Elm Crescent, Bedminster",
+    "price": 275000,
+    "type": "Edwardian semi",
+    "bedrooms": 2,
+    "commute_mins": 35,
+    "match_score": 74,
+    "tags": [
+      "Within budget",
+      "Garden",
+      "Character",
+      "Period features"
+    ],
+    "school_rating": "Outstanding",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Bishop Road Primary",
+      "type": "primary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Nailsea & Backwell",
+      "walk_mins": 8
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 20,
+    "build_year": 1957,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet street",
+    "epc_rating": "D"
+  },
+  {
+    "listing_id": "UK-027",
+    "region": "uk",
+    "address": "71 Park Road, Bedminster",
+    "price": 292000,
+    "type": "Edwardian semi",
+    "bedrooms": 3,
+    "commute_mins": 42,
+    "match_score": 65,
+    "tags": [
+      "Within budget",
+      "Parking",
+      "Near station",
+      "Character"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Fairfield High",
+      "type": "secondary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Montpelier",
+      "walk_mins": 6
+    },
+    "parking": "garage",
+    "garden_sqm": 40,
+    "build_year": 2000,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "quiet residential",
+    "epc_rating": "C"
+  },
+  {
+    "listing_id": "UK-028",
+    "region": "uk",
+    "address": "57 Harbour Road, Bedminster",
+    "price": 366000,
+    "type": "New build house",
+    "bedrooms": 4,
+    "commute_mins": 32,
+    "match_score": 84,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Parking",
+      "Garden"
+    ],
+    "school_rating": "Requires Improvement",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "St John's Primary",
+      "type": "primary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Oldfield Park",
+      "walk_mins": 7
+    },
+    "parking": "garage",
+    "garden_sqm": 150,
+    "build_year": 1949,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby",
+    "epc_rating": "D"
+  },
+  {
+    "listing_id": "UK-029",
+    "region": "uk",
+    "address": "75 River Terrace, Bedminster",
+    "price": 344000,
+    "type": "Detached house",
+    "bedrooms": 4,
+    "commute_mins": 10,
+    "match_score": 70,
+    "tags": [
+      "Above budget",
+      "Quiet street",
+      "Garden",
+      "Parking"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Redfield Edge Primary",
+      "type": "primary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Bath Spa",
+      "walk_mins": 11
+    },
+    "parking": "driveway",
+    "garden_sqm": 150,
+    "build_year": 1984,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "quiet street",
+    "epc_rating": "B"
+  },
+  {
+    "listing_id": "UK-030",
+    "region": "uk",
+    "address": "25 Cambridge Place, Bedminster",
+    "price": 452000,
+    "type": "Country house",
+    "bedrooms": 5,
+    "commute_mins": 10,
+    "match_score": 96,
+    "tags": [
+      "Above budget",
+      "Gated",
+      "Pool",
+      "Period features"
+    ],
+    "school_rating": "Requires Improvement",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "St Mary's Primary",
+      "type": "primary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Montpelier",
+      "walk_mins": 6
+    },
+    "parking": "garage",
+    "garden_sqm": 150,
+    "build_year": 1893,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "very quiet",
+    "epc_rating": "B"
+  },
+  {
+    "listing_id": "UK-031",
+    "region": "uk",
+    "address": "66 Queens Gardens, Clifton",
+    "price": 346000,
+    "type": "Studio apartment",
+    "bedrooms": 1,
+    "commute_mins": 24,
+    "match_score": 91,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "Compact",
+      "First home"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Bishop Road Primary",
+      "type": "secondary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Oldfield Park",
+      "walk_mins": 5
+    },
+    "parking": "garage",
+    "garden_sqm": 0,
+    "build_year": 1942,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 2",
+    "noise": "quiet residential",
+    "epc_rating": "D"
+  },
+  {
+    "listing_id": "UK-032",
+    "region": "uk",
+    "address": "71 Valley Mews, Clifton",
+    "price": 351000,
+    "type": "Terraced house",
+    "bedrooms": 1,
+    "commute_mins": 37,
+    "match_score": 89,
+    "tags": [
+      "Within budget",
+      "First home",
+      "Energy efficient",
+      "Compact"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Cotham School",
+      "type": "secondary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Keynsham",
+      "walk_mins": 12
+    },
+    "parking": "driveway",
+    "garden_sqm": 15,
+    "build_year": 1928,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby",
+    "epc_rating": "B"
+  },
+  {
+    "listing_id": "UK-033",
+    "region": "uk",
+    "address": "2 Mill Gardens, Clifton",
+    "price": 509000,
+    "type": "Maisonette",
+    "bedrooms": 3,
+    "commute_mins": 29,
+    "match_score": 91,
+    "tags": [
+      "Within budget",
+      "Quiet street",
+      "Near station",
+      "Character"
+    ],
+    "school_rating": "Requires Improvement",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Broadlands Academy",
+      "type": "secondary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Nailsea & Backwell",
+      "walk_mins": 7
+    },
+    "parking": "street",
+    "garden_sqm": 80,
+    "build_year": 1899,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "moderate",
+    "epc_rating": "D"
+  },
+  {
+    "listing_id": "UK-034",
+    "region": "uk",
+    "address": "89 Oak Close, Clifton",
+    "price": 519000,
+    "type": "End terrace",
+    "bedrooms": 3,
+    "commute_mins": 44,
+    "match_score": 67,
+    "tags": [
+      "Within budget",
+      "Near station",
+      "Garden",
+      "Period features"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "St John's Primary",
+      "type": "primary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Redland",
+      "walk_mins": 10
+    },
+    "parking": null,
+    "garden_sqm": 20,
+    "build_year": 1955,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "main road nearby",
+    "epc_rating": "B"
+  },
+  {
+    "listing_id": "UK-035",
+    "region": "uk",
+    "address": "86 Harbour Lane, Clifton",
+    "price": 597000,
+    "type": "New build house",
+    "bedrooms": 3,
+    "commute_mins": 44,
+    "match_score": 83,
+    "tags": [
+      "Above budget",
+      "Quiet street",
+      "Parking",
+      "Views"
+    ],
+    "school_rating": "Requires Improvement",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Fairfield High",
+      "type": "secondary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Bath Spa",
+      "walk_mins": 18
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 200,
+    "build_year": 1920,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "moderate",
+    "epc_rating": "C"
+  },
+  {
+    "listing_id": "UK-036",
+    "region": "uk",
+    "address": "36 Meadow Lane, Clifton",
+    "price": 664000,
+    "type": "New build house",
+    "bedrooms": 4,
+    "commute_mins": 29,
+    "match_score": 68,
+    "tags": [
+      "Above budget",
+      "Quiet street",
+      "Garage",
+      "Renovated"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Bishop Road Primary",
+      "type": "primary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Bristol Temple Meads",
+      "walk_mins": 15
+    },
+    "parking": "underground",
+    "garden_sqm": 60,
+    "build_year": 2007,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "very quiet",
+    "epc_rating": "C"
+  },
+  {
+    "listing_id": "UK-037",
+    "region": "uk",
+    "address": "101 Cambridge Place, Clifton",
+    "price": 774000,
+    "type": "Georgian townhouse",
+    "bedrooms": 4,
+    "commute_mins": 24,
+    "match_score": 98,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Views",
+      "Architect-designed"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Bishop Road Primary",
+      "type": "primary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Keynsham",
+      "walk_mins": 7
+    },
+    "parking": "driveway",
+    "garden_sqm": 250,
+    "build_year": 1922,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 1",
+    "noise": "moderate",
+    "epc_rating": "C"
+  },
+  {
+    "listing_id": "UK-038",
+    "region": "uk",
+    "address": "106 Cambridge Drive, Clifton",
+    "price": 989000,
+    "type": "Country house",
+    "bedrooms": 5,
+    "commute_mins": 40,
+    "match_score": 71,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Period features",
+      "Garden"
+    ],
+    "school_rating": "Requires Improvement",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "St Mary's Primary",
+      "type": "primary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Bristol Temple Meads",
+      "walk_mins": 3
+    },
+    "parking": "street",
+    "garden_sqm": 600,
+    "build_year": 2000,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "very quiet",
+    "epc_rating": "C"
+  },
+  {
+    "listing_id": "UK-039",
+    "region": "uk",
+    "address": "86 Valley Gardens, Southville",
+    "price": 265000,
+    "type": "Studio apartment",
+    "bedrooms": 2,
+    "commute_mins": 7,
+    "match_score": 91,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Low maintenance",
+      "Modern"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Redfield Edge Primary",
+      "type": "secondary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Montpelier",
+      "walk_mins": 6
+    },
+    "parking": "underground",
+    "garden_sqm": 0,
+    "build_year": 1919,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "main road nearby",
+    "epc_rating": "D"
+  },
+  {
+    "listing_id": "UK-040",
+    "region": "uk",
+    "address": "109 Harbour Court, Southville",
+    "price": 293000,
+    "type": "Converted flat",
+    "bedrooms": 1,
+    "commute_mins": 33,
+    "match_score": 70,
+    "tags": [
+      "Within budget",
+      "First home",
+      "Modern",
+      "Compact"
+    ],
+    "school_rating": "Requires Improvement",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Redfield Edge Primary",
+      "type": "primary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Bedminster",
+      "walk_mins": 14
+    },
+    "parking": "street",
+    "garden_sqm": 15,
+    "build_year": 1885,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet residential",
+    "epc_rating": "B"
+  },
+  {
+    "listing_id": "UK-041",
+    "region": "uk",
+    "address": "2 Kings Way, Southville",
+    "price": 368000,
+    "type": "Edwardian semi",
+    "bedrooms": 2,
+    "commute_mins": 26,
+    "match_score": 85,
+    "tags": [
+      "Within budget",
+      "Parking",
+      "Near station",
+      "Character"
+    ],
+    "school_rating": "Outstanding",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Broadlands Academy",
+      "type": "secondary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Bath Spa",
+      "walk_mins": 11
+    },
+    "parking": "street",
+    "garden_sqm": 20,
+    "build_year": 1947,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "main road nearby",
+    "epc_rating": "A"
+  },
+  {
+    "listing_id": "UK-042",
+    "region": "uk",
+    "address": "63 Harbour Gardens, Southville",
+    "price": 385000,
+    "type": "Maisonette",
+    "bedrooms": 3,
+    "commute_mins": 37,
+    "match_score": 69,
+    "tags": [
+      "Period features",
+      "Garden",
+      "Quiet street"
+    ],
+    "school_rating": "Outstanding",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Redfield Edge Primary",
+      "type": "primary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Bath Spa",
+      "walk_mins": 12
+    },
+    "parking": "driveway",
+    "garden_sqm": 80,
+    "build_year": 1917,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "moderate",
+    "epc_rating": "C"
+  },
+  {
+    "listing_id": "UK-043",
+    "region": "uk",
+    "address": "55 Queens Way, Southville",
+    "price": 447000,
+    "type": "Period conversion",
+    "bedrooms": 3,
+    "commute_mins": 46,
+    "match_score": 88,
+    "tags": [
+      "Above budget",
+      "Schools",
+      "Garage",
+      "Renovated"
+    ],
+    "school_rating": "Outstanding",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Redfield Edge Primary",
+      "type": "primary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Parson Street",
+      "walk_mins": 10
+    },
+    "parking": "underground",
+    "garden_sqm": 60,
+    "build_year": 2001,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet street",
+    "epc_rating": "A"
+  },
+  {
+    "listing_id": "UK-044",
+    "region": "uk",
+    "address": "29 Station Court, Southville",
+    "price": 470000,
+    "type": "Period conversion",
+    "bedrooms": 4,
+    "commute_mins": 31,
+    "match_score": 87,
+    "tags": [
+      "Above budget",
+      "Quiet street",
+      "Garage",
+      "Views"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "St Mary's Primary",
+      "type": "primary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Parson Street",
+      "walk_mins": 12
+    },
+    "parking": "driveway",
+    "garden_sqm": 100,
+    "build_year": 1909,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 2",
+    "noise": "quiet residential",
+    "epc_rating": "D"
+  },
+  {
+    "listing_id": "UK-045",
+    "region": "uk",
+    "address": "12 Hill Gardens, Southville",
+    "price": 660000,
+    "type": "Detached villa",
+    "bedrooms": 5,
+    "commute_mins": 49,
+    "match_score": 78,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Gated",
+      "Period features"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Cotham School",
+      "type": "secondary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Bedminster",
+      "walk_mins": 3
+    },
+    "parking": "garage",
+    "garden_sqm": 150,
+    "build_year": 1996,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "moderate",
+    "epc_rating": "C"
+  },
+  {
+    "listing_id": "UK-046",
+    "region": "uk",
+    "address": "56 Victoria Road, Westbury-on-Trym",
+    "price": 301000,
+    "type": "Modern flat",
+    "bedrooms": 1,
+    "commute_mins": 48,
+    "match_score": 96,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "First home",
+      "Low maintenance"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "St John's Primary",
+      "type": "primary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Montpelier",
+      "walk_mins": 16
+    },
+    "parking": "underground",
+    "garden_sqm": 10,
+    "build_year": 1958,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "main road nearby",
+    "epc_rating": "A"
+  },
+  {
+    "listing_id": "UK-047",
+    "region": "uk",
+    "address": "111 Elm Gardens, Westbury-on-Trym",
+    "price": 273000,
+    "type": "Converted flat",
+    "bedrooms": 1,
+    "commute_mins": 25,
+    "match_score": 92,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "First home",
+      "Energy efficient"
+    ],
+    "school_rating": "Outstanding",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "St John's Primary",
+      "type": "primary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Keynsham",
+      "walk_mins": 16
+    },
+    "parking": "garage",
+    "garden_sqm": 0,
+    "build_year": 1899,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby",
+    "epc_rating": "D"
+  },
+  {
+    "listing_id": "UK-048",
+    "region": "uk",
+    "address": "51 Victoria Court, Westbury-on-Trym",
+    "price": 402000,
+    "type": "Maisonette",
+    "bedrooms": 2,
+    "commute_mins": 25,
+    "match_score": 86,
+    "tags": [
+      "Within budget",
+      "Garden",
+      "Period features",
+      "Near station"
+    ],
+    "school_rating": "Outstanding",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Broadlands Academy",
+      "type": "secondary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Bath Spa",
+      "walk_mins": 14
+    },
+    "parking": "driveway",
+    "garden_sqm": 80,
+    "build_year": 1923,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "quiet street",
+    "epc_rating": "B"
+  },
+  {
+    "listing_id": "UK-049",
+    "region": "uk",
+    "address": "111 Albert Drive, Westbury-on-Trym",
+    "price": 435000,
+    "type": "End terrace",
+    "bedrooms": 2,
+    "commute_mins": 14,
+    "match_score": 74,
+    "tags": [
+      "Near station",
+      "Garden",
+      "Parking"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Cotham School",
+      "type": "secondary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Redland",
+      "walk_mins": 7
+    },
+    "parking": null,
+    "garden_sqm": 80,
+    "build_year": 2000,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "moderate",
+    "epc_rating": "A"
+  },
+  {
+    "listing_id": "UK-050",
+    "region": "uk",
+    "address": "117 Meadow Mews, Westbury-on-Trym",
+    "price": 492000,
+    "type": "Detached house",
+    "bedrooms": 4,
+    "commute_mins": 8,
+    "match_score": 77,
+    "tags": [
+      "Above budget",
+      "Quiet street",
+      "Renovated",
+      "Views"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "St Mary's Primary",
+      "type": "primary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Montpelier",
+      "walk_mins": 5
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 60,
+    "build_year": 2001,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "quiet street",
+    "epc_rating": "D"
+  },
+  {
+    "listing_id": "UK-051",
+    "region": "uk",
+    "address": "9 Station Way, Westbury-on-Trym",
+    "price": 492000,
+    "type": "Period conversion",
+    "bedrooms": 3,
+    "commute_mins": 50,
+    "match_score": 89,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Renovated",
+      "Schools"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Bishop Road Primary",
+      "type": "primary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Nailsea & Backwell",
+      "walk_mins": 14
+    },
+    "parking": "driveway",
+    "garden_sqm": 60,
+    "build_year": 1918,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "very quiet",
+    "epc_rating": "B"
+  },
+  {
+    "listing_id": "UK-052",
+    "region": "uk",
+    "address": "24 Albert Avenue, Westbury-on-Trym",
+    "price": 742000,
+    "type": "Barn conversion",
+    "bedrooms": 5,
+    "commute_mins": 40,
+    "match_score": 96,
+    "tags": [
+      "Above budget",
+      "Architect-designed",
+      "Gated",
+      "Pool"
+    ],
+    "school_rating": "Outstanding",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Fairfield High",
+      "type": "secondary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Bedminster",
+      "walk_mins": 5
+    },
+    "parking": "street",
+    "garden_sqm": 400,
+    "build_year": 1915,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "moderate",
+    "epc_rating": "A"
+  },
+  {
+    "listing_id": "UK-053",
+    "region": "uk",
+    "address": "30 Kings Place, Westbury-on-Trym",
+    "price": 737000,
+    "type": "Detached villa",
+    "bedrooms": 4,
+    "commute_mins": 15,
+    "match_score": 84,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Pool",
+      "Views"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Broadlands Academy",
+      "type": "secondary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Bath Spa",
+      "walk_mins": 17
+    },
+    "parking": "street",
+    "garden_sqm": 600,
+    "build_year": 1974,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby",
+    "epc_rating": "C"
+  },
+  {
+    "listing_id": "UK-054",
+    "region": "uk",
+    "address": "12 Kings Walk, Montpelier",
+    "price": 230000,
+    "type": "Studio apartment",
+    "bedrooms": 1,
+    "commute_mins": 8,
+    "match_score": 93,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "Compact",
+      "Energy efficient"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Bishop Road Primary",
+      "type": "primary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Bedminster",
+      "walk_mins": 6
+    },
+    "parking": null,
+    "garden_sqm": 10,
+    "build_year": 1986,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "very quiet",
+    "epc_rating": "C"
+  },
+  {
+    "listing_id": "UK-055",
+    "region": "uk",
+    "address": "116 Oak Road, Montpelier",
+    "price": 231000,
+    "type": "Modern flat",
+    "bedrooms": 2,
+    "commute_mins": 11,
+    "match_score": 81,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "Energy efficient",
+      "First home"
+    ],
+    "school_rating": "Outstanding",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "St Mary's Primary",
+      "type": "primary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Clifton Down",
+      "walk_mins": 4
+    },
+    "parking": "street",
+    "garden_sqm": 0,
+    "build_year": 2020,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby",
+    "epc_rating": "A"
+  },
+  {
+    "listing_id": "UK-056",
+    "region": "uk",
+    "address": "1 Cambridge Crescent, Montpelier",
+    "price": 329000,
+    "type": "Edwardian semi",
+    "bedrooms": 2,
+    "commute_mins": 31,
+    "match_score": 80,
+    "tags": [
+      "Within budget",
+      "Quiet street",
+      "Near station",
+      "Garden"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Bishop Road Primary",
+      "type": "primary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Bristol Temple Meads",
+      "walk_mins": 18
+    },
+    "parking": "garage",
+    "garden_sqm": 40,
+    "build_year": 1927,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "moderate",
+    "epc_rating": "A"
+  },
+  {
+    "listing_id": "UK-057",
+    "region": "uk",
+    "address": "70 Park Way, Montpelier",
+    "price": 355000,
+    "type": "Victorian terrace",
+    "bedrooms": 3,
+    "commute_mins": 28,
+    "match_score": 94,
+    "tags": [
+      "Character",
+      "Parking",
+      "Garden"
+    ],
+    "school_rating": "Requires Improvement",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Cotham School",
+      "type": "secondary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Keynsham",
+      "walk_mins": 5
+    },
+    "parking": "garage",
+    "garden_sqm": 40,
+    "build_year": 1926,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "main road nearby",
+    "epc_rating": "A"
+  },
+  {
+    "listing_id": "UK-058",
+    "region": "uk",
+    "address": "35 Cambridge Road, Montpelier",
+    "price": 394000,
+    "type": "Detached house",
+    "bedrooms": 4,
+    "commute_mins": 37,
+    "match_score": 92,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Views",
+      "Parking"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Fairfield High",
+      "type": "secondary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Oldfield Park",
+      "walk_mins": 11
+    },
+    "parking": "underground",
+    "garden_sqm": 60,
+    "build_year": 1992,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "quiet residential",
+    "epc_rating": "D"
+  },
+  {
+    "listing_id": "UK-059",
+    "region": "uk",
+    "address": "22 Harbour Gardens, Montpelier",
+    "price": 438000,
+    "type": "Period conversion",
+    "bedrooms": 4,
+    "commute_mins": 32,
+    "match_score": 87,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Renovated",
+      "Garage"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Broadlands Academy",
+      "type": "secondary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Oldfield Park",
+      "walk_mins": 13
+    },
+    "parking": null,
+    "garden_sqm": 200,
+    "build_year": 1970,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 1",
+    "noise": "moderate",
+    "epc_rating": "A"
+  },
+  {
+    "listing_id": "UK-060",
+    "region": "uk",
+    "address": "87 Cambridge Grove, Montpelier",
+    "price": 486000,
+    "type": "Country house",
+    "bedrooms": 4,
+    "commute_mins": 43,
+    "match_score": 88,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Architect-designed",
+      "Views"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Bishop Road Primary",
+      "type": "primary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Keynsham",
+      "walk_mins": 5
+    },
+    "parking": null,
+    "garden_sqm": 250,
+    "build_year": 1915,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "main road nearby",
+    "epc_rating": "C"
+  },
+  {
+    "listing_id": "UK-061",
+    "region": "uk",
+    "address": "16 Church Street, Montpelier",
+    "price": 620000,
+    "type": "Georgian townhouse",
+    "bedrooms": 5,
+    "commute_mins": 38,
+    "match_score": 93,
+    "tags": [
+      "Above budget",
+      "Gated",
+      "Views",
+      "Pool"
+    ],
+    "school_rating": "Outstanding",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Fairfield High",
+      "type": "secondary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Oldfield Park",
+      "walk_mins": 11
+    },
+    "parking": "underground",
+    "garden_sqm": 250,
+    "build_year": 1993,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "moderate",
+    "epc_rating": "A"
+  },
+  {
+    "listing_id": "UK-062",
+    "region": "uk",
+    "address": "51 River Gardens, Long Ashton",
+    "price": 315000,
+    "type": "Terraced house",
+    "bedrooms": 1,
+    "commute_mins": 17,
+    "match_score": 98,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "First home",
+      "Low maintenance"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Broadlands Academy",
+      "type": "secondary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Redland",
+      "walk_mins": 3
+    },
+    "parking": "garage",
+    "garden_sqm": 0,
+    "build_year": 1898,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet street",
+    "epc_rating": "D"
+  },
+  {
+    "listing_id": "UK-063",
+    "region": "uk",
+    "address": "33 Valley Avenue, Long Ashton",
+    "price": 306000,
+    "type": "Converted flat",
+    "bedrooms": 1,
+    "commute_mins": 37,
+    "match_score": 82,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "First home",
+      "Energy efficient"
+    ],
+    "school_rating": "Outstanding",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Broadlands Academy",
+      "type": "secondary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Bristol Temple Meads",
+      "walk_mins": 12
+    },
+    "parking": "underground",
+    "garden_sqm": 0,
+    "build_year": 1957,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "quiet street",
+    "epc_rating": "B"
+  },
+  {
+    "listing_id": "UK-064",
+    "region": "uk",
+    "address": "32 Oxford Mews, Long Ashton",
+    "price": 404000,
+    "type": "Edwardian semi",
+    "bedrooms": 3,
+    "commute_mins": 10,
+    "match_score": 84,
+    "tags": [
+      "Within budget",
+      "Quiet street",
+      "Period features",
+      "Garden"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Broadlands Academy",
+      "type": "secondary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Bath Spa",
+      "walk_mins": 9
+    },
+    "parking": null,
+    "garden_sqm": 60,
+    "build_year": 1895,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby",
+    "epc_rating": "D"
+  },
+  {
+    "listing_id": "UK-065",
+    "region": "uk",
+    "address": "13 Victoria Lane, Long Ashton",
+    "price": 417000,
+    "type": "End terrace",
+    "bedrooms": 3,
+    "commute_mins": 30,
+    "match_score": 89,
+    "tags": [
+      "Within budget",
+      "Parking",
+      "Period features",
+      "Garden"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Broadlands Academy",
+      "type": "secondary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Bedminster",
+      "walk_mins": 13
+    },
+    "parking": "garage",
+    "garden_sqm": 80,
+    "build_year": 1943,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "very quiet",
+    "epc_rating": "C"
+  },
+  {
+    "listing_id": "UK-066",
+    "region": "uk",
+    "address": "64 River Crescent, Long Ashton",
+    "price": 489000,
+    "type": "Georgian terrace",
+    "bedrooms": 4,
+    "commute_mins": 36,
+    "match_score": 83,
+    "tags": [
+      "Above budget",
+      "Parking",
+      "Renovated",
+      "Quiet street"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Broadlands Academy",
+      "type": "secondary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Bristol Temple Meads",
+      "walk_mins": 17
+    },
+    "parking": null,
+    "garden_sqm": 60,
+    "build_year": 1907,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "moderate",
+    "epc_rating": "C"
+  },
+  {
+    "listing_id": "UK-067",
+    "region": "uk",
+    "address": "48 Albert Mews, Long Ashton",
+    "price": 560000,
+    "type": "Period conversion",
+    "bedrooms": 3,
+    "commute_mins": 28,
+    "match_score": 88,
+    "tags": [
+      "Above budget",
+      "Renovated",
+      "Quiet street",
+      "Garage"
+    ],
+    "school_rating": "Outstanding",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Cotham School",
+      "type": "secondary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Bristol Temple Meads",
+      "walk_mins": 17
+    },
+    "parking": "street",
+    "garden_sqm": 60,
+    "build_year": 2010,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 2",
+    "noise": "quiet street",
+    "epc_rating": "A"
+  },
+  {
+    "listing_id": "UK-068",
+    "region": "uk",
+    "address": "48 Station Way, Long Ashton",
+    "price": 609000,
+    "type": "Barn conversion",
+    "bedrooms": 4,
+    "commute_mins": 25,
+    "match_score": 91,
+    "tags": [
+      "Above budget",
+      "Period features",
+      "Views",
+      "Gated"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "St Mary's Primary",
+      "type": "primary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Clifton Down",
+      "walk_mins": 12
+    },
+    "parking": "driveway",
+    "garden_sqm": 150,
+    "build_year": 1886,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 1",
+    "noise": "moderate",
+    "epc_rating": "B"
+  },
+  {
+    "listing_id": "UK-069",
+    "region": "uk",
+    "address": "112 Elm Court, Long Ashton",
+    "price": 800000,
+    "type": "Country house",
+    "bedrooms": 4,
+    "commute_mins": 7,
+    "match_score": 73,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Pool",
+      "Garage"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "St John's Primary",
+      "type": "primary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Redland",
+      "walk_mins": 17
+    },
+    "parking": "street",
+    "garden_sqm": 600,
+    "build_year": 2023,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 1",
+    "noise": "very quiet",
+    "epc_rating": "D"
+  },
+  {
+    "listing_id": "UK-070",
+    "region": "uk",
+    "address": "45 Queens Place, Redland",
+    "price": 312000,
+    "type": "Studio apartment",
+    "bedrooms": 2,
+    "commute_mins": 17,
+    "match_score": 83,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "First home",
+      "Energy efficient"
+    ],
+    "school_rating": "Outstanding",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Redfield Edge Primary",
+      "type": "primary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Montpelier",
+      "walk_mins": 10
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 0,
+    "build_year": 2019,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 1",
+    "noise": "moderate",
+    "epc_rating": "B"
+  },
+  {
+    "listing_id": "UK-071",
+    "region": "uk",
+    "address": "82 Elm Avenue, Redland",
+    "price": 289000,
+    "type": "Converted flat",
+    "bedrooms": 1,
+    "commute_mins": 35,
+    "match_score": 71,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "Compact",
+      "Modern"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Redfield Edge Primary",
+      "type": "primary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Redland",
+      "walk_mins": 11
+    },
+    "parking": "driveway",
+    "garden_sqm": 0,
+    "build_year": 2000,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet street",
+    "epc_rating": "B"
+  },
+  {
+    "listing_id": "UK-072",
+    "region": "uk",
+    "address": "120 Victoria Gardens, Redland",
+    "price": 383000,
+    "type": "Maisonette",
+    "bedrooms": 2,
+    "commute_mins": 23,
+    "match_score": 67,
+    "tags": [
+      "Within budget",
+      "Parking",
+      "Period features",
+      "Near station"
+    ],
+    "school_rating": "Outstanding",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Redfield Edge Primary",
+      "type": "secondary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Bristol Temple Meads",
+      "walk_mins": 4
+    },
+    "parking": "driveway",
+    "garden_sqm": 80,
+    "build_year": 2025,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "moderate",
+    "epc_rating": "C"
+  },
+  {
+    "listing_id": "UK-073",
+    "region": "uk",
+    "address": "79 Oxford Court, Redland",
+    "price": 407000,
+    "type": "Maisonette",
+    "bedrooms": 3,
+    "commute_mins": 12,
+    "match_score": 92,
+    "tags": [
+      "Within budget",
+      "Near station",
+      "Parking",
+      "Garden"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "St Mary's Primary",
+      "type": "primary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Clifton Down",
+      "walk_mins": 11
+    },
+    "parking": "driveway",
+    "garden_sqm": 60,
+    "build_year": 1902,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "quiet residential",
+    "epc_rating": "B"
+  },
+  {
+    "listing_id": "UK-074",
+    "region": "uk",
+    "address": "40 Oxford Street, Redland",
+    "price": 502000,
+    "type": "Georgian terrace",
+    "bedrooms": 4,
+    "commute_mins": 33,
+    "match_score": 97,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Views",
+      "Renovated"
+    ],
+    "school_rating": "Requires Improvement",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Cotham School",
+      "type": "secondary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Bedminster",
+      "walk_mins": 3
+    },
+    "parking": "driveway",
+    "garden_sqm": 60,
+    "build_year": 1910,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "very quiet",
+    "epc_rating": "B"
+  },
+  {
+    "listing_id": "UK-075",
+    "region": "uk",
+    "address": "8 Valley Court, Redland",
+    "price": 501000,
+    "type": "Georgian terrace",
+    "bedrooms": 4,
+    "commute_mins": 31,
+    "match_score": 97,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Quiet street",
+      "Garden"
+    ],
+    "school_rating": "Outstanding",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Bishop Road Primary",
+      "type": "primary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Oldfield Park",
+      "walk_mins": 10
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 60,
+    "build_year": 2017,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "moderate",
+    "epc_rating": "D"
+  },
+  {
+    "listing_id": "UK-076",
+    "region": "uk",
+    "address": "33 Oak Court, Redland",
+    "price": 608000,
+    "type": "Georgian townhouse",
+    "bedrooms": 4,
+    "commute_mins": 34,
+    "match_score": 78,
+    "tags": [
+      "Above budget",
+      "Period features",
+      "Garden",
+      "Gated"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Broadlands Academy",
+      "type": "secondary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Oldfield Park",
+      "walk_mins": 17
+    },
+    "parking": null,
+    "garden_sqm": 600,
+    "build_year": 1891,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "quiet street",
+    "epc_rating": "A"
+  },
+  {
+    "listing_id": "UK-077",
+    "region": "uk",
+    "address": "23 Oxford Place, Redland",
+    "price": 826000,
+    "type": "Detached villa",
+    "bedrooms": 5,
+    "commute_mins": 16,
+    "match_score": 98,
+    "tags": [
+      "Above budget",
+      "Pool",
+      "Gated",
+      "Architect-designed"
+    ],
+    "school_rating": "Outstanding",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Broadlands Academy",
+      "type": "secondary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Parson Street",
+      "walk_mins": 15
+    },
+    "parking": "underground",
+    "garden_sqm": 150,
+    "build_year": 1937,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "moderate",
+    "epc_rating": "D"
+  },
+  {
+    "listing_id": "UK-078",
+    "region": "uk",
+    "address": "58 Elm Crescent, Henleaze",
+    "price": 326000,
+    "type": "Terraced house",
+    "bedrooms": 1,
+    "commute_mins": 22,
+    "match_score": 80,
+    "tags": [
+      "Within budget",
+      "First home",
+      "Compact",
+      "Energy efficient"
+    ],
+    "school_rating": "Requires Improvement",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Redfield Edge Primary",
+      "type": "primary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Bristol Temple Meads",
+      "walk_mins": 16
+    },
+    "parking": null,
+    "garden_sqm": 0,
+    "build_year": 1982,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "very quiet",
+    "epc_rating": "B"
+  },
+  {
+    "listing_id": "UK-079",
+    "region": "uk",
+    "address": "81 Bay Drive, Henleaze",
+    "price": 359000,
+    "type": "Modern flat",
+    "bedrooms": 1,
+    "commute_mins": 41,
+    "match_score": 96,
+    "tags": [
+      "Within budget",
+      "First home",
+      "Low maintenance",
+      "Energy efficient"
+    ],
+    "school_rating": "Outstanding",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "St Mary's Primary",
+      "type": "primary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Redland",
+      "walk_mins": 7
+    },
+    "parking": "driveway",
+    "garden_sqm": 10,
+    "build_year": 1977,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "main road nearby",
+    "epc_rating": "D"
+  },
+  {
+    "listing_id": "UK-080",
+    "region": "uk",
+    "address": "43 Church Drive, Henleaze",
+    "price": 419000,
+    "type": "Maisonette",
+    "bedrooms": 3,
+    "commute_mins": 24,
+    "match_score": 93,
+    "tags": [
+      "Within budget",
+      "Period features",
+      "Quiet street",
+      "Parking"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Broadlands Academy",
+      "type": "secondary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Nailsea & Backwell",
+      "walk_mins": 16
+    },
+    "parking": null,
+    "garden_sqm": 40,
+    "build_year": 2017,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "moderate",
+    "epc_rating": "D"
+  },
+  {
+    "listing_id": "UK-081",
+    "region": "uk",
+    "address": "71 Victoria Way, Henleaze",
+    "price": 481000,
+    "type": "Victorian terrace",
+    "bedrooms": 2,
+    "commute_mins": 18,
+    "match_score": 89,
+    "tags": [
+      "Parking",
+      "Garden",
+      "Period features"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "St Mary's Primary",
+      "type": "primary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Montpelier",
+      "walk_mins": 9
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 40,
+    "build_year": 1971,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "moderate",
+    "epc_rating": "D"
+  },
+  {
+    "listing_id": "UK-082",
+    "region": "uk",
+    "address": "43 Oxford Avenue, Henleaze",
+    "price": 573000,
+    "type": "New build house",
+    "bedrooms": 4,
+    "commute_mins": 31,
+    "match_score": 80,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Garage",
+      "Quiet street"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "St Mary's Primary",
+      "type": "secondary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Bath Spa",
+      "walk_mins": 7
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 100,
+    "build_year": 1966,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby",
+    "epc_rating": "D"
+  },
+  {
+    "listing_id": "UK-083",
+    "region": "uk",
+    "address": "9 Mill Gardens, Henleaze",
+    "price": 568000,
+    "type": "Period conversion",
+    "bedrooms": 4,
+    "commute_mins": 39,
+    "match_score": 65,
+    "tags": [
+      "Above budget",
+      "Renovated",
+      "Views",
+      "Garden"
+    ],
+    "school_rating": "Outstanding",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "St Mary's Primary",
+      "type": "secondary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Oldfield Park",
+      "walk_mins": 5
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 100,
+    "build_year": 1996,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "very quiet",
+    "epc_rating": "D"
+  },
+  {
+    "listing_id": "UK-084",
+    "region": "uk",
+    "address": "31 Forest Avenue, Henleaze",
+    "price": 799000,
+    "type": "Detached villa",
+    "bedrooms": 4,
+    "commute_mins": 38,
+    "match_score": 98,
+    "tags": [
+      "Above budget",
+      "Period features",
+      "Architect-designed",
+      "Pool"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Cotham School",
+      "type": "secondary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Oldfield Park",
+      "walk_mins": 3
+    },
+    "parking": "driveway",
+    "garden_sqm": 250,
+    "build_year": 1948,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "moderate",
+    "epc_rating": "D"
+  },
+  {
+    "listing_id": "UK-085",
+    "region": "uk",
+    "address": "83 Albert Mews, Henleaze",
+    "price": 830000,
+    "type": "Georgian townhouse",
+    "bedrooms": 4,
+    "commute_mins": 10,
+    "match_score": 71,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Architect-designed",
+      "Gated"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Fairfield High",
+      "type": "secondary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Parson Street",
+      "walk_mins": 18
+    },
+    "parking": null,
+    "garden_sqm": 600,
+    "build_year": 1938,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby",
+    "epc_rating": "C"
+  },
+  {
+    "listing_id": "UK-086",
+    "region": "uk",
+    "address": "102 Church Gardens, Easton",
+    "price": 214000,
+    "type": "Converted flat",
+    "bedrooms": 1,
+    "commute_mins": 18,
+    "match_score": 97,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "First home",
+      "Modern"
+    ],
+    "school_rating": "Requires Improvement",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Broadlands Academy",
+      "type": "secondary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Parson Street",
+      "walk_mins": 12
+    },
+    "parking": "driveway",
+    "garden_sqm": 15,
+    "build_year": 1893,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "quiet residential",
+    "epc_rating": "A"
+  },
+  {
+    "listing_id": "UK-087",
+    "region": "uk",
+    "address": "35 Oxford Street, Easton",
+    "price": 201000,
+    "type": "Studio apartment",
+    "bedrooms": 2,
+    "commute_mins": 36,
+    "match_score": 74,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "Energy efficient",
+      "Compact"
+    ],
+    "school_rating": "Requires Improvement",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Redfield Edge Primary",
+      "type": "primary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Bedminster",
+      "walk_mins": 16
+    },
+    "parking": "garage",
+    "garden_sqm": 10,
+    "build_year": 1961,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "quiet street",
+    "epc_rating": "A"
+  },
+  {
+    "listing_id": "UK-088",
+    "region": "uk",
+    "address": "2 Bay Close, Easton",
+    "price": 288000,
+    "type": "Maisonette",
+    "bedrooms": 3,
+    "commute_mins": 10,
+    "match_score": 89,
+    "tags": [
+      "Within budget",
+      "Garden",
+      "Near station",
+      "Quiet street"
+    ],
+    "school_rating": "Outstanding",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Broadlands Academy",
+      "type": "secondary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Parson Street",
+      "walk_mins": 16
+    },
+    "parking": "underground",
+    "garden_sqm": 20,
+    "build_year": 2023,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 2",
+    "noise": "very quiet",
+    "epc_rating": "B"
+  },
+  {
+    "listing_id": "UK-089",
+    "region": "uk",
+    "address": "32 River Gardens, Easton",
+    "price": 291000,
+    "type": "Edwardian semi",
+    "bedrooms": 3,
+    "commute_mins": 36,
+    "match_score": 77,
+    "tags": [
+      "Character",
+      "Period features",
+      "Near station"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Broadlands Academy",
+      "type": "secondary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Bristol Temple Meads",
+      "walk_mins": 16
+    },
+    "parking": null,
+    "garden_sqm": 20,
+    "build_year": 1914,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "main road nearby",
+    "epc_rating": "C"
+  },
+  {
+    "listing_id": "UK-090",
+    "region": "uk",
+    "address": "74 Kings Mews, Easton",
+    "price": 368000,
+    "type": "New build house",
+    "bedrooms": 4,
+    "commute_mins": 46,
+    "match_score": 85,
+    "tags": [
+      "Above budget",
+      "Schools",
+      "Garage",
+      "Parking"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Broadlands Academy",
+      "type": "secondary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Montpelier",
+      "walk_mins": 9
+    },
+    "parking": "driveway",
+    "garden_sqm": 150,
+    "build_year": 1980,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "very quiet",
+    "epc_rating": "B"
+  },
+  {
+    "listing_id": "UK-091",
+    "region": "uk",
+    "address": "10 Forest Grove, Easton",
+    "price": 368000,
+    "type": "Georgian terrace",
+    "bedrooms": 3,
+    "commute_mins": 23,
+    "match_score": 95,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Garage",
+      "Parking"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "St John's Primary",
+      "type": "primary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Parson Street",
+      "walk_mins": 7
+    },
+    "parking": "garage",
+    "garden_sqm": 200,
+    "build_year": 2016,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 1",
+    "noise": "very quiet",
+    "epc_rating": "A"
+  },
+  {
+    "listing_id": "UK-092",
+    "region": "uk",
+    "address": "66 Hill Gardens, Easton",
+    "price": 498000,
+    "type": "Barn conversion",
+    "bedrooms": 5,
+    "commute_mins": 15,
+    "match_score": 79,
+    "tags": [
+      "Above budget",
+      "Gated",
+      "Pool",
+      "Garden"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Broadlands Academy",
+      "type": "secondary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Bath Spa",
+      "walk_mins": 13
+    },
+    "parking": "driveway",
+    "garden_sqm": 250,
+    "build_year": 1980,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 2",
+    "noise": "very quiet",
+    "epc_rating": "B"
+  },
+  {
+    "listing_id": "UK-093",
+    "region": "uk",
+    "address": "57 Harbour Gardens, Knowle",
+    "price": 232000,
+    "type": "Studio apartment",
+    "bedrooms": 1,
+    "commute_mins": 12,
+    "match_score": 85,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Low maintenance",
+      "Modern"
+    ],
+    "school_rating": "Outstanding",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Broadlands Academy",
+      "type": "secondary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Bedminster",
+      "walk_mins": 13
+    },
+    "parking": "driveway",
+    "garden_sqm": 15,
+    "build_year": 1891,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "moderate",
+    "epc_rating": "A"
+  },
+  {
+    "listing_id": "UK-094",
+    "region": "uk",
+    "address": "58 Bay Crescent, Knowle",
+    "price": 229000,
+    "type": "Terraced house",
+    "bedrooms": 1,
+    "commute_mins": 40,
+    "match_score": 89,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "First home",
+      "Modern"
+    ],
+    "school_rating": "Outstanding",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Fairfield High",
+      "type": "secondary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Nailsea & Backwell",
+      "walk_mins": 15
+    },
+    "parking": "underground",
+    "garden_sqm": 15,
+    "build_year": 1934,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet street",
+    "epc_rating": "A"
+  },
+  {
+    "listing_id": "UK-095",
+    "region": "uk",
+    "address": "105 Victoria Drive, Knowle",
+    "price": 301000,
+    "type": "Edwardian semi",
+    "bedrooms": 3,
+    "commute_mins": 12,
+    "match_score": 70,
+    "tags": [
+      "Within budget",
+      "Quiet street",
+      "Period features",
+      "Garden"
+    ],
+    "school_rating": "Requires Improvement",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Cotham School",
+      "type": "secondary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Nailsea & Backwell",
+      "walk_mins": 15
+    },
+    "parking": "street",
+    "garden_sqm": 60,
+    "build_year": 1960,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "moderate",
+    "epc_rating": "A"
+  },
+  {
+    "listing_id": "UK-096",
+    "region": "uk",
+    "address": "111 Oak Way, Knowle",
+    "price": 288000,
+    "type": "Edwardian semi",
+    "bedrooms": 3,
+    "commute_mins": 32,
+    "match_score": 96,
+    "tags": [
+      "Within budget",
+      "Period features",
+      "Character",
+      "Parking"
+    ],
+    "school_rating": "Outstanding",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Broadlands Academy",
+      "type": "secondary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Nailsea & Backwell",
+      "walk_mins": 8
+    },
+    "parking": "street",
+    "garden_sqm": 60,
+    "build_year": 1978,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby",
+    "epc_rating": "D"
+  },
+  {
+    "listing_id": "UK-097",
+    "region": "uk",
+    "address": "71 Station Place, Knowle",
+    "price": 383000,
+    "type": "New build house",
+    "bedrooms": 3,
+    "commute_mins": 41,
+    "match_score": 72,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Parking",
+      "Quiet street"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Broadlands Academy",
+      "type": "secondary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Redland",
+      "walk_mins": 4
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 200,
+    "build_year": 1973,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "main road nearby",
+    "epc_rating": "B"
+  },
+  {
+    "listing_id": "UK-098",
+    "region": "uk",
+    "address": "101 High Avenue, Knowle",
+    "price": 418000,
+    "type": "Detached house",
+    "bedrooms": 3,
+    "commute_mins": 21,
+    "match_score": 68,
+    "tags": [
+      "Above budget",
+      "Renovated",
+      "Parking",
+      "Views"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "St Mary's Primary",
+      "type": "primary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Bristol Temple Meads",
+      "walk_mins": 6
+    },
+    "parking": "driveway",
+    "garden_sqm": 100,
+    "build_year": 2016,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 2",
+    "noise": "very quiet",
+    "epc_rating": "B"
+  },
+  {
+    "listing_id": "UK-099",
+    "region": "uk",
+    "address": "74 Queens Drive, Knowle",
+    "price": 474000,
+    "type": "Barn conversion",
+    "bedrooms": 4,
+    "commute_mins": 31,
+    "match_score": 91,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Gated",
+      "Views"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Broadlands Academy",
+      "type": "secondary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Montpelier",
+      "walk_mins": 7
+    },
+    "parking": "garage",
+    "garden_sqm": 250,
+    "build_year": 1899,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "very quiet",
+    "epc_rating": "C"
+  },
+  {
+    "listing_id": "UK-100",
+    "region": "uk",
+    "address": "44 Meadow Place, Knowle",
+    "price": 573000,
+    "type": "Barn conversion",
+    "bedrooms": 4,
+    "commute_mins": 10,
+    "match_score": 73,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Pool",
+      "Gated"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Bishop Road Primary",
+      "type": "primary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Bedminster",
+      "walk_mins": 15
+    },
+    "parking": "garage",
+    "garden_sqm": 400,
+    "build_year": 1967,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet street",
+    "epc_rating": "D"
+  },
+  {
+    "listing_id": "UK-101",
+    "region": "uk",
+    "address": "51 Victoria Drive, Stoke Bishop",
+    "price": 340000,
+    "type": "Terraced house",
+    "bedrooms": 2,
+    "commute_mins": 17,
+    "match_score": 79,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Modern",
+      "Low maintenance"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Broadlands Academy",
+      "type": "secondary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Montpelier",
+      "walk_mins": 11
+    },
+    "parking": "underground",
+    "garden_sqm": 0,
+    "build_year": 1903,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet residential",
+    "epc_rating": "D"
+  },
+  {
+    "listing_id": "UK-102",
+    "region": "uk",
+    "address": "113 Mill Close, Stoke Bishop",
+    "price": 363000,
+    "type": "Terraced house",
+    "bedrooms": 2,
+    "commute_mins": 12,
+    "match_score": 89,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "Energy efficient",
+      "Compact"
+    ],
+    "school_rating": "Outstanding",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Fairfield High",
+      "type": "secondary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Clifton Down",
+      "walk_mins": 5
+    },
+    "parking": "underground",
+    "garden_sqm": 0,
+    "build_year": 1916,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "very quiet",
+    "epc_rating": "A"
+  },
+  {
+    "listing_id": "UK-103",
+    "region": "uk",
+    "address": "32 Church Close, Stoke Bishop",
+    "price": 518000,
+    "type": "Edwardian semi",
+    "bedrooms": 3,
+    "commute_mins": 31,
+    "match_score": 80,
+    "tags": [
+      "Within budget",
+      "Parking",
+      "Garden",
+      "Period features"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Bishop Road Primary",
+      "type": "primary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Redland",
+      "walk_mins": 6
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 80,
+    "build_year": 1952,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet residential",
+    "epc_rating": "B"
+  },
+  {
+    "listing_id": "UK-104",
+    "region": "uk",
+    "address": "98 Church Grove, Stoke Bishop",
+    "price": 557000,
+    "type": "End terrace",
+    "bedrooms": 2,
+    "commute_mins": 12,
+    "match_score": 66,
+    "tags": [
+      "Character",
+      "Near station",
+      "Parking"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Redfield Edge Primary",
+      "type": "primary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Nailsea & Backwell",
+      "walk_mins": 3
+    },
+    "parking": null,
+    "garden_sqm": 80,
+    "build_year": 1883,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "quiet street",
+    "epc_rating": "A"
+  },
+  {
+    "listing_id": "UK-105",
+    "region": "uk",
+    "address": "40 Bay Gardens, Stoke Bishop",
+    "price": 709000,
+    "type": "New build house",
+    "bedrooms": 4,
+    "commute_mins": 10,
+    "match_score": 80,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Quiet street",
+      "Parking"
+    ],
+    "school_rating": "Outstanding",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Broadlands Academy",
+      "type": "secondary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Montpelier",
+      "walk_mins": 12
+    },
+    "parking": "street",
+    "garden_sqm": 200,
+    "build_year": 1902,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "main road nearby",
+    "epc_rating": "A"
+  },
+  {
+    "listing_id": "UK-106",
+    "region": "uk",
+    "address": "35 Church Place, Stoke Bishop",
+    "price": 667000,
+    "type": "Georgian terrace",
+    "bedrooms": 3,
+    "commute_mins": 15,
+    "match_score": 81,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Parking",
+      "Renovated"
+    ],
+    "school_rating": "Requires Improvement",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Bishop Road Primary",
+      "type": "primary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Bedminster",
+      "walk_mins": 8
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 150,
+    "build_year": 1899,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 1",
+    "noise": "very quiet",
+    "epc_rating": "C"
+  },
+  {
+    "listing_id": "UK-107",
+    "region": "uk",
+    "address": "118 Park Street, Stoke Bishop",
+    "price": 782000,
+    "type": "Georgian townhouse",
+    "bedrooms": 4,
+    "commute_mins": 41,
+    "match_score": 67,
+    "tags": [
+      "Above budget",
+      "Gated",
+      "Garden",
+      "Garage"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "St John's Primary",
+      "type": "primary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Redland",
+      "walk_mins": 4
+    },
+    "parking": "underground",
+    "garden_sqm": 600,
+    "build_year": 1987,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet residential",
+    "epc_rating": "D"
+  },
+  {
+    "listing_id": "UK-108",
+    "region": "uk",
+    "address": "26 Meadow Close, Brislington",
+    "price": 189000,
+    "type": "Modern flat",
+    "bedrooms": 2,
+    "commute_mins": 19,
+    "match_score": 84,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "First home",
+      "Low maintenance"
+    ],
+    "school_rating": "Requires Improvement",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Wellsway School",
+      "type": "secondary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Parson Street",
+      "walk_mins": 17
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 0,
+    "build_year": 1942,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "very quiet",
+    "epc_rating": "D"
+  },
+  {
+    "listing_id": "UK-109",
+    "region": "uk",
+    "address": "68 Bay Avenue, Brislington",
+    "price": 230000,
+    "type": "Terraced house",
+    "bedrooms": 1,
+    "commute_mins": 6,
+    "match_score": 96,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "Compact",
+      "First home"
+    ],
+    "school_rating": "Outstanding",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Redfield Edge Primary",
+      "type": "primary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Oldfield Park",
+      "walk_mins": 3
+    },
+    "parking": "street",
+    "garden_sqm": 15,
+    "build_year": 1951,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet residential",
+    "epc_rating": "D"
+  },
+  {
+    "listing_id": "UK-110",
+    "region": "uk",
+    "address": "90 Albert Court, Brislington",
+    "price": 282000,
+    "type": "End terrace",
+    "bedrooms": 2,
+    "commute_mins": 45,
+    "match_score": 85,
+    "tags": [
+      "Within budget",
+      "Near station",
+      "Parking",
+      "Quiet street"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Fairfield High",
+      "type": "secondary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Bristol Temple Meads",
+      "walk_mins": 16
+    },
+    "parking": "driveway",
+    "garden_sqm": 60,
+    "build_year": 1939,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet residential",
+    "epc_rating": "A"
+  },
+  {
+    "listing_id": "UK-111",
+    "region": "uk",
+    "address": "28 Albert Court, Brislington",
+    "price": 272000,
+    "type": "Edwardian semi",
+    "bedrooms": 3,
+    "commute_mins": 12,
+    "match_score": 74,
+    "tags": [
+      "Within budget",
+      "Period features",
+      "Character",
+      "Garden"
+    ],
+    "school_rating": "Outstanding",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "St Mary's Primary",
+      "type": "primary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Redland",
+      "walk_mins": 12
+    },
+    "parking": "underground",
+    "garden_sqm": 40,
+    "build_year": 1943,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 1",
+    "noise": "very quiet",
+    "epc_rating": "A"
+  },
+  {
+    "listing_id": "UK-112",
+    "region": "uk",
+    "address": "26 Oxford Court, Brislington",
+    "price": 364000,
+    "type": "Period conversion",
+    "bedrooms": 4,
+    "commute_mins": 40,
+    "match_score": 88,
+    "tags": [
+      "Above budget",
+      "Renovated",
+      "Parking",
+      "Garden"
+    ],
+    "school_rating": "Requires Improvement",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Redfield Edge Primary",
+      "type": "primary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Bristol Temple Meads",
+      "walk_mins": 6
+    },
+    "parking": "underground",
+    "garden_sqm": 100,
+    "build_year": 1901,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "moderate",
+    "epc_rating": "A"
+  },
+  {
+    "listing_id": "UK-113",
+    "region": "uk",
+    "address": "88 Park Terrace, Brislington",
+    "price": 341000,
+    "type": "Detached house",
+    "bedrooms": 3,
+    "commute_mins": 26,
+    "match_score": 87,
+    "tags": [
+      "Above budget",
+      "Parking",
+      "Quiet street",
+      "Schools"
+    ],
+    "school_rating": "Outstanding",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "St John's Primary",
+      "type": "primary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Keynsham",
+      "walk_mins": 4
+    },
+    "parking": "street",
+    "garden_sqm": 60,
+    "build_year": 1950,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 1",
+    "noise": "quiet residential",
+    "epc_rating": "A"
+  },
+  {
+    "listing_id": "UK-114",
+    "region": "uk",
+    "address": "62 River Place, Brislington",
+    "price": 485000,
+    "type": "Georgian townhouse",
+    "bedrooms": 5,
+    "commute_mins": 8,
+    "match_score": 87,
+    "tags": [
+      "Above budget",
+      "Pool",
+      "Garage",
+      "Period features"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "St John's Primary",
+      "type": "primary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Montpelier",
+      "walk_mins": 7
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 400,
+    "build_year": 1962,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "quiet residential",
+    "epc_rating": "A"
+  },
+  {
+    "listing_id": "UK-115",
+    "region": "uk",
+    "address": "46 Park Walk, Brislington",
+    "price": 490000,
+    "type": "Georgian townhouse",
+    "bedrooms": 5,
+    "commute_mins": 38,
+    "match_score": 76,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Garage",
+      "Architect-designed"
+    ],
+    "school_rating": "Outstanding",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "St Mary's Primary",
+      "type": "primary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Bath Spa",
+      "walk_mins": 8
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 600,
+    "build_year": 1961,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 2",
+    "noise": "quiet street",
+    "epc_rating": "C"
+  },
+  {
+    "listing_id": "UK-116",
+    "region": "uk",
+    "address": "92 Albert Street, Cotham",
+    "price": 274000,
+    "type": "Terraced house",
+    "bedrooms": 2,
+    "commute_mins": 7,
+    "match_score": 68,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Energy efficient",
+      "First home"
+    ],
+    "school_rating": "Outstanding",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "St John's Primary",
+      "type": "primary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Keynsham",
+      "walk_mins": 10
+    },
+    "parking": "street",
+    "garden_sqm": 10,
+    "build_year": 1916,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "moderate",
+    "epc_rating": "A"
+  },
+  {
+    "listing_id": "UK-117",
+    "region": "uk",
+    "address": "17 Oak Street, Cotham",
+    "price": 279000,
+    "type": "Studio apartment",
+    "bedrooms": 1,
+    "commute_mins": 13,
+    "match_score": 90,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "Modern",
+      "Compact"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Broadlands Academy",
+      "type": "secondary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Parson Street",
+      "walk_mins": 13
+    },
+    "parking": null,
+    "garden_sqm": 0,
+    "build_year": 1926,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "very quiet",
+    "epc_rating": "B"
+  },
+  {
+    "listing_id": "UK-118",
+    "region": "uk",
+    "address": "89 Cambridge Road, Cotham",
+    "price": 378000,
+    "type": "Victorian terrace",
+    "bedrooms": 2,
+    "commute_mins": 20,
+    "match_score": 81,
+    "tags": [
+      "Within budget",
+      "Near station",
+      "Character",
+      "Period features"
+    ],
+    "school_rating": "Outstanding",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "St Mary's Primary",
+      "type": "primary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Bedminster",
+      "walk_mins": 5
+    },
+    "parking": "underground",
+    "garden_sqm": 60,
+    "build_year": 1880,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby",
+    "epc_rating": "D"
+  },
+  {
+    "listing_id": "UK-119",
+    "region": "uk",
+    "address": "14 Albert Road, Cotham",
+    "price": 418000,
+    "type": "Maisonette",
+    "bedrooms": 3,
+    "commute_mins": 11,
+    "match_score": 75,
+    "tags": [
+      "Period features",
+      "Garden",
+      "Quiet street"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Bishop Road Primary",
+      "type": "primary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Bath Spa",
+      "walk_mins": 8
+    },
+    "parking": "street",
+    "garden_sqm": 20,
+    "build_year": 1899,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "moderate",
+    "epc_rating": "D"
+  },
+  {
+    "listing_id": "UK-120",
+    "region": "uk",
+    "address": "13 Oxford Lane, Cotham",
+    "price": 496000,
+    "type": "New build house",
+    "bedrooms": 3,
+    "commute_mins": 11,
+    "match_score": 96,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Quiet street",
+      "Renovated"
+    ],
+    "school_rating": "Outstanding",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "St Mary's Primary",
+      "type": "primary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Redland",
+      "walk_mins": 16
+    },
+    "parking": null,
+    "garden_sqm": 150,
+    "build_year": 1972,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "quiet street",
+    "epc_rating": "C"
+  },
+  {
+    "listing_id": "UK-121",
+    "region": "uk",
+    "address": "24 Oxford Way, Cotham",
+    "price": 526000,
+    "type": "New build house",
+    "bedrooms": 3,
+    "commute_mins": 15,
+    "match_score": 88,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Schools",
+      "Views"
+    ],
+    "school_rating": "Outstanding",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Cotham School",
+      "type": "secondary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Bristol Temple Meads",
+      "walk_mins": 6
+    },
+    "parking": "garage",
+    "garden_sqm": 60,
+    "build_year": 1891,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby",
+    "epc_rating": "C"
+  },
+  {
+    "listing_id": "UK-122",
+    "region": "uk",
+    "address": "39 Oxford Road, Cotham",
+    "price": 596000,
+    "type": "Barn conversion",
+    "bedrooms": 4,
+    "commute_mins": 47,
+    "match_score": 67,
+    "tags": [
+      "Above budget",
+      "Period features",
+      "Garden",
+      "Pool"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "St Mary's Primary",
+      "type": "primary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Oldfield Park",
+      "walk_mins": 10
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 600,
+    "build_year": 2012,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "quiet residential",
+    "epc_rating": "A"
+  },
+  {
+    "listing_id": "UK-123",
+    "region": "uk",
+    "address": "71 Queens Way, Filton",
+    "price": 175000,
+    "type": "Terraced house",
+    "bedrooms": 1,
+    "commute_mins": 32,
+    "match_score": 98,
+    "tags": [
+      "Within budget",
+      "First home",
+      "Modern",
+      "Low maintenance"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "St John's Primary",
+      "type": "primary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Parson Street",
+      "walk_mins": 7
+    },
+    "parking": null,
+    "garden_sqm": 0,
+    "build_year": 2013,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "main road nearby",
+    "epc_rating": "B"
+  },
+  {
+    "listing_id": "UK-124",
+    "region": "uk",
+    "address": "51 Albert Walk, Filton",
+    "price": 187000,
+    "type": "Modern flat",
+    "bedrooms": 1,
+    "commute_mins": 31,
+    "match_score": 80,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Low maintenance",
+      "Energy efficient"
+    ],
+    "school_rating": "Outstanding",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Cotham School",
+      "type": "secondary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Parson Street",
+      "walk_mins": 18
+    },
+    "parking": "underground",
+    "garden_sqm": 15,
+    "build_year": 2001,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "quiet street",
+    "epc_rating": "C"
+  },
+  {
+    "listing_id": "UK-125",
+    "region": "uk",
+    "address": "95 Hill Grove, Filton",
+    "price": 272000,
+    "type": "End terrace",
+    "bedrooms": 3,
+    "commute_mins": 19,
+    "match_score": 88,
+    "tags": [
+      "Within budget",
+      "Character",
+      "Period features",
+      "Garden"
+    ],
+    "school_rating": "Outstanding",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Broadlands Academy",
+      "type": "secondary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Montpelier",
+      "walk_mins": 13
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 80,
+    "build_year": 1920,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "very quiet",
+    "epc_rating": "D"
+  },
+  {
+    "listing_id": "UK-126",
+    "region": "uk",
+    "address": "88 Kings Lane, Filton",
+    "price": 258000,
+    "type": "Victorian terrace",
+    "bedrooms": 2,
+    "commute_mins": 20,
+    "match_score": 88,
+    "tags": [
+      "Within budget",
+      "Near station",
+      "Parking",
+      "Character"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Cotham School",
+      "type": "secondary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Nailsea & Backwell",
+      "walk_mins": 14
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 80,
+    "build_year": 1994,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "very quiet",
+    "epc_rating": "C"
+  },
+  {
+    "listing_id": "UK-127",
+    "region": "uk",
+    "address": "61 Mill Walk, Filton",
+    "price": 327000,
+    "type": "Period conversion",
+    "bedrooms": 3,
+    "commute_mins": 8,
+    "match_score": 76,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Parking",
+      "Renovated"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Broadlands Academy",
+      "type": "secondary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Bath Spa",
+      "walk_mins": 10
+    },
+    "parking": null,
+    "garden_sqm": 60,
+    "build_year": 1937,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 2",
+    "noise": "moderate",
+    "epc_rating": "C"
+  },
+  {
+    "listing_id": "UK-128",
+    "region": "uk",
+    "address": "9 Queens Way, Filton",
+    "price": 346000,
+    "type": "New build house",
+    "bedrooms": 4,
+    "commute_mins": 34,
+    "match_score": 85,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Quiet street",
+      "Garage"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Cotham School",
+      "type": "secondary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Oldfield Park",
+      "walk_mins": 6
+    },
+    "parking": "driveway",
+    "garden_sqm": 60,
+    "build_year": 1956,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "very quiet",
+    "epc_rating": "B"
+  },
+  {
+    "listing_id": "UK-129",
+    "region": "uk",
+    "address": "117 Cambridge Drive, Filton",
+    "price": 493000,
+    "type": "Country house",
+    "bedrooms": 5,
+    "commute_mins": 23,
+    "match_score": 97,
+    "tags": [
+      "Above budget",
+      "Architect-designed",
+      "Garden",
+      "Period features"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Cotham School",
+      "type": "secondary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Parson Street",
+      "walk_mins": 15
+    },
+    "parking": "street",
+    "garden_sqm": 600,
+    "build_year": 2022,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet street",
+    "epc_rating": "D"
+  },
+  {
+    "listing_id": "UK-130",
+    "region": "uk",
+    "address": "7 Meadow Court, Filton",
+    "price": 438000,
+    "type": "Barn conversion",
+    "bedrooms": 4,
+    "commute_mins": 27,
+    "match_score": 69,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Gated",
+      "Period features"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Redfield Edge Primary",
+      "type": "primary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Montpelier",
+      "walk_mins": 13
+    },
+    "parking": "street",
+    "garden_sqm": 600,
+    "build_year": 2008,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "very quiet",
+    "epc_rating": "C"
+  },
+  {
+    "listing_id": "UK-131",
+    "region": "uk",
+    "address": "58 High Close, Totterdown",
+    "price": 207000,
+    "type": "Terraced house",
+    "bedrooms": 1,
+    "commute_mins": 41,
+    "match_score": 75,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Energy efficient",
+      "Low maintenance"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Bishop Road Primary",
+      "type": "primary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Clifton Down",
+      "walk_mins": 8
+    },
+    "parking": "street",
+    "garden_sqm": 0,
+    "build_year": 2005,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "very quiet",
+    "epc_rating": "D"
+  },
+  {
+    "listing_id": "UK-132",
+    "region": "uk",
+    "address": "40 Station Street, Totterdown",
+    "price": 249000,
+    "type": "Studio apartment",
+    "bedrooms": 2,
+    "commute_mins": 7,
+    "match_score": 89,
+    "tags": [
+      "Within budget",
+      "First home",
+      "Low maintenance",
+      "Compact"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Redfield Edge Primary",
+      "type": "primary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Bedminster",
+      "walk_mins": 13
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 0,
+    "build_year": 1958,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet street",
+    "epc_rating": "C"
+  },
+  {
+    "listing_id": "UK-133",
+    "region": "uk",
+    "address": "16 Elm Way, Totterdown",
+    "price": 337000,
+    "type": "Maisonette",
+    "bedrooms": 3,
+    "commute_mins": 36,
+    "match_score": 89,
+    "tags": [
+      "Within budget",
+      "Garden",
+      "Parking",
+      "Quiet street"
+    ],
+    "school_rating": "Requires Improvement",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "St Mary's Primary",
+      "type": "primary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Redland",
+      "walk_mins": 15
+    },
+    "parking": "driveway",
+    "garden_sqm": 40,
+    "build_year": 2016,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "very quiet",
+    "epc_rating": "A"
+  },
+  {
+    "listing_id": "UK-134",
+    "region": "uk",
+    "address": "85 Queens Place, Totterdown",
+    "price": 340000,
+    "type": "Victorian terrace",
+    "bedrooms": 2,
+    "commute_mins": 29,
+    "match_score": 73,
+    "tags": [
+      "Within budget",
+      "Near station",
+      "Parking",
+      "Quiet street"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "St John's Primary",
+      "type": "primary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Oldfield Park",
+      "walk_mins": 18
+    },
+    "parking": null,
+    "garden_sqm": 60,
+    "build_year": 2010,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "moderate",
+    "epc_rating": "A"
+  },
+  {
+    "listing_id": "UK-135",
+    "region": "uk",
+    "address": "2 Church Drive, Totterdown",
+    "price": 427000,
+    "type": "New build house",
+    "bedrooms": 4,
+    "commute_mins": 27,
+    "match_score": 72,
+    "tags": [
+      "Above budget",
+      "Quiet street",
+      "Schools",
+      "Parking"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Fairfield High",
+      "type": "secondary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Montpelier",
+      "walk_mins": 4
+    },
+    "parking": "underground",
+    "garden_sqm": 100,
+    "build_year": 2006,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "very quiet",
+    "epc_rating": "A"
+  },
+  {
+    "listing_id": "UK-136",
+    "region": "uk",
+    "address": "13 Elm Court, Totterdown",
+    "price": 440000,
+    "type": "Detached house",
+    "bedrooms": 4,
+    "commute_mins": 21,
+    "match_score": 65,
+    "tags": [
+      "Above budget",
+      "Renovated",
+      "Garden",
+      "Garage"
+    ],
+    "school_rating": "Outstanding",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Bishop Road Primary",
+      "type": "primary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Keynsham",
+      "walk_mins": 8
+    },
+    "parking": "underground",
+    "garden_sqm": 200,
+    "build_year": 1923,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "main road nearby",
+    "epc_rating": "C"
+  },
+  {
+    "listing_id": "UK-137",
+    "region": "uk",
+    "address": "109 Station Street, Totterdown",
+    "price": 595000,
+    "type": "Detached villa",
+    "bedrooms": 4,
+    "commute_mins": 30,
+    "match_score": 91,
+    "tags": [
+      "Above budget",
+      "Architect-designed",
+      "Pool",
+      "Gated"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Fairfield High",
+      "type": "secondary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Nailsea & Backwell",
+      "walk_mins": 15
+    },
+    "parking": "garage",
+    "garden_sqm": 150,
+    "build_year": 2025,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "very quiet",
+    "epc_rating": "D"
+  },
+  {
+    "listing_id": "UK-138",
+    "region": "uk",
+    "address": "85 Kings Gardens, Totterdown",
+    "price": 642000,
+    "type": "Detached villa",
+    "bedrooms": 4,
+    "commute_mins": 31,
+    "match_score": 95,
+    "tags": [
+      "Above budget",
+      "Architect-designed",
+      "Views",
+      "Garden"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Bishop Road Primary",
+      "type": "primary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Keynsham",
+      "walk_mins": 11
+    },
+    "parking": "underground",
+    "garden_sqm": 600,
+    "build_year": 1978,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 2",
+    "noise": "very quiet",
+    "epc_rating": "A"
+  },
+  {
+    "listing_id": "UK-139",
+    "region": "uk",
+    "address": "59 Meadow Grove, Horfield",
+    "price": 223000,
+    "type": "Terraced house",
+    "bedrooms": 2,
+    "commute_mins": 36,
+    "match_score": 93,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Low maintenance",
+      "Modern"
+    ],
+    "school_rating": "Outstanding",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "St Mary's Primary",
+      "type": "primary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Redland",
+      "walk_mins": 11
+    },
+    "parking": "garage",
+    "garden_sqm": 15,
+    "build_year": 1994,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "main road nearby",
+    "epc_rating": "A"
+  },
+  {
+    "listing_id": "UK-140",
+    "region": "uk",
+    "address": "15 Kings Road, Horfield",
+    "price": 212000,
+    "type": "Studio apartment",
+    "bedrooms": 1,
+    "commute_mins": 37,
+    "match_score": 65,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Low maintenance",
+      "Energy efficient"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Redfield Edge Primary",
+      "type": "primary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Nailsea & Backwell",
+      "walk_mins": 14
+    },
+    "parking": "driveway",
+    "garden_sqm": 10,
+    "build_year": 1954,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "moderate",
+    "epc_rating": "A"
+  },
+  {
+    "listing_id": "UK-141",
+    "region": "uk",
+    "address": "119 Meadow Drive, Horfield",
+    "price": 274000,
+    "type": "Edwardian semi",
+    "bedrooms": 2,
+    "commute_mins": 21,
+    "match_score": 72,
+    "tags": [
+      "Within budget",
+      "Parking",
+      "Period features",
+      "Near station"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Redfield Edge Primary",
+      "type": "primary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Redland",
+      "walk_mins": 15
+    },
+    "parking": "garage",
+    "garden_sqm": 20,
+    "build_year": 2009,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "quiet street",
+    "epc_rating": "A"
+  },
+  {
+    "listing_id": "UK-142",
+    "region": "uk",
+    "address": "58 Mill Mews, Horfield",
+    "price": 315000,
+    "type": "Maisonette",
+    "bedrooms": 2,
+    "commute_mins": 11,
+    "match_score": 73,
+    "tags": [
+      "Within budget",
+      "Period features",
+      "Quiet street",
+      "Parking"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Fairfield High",
+      "type": "secondary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Bath Spa",
+      "walk_mins": 15
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 80,
+    "build_year": 2011,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 2",
+    "noise": "moderate",
+    "epc_rating": "B"
+  },
+  {
+    "listing_id": "UK-143",
+    "region": "uk",
+    "address": "4 Mill Terrace, Horfield",
+    "price": 365000,
+    "type": "Period conversion",
+    "bedrooms": 3,
+    "commute_mins": 50,
+    "match_score": 68,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Renovated",
+      "Quiet street"
+    ],
+    "school_rating": "Requires Improvement",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "St John's Primary",
+      "type": "primary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Bedminster",
+      "walk_mins": 16
+    },
+    "parking": null,
+    "garden_sqm": 60,
+    "build_year": 1931,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "moderate",
+    "epc_rating": "C"
+  },
+  {
+    "listing_id": "UK-144",
+    "region": "uk",
+    "address": "101 Albert Drive, Horfield",
+    "price": 377000,
+    "type": "Detached house",
+    "bedrooms": 3,
+    "commute_mins": 33,
+    "match_score": 68,
+    "tags": [
+      "Above budget",
+      "Parking",
+      "Quiet street",
+      "Garage"
+    ],
+    "school_rating": "Outstanding",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "St John's Primary",
+      "type": "primary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Bath Spa",
+      "walk_mins": 15
+    },
+    "parking": "underground",
+    "garden_sqm": 200,
+    "build_year": 1944,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby",
+    "epc_rating": "B"
+  },
+  {
+    "listing_id": "UK-145",
+    "region": "uk",
+    "address": "75 Queens Court, Horfield",
+    "price": 565000,
+    "type": "Barn conversion",
+    "bedrooms": 5,
+    "commute_mins": 16,
+    "match_score": 65,
+    "tags": [
+      "Above budget",
+      "Pool",
+      "Garden",
+      "Gated"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "St John's Primary",
+      "type": "primary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Clifton Down",
+      "walk_mins": 6
+    },
+    "parking": "garage",
+    "garden_sqm": 250,
+    "build_year": 1919,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "moderate",
+    "epc_rating": "A"
+  },
+  {
+    "listing_id": "UK-146",
+    "region": "uk",
+    "address": "43 Victoria Way, Whitchurch",
+    "price": 195000,
+    "type": "Converted flat",
+    "bedrooms": 1,
+    "commute_mins": 38,
+    "match_score": 78,
+    "tags": [
+      "Within budget",
+      "First home",
+      "Energy efficient",
+      "Compact"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "St John's Primary",
+      "type": "primary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Oldfield Park",
+      "walk_mins": 16
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 10,
+    "build_year": 2001,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "quiet street",
+    "epc_rating": "C"
+  },
+  {
+    "listing_id": "UK-147",
+    "region": "uk",
+    "address": "115 High Drive, Whitchurch",
+    "price": 205000,
+    "type": "Terraced house",
+    "bedrooms": 1,
+    "commute_mins": 29,
+    "match_score": 85,
+    "tags": [
+      "Within budget",
+      "First home",
+      "Modern",
+      "Energy efficient"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Cotham School",
+      "type": "secondary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Oldfield Park",
+      "walk_mins": 3
+    },
+    "parking": null,
+    "garden_sqm": 15,
+    "build_year": 1904,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 2",
+    "noise": "very quiet",
+    "epc_rating": "A"
+  },
+  {
+    "listing_id": "UK-148",
+    "region": "uk",
+    "address": "102 Valley Close, Whitchurch",
+    "price": 274000,
+    "type": "Edwardian semi",
+    "bedrooms": 3,
+    "commute_mins": 39,
+    "match_score": 69,
+    "tags": [
+      "Within budget",
+      "Period features",
+      "Character",
+      "Garden"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Fairfield High",
+      "type": "secondary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Bristol Temple Meads",
+      "walk_mins": 3
+    },
+    "parking": "street",
+    "garden_sqm": 20,
+    "build_year": 1946,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby",
+    "epc_rating": "D"
+  },
+  {
+    "listing_id": "UK-149",
+    "region": "uk",
+    "address": "106 Oak Drive, Whitchurch",
+    "price": 280000,
+    "type": "Victorian terrace",
+    "bedrooms": 2,
+    "commute_mins": 42,
+    "match_score": 95,
+    "tags": [
+      "Within budget",
+      "Character",
+      "Near station",
+      "Garden"
+    ],
+    "school_rating": "Outstanding",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Wellsway School",
+      "type": "secondary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Bristol Temple Meads",
+      "walk_mins": 6
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 80,
+    "build_year": 1936,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "very quiet",
+    "epc_rating": "C"
+  },
+  {
+    "listing_id": "UK-150",
+    "region": "uk",
+    "address": "24 Forest Avenue, Whitchurch",
+    "price": 375000,
+    "type": "Georgian terrace",
+    "bedrooms": 3,
+    "commute_mins": 12,
+    "match_score": 81,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Parking",
+      "Renovated"
+    ],
+    "school_rating": "Outstanding",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Wellsway School",
+      "type": "secondary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Keynsham",
+      "walk_mins": 5
+    },
+    "parking": null,
+    "garden_sqm": 100,
+    "build_year": 1926,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "very quiet",
+    "epc_rating": "D"
+  },
+  {
+    "listing_id": "UK-151",
+    "region": "uk",
+    "address": "41 Harbour Grove, Whitchurch",
+    "price": 371000,
+    "type": "Detached house",
+    "bedrooms": 4,
+    "commute_mins": 17,
+    "match_score": 86,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Renovated",
+      "Parking"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Bishop Road Primary",
+      "type": "primary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Bedminster",
+      "walk_mins": 7
+    },
+    "parking": "underground",
+    "garden_sqm": 60,
+    "build_year": 1958,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "very quiet",
+    "epc_rating": "C"
+  },
+  {
+    "listing_id": "UK-152",
+    "region": "uk",
+    "address": "100 River Close, Whitchurch",
+    "price": 500000,
+    "type": "Country house",
+    "bedrooms": 4,
+    "commute_mins": 19,
+    "match_score": 71,
+    "tags": [
+      "Above budget",
+      "Architect-designed",
+      "Gated",
+      "Views"
+    ],
+    "school_rating": "Outstanding",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Fairfield High",
+      "type": "secondary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Montpelier",
+      "walk_mins": 7
+    },
+    "parking": "underground",
+    "garden_sqm": 400,
+    "build_year": 1900,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "very quiet",
+    "epc_rating": "B"
+  },
+  {
+    "listing_id": "UK-153",
+    "region": "uk",
+    "address": "60 Hill Place, Whitchurch",
+    "price": 473000,
+    "type": "Detached villa",
+    "bedrooms": 5,
+    "commute_mins": 42,
+    "match_score": 70,
+    "tags": [
+      "Above budget",
+      "Architect-designed",
+      "Garage",
+      "Views"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Redfield Edge Primary",
+      "type": "primary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Keynsham",
+      "walk_mins": 18
+    },
+    "parking": "driveway",
+    "garden_sqm": 250,
+    "build_year": 2008,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "very quiet",
+    "epc_rating": "B"
+  }
+]

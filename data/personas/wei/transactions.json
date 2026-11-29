@@ -1,0 +1,1325 @@
+[
+  {
+    "date": "2026-03-25",
+    "amount": 5520.0,
+    "category": "salary",
+    "merchant": "GRAB HOLDINGS PTE LTD",
+    "recurring": true,
+    "description": "Monthly salary",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-03-02",
+    "amount": -2500.0,
+    "category": "savings_transfer",
+    "merchant": "OCBC 360 SAVINGS",
+    "recurring": true,
+    "description": "Savings transfer",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-03",
+    "amount": -89.0,
+    "category": "fitness",
+    "merchant": "ANYTIME FITNESS TOAPAYOH",
+    "recurring": true,
+    "description": "Gym membership",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-04",
+    "amount": -45.9,
+    "category": "subscription",
+    "merchant": "SINGTEL MOBILE",
+    "recurring": true,
+    "description": "Phone plan",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-04",
+    "amount": -12.98,
+    "category": "subscription",
+    "merchant": "NETFLIX SG",
+    "recurring": true,
+    "description": "Streaming",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-05",
+    "amount": -150.0,
+    "category": "utilities",
+    "merchant": "SP GROUP",
+    "recurring": true,
+    "description": "Utilities",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-06",
+    "amount": -120.0,
+    "category": "insurance",
+    "merchant": "AIA SINGAPORE",
+    "recurring": true,
+    "description": "Life insurance",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-06",
+    "amount": -60.0,
+    "category": "insurance",
+    "merchant": "NTUC INCOME",
+    "recurring": true,
+    "description": "Car insurance",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-02",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-03",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-04",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-05",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-06",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-09",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-10",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-11",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-12",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-13",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-16",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-17",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-18",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-19",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-20",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-23",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-24",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-25",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-26",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-27",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-03",
+    "amount": -4.5,
+    "category": "cafe",
+    "merchant": "COMMON MAN COFFEE",
+    "recurring": false,
+    "description": "Kopi/coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-05",
+    "amount": -6.5,
+    "category": "cafe",
+    "merchant": "COMMON MAN COFFEE",
+    "recurring": false,
+    "description": "Kopi/coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-07",
+    "amount": -5.5,
+    "category": "cafe",
+    "merchant": "TIONG HOON KOPI",
+    "recurring": false,
+    "description": "Kopi/coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-09",
+    "amount": -4.5,
+    "category": "cafe",
+    "merchant": "COMMON MAN COFFEE",
+    "recurring": false,
+    "description": "Kopi/coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-11",
+    "amount": -6.5,
+    "category": "cafe",
+    "merchant": "COMMON MAN COFFEE",
+    "recurring": false,
+    "description": "Kopi/coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-13",
+    "amount": -5.5,
+    "category": "cafe",
+    "merchant": "NYLON COFFEE",
+    "recurring": false,
+    "description": "Kopi/coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-17",
+    "amount": -6.5,
+    "category": "cafe",
+    "merchant": "NYLON COFFEE",
+    "recurring": false,
+    "description": "Kopi/coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-19",
+    "amount": -5.5,
+    "category": "cafe",
+    "merchant": "DUTCH COLONY",
+    "recurring": false,
+    "description": "Kopi/coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-21",
+    "amount": -4.5,
+    "category": "cafe",
+    "merchant": "NYLON COFFEE",
+    "recurring": false,
+    "description": "Kopi/coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-23",
+    "amount": -6.5,
+    "category": "cafe",
+    "merchant": "NYLON COFFEE",
+    "recurring": false,
+    "description": "Kopi/coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-25",
+    "amount": -5.5,
+    "category": "cafe",
+    "merchant": "COMMON MAN COFFEE",
+    "recurring": false,
+    "description": "Kopi/coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-27",
+    "amount": -4.5,
+    "category": "cafe",
+    "merchant": "COMMON MAN COFFEE",
+    "recurring": false,
+    "description": "Kopi/coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-02",
+    "amount": -10,
+    "category": "dining",
+    "merchant": "TIAN TIAN CHICKEN RICE",
+    "recurring": false,
+    "description": "Hawker food",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-05",
+    "amount": -8,
+    "category": "dining",
+    "merchant": "MAXWELL FOOD CENTRE",
+    "recurring": false,
+    "description": "Hawker food",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-08",
+    "amount": -11,
+    "category": "dining",
+    "merchant": "OLD AIRPORT RD FC",
+    "recurring": false,
+    "description": "Hawker food",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-11",
+    "amount": -9,
+    "category": "dining",
+    "merchant": "OLD AIRPORT RD FC",
+    "recurring": false,
+    "description": "Hawker food",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-14",
+    "amount": -12,
+    "category": "dining",
+    "merchant": "MAXWELL FOOD CENTRE",
+    "recurring": false,
+    "description": "Hawker food",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-17",
+    "amount": -10,
+    "category": "dining",
+    "merchant": "LIAO FAN HAWKER",
+    "recurring": false,
+    "description": "Hawker food",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-20",
+    "amount": -8,
+    "category": "dining",
+    "merchant": "MAXWELL FOOD CENTRE",
+    "recurring": false,
+    "description": "Hawker food",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-23",
+    "amount": -11,
+    "category": "dining",
+    "merchant": "TIAN TIAN CHICKEN RICE",
+    "recurring": false,
+    "description": "Hawker food",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-26",
+    "amount": -9,
+    "category": "dining",
+    "merchant": "TIAN TIAN CHICKEN RICE",
+    "recurring": false,
+    "description": "Hawker food",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-25",
+    "amount": 5520.0,
+    "category": "salary",
+    "merchant": "GRAB HOLDINGS PTE LTD",
+    "recurring": true,
+    "description": "Monthly salary",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-04-02",
+    "amount": -2500.0,
+    "category": "savings_transfer",
+    "merchant": "OCBC 360 SAVINGS",
+    "recurring": true,
+    "description": "Savings transfer",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-03",
+    "amount": -89.0,
+    "category": "fitness",
+    "merchant": "ANYTIME FITNESS TOAPAYOH",
+    "recurring": true,
+    "description": "Gym membership",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-04",
+    "amount": -45.9,
+    "category": "subscription",
+    "merchant": "SINGTEL MOBILE",
+    "recurring": true,
+    "description": "Phone plan",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-04",
+    "amount": -12.98,
+    "category": "subscription",
+    "merchant": "NETFLIX SG",
+    "recurring": true,
+    "description": "Streaming",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-05",
+    "amount": -150.0,
+    "category": "utilities",
+    "merchant": "SP GROUP",
+    "recurring": true,
+    "description": "Utilities",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-06",
+    "amount": -120.0,
+    "category": "insurance",
+    "merchant": "AIA SINGAPORE",
+    "recurring": true,
+    "description": "Life insurance",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-06",
+    "amount": -60.0,
+    "category": "insurance",
+    "merchant": "NTUC INCOME",
+    "recurring": true,
+    "description": "Car insurance",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-01",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-02",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-03",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-06",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-07",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-08",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-09",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-10",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-13",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-14",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-15",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-16",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-17",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-20",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-21",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-22",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-23",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-24",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-27",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-28",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-01",
+    "amount": -5.5,
+    "category": "cafe",
+    "merchant": "TIONG HOON KOPI",
+    "recurring": false,
+    "description": "Kopi/coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-03",
+    "amount": -4.5,
+    "category": "cafe",
+    "merchant": "DUTCH COLONY",
+    "recurring": false,
+    "description": "Kopi/coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-07",
+    "amount": -5.5,
+    "category": "cafe",
+    "merchant": "COMMON MAN COFFEE",
+    "recurring": false,
+    "description": "Kopi/coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-09",
+    "amount": -4.5,
+    "category": "cafe",
+    "merchant": "NYLON COFFEE",
+    "recurring": false,
+    "description": "Kopi/coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-11",
+    "amount": -6.5,
+    "category": "cafe",
+    "merchant": "DUTCH COLONY",
+    "recurring": false,
+    "description": "Kopi/coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-13",
+    "amount": -5.5,
+    "category": "cafe",
+    "merchant": "TIONG HOON KOPI",
+    "recurring": false,
+    "description": "Kopi/coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-15",
+    "amount": -4.5,
+    "category": "cafe",
+    "merchant": "NYLON COFFEE",
+    "recurring": false,
+    "description": "Kopi/coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-17",
+    "amount": -6.5,
+    "category": "cafe",
+    "merchant": "COMMON MAN COFFEE",
+    "recurring": false,
+    "description": "Kopi/coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-21",
+    "amount": -4.5,
+    "category": "cafe",
+    "merchant": "TIONG HOON KOPI",
+    "recurring": false,
+    "description": "Kopi/coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-23",
+    "amount": -6.5,
+    "category": "cafe",
+    "merchant": "TIONG HOON KOPI",
+    "recurring": false,
+    "description": "Kopi/coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-25",
+    "amount": -5.5,
+    "category": "cafe",
+    "merchant": "TIONG HOON KOPI",
+    "recurring": false,
+    "description": "Kopi/coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-27",
+    "amount": -4.5,
+    "category": "cafe",
+    "merchant": "COMMON MAN COFFEE",
+    "recurring": false,
+    "description": "Kopi/coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-02",
+    "amount": -10,
+    "category": "dining",
+    "merchant": "MAXWELL FOOD CENTRE",
+    "recurring": false,
+    "description": "Hawker food",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-05",
+    "amount": -8,
+    "category": "dining",
+    "merchant": "MAXWELL FOOD CENTRE",
+    "recurring": false,
+    "description": "Hawker food",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-08",
+    "amount": -11,
+    "category": "dining",
+    "merchant": "TIAN TIAN CHICKEN RICE",
+    "recurring": false,
+    "description": "Hawker food",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-11",
+    "amount": -9,
+    "category": "dining",
+    "merchant": "OLD AIRPORT RD FC",
+    "recurring": false,
+    "description": "Hawker food",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-14",
+    "amount": -12,
+    "category": "dining",
+    "merchant": "TIAN TIAN CHICKEN RICE",
+    "recurring": false,
+    "description": "Hawker food",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-17",
+    "amount": -10,
+    "category": "dining",
+    "merchant": "MAXWELL FOOD CENTRE",
+    "recurring": false,
+    "description": "Hawker food",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-20",
+    "amount": -8,
+    "category": "dining",
+    "merchant": "LIAO FAN HAWKER",
+    "recurring": false,
+    "description": "Hawker food",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-23",
+    "amount": -11,
+    "category": "dining",
+    "merchant": "TIAN TIAN CHICKEN RICE",
+    "recurring": false,
+    "description": "Hawker food",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-26",
+    "amount": -9,
+    "category": "dining",
+    "merchant": "TIAN TIAN CHICKEN RICE",
+    "recurring": false,
+    "description": "Hawker food",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-25",
+    "amount": 5520.0,
+    "category": "salary",
+    "merchant": "GRAB HOLDINGS PTE LTD",
+    "recurring": true,
+    "description": "Monthly salary",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-05-02",
+    "amount": -2500.0,
+    "category": "savings_transfer",
+    "merchant": "OCBC 360 SAVINGS",
+    "recurring": true,
+    "description": "Savings transfer",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-03",
+    "amount": -89.0,
+    "category": "fitness",
+    "merchant": "ANYTIME FITNESS TOAPAYOH",
+    "recurring": true,
+    "description": "Gym membership",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-04",
+    "amount": -45.9,
+    "category": "subscription",
+    "merchant": "SINGTEL MOBILE",
+    "recurring": true,
+    "description": "Phone plan",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-04",
+    "amount": -12.98,
+    "category": "subscription",
+    "merchant": "NETFLIX SG",
+    "recurring": true,
+    "description": "Streaming",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-05",
+    "amount": -150.0,
+    "category": "utilities",
+    "merchant": "SP GROUP",
+    "recurring": true,
+    "description": "Utilities",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-06",
+    "amount": -120.0,
+    "category": "insurance",
+    "merchant": "AIA SINGAPORE",
+    "recurring": true,
+    "description": "Life insurance",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-06",
+    "amount": -60.0,
+    "category": "insurance",
+    "merchant": "NTUC INCOME",
+    "recurring": true,
+    "description": "Car insurance",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-01",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-04",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-05",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-06",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-07",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-08",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-11",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-12",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-13",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-14",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-15",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-18",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-19",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-20",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-21",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-22",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-25",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-26",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-27",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-28",
+    "amount": -2.1,
+    "category": "transport",
+    "merchant": "EZ-LINK MRT",
+    "recurring": false,
+    "description": "MRT to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-01",
+    "amount": -5.5,
+    "category": "cafe",
+    "merchant": "NYLON COFFEE",
+    "recurring": false,
+    "description": "Kopi/coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-05",
+    "amount": -6.5,
+    "category": "cafe",
+    "merchant": "TIONG HOON KOPI",
+    "recurring": false,
+    "description": "Kopi/coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-07",
+    "amount": -5.5,
+    "category": "cafe",
+    "merchant": "NYLON COFFEE",
+    "recurring": false,
+    "description": "Kopi/coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-09",
+    "amount": -4.5,
+    "category": "cafe",
+    "merchant": "NYLON COFFEE",
+    "recurring": false,
+    "description": "Kopi/coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-11",
+    "amount": -6.5,
+    "category": "cafe",
+    "merchant": "NYLON COFFEE",
+    "recurring": false,
+    "description": "Kopi/coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-13",
+    "amount": -5.5,
+    "category": "cafe",
+    "merchant": "COMMON MAN COFFEE",
+    "recurring": false,
+    "description": "Kopi/coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-15",
+    "amount": -4.5,
+    "category": "cafe",
+    "merchant": "COMMON MAN COFFEE",
+    "recurring": false,
+    "description": "Kopi/coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-19",
+    "amount": -5.5,
+    "category": "cafe",
+    "merchant": "TIONG HOON KOPI",
+    "recurring": false,
+    "description": "Kopi/coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-21",
+    "amount": -4.5,
+    "category": "cafe",
+    "merchant": "COMMON MAN COFFEE",
+    "recurring": false,
+    "description": "Kopi/coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-23",
+    "amount": -6.5,
+    "category": "cafe",
+    "merchant": "DUTCH COLONY",
+    "recurring": false,
+    "description": "Kopi/coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-25",
+    "amount": -5.5,
+    "category": "cafe",
+    "merchant": "COMMON MAN COFFEE",
+    "recurring": false,
+    "description": "Kopi/coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-27",
+    "amount": -4.5,
+    "category": "cafe",
+    "merchant": "DUTCH COLONY",
+    "recurring": false,
+    "description": "Kopi/coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-02",
+    "amount": -10,
+    "category": "dining",
+    "merchant": "LIAO FAN HAWKER",
+    "recurring": false,
+    "description": "Hawker food",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-05",
+    "amount": -8,
+    "category": "dining",
+    "merchant": "TIAN TIAN CHICKEN RICE",
+    "recurring": false,
+    "description": "Hawker food",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-08",
+    "amount": -11,
+    "category": "dining",
+    "merchant": "MAXWELL FOOD CENTRE",
+    "recurring": false,
+    "description": "Hawker food",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-11",
+    "amount": -9,
+    "category": "dining",
+    "merchant": "OLD AIRPORT RD FC",
+    "recurring": false,
+    "description": "Hawker food",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-14",
+    "amount": -12,
+    "category": "dining",
+    "merchant": "MAXWELL FOOD CENTRE",
+    "recurring": false,
+    "description": "Hawker food",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-17",
+    "amount": -10,
+    "category": "dining",
+    "merchant": "OLD AIRPORT RD FC",
+    "recurring": false,
+    "description": "Hawker food",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-20",
+    "amount": -8,
+    "category": "dining",
+    "merchant": "TIAN TIAN CHICKEN RICE",
+    "recurring": false,
+    "description": "Hawker food",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-23",
+    "amount": -11,
+    "category": "dining",
+    "merchant": "LIAO FAN HAWKER",
+    "recurring": false,
+    "description": "Hawker food",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-26",
+    "amount": -9,
+    "category": "dining",
+    "merchant": "TIAN TIAN CHICKEN RICE",
+    "recurring": false,
+    "description": "Hawker food",
+    "transaction_type": "DEBIT"
+  }
+]

@@ -1,0 +1,11 @@
+*.js
+!jest.config.js
+*.d.ts
+node_modules
+
+# CDK asset staging and synthesized output
+cdk.out
+cdk.context.json
+
+# Vendored python deps staged during bundling
+lib/**/vendor

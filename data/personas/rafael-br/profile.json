@@ -1,0 +1,84 @@
+{
+  "id": "rafael-br",
+  "short_name": "Rafael",
+  "region": "br",
+  "situation": "Tech professional, first apartment in São Paulo",
+  "ob_data": {
+    "readiness": {
+      "score": 70,
+      "agent_message": "Connected via Open Finance Brasil. Your income is strong for SP — let's look at what you can access.",
+      "signals": [
+        {
+          "type": "savings",
+          "text": "FGTS balance of R5k available"
+        },
+        {
+          "type": "income",
+          "text": "CLT contract, 13th salary included"
+        }
+      ]
+    },
+    "affordability": {
+      "income": 180000,
+      "income_source": "Open Finance Brasil (Nubank + Itaú)",
+      "savings": 120000,
+      "savings_breakdown": [
+        {
+          "name": "Poupança",
+          "amount": 55000
+        },
+        {
+          "name": "FGTS",
+          "amount": 45000
+        },
+        {
+          "name": "CDB/Renda fixa",
+          "amount": 20000
+        }
+      ],
+      "borrowing_power": 550000,
+      "max_property": 670000,
+      "ltv": 82.1,
+      "monthly_payment": 5800,
+      "dti": 0.3,
+      "credit_score": 780,
+      "credit_band": "Excelente (credit bureau)",
+      "schemes": [
+        "FGTS para entrada",
+        "SBPE taxa fixa (Caixa)",
+        "Minha Casa Minha Vida (not eligible — income too high)"
+      ]
+    },
+    "application": {
+      "status": "ready",
+      "verified": [
+        {
+          "item": "Income: R80,000/yr",
+          "source": "Open Finance Brasil",
+          "icon": "✓"
+        },
+        {
+          "item": "FGTS: R5,000",
+          "source": "Caixa verified",
+          "icon": "✓"
+        }
+      ]
+    },
+    "best_deal": {
+      "rate": 9.99,
+      "type": "SAC (amortização constante)",
+      "monthly": 5800,
+      "total_cost": 1392000,
+      "term": "30-year term",
+      "why_right": [
+        "SAC means payments decrease over time",
+        "FGTS reduces principal on anniversary",
+        "Best SBPE rate for your score"
+      ],
+      "why_beats": [
+        "1.2pp below Itaú standard",
+        "Portabilidade available after 12 months"
+      ]
+    }
+  }
+}

@@ -1,0 +1,20 @@
+[tool.black]
+line-length = 120
+target-version = ["py312"]
+
+[tool.flake8]
+max-line-length = 120
+exclude = [".git", "__pycache__", "node_modules", "data"]
+ignore = ["E501", "W503"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--tb=short -q"
+
+[tool.coverage.run]
+source = ["backend/api", "backend/mcp_server"]
+omit = ["tests/*", "data/*"]
+
+[tool.coverage.report]
+fail_under = 50
+show_missing = true

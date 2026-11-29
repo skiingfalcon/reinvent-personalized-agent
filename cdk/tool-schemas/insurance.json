@@ -1,0 +1,15 @@
+[
+  {
+    "name": "get_insurance_quotes",
+    "description": "Home insurance quotes",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "property_id": {
+          "type": "string",
+          "description": "Property ID"
+        }
+      }
+    }
+  }
+]

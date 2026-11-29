@@ -1,0 +1,142 @@
+{
+  "first_home": {
+    "label": "Buy my first home",
+    "drivers": [
+      {
+        "id": "tired_of_renting",
+        "label": "Tired of renting",
+        "icon": "\ud83d\udd11"
+      },
+      {
+        "id": "starting_family",
+        "label": "Starting a family",
+        "icon": "\ud83d\udc76"
+      },
+      {
+        "id": "relocating",
+        "label": "Relocating for work",
+        "icon": "\u2708\ufe0f"
+      },
+      {
+        "id": "build_wealth",
+        "label": "Want to build wealth",
+        "icon": "\ud83d\udcc8"
+      },
+      {
+        "id": "lease_ending",
+        "label": "Lease ending soon",
+        "icon": "\u23f0"
+      },
+      {
+        "id": "lifestyle_change",
+        "label": "Lifestyle change",
+        "icon": "\ud83c\udf31"
+      }
+    ]
+  },
+  "upgrade": {
+    "label": "Need more space",
+    "drivers": [
+      {
+        "id": "growing_family",
+        "label": "Family is growing",
+        "icon": "\ud83d\udc76"
+      },
+      {
+        "id": "need_garden",
+        "label": "Need outdoor space",
+        "icon": "\ud83c\udf33"
+      },
+      {
+        "id": "better_schools",
+        "label": "Better school catchment",
+        "icon": "\ud83c\udf92"
+      },
+      {
+        "id": "work_from_home",
+        "label": "Need a home office",
+        "icon": "\ud83d\udcbb"
+      },
+      {
+        "id": "neighbourhood",
+        "label": "Want a better area",
+        "icon": "\ud83c\udfd8\ufe0f"
+      },
+      {
+        "id": "equity_grown",
+        "label": "Equity has grown",
+        "icon": "\ud83d\udcc8"
+      }
+    ]
+  },
+  "refinance": {
+    "label": "Get a better deal",
+    "drivers": [
+      {
+        "id": "rate_expiring",
+        "label": "Rate is expiring",
+        "icon": "\u23f0"
+      },
+      {
+        "id": "save_money",
+        "label": "Want to save money",
+        "icon": "\ud83d\udcb0"
+      },
+      {
+        "id": "release_equity",
+        "label": "Release equity",
+        "icon": "\ud83c\udfe6"
+      },
+      {
+        "id": "renovate",
+        "label": "Fund renovations",
+        "icon": "\ud83d\udd28"
+      },
+      {
+        "id": "consolidate",
+        "label": "Consolidate debt",
+        "icon": "\ud83d\udccb"
+      },
+      {
+        "id": "shorter_term",
+        "label": "Pay off sooner",
+        "icon": "\ud83c\udfaf"
+      }
+    ]
+  },
+  "dreaming": {
+    "label": "Thinking about buying someday",
+    "drivers": [
+      {
+        "id": "exploring",
+        "label": "Just exploring options",
+        "icon": "\ud83d\udd0d"
+      },
+      {
+        "id": "saving_up",
+        "label": "Building my deposit",
+        "icon": "\ud83d\udcb0"
+      },
+      {
+        "id": "life_change_coming",
+        "label": "Life change coming",
+        "icon": "\ud83c\udf31"
+      },
+      {
+        "id": "market_watching",
+        "label": "Watching the market",
+        "icon": "\ud83d\udcca"
+      },
+      {
+        "id": "curious",
+        "label": "Curious what I can afford",
+        "icon": "\ud83e\udd14"
+      },
+      {
+        "id": "partner_planning",
+        "label": "Planning with partner",
+        "icon": "\ud83d\udc91"
+      }
+    ]
+  }
+}

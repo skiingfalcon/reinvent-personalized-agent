@@ -1,0 +1,4847 @@
+[
+  {
+    "listing_id": "ES-001",
+    "region": "es",
+    "address": "111 Bay Traves\u00eda, Chamber\u00ed",
+    "price": 344000,
+    "type": "Estudio",
+    "bedrooms": 1,
+    "commute_mins": 30,
+    "match_score": 80,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "Compact",
+      "Low maintenance"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Colegio Retamar",
+      "type": "secondary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Fontana",
+      "walk_mins": 6
+    },
+    "parking": "underground",
+    "garden_sqm": 10,
+    "build_year": 2012,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "ES-002",
+    "region": "es",
+    "address": "15 Queens Plaza, Chamber\u00ed",
+    "price": 418000,
+    "type": "Apartamento",
+    "bedrooms": 1,
+    "commute_mins": 42,
+    "match_score": 84,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "Energy efficient",
+      "Compact"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Colegio Estudio",
+      "type": "secondary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Chamart\u00edn",
+      "walk_mins": 4
+    },
+    "parking": "street",
+    "garden_sqm": 0,
+    "build_year": 1905,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "ES-003",
+    "region": "es",
+    "address": "99 Forest Ronda, Chamber\u00ed",
+    "price": 497000,
+    "type": "Reformado",
+    "bedrooms": 2,
+    "commute_mins": 43,
+    "match_score": 93,
+    "tags": [
+      "Within budget",
+      "Character",
+      "Parking",
+      "Quiet street"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Thau",
+      "type": "secondary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Tribunal",
+      "walk_mins": 12
+    },
+    "parking": null,
+    "garden_sqm": 40,
+    "build_year": 1924,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "ES-004",
+    "region": "es",
+    "address": "52 Albert Avenida, Chamber\u00ed",
+    "price": 530000,
+    "type": "D\u00faplex",
+    "bedrooms": 2,
+    "commute_mins": 20,
+    "match_score": 76,
+    "tags": [
+      "Within budget",
+      "Character",
+      "Quiet street",
+      "Near station"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Colegio Retamar",
+      "type": "secondary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Fontana",
+      "walk_mins": 10
+    },
+    "parking": "garage",
+    "garden_sqm": 80,
+    "build_year": 1974,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 2",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "ES-005",
+    "region": "es",
+    "address": "21 Harbour Ronda, Chamber\u00ed",
+    "price": 634000,
+    "type": "Piso se\u00f1orial",
+    "bedrooms": 3,
+    "commute_mins": 44,
+    "match_score": 82,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Schools",
+      "Renovated"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Colegio Retamar",
+      "type": "secondary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Bilbao",
+      "walk_mins": 6
+    },
+    "parking": "garage",
+    "garden_sqm": 200,
+    "build_year": 1961,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "ES-006",
+    "region": "es",
+    "address": "111 High Traves\u00eda, Chamber\u00ed",
+    "price": 694000,
+    "type": "Piso se\u00f1orial",
+    "bedrooms": 3,
+    "commute_mins": 23,
+    "match_score": 79,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Garden",
+      "Renovated"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Institut Vila de Gr\u00e0cia",
+      "type": "secondary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Bilbao",
+      "walk_mins": 7
+    },
+    "parking": "driveway",
+    "garden_sqm": 100,
+    "build_year": 1934,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 1",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "ES-007",
+    "region": "es",
+    "address": "111 Hill Plaza, Chamber\u00ed",
+    "price": 842000,
+    "type": "\u00c1tico con terraza",
+    "bedrooms": 4,
+    "commute_mins": 30,
+    "match_score": 70,
+    "tags": [
+      "Above budget",
+      "Period features",
+      "Gated",
+      "Architect-designed"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Colegio Estudio",
+      "type": "secondary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Sants",
+      "walk_mins": 10
+    },
+    "parking": "garage",
+    "garden_sqm": 400,
+    "build_year": 2011,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "ES-008",
+    "region": "es",
+    "address": "74 Station Plaza, Malasa\u00f1a",
+    "price": 306000,
+    "type": "\u00c1tico peque\u00f1o",
+    "bedrooms": 1,
+    "commute_mins": 8,
+    "match_score": 73,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "Energy efficient",
+      "Low maintenance"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Rius i Taulet",
+      "type": "primary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Chamart\u00edn",
+      "walk_mins": 6
+    },
+    "parking": "driveway",
+    "garden_sqm": 0,
+    "build_year": 1981,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 2",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "ES-009",
+    "region": "es",
+    "address": "2 Oxford Plaza, Malasa\u00f1a",
+    "price": 361000,
+    "type": "\u00c1tico peque\u00f1o",
+    "bedrooms": 2,
+    "commute_mins": 14,
+    "match_score": 81,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Low maintenance",
+      "Compact"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Colegio Estudio",
+      "type": "secondary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Bilbao",
+      "walk_mins": 14
+    },
+    "parking": "underground",
+    "garden_sqm": 0,
+    "build_year": 1900,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "ES-010",
+    "region": "es",
+    "address": "22 Meadow Camino, Malasa\u00f1a",
+    "price": 459000,
+    "type": "Reformado",
+    "bedrooms": 3,
+    "commute_mins": 33,
+    "match_score": 66,
+    "tags": [
+      "Within budget",
+      "Character",
+      "Parking",
+      "Garden"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "IES Lope de Vega",
+      "type": "secondary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Bilbao",
+      "walk_mins": 9
+    },
+    "parking": "garage",
+    "garden_sqm": 20,
+    "build_year": 1943,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "ES-011",
+    "region": "es",
+    "address": "12 Church Calle, Malasa\u00f1a",
+    "price": 485000,
+    "type": "Piso 3 hab",
+    "bedrooms": 2,
+    "commute_mins": 22,
+    "match_score": 92,
+    "tags": [
+      "Period features",
+      "Parking",
+      "Character"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Thau",
+      "type": "secondary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Passeig de Gr\u00e0cia",
+      "walk_mins": 16
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 60,
+    "build_year": 1935,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "ES-012",
+    "region": "es",
+    "address": "52 Church Calle, Malasa\u00f1a",
+    "price": 615000,
+    "type": "Chalet adosado",
+    "bedrooms": 3,
+    "commute_mins": 42,
+    "match_score": 67,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Parking",
+      "Garden"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CEIP Rufino Blanco",
+      "type": "primary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Sol",
+      "walk_mins": 12
+    },
+    "parking": "driveway",
+    "garden_sqm": 200,
+    "build_year": 1916,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "ES-013",
+    "region": "es",
+    "address": "118 Elm Traves\u00eda, Malasa\u00f1a",
+    "price": 600000,
+    "type": "Casa unifamiliar",
+    "bedrooms": 3,
+    "commute_mins": 18,
+    "match_score": 70,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Views",
+      "Schools"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CEIP Hortaleza",
+      "type": "primary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Passeig de Gr\u00e0cia",
+      "walk_mins": 16
+    },
+    "parking": "garage",
+    "garden_sqm": 60,
+    "build_year": 1905,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "ES-014",
+    "region": "es",
+    "address": "18 Church Carrera, Malasa\u00f1a",
+    "price": 711000,
+    "type": "Finca",
+    "bedrooms": 4,
+    "commute_mins": 24,
+    "match_score": 78,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Garden",
+      "Architect-designed"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Rius i Taulet",
+      "type": "primary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Sol",
+      "walk_mins": 5
+    },
+    "parking": "garage",
+    "garden_sqm": 400,
+    "build_year": 2010,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "ES-015",
+    "region": "es",
+    "address": "37 Church Calle, Salamanca",
+    "price": 547000,
+    "type": "Piso",
+    "bedrooms": 1,
+    "commute_mins": 45,
+    "match_score": 80,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Modern",
+      "First home"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Rius i Taulet",
+      "type": "primary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Sants",
+      "walk_mins": 15
+    },
+    "parking": "driveway",
+    "garden_sqm": 0,
+    "build_year": 1935,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "ES-016",
+    "region": "es",
+    "address": "18 Victoria Camino, Salamanca",
+    "price": 546000,
+    "type": "\u00c1tico peque\u00f1o",
+    "bedrooms": 1,
+    "commute_mins": 40,
+    "match_score": 96,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "Low maintenance",
+      "First home"
+    ],
+    "school_rating": "Aceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Thau",
+      "type": "secondary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Tribunal",
+      "walk_mins": 8
+    },
+    "parking": null,
+    "garden_sqm": 15,
+    "build_year": 1999,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "ES-017",
+    "region": "es",
+    "address": "27 Cambridge Camino, Salamanca",
+    "price": 717000,
+    "type": "Bajo con jard\u00edn",
+    "bedrooms": 3,
+    "commute_mins": 37,
+    "match_score": 97,
+    "tags": [
+      "Within budget",
+      "Garden",
+      "Quiet street",
+      "Character"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Institut Vila de Gr\u00e0cia",
+      "type": "secondary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Sol",
+      "walk_mins": 14
+    },
+    "parking": "street",
+    "garden_sqm": 80,
+    "build_year": 1927,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "ES-018",
+    "region": "es",
+    "address": "1 Hill Traves\u00eda, Salamanca",
+    "price": 693000,
+    "type": "Reformado",
+    "bedrooms": 3,
+    "commute_mins": 6,
+    "match_score": 91,
+    "tags": [
+      "Within budget",
+      "Garden",
+      "Near station",
+      "Quiet street"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Thau",
+      "type": "secondary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Bilbao",
+      "walk_mins": 18
+    },
+    "parking": "driveway",
+    "garden_sqm": 60,
+    "build_year": 1890,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 1",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "ES-019",
+    "region": "es",
+    "address": "112 Mill Paseo, Salamanca",
+    "price": 957000,
+    "type": "Chalet adosado",
+    "bedrooms": 3,
+    "commute_mins": 11,
+    "match_score": 79,
+    "tags": [
+      "Above budget",
+      "Schools",
+      "Renovated",
+      "Parking"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Rius i Taulet",
+      "type": "primary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Chamart\u00edn",
+      "walk_mins": 3
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 60,
+    "build_year": 1917,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "ES-020",
+    "region": "es",
+    "address": "30 Station Camino, Salamanca",
+    "price": 886000,
+    "type": "Chalet adosado",
+    "bedrooms": 4,
+    "commute_mins": 38,
+    "match_score": 72,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Garage",
+      "Renovated"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Institut Vila de Gr\u00e0cia",
+      "type": "secondary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Tribunal",
+      "walk_mins": 4
+    },
+    "parking": "driveway",
+    "garden_sqm": 200,
+    "build_year": 1887,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "ES-021",
+    "region": "es",
+    "address": "119 Church Calle, Salamanca",
+    "price": 1340000,
+    "type": "\u00c1tico con terraza",
+    "bedrooms": 4,
+    "commute_mins": 32,
+    "match_score": 66,
+    "tags": [
+      "Above budget",
+      "Period features",
+      "Garden",
+      "Gated"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Thau",
+      "type": "secondary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Atocha",
+      "walk_mins": 18
+    },
+    "parking": null,
+    "garden_sqm": 250,
+    "build_year": 1953,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "ES-022",
+    "region": "es",
+    "address": "29 River Camino, Salamanca",
+    "price": 1154000,
+    "type": "Palacete",
+    "bedrooms": 5,
+    "commute_mins": 35,
+    "match_score": 66,
+    "tags": [
+      "Above budget",
+      "Period features",
+      "Garden",
+      "Garage"
+    ],
+    "school_rating": "Aceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Colegio Retamar",
+      "type": "secondary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Fontana",
+      "walk_mins": 7
+    },
+    "parking": "street",
+    "garden_sqm": 600,
+    "build_year": 1998,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "ES-023",
+    "region": "es",
+    "address": "74 Bay Calle, Lavapi\u00e9s",
+    "price": 197000,
+    "type": "\u00c1tico peque\u00f1o",
+    "bedrooms": 2,
+    "commute_mins": 25,
+    "match_score": 92,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Modern",
+      "First home"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CEIP Hortaleza",
+      "type": "primary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Mar de Cristal",
+      "walk_mins": 14
+    },
+    "parking": "underground",
+    "garden_sqm": 10,
+    "build_year": 1892,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "ES-024",
+    "region": "es",
+    "address": "52 Mill Camino, Lavapi\u00e9s",
+    "price": 230000,
+    "type": "\u00c1tico peque\u00f1o",
+    "bedrooms": 1,
+    "commute_mins": 29,
+    "match_score": 93,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "Energy efficient",
+      "First home"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CEIP Hortaleza",
+      "type": "primary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Bilbao",
+      "walk_mins": 10
+    },
+    "parking": null,
+    "garden_sqm": 10,
+    "build_year": 1937,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 2",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "ES-025",
+    "region": "es",
+    "address": "59 Park Carrera, Lavapi\u00e9s",
+    "price": 286000,
+    "type": "Piso 3 hab",
+    "bedrooms": 3,
+    "commute_mins": 37,
+    "match_score": 85,
+    "tags": [
+      "Within budget",
+      "Quiet street",
+      "Near station",
+      "Parking"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Thau",
+      "type": "secondary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Passeig de Gr\u00e0cia",
+      "walk_mins": 15
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 60,
+    "build_year": 1952,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "ES-026",
+    "region": "es",
+    "address": "69 Albert Camino, Lavapi\u00e9s",
+    "price": 331000,
+    "type": "D\u00faplex",
+    "bedrooms": 3,
+    "commute_mins": 22,
+    "match_score": 94,
+    "tags": [
+      "Garden",
+      "Character",
+      "Quiet street"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CEIP Rufino Blanco",
+      "type": "primary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Fontana",
+      "walk_mins": 12
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 80,
+    "build_year": 1887,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "ES-027",
+    "region": "es",
+    "address": "120 Church Plaza, Lavapi\u00e9s",
+    "price": 388000,
+    "type": "Piso se\u00f1orial",
+    "bedrooms": 4,
+    "commute_mins": 28,
+    "match_score": 85,
+    "tags": [
+      "Above budget",
+      "Parking",
+      "Views",
+      "Renovated"
+    ],
+    "school_rating": "Aceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Rius i Taulet",
+      "type": "primary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Sol",
+      "walk_mins": 9
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 150,
+    "build_year": 1915,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 1",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "ES-028",
+    "region": "es",
+    "address": "12 Harbour Traves\u00eda, Lavapi\u00e9s",
+    "price": 371000,
+    "type": "Chalet adosado",
+    "bedrooms": 4,
+    "commute_mins": 49,
+    "match_score": 76,
+    "tags": [
+      "Above budget",
+      "Schools",
+      "Garage",
+      "Parking"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CEIP Rufino Blanco",
+      "type": "primary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Fontana",
+      "walk_mins": 6
+    },
+    "parking": "driveway",
+    "garden_sqm": 60,
+    "build_year": 1941,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "ES-029",
+    "region": "es",
+    "address": "1 Mill Paseo, Lavapi\u00e9s",
+    "price": 497000,
+    "type": "Finca",
+    "bedrooms": 4,
+    "commute_mins": 13,
+    "match_score": 67,
+    "tags": [
+      "Above budget",
+      "Gated",
+      "Garage",
+      "Period features"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CEIP Hortaleza",
+      "type": "primary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Sol",
+      "walk_mins": 6
+    },
+    "parking": null,
+    "garden_sqm": 400,
+    "build_year": 1892,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "ES-030",
+    "region": "es",
+    "address": "92 River Ronda, Vallecas",
+    "price": 123000,
+    "type": "Piso",
+    "bedrooms": 2,
+    "commute_mins": 5,
+    "match_score": 69,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Compact",
+      "Low maintenance"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "IES Lope de Vega",
+      "type": "secondary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Sol",
+      "walk_mins": 13
+    },
+    "parking": "underground",
+    "garden_sqm": 0,
+    "build_year": 1974,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 2",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "ES-031",
+    "region": "es",
+    "address": "38 Victoria Carrera, Vallecas",
+    "price": 127000,
+    "type": "\u00c1tico peque\u00f1o",
+    "bedrooms": 1,
+    "commute_mins": 27,
+    "match_score": 80,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "First home",
+      "Low maintenance"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Institut Vila de Gr\u00e0cia",
+      "type": "secondary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Chamart\u00edn",
+      "walk_mins": 5
+    },
+    "parking": null,
+    "garden_sqm": 0,
+    "build_year": 1910,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "ES-032",
+    "region": "es",
+    "address": "71 Albert Avenida, Vallecas",
+    "price": 171000,
+    "type": "Piso 3 hab",
+    "bedrooms": 3,
+    "commute_mins": 31,
+    "match_score": 95,
+    "tags": [
+      "Within budget",
+      "Parking",
+      "Period features",
+      "Quiet street"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Colegio Retamar",
+      "type": "secondary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Tribunal",
+      "walk_mins": 14
+    },
+    "parking": null,
+    "garden_sqm": 40,
+    "build_year": 1984,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "ES-033",
+    "region": "es",
+    "address": "26 Station Carrera, Vallecas",
+    "price": 180000,
+    "type": "D\u00faplex",
+    "bedrooms": 2,
+    "commute_mins": 45,
+    "match_score": 87,
+    "tags": [
+      "Within budget",
+      "Near station",
+      "Period features",
+      "Parking"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Rius i Taulet",
+      "type": "primary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Sol",
+      "walk_mins": 18
+    },
+    "parking": "street",
+    "garden_sqm": 40,
+    "build_year": 1898,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "ES-034",
+    "region": "es",
+    "address": "73 Kings Paseo, Vallecas",
+    "price": 243000,
+    "type": "Casa unifamiliar",
+    "bedrooms": 4,
+    "commute_mins": 10,
+    "match_score": 69,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Renovated",
+      "Views"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Thau",
+      "type": "secondary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Chamart\u00edn",
+      "walk_mins": 9
+    },
+    "parking": "street",
+    "garden_sqm": 150,
+    "build_year": 1946,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "ES-035",
+    "region": "es",
+    "address": "115 Hill Plaza, Vallecas",
+    "price": 250000,
+    "type": "Piso se\u00f1orial",
+    "bedrooms": 3,
+    "commute_mins": 39,
+    "match_score": 73,
+    "tags": [
+      "Above budget",
+      "Renovated",
+      "Views",
+      "Schools"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Thau",
+      "type": "secondary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Atocha",
+      "walk_mins": 9
+    },
+    "parking": null,
+    "garden_sqm": 60,
+    "build_year": 1905,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "ES-036",
+    "region": "es",
+    "address": "29 River Plaza, Vallecas",
+    "price": 336000,
+    "type": "Finca",
+    "bedrooms": 4,
+    "commute_mins": 32,
+    "match_score": 88,
+    "tags": [
+      "Above budget",
+      "Gated",
+      "Garage",
+      "Pool"
+    ],
+    "school_rating": "Aceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Rius i Taulet",
+      "type": "primary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Passeig de Gr\u00e0cia",
+      "walk_mins": 5
+    },
+    "parking": "garage",
+    "garden_sqm": 400,
+    "build_year": 1960,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "ES-037",
+    "region": "es",
+    "address": "75 Meadow Paseo, Hortaleza",
+    "price": 243000,
+    "type": "\u00c1tico peque\u00f1o",
+    "bedrooms": 2,
+    "commute_mins": 22,
+    "match_score": 91,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "Energy efficient",
+      "First home"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Thau",
+      "type": "secondary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Tribunal",
+      "walk_mins": 3
+    },
+    "parking": "garage",
+    "garden_sqm": 0,
+    "build_year": 2016,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "ES-038",
+    "region": "es",
+    "address": "10 Meadow Paseo, Hortaleza",
+    "price": 287000,
+    "type": "Estudio",
+    "bedrooms": 2,
+    "commute_mins": 50,
+    "match_score": 72,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Energy efficient",
+      "Modern"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Rius i Taulet",
+      "type": "primary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Chamart\u00edn",
+      "walk_mins": 13
+    },
+    "parking": "garage",
+    "garden_sqm": 0,
+    "build_year": 1975,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "ES-039",
+    "region": "es",
+    "address": "30 Church Paseo, Hortaleza",
+    "price": 368000,
+    "type": "Bajo con jard\u00edn",
+    "bedrooms": 3,
+    "commute_mins": 27,
+    "match_score": 83,
+    "tags": [
+      "Within budget",
+      "Character",
+      "Garden",
+      "Near station"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Rius i Taulet",
+      "type": "primary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Tres Cantos",
+      "walk_mins": 7
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 80,
+    "build_year": 1916,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "ES-040",
+    "region": "es",
+    "address": "26 Station Calle, Hortaleza",
+    "price": 379000,
+    "type": "D\u00faplex",
+    "bedrooms": 3,
+    "commute_mins": 50,
+    "match_score": 69,
+    "tags": [
+      "Within budget",
+      "Garden",
+      "Period features",
+      "Parking"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Colegio Retamar",
+      "type": "secondary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Fontana",
+      "walk_mins": 17
+    },
+    "parking": "street",
+    "garden_sqm": 40,
+    "build_year": 1886,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "ES-041",
+    "region": "es",
+    "address": "49 Albert Calle, Hortaleza",
+    "price": 456000,
+    "type": "Casa unifamiliar",
+    "bedrooms": 4,
+    "commute_mins": 18,
+    "match_score": 81,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Quiet street",
+      "Parking"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Institut Vila de Gr\u00e0cia",
+      "type": "secondary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Bilbao",
+      "walk_mins": 15
+    },
+    "parking": "driveway",
+    "garden_sqm": 60,
+    "build_year": 1991,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "ES-042",
+    "region": "es",
+    "address": "116 Victoria Camino, Hortaleza",
+    "price": 480000,
+    "type": "Casa unifamiliar",
+    "bedrooms": 3,
+    "commute_mins": 17,
+    "match_score": 90,
+    "tags": [
+      "Above budget",
+      "Quiet street",
+      "Parking",
+      "Garage"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Colegio Estudio",
+      "type": "secondary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Sants",
+      "walk_mins": 5
+    },
+    "parking": "garage",
+    "garden_sqm": 60,
+    "build_year": 1968,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "ES-043",
+    "region": "es",
+    "address": "107 High Camino, Hortaleza",
+    "price": 665000,
+    "type": "Finca",
+    "bedrooms": 4,
+    "commute_mins": 8,
+    "match_score": 98,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Views",
+      "Pool"
+    ],
+    "school_rating": "Aceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Thau",
+      "type": "secondary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Sol",
+      "walk_mins": 10
+    },
+    "parking": "underground",
+    "garden_sqm": 250,
+    "build_year": 1906,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 2",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "ES-044",
+    "region": "es",
+    "address": "5 Forest Avenida, Hortaleza",
+    "price": 661000,
+    "type": "\u00c1tico con terraza",
+    "bedrooms": 4,
+    "commute_mins": 7,
+    "match_score": 67,
+    "tags": [
+      "Above budget",
+      "Pool",
+      "Views",
+      "Gated"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "IES Lope de Vega",
+      "type": "secondary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Atocha",
+      "walk_mins": 13
+    },
+    "parking": "garage",
+    "garden_sqm": 400,
+    "build_year": 1906,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "ES-045",
+    "region": "es",
+    "address": "21 Church Traves\u00eda, Gracia",
+    "price": 350000,
+    "type": "Estudio",
+    "bedrooms": 2,
+    "commute_mins": 38,
+    "match_score": 95,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Energy efficient",
+      "Low maintenance"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Colegio Retamar",
+      "type": "secondary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Bilbao",
+      "walk_mins": 6
+    },
+    "parking": "underground",
+    "garden_sqm": 15,
+    "build_year": 1962,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "ES-046",
+    "region": "es",
+    "address": "50 Mill Traves\u00eda, Gracia",
+    "price": 352000,
+    "type": "Piso",
+    "bedrooms": 2,
+    "commute_mins": 32,
+    "match_score": 71,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "Modern",
+      "Compact"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CEIP Hortaleza",
+      "type": "primary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Fontana",
+      "walk_mins": 14
+    },
+    "parking": "underground",
+    "garden_sqm": 0,
+    "build_year": 2003,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 2",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "ES-047",
+    "region": "es",
+    "address": "62 Bay Traves\u00eda, Gracia",
+    "price": 447000,
+    "type": "Bajo con jard\u00edn",
+    "bedrooms": 3,
+    "commute_mins": 43,
+    "match_score": 79,
+    "tags": [
+      "Within budget",
+      "Parking",
+      "Quiet street",
+      "Character"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Institut Vila de Gr\u00e0cia",
+      "type": "secondary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Sol",
+      "walk_mins": 3
+    },
+    "parking": "driveway",
+    "garden_sqm": 40,
+    "build_year": 1897,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "ES-048",
+    "region": "es",
+    "address": "61 Station Carrera, Gracia",
+    "price": 493000,
+    "type": "Bajo con jard\u00edn",
+    "bedrooms": 3,
+    "commute_mins": 5,
+    "match_score": 72,
+    "tags": [
+      "Within budget",
+      "Parking",
+      "Garden",
+      "Period features"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Rius i Taulet",
+      "type": "primary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Passeig de Gr\u00e0cia",
+      "walk_mins": 18
+    },
+    "parking": "driveway",
+    "garden_sqm": 40,
+    "build_year": 1915,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "ES-049",
+    "region": "es",
+    "address": "63 Elm Plaza, Gracia",
+    "price": 640000,
+    "type": "Piso se\u00f1orial",
+    "bedrooms": 3,
+    "commute_mins": 33,
+    "match_score": 87,
+    "tags": [
+      "Above budget",
+      "Renovated",
+      "Parking",
+      "Garage"
+    ],
+    "school_rating": "Aceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CEIP Rufino Blanco",
+      "type": "primary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Chamart\u00edn",
+      "walk_mins": 4
+    },
+    "parking": "underground",
+    "garden_sqm": 150,
+    "build_year": 2003,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 1",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "ES-050",
+    "region": "es",
+    "address": "25 Queens Ronda, Gracia",
+    "price": 677000,
+    "type": "Piso se\u00f1orial",
+    "bedrooms": 3,
+    "commute_mins": 28,
+    "match_score": 66,
+    "tags": [
+      "Above budget",
+      "Renovated",
+      "Schools",
+      "Views"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Colegio Retamar",
+      "type": "secondary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Tribunal",
+      "walk_mins": 15
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 200,
+    "build_year": 1973,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "ES-051",
+    "region": "es",
+    "address": "89 River Ronda, Gracia",
+    "price": 925000,
+    "type": "\u00c1tico con terraza",
+    "bedrooms": 4,
+    "commute_mins": 49,
+    "match_score": 80,
+    "tags": [
+      "Above budget",
+      "Gated",
+      "Views",
+      "Garage"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Colegio Estudio",
+      "type": "secondary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Chamart\u00edn",
+      "walk_mins": 5
+    },
+    "parking": null,
+    "garden_sqm": 400,
+    "build_year": 1909,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 1",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "ES-052",
+    "region": "es",
+    "address": "109 Albert Carrera, Eixample",
+    "price": 355000,
+    "type": "Apartamento",
+    "bedrooms": 1,
+    "commute_mins": 30,
+    "match_score": 94,
+    "tags": [
+      "Within budget",
+      "First home",
+      "Compact",
+      "Energy efficient"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Colegio Estudio",
+      "type": "secondary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Bilbao",
+      "walk_mins": 3
+    },
+    "parking": "street",
+    "garden_sqm": 15,
+    "build_year": 1936,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "ES-053",
+    "region": "es",
+    "address": "110 Kings Ronda, Eixample",
+    "price": 415000,
+    "type": "Piso",
+    "bedrooms": 2,
+    "commute_mins": 11,
+    "match_score": 74,
+    "tags": [
+      "Within budget",
+      "First home",
+      "Compact",
+      "Low maintenance"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Thau",
+      "type": "secondary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Tres Cantos",
+      "walk_mins": 18
+    },
+    "parking": "street",
+    "garden_sqm": 15,
+    "build_year": 1903,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "ES-054",
+    "region": "es",
+    "address": "12 Oxford Ronda, Eixample",
+    "price": 530000,
+    "type": "D\u00faplex",
+    "bedrooms": 3,
+    "commute_mins": 21,
+    "match_score": 66,
+    "tags": [
+      "Within budget",
+      "Garden",
+      "Near station",
+      "Quiet street"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Colegio Estudio",
+      "type": "secondary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Fontana",
+      "walk_mins": 12
+    },
+    "parking": null,
+    "garden_sqm": 20,
+    "build_year": 1886,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "ES-055",
+    "region": "es",
+    "address": "8 Meadow Calle, Eixample",
+    "price": 540000,
+    "type": "D\u00faplex",
+    "bedrooms": 2,
+    "commute_mins": 8,
+    "match_score": 68,
+    "tags": [
+      "Within budget",
+      "Near station",
+      "Parking",
+      "Period features"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Institut Vila de Gr\u00e0cia",
+      "type": "secondary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Passeig de Gr\u00e0cia",
+      "walk_mins": 16
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 20,
+    "build_year": 1940,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "ES-056",
+    "region": "es",
+    "address": "82 Bay Carrera, Eixample",
+    "price": 698000,
+    "type": "Chalet adosado",
+    "bedrooms": 3,
+    "commute_mins": 26,
+    "match_score": 92,
+    "tags": [
+      "Above budget",
+      "Quiet street",
+      "Views",
+      "Garden"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Thau",
+      "type": "secondary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Atocha",
+      "walk_mins": 8
+    },
+    "parking": "street",
+    "garden_sqm": 150,
+    "build_year": 1986,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "ES-057",
+    "region": "es",
+    "address": "107 Elm Avenida, Eixample",
+    "price": 773000,
+    "type": "Chalet adosado",
+    "bedrooms": 3,
+    "commute_mins": 38,
+    "match_score": 87,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Garage",
+      "Schools"
+    ],
+    "school_rating": "Aceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CEIP Rufino Blanco",
+      "type": "primary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Tribunal",
+      "walk_mins": 17
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 100,
+    "build_year": 1934,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "ES-058",
+    "region": "es",
+    "address": "52 Bay Carrera, Eixample",
+    "price": 912000,
+    "type": "Finca",
+    "bedrooms": 4,
+    "commute_mins": 40,
+    "match_score": 95,
+    "tags": [
+      "Above budget",
+      "Period features",
+      "Garage",
+      "Pool"
+    ],
+    "school_rating": "Aceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CEIP Rufino Blanco",
+      "type": "primary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Sants",
+      "walk_mins": 16
+    },
+    "parking": null,
+    "garden_sqm": 150,
+    "build_year": 2010,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "ES-059",
+    "region": "es",
+    "address": "56 Hill Carrera, Poblenou",
+    "price": 314000,
+    "type": "Piso",
+    "bedrooms": 2,
+    "commute_mins": 6,
+    "match_score": 97,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Low maintenance",
+      "Modern"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CEIP Rufino Blanco",
+      "type": "primary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Bilbao",
+      "walk_mins": 17
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 0,
+    "build_year": 1929,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 1",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "ES-060",
+    "region": "es",
+    "address": "56 Forest Camino, Poblenou",
+    "price": 348000,
+    "type": "Apartamento",
+    "bedrooms": 1,
+    "commute_mins": 23,
+    "match_score": 96,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "First home",
+      "Energy efficient"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Institut Vila de Gr\u00e0cia",
+      "type": "secondary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Tribunal",
+      "walk_mins": 7
+    },
+    "parking": "driveway",
+    "garden_sqm": 15,
+    "build_year": 1886,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "ES-061",
+    "region": "es",
+    "address": "45 Valley Avenida, Poblenou",
+    "price": 407000,
+    "type": "Piso 3 hab",
+    "bedrooms": 2,
+    "commute_mins": 12,
+    "match_score": 93,
+    "tags": [
+      "Within budget",
+      "Period features",
+      "Quiet street",
+      "Parking"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Rius i Taulet",
+      "type": "primary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Atocha",
+      "walk_mins": 13
+    },
+    "parking": "underground",
+    "garden_sqm": 40,
+    "build_year": 1909,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "ES-062",
+    "region": "es",
+    "address": "3 Station Avenida, Poblenou",
+    "price": 408000,
+    "type": "Bajo con jard\u00edn",
+    "bedrooms": 2,
+    "commute_mins": 22,
+    "match_score": 74,
+    "tags": [
+      "Within budget",
+      "Character",
+      "Period features",
+      "Garden"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Colegio Estudio",
+      "type": "secondary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Mar de Cristal",
+      "walk_mins": 18
+    },
+    "parking": "underground",
+    "garden_sqm": 20,
+    "build_year": 1883,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "ES-063",
+    "region": "es",
+    "address": "22 Oak Calle, Poblenou",
+    "price": 570000,
+    "type": "Chalet adosado",
+    "bedrooms": 3,
+    "commute_mins": 30,
+    "match_score": 96,
+    "tags": [
+      "Above budget",
+      "Parking",
+      "Renovated",
+      "Schools"
+    ],
+    "school_rating": "Aceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CEIP Hortaleza",
+      "type": "primary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Chamart\u00edn",
+      "walk_mins": 8
+    },
+    "parking": "street",
+    "garden_sqm": 60,
+    "build_year": 1885,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "ES-064",
+    "region": "es",
+    "address": "116 River Traves\u00eda, Poblenou",
+    "price": 599000,
+    "type": "Piso se\u00f1orial",
+    "bedrooms": 4,
+    "commute_mins": 20,
+    "match_score": 81,
+    "tags": [
+      "Above budget",
+      "Schools",
+      "Views",
+      "Garden"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Rius i Taulet",
+      "type": "primary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Sants",
+      "walk_mins": 13
+    },
+    "parking": "underground",
+    "garden_sqm": 200,
+    "build_year": 1977,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 1",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "ES-065",
+    "region": "es",
+    "address": "101 Valley Ronda, Poblenou",
+    "price": 695000,
+    "type": "Palacete",
+    "bedrooms": 5,
+    "commute_mins": 26,
+    "match_score": 79,
+    "tags": [
+      "Above budget",
+      "Period features",
+      "Gated",
+      "Pool"
+    ],
+    "school_rating": "Aceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CEIP Rufino Blanco",
+      "type": "primary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Sants",
+      "walk_mins": 16
+    },
+    "parking": "driveway",
+    "garden_sqm": 250,
+    "build_year": 2020,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "ES-066",
+    "region": "es",
+    "address": "39 Bay Plaza, Sant Gervasi",
+    "price": 430000,
+    "type": "\u00c1tico peque\u00f1o",
+    "bedrooms": 2,
+    "commute_mins": 6,
+    "match_score": 86,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Modern",
+      "First home"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Rius i Taulet",
+      "type": "primary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Fontana",
+      "walk_mins": 18
+    },
+    "parking": null,
+    "garden_sqm": 0,
+    "build_year": 1971,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "ES-067",
+    "region": "es",
+    "address": "30 Mill Carrera, Sant Gervasi",
+    "price": 513000,
+    "type": "Apartamento",
+    "bedrooms": 1,
+    "commute_mins": 34,
+    "match_score": 85,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "Modern",
+      "Compact"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Colegio Estudio",
+      "type": "secondary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Sol",
+      "walk_mins": 17
+    },
+    "parking": "underground",
+    "garden_sqm": 0,
+    "build_year": 1968,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "ES-068",
+    "region": "es",
+    "address": "44 Church Plaza, Sant Gervasi",
+    "price": 672000,
+    "type": "Piso 3 hab",
+    "bedrooms": 2,
+    "commute_mins": 12,
+    "match_score": 73,
+    "tags": [
+      "Within budget",
+      "Character",
+      "Near station",
+      "Garden"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CEIP Hortaleza",
+      "type": "primary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Sol",
+      "walk_mins": 3
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 20,
+    "build_year": 1947,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "ES-069",
+    "region": "es",
+    "address": "71 Oxford Traves\u00eda, Sant Gervasi",
+    "price": 675000,
+    "type": "Bajo con jard\u00edn",
+    "bedrooms": 2,
+    "commute_mins": 14,
+    "match_score": 76,
+    "tags": [
+      "Within budget",
+      "Parking",
+      "Period features",
+      "Character"
+    ],
+    "school_rating": "Aceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Institut Vila de Gr\u00e0cia",
+      "type": "secondary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Tribunal",
+      "walk_mins": 11
+    },
+    "parking": "driveway",
+    "garden_sqm": 80,
+    "build_year": 1908,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "ES-070",
+    "region": "es",
+    "address": "45 Albert Camino, Sant Gervasi",
+    "price": 815000,
+    "type": "\u00c1tico",
+    "bedrooms": 4,
+    "commute_mins": 10,
+    "match_score": 79,
+    "tags": [
+      "Above budget",
+      "Quiet street",
+      "Parking",
+      "Garage"
+    ],
+    "school_rating": "Aceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Thau",
+      "type": "secondary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Bilbao",
+      "walk_mins": 5
+    },
+    "parking": "garage",
+    "garden_sqm": 200,
+    "build_year": 1888,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "ES-071",
+    "region": "es",
+    "address": "98 Queens Traves\u00eda, Sant Gervasi",
+    "price": 807000,
+    "type": "Chalet adosado",
+    "bedrooms": 3,
+    "commute_mins": 33,
+    "match_score": 71,
+    "tags": [
+      "Above budget",
+      "Renovated",
+      "Garden",
+      "Garage"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Thau",
+      "type": "secondary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Bilbao",
+      "walk_mins": 7
+    },
+    "parking": "garage",
+    "garden_sqm": 200,
+    "build_year": 1887,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "ES-072",
+    "region": "es",
+    "address": "8 Albert Ronda, Sant Gervasi",
+    "price": 984000,
+    "type": "\u00c1tico con terraza",
+    "bedrooms": 4,
+    "commute_mins": 32,
+    "match_score": 67,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Garage",
+      "Period features"
+    ],
+    "school_rating": "Aceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Institut Vila de Gr\u00e0cia",
+      "type": "secondary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Atocha",
+      "walk_mins": 10
+    },
+    "parking": "driveway",
+    "garden_sqm": 600,
+    "build_year": 2018,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "ES-073",
+    "region": "es",
+    "address": "52 Cambridge Ronda, Sant Gervasi",
+    "price": 1170000,
+    "type": "Villa",
+    "bedrooms": 4,
+    "commute_mins": 38,
+    "match_score": 67,
+    "tags": [
+      "Above budget",
+      "Architect-designed",
+      "Views",
+      "Garage"
+    ],
+    "school_rating": "Aceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "IES Lope de Vega",
+      "type": "secondary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Sants",
+      "walk_mins": 5
+    },
+    "parking": "street",
+    "garden_sqm": 250,
+    "build_year": 2021,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "ES-074",
+    "region": "es",
+    "address": "115 Hill Avenida, Sants",
+    "price": 243000,
+    "type": "\u00c1tico peque\u00f1o",
+    "bedrooms": 2,
+    "commute_mins": 34,
+    "match_score": 77,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "First home",
+      "Energy efficient"
+    ],
+    "school_rating": "Aceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Colegio Estudio",
+      "type": "secondary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Tres Cantos",
+      "walk_mins": 6
+    },
+    "parking": "driveway",
+    "garden_sqm": 0,
+    "build_year": 1943,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 2",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "ES-075",
+    "region": "es",
+    "address": "104 Harbour Avenida, Sants",
+    "price": 258000,
+    "type": "Estudio",
+    "bedrooms": 1,
+    "commute_mins": 12,
+    "match_score": 78,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "Compact",
+      "Modern"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CEIP Rufino Blanco",
+      "type": "primary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Tribunal",
+      "walk_mins": 16
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 15,
+    "build_year": 1908,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "ES-076",
+    "region": "es",
+    "address": "46 Meadow Paseo, Sants",
+    "price": 328000,
+    "type": "Piso 3 hab",
+    "bedrooms": 2,
+    "commute_mins": 11,
+    "match_score": 97,
+    "tags": [
+      "Within budget",
+      "Period features",
+      "Parking",
+      "Near station"
+    ],
+    "school_rating": "Aceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Institut Vila de Gr\u00e0cia",
+      "type": "secondary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Bilbao",
+      "walk_mins": 13
+    },
+    "parking": "garage",
+    "garden_sqm": 80,
+    "build_year": 2004,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "ES-077",
+    "region": "es",
+    "address": "96 Cambridge Ronda, Sants",
+    "price": 362000,
+    "type": "Piso 3 hab",
+    "bedrooms": 2,
+    "commute_mins": 22,
+    "match_score": 68,
+    "tags": [
+      "Within budget",
+      "Garden",
+      "Parking",
+      "Period features"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CEIP Hortaleza",
+      "type": "primary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Sol",
+      "walk_mins": 8
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 80,
+    "build_year": 1960,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "ES-078",
+    "region": "es",
+    "address": "70 Elm Avenida, Sants",
+    "price": 476000,
+    "type": "Chalet adosado",
+    "bedrooms": 4,
+    "commute_mins": 43,
+    "match_score": 69,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Garage",
+      "Renovated"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Institut Vila de Gr\u00e0cia",
+      "type": "secondary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Sants",
+      "walk_mins": 17
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 100,
+    "build_year": 1913,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "ES-079",
+    "region": "es",
+    "address": "23 Valley Calle, Sants",
+    "price": 441000,
+    "type": "Casa unifamiliar",
+    "bedrooms": 3,
+    "commute_mins": 29,
+    "match_score": 77,
+    "tags": [
+      "Above budget",
+      "Parking",
+      "Garden",
+      "Views"
+    ],
+    "school_rating": "Aceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "IES Lope de Vega",
+      "type": "secondary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Atocha",
+      "walk_mins": 8
+    },
+    "parking": "underground",
+    "garden_sqm": 150,
+    "build_year": 1899,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 2",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "ES-080",
+    "region": "es",
+    "address": "24 Elm Calle, Sants",
+    "price": 642000,
+    "type": "\u00c1tico con terraza",
+    "bedrooms": 4,
+    "commute_mins": 39,
+    "match_score": 66,
+    "tags": [
+      "Above budget",
+      "Period features",
+      "Garden",
+      "Pool"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CEIP Rufino Blanco",
+      "type": "primary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Fontana",
+      "walk_mins": 15
+    },
+    "parking": "street",
+    "garden_sqm": 600,
+    "build_year": 1900,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "ES-081",
+    "region": "es",
+    "address": "113 Forest Avenida, Sarri\u00e1",
+    "price": 531000,
+    "type": "\u00c1tico peque\u00f1o",
+    "bedrooms": 1,
+    "commute_mins": 40,
+    "match_score": 81,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "First home",
+      "Energy efficient"
+    ],
+    "school_rating": "Aceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CEIP Hortaleza",
+      "type": "primary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Sol",
+      "walk_mins": 6
+    },
+    "parking": "driveway",
+    "garden_sqm": 0,
+    "build_year": 1972,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "ES-082",
+    "region": "es",
+    "address": "109 Kings Traves\u00eda, Sarri\u00e1",
+    "price": 525000,
+    "type": "Piso",
+    "bedrooms": 2,
+    "commute_mins": 12,
+    "match_score": 87,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Low maintenance",
+      "Energy efficient"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Colegio Estudio",
+      "type": "secondary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Fontana",
+      "walk_mins": 18
+    },
+    "parking": null,
+    "garden_sqm": 15,
+    "build_year": 1914,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "ES-083",
+    "region": "es",
+    "address": "39 Oxford Ronda, Sarri\u00e1",
+    "price": 671000,
+    "type": "Piso 3 hab",
+    "bedrooms": 3,
+    "commute_mins": 34,
+    "match_score": 89,
+    "tags": [
+      "Within budget",
+      "Garden",
+      "Parking",
+      "Quiet street"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CEIP Rufino Blanco",
+      "type": "primary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Passeig de Gr\u00e0cia",
+      "walk_mins": 12
+    },
+    "parking": "garage",
+    "garden_sqm": 60,
+    "build_year": 1988,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "ES-084",
+    "region": "es",
+    "address": "114 Queens Traves\u00eda, Sarri\u00e1",
+    "price": 680000,
+    "type": "Piso 3 hab",
+    "bedrooms": 3,
+    "commute_mins": 48,
+    "match_score": 95,
+    "tags": [
+      "Within budget",
+      "Parking",
+      "Character",
+      "Near station"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Thau",
+      "type": "secondary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Chamart\u00edn",
+      "walk_mins": 14
+    },
+    "parking": "driveway",
+    "garden_sqm": 80,
+    "build_year": 1979,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 1",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "ES-085",
+    "region": "es",
+    "address": "98 Meadow Camino, Sarri\u00e1",
+    "price": 933000,
+    "type": "Piso se\u00f1orial",
+    "bedrooms": 3,
+    "commute_mins": 40,
+    "match_score": 76,
+    "tags": [
+      "Above budget",
+      "Quiet street",
+      "Parking",
+      "Schools"
+    ],
+    "school_rating": "Aceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Institut Vila de Gr\u00e0cia",
+      "type": "secondary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Sol",
+      "walk_mins": 11
+    },
+    "parking": "street",
+    "garden_sqm": 100,
+    "build_year": 1909,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "ES-086",
+    "region": "es",
+    "address": "16 Oak Plaza, Sarri\u00e1",
+    "price": 883000,
+    "type": "\u00c1tico",
+    "bedrooms": 3,
+    "commute_mins": 8,
+    "match_score": 70,
+    "tags": [
+      "Above budget",
+      "Quiet street",
+      "Schools",
+      "Parking"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Colegio Retamar",
+      "type": "secondary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Chamart\u00edn",
+      "walk_mins": 5
+    },
+    "parking": null,
+    "garden_sqm": 150,
+    "build_year": 1994,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 1",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "ES-087",
+    "region": "es",
+    "address": "70 Albert Traves\u00eda, Sarri\u00e1",
+    "price": 1252000,
+    "type": "\u00c1tico con terraza",
+    "bedrooms": 5,
+    "commute_mins": 23,
+    "match_score": 91,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Gated",
+      "Garden"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Rius i Taulet",
+      "type": "primary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Tres Cantos",
+      "walk_mins": 13
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 400,
+    "build_year": 1904,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "ES-088",
+    "region": "es",
+    "address": "58 Bay Paseo, Sarri\u00e1",
+    "price": 1319000,
+    "type": "Villa",
+    "bedrooms": 4,
+    "commute_mins": 45,
+    "match_score": 71,
+    "tags": [
+      "Above budget",
+      "Pool",
+      "Garage",
+      "Garden"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CEIP Hortaleza",
+      "type": "primary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Bilbao",
+      "walk_mins": 6
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 400,
+    "build_year": 1958,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 1",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "ES-089",
+    "region": "es",
+    "address": "102 Station Paseo, El Born",
+    "price": 376000,
+    "type": "Estudio",
+    "bedrooms": 1,
+    "commute_mins": 38,
+    "match_score": 89,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Energy efficient",
+      "First home"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Colegio Estudio",
+      "type": "secondary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Sol",
+      "walk_mins": 9
+    },
+    "parking": "underground",
+    "garden_sqm": 15,
+    "build_year": 1929,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "ES-090",
+    "region": "es",
+    "address": "44 Kings Traves\u00eda, El Born",
+    "price": 337000,
+    "type": "Apartamento",
+    "bedrooms": 2,
+    "commute_mins": 49,
+    "match_score": 72,
+    "tags": [
+      "Within budget",
+      "First home",
+      "Modern",
+      "Energy efficient"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "IES Lope de Vega",
+      "type": "secondary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Passeig de Gr\u00e0cia",
+      "walk_mins": 8
+    },
+    "parking": "garage",
+    "garden_sqm": 10,
+    "build_year": 1951,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 2",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "ES-091",
+    "region": "es",
+    "address": "104 Station Calle, El Born",
+    "price": 445000,
+    "type": "Bajo con jard\u00edn",
+    "bedrooms": 2,
+    "commute_mins": 9,
+    "match_score": 90,
+    "tags": [
+      "Within budget",
+      "Period features",
+      "Near station",
+      "Parking"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Colegio Estudio",
+      "type": "secondary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Tribunal",
+      "walk_mins": 11
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 40,
+    "build_year": 1946,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "ES-092",
+    "region": "es",
+    "address": "47 Mill Carrera, El Born",
+    "price": 522000,
+    "type": "Bajo con jard\u00edn",
+    "bedrooms": 2,
+    "commute_mins": 29,
+    "match_score": 82,
+    "tags": [
+      "Period features",
+      "Quiet street",
+      "Near station"
+    ],
+    "school_rating": "Aceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Institut Vila de Gr\u00e0cia",
+      "type": "secondary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Sol",
+      "walk_mins": 3
+    },
+    "parking": null,
+    "garden_sqm": 20,
+    "build_year": 2023,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "ES-093",
+    "region": "es",
+    "address": "4 Mill Carrera, El Born",
+    "price": 633000,
+    "type": "Piso se\u00f1orial",
+    "bedrooms": 4,
+    "commute_mins": 31,
+    "match_score": 72,
+    "tags": [
+      "Above budget",
+      "Parking",
+      "Renovated",
+      "Quiet street"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Colegio Retamar",
+      "type": "secondary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Mar de Cristal",
+      "walk_mins": 5
+    },
+    "parking": "underground",
+    "garden_sqm": 200,
+    "build_year": 1937,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "ES-094",
+    "region": "es",
+    "address": "38 Park Ronda, El Born",
+    "price": 618000,
+    "type": "\u00c1tico",
+    "bedrooms": 3,
+    "commute_mins": 8,
+    "match_score": 83,
+    "tags": [
+      "Above budget",
+      "Schools",
+      "Garage",
+      "Views"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Colegio Retamar",
+      "type": "secondary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Passeig de Gr\u00e0cia",
+      "walk_mins": 10
+    },
+    "parking": "driveway",
+    "garden_sqm": 60,
+    "build_year": 1919,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "ES-095",
+    "region": "es",
+    "address": "64 High Camino, El Born",
+    "price": 764000,
+    "type": "Palacete",
+    "bedrooms": 5,
+    "commute_mins": 27,
+    "match_score": 69,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Pool",
+      "Gated"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CEIP Rufino Blanco",
+      "type": "primary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Atocha",
+      "walk_mins": 5
+    },
+    "parking": "garage",
+    "garden_sqm": 400,
+    "build_year": 1889,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "ES-096",
+    "region": "es",
+    "address": "82 Kings Paseo, El Born",
+    "price": 842000,
+    "type": "Palacete",
+    "bedrooms": 5,
+    "commute_mins": 9,
+    "match_score": 95,
+    "tags": [
+      "Above budget",
+      "Pool",
+      "Views",
+      "Period features"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CEIP Rufino Blanco",
+      "type": "primary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Sol",
+      "walk_mins": 13
+    },
+    "parking": "underground",
+    "garden_sqm": 150,
+    "build_year": 1977,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "ES-097",
+    "region": "es",
+    "address": "84 Victoria Paseo, Les Corts",
+    "price": 330000,
+    "type": "Apartamento",
+    "bedrooms": 1,
+    "commute_mins": 41,
+    "match_score": 65,
+    "tags": [
+      "Within budget",
+      "First home",
+      "Compact",
+      "Modern"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Thau",
+      "type": "secondary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Atocha",
+      "walk_mins": 9
+    },
+    "parking": "garage",
+    "garden_sqm": 0,
+    "build_year": 1925,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "ES-098",
+    "region": "es",
+    "address": "23 Kings Ronda, Les Corts",
+    "price": 324000,
+    "type": "Piso",
+    "bedrooms": 2,
+    "commute_mins": 18,
+    "match_score": 76,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Modern",
+      "First home"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Rius i Taulet",
+      "type": "primary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Tribunal",
+      "walk_mins": 15
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 0,
+    "build_year": 1914,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "ES-099",
+    "region": "es",
+    "address": "27 Forest Camino, Les Corts",
+    "price": 392000,
+    "type": "Bajo con jard\u00edn",
+    "bedrooms": 3,
+    "commute_mins": 15,
+    "match_score": 71,
+    "tags": [
+      "Within budget",
+      "Near station",
+      "Garden",
+      "Parking"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CEIP Hortaleza",
+      "type": "primary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Tres Cantos",
+      "walk_mins": 18
+    },
+    "parking": "garage",
+    "garden_sqm": 80,
+    "build_year": 1964,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "ES-100",
+    "region": "es",
+    "address": "76 Harbour Ronda, Les Corts",
+    "price": 423000,
+    "type": "D\u00faplex",
+    "bedrooms": 2,
+    "commute_mins": 13,
+    "match_score": 66,
+    "tags": [
+      "Within budget",
+      "Near station",
+      "Quiet street",
+      "Period features"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Rius i Taulet",
+      "type": "primary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Passeig de Gr\u00e0cia",
+      "walk_mins": 12
+    },
+    "parking": "underground",
+    "garden_sqm": 80,
+    "build_year": 1907,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "ES-101",
+    "region": "es",
+    "address": "94 Oak Camino, Les Corts",
+    "price": 560000,
+    "type": "Chalet adosado",
+    "bedrooms": 3,
+    "commute_mins": 6,
+    "match_score": 86,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Garage",
+      "Schools"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Institut Vila de Gr\u00e0cia",
+      "type": "secondary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Mar de Cristal",
+      "walk_mins": 17
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 200,
+    "build_year": 2009,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "ES-102",
+    "region": "es",
+    "address": "110 River Plaza, Les Corts",
+    "price": 564000,
+    "type": "Casa unifamiliar",
+    "bedrooms": 3,
+    "commute_mins": 49,
+    "match_score": 86,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Garage",
+      "Views"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Institut Vila de Gr\u00e0cia",
+      "type": "secondary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Tribunal",
+      "walk_mins": 13
+    },
+    "parking": null,
+    "garden_sqm": 200,
+    "build_year": 1914,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "ES-103",
+    "region": "es",
+    "address": "97 Victoria Traves\u00eda, Les Corts",
+    "price": 724000,
+    "type": "\u00c1tico con terraza",
+    "bedrooms": 4,
+    "commute_mins": 24,
+    "match_score": 97,
+    "tags": [
+      "Above budget",
+      "Gated",
+      "Architect-designed",
+      "Garage"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "IES Lope de Vega",
+      "type": "secondary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Chamart\u00edn",
+      "walk_mins": 4
+    },
+    "parking": "underground",
+    "garden_sqm": 250,
+    "build_year": 1985,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 2",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "ES-104",
+    "region": "es",
+    "address": "104 Oak Plaza, Tres Cantos",
+    "price": 228000,
+    "type": "\u00c1tico peque\u00f1o",
+    "bedrooms": 1,
+    "commute_mins": 37,
+    "match_score": 83,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "First home",
+      "Energy efficient"
+    ],
+    "school_rating": "Aceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CEIP Hortaleza",
+      "type": "primary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Passeig de Gr\u00e0cia",
+      "walk_mins": 5
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 15,
+    "build_year": 1974,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "ES-105",
+    "region": "es",
+    "address": "52 Kings Traves\u00eda, Tres Cantos",
+    "price": 223000,
+    "type": "\u00c1tico peque\u00f1o",
+    "bedrooms": 2,
+    "commute_mins": 25,
+    "match_score": 79,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Low maintenance",
+      "First home"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Colegio Retamar",
+      "type": "secondary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Chamart\u00edn",
+      "walk_mins": 9
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 10,
+    "build_year": 1898,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "ES-106",
+    "region": "es",
+    "address": "50 Oxford Plaza, Tres Cantos",
+    "price": 290000,
+    "type": "Reformado",
+    "bedrooms": 3,
+    "commute_mins": 19,
+    "match_score": 93,
+    "tags": [
+      "Within budget",
+      "Character",
+      "Period features",
+      "Quiet street"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CEIP Rufino Blanco",
+      "type": "primary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Fontana",
+      "walk_mins": 11
+    },
+    "parking": "driveway",
+    "garden_sqm": 40,
+    "build_year": 1890,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "ES-107",
+    "region": "es",
+    "address": "101 Oak Ronda, Tres Cantos",
+    "price": 332000,
+    "type": "Reformado",
+    "bedrooms": 3,
+    "commute_mins": 44,
+    "match_score": 80,
+    "tags": [
+      "Quiet street",
+      "Character",
+      "Parking"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Thau",
+      "type": "secondary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Sants",
+      "walk_mins": 12
+    },
+    "parking": "garage",
+    "garden_sqm": 40,
+    "build_year": 1999,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "ES-108",
+    "region": "es",
+    "address": "99 High Plaza, Tres Cantos",
+    "price": 370000,
+    "type": "Casa unifamiliar",
+    "bedrooms": 4,
+    "commute_mins": 34,
+    "match_score": 68,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Parking",
+      "Renovated"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CEIP Hortaleza",
+      "type": "primary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Atocha",
+      "walk_mins": 17
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 150,
+    "build_year": 1894,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "ES-109",
+    "region": "es",
+    "address": "44 High Paseo, Tres Cantos",
+    "price": 422000,
+    "type": "Chalet adosado",
+    "bedrooms": 4,
+    "commute_mins": 37,
+    "match_score": 73,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Parking",
+      "Quiet street"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Colegio Estudio",
+      "type": "secondary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Passeig de Gr\u00e0cia",
+      "walk_mins": 11
+    },
+    "parking": "garage",
+    "garden_sqm": 150,
+    "build_year": 1888,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "ES-110",
+    "region": "es",
+    "address": "71 Albert Avenida, Tres Cantos",
+    "price": 508000,
+    "type": "Villa",
+    "bedrooms": 5,
+    "commute_mins": 42,
+    "match_score": 97,
+    "tags": [
+      "Above budget",
+      "Period features",
+      "Architect-designed",
+      "Gated"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CEIP Hortaleza",
+      "type": "primary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Bilbao",
+      "walk_mins": 5
+    },
+    "parking": "underground",
+    "garden_sqm": 150,
+    "build_year": 1994,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "ES-111",
+    "region": "es",
+    "address": "91 Cambridge Calle, Getafe",
+    "price": 136000,
+    "type": "Apartamento",
+    "bedrooms": 2,
+    "commute_mins": 37,
+    "match_score": 73,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "Energy efficient",
+      "First home"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Colegio Retamar",
+      "type": "secondary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Mar de Cristal",
+      "walk_mins": 3
+    },
+    "parking": "garage",
+    "garden_sqm": 15,
+    "build_year": 1967,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "ES-112",
+    "region": "es",
+    "address": "80 Park Traves\u00eda, Getafe",
+    "price": 137000,
+    "type": "Estudio",
+    "bedrooms": 2,
+    "commute_mins": 5,
+    "match_score": 74,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Modern",
+      "Compact"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Colegio Estudio",
+      "type": "secondary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Tres Cantos",
+      "walk_mins": 18
+    },
+    "parking": "driveway",
+    "garden_sqm": 10,
+    "build_year": 1894,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "ES-113",
+    "region": "es",
+    "address": "111 Mill Ronda, Getafe",
+    "price": 206000,
+    "type": "Reformado",
+    "bedrooms": 2,
+    "commute_mins": 24,
+    "match_score": 65,
+    "tags": [
+      "Within budget",
+      "Character",
+      "Period features",
+      "Near station"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Rius i Taulet",
+      "type": "primary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Passeig de Gr\u00e0cia",
+      "walk_mins": 5
+    },
+    "parking": "driveway",
+    "garden_sqm": 60,
+    "build_year": 1947,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "ES-114",
+    "region": "es",
+    "address": "10 Oak Plaza, Getafe",
+    "price": 218000,
+    "type": "D\u00faplex",
+    "bedrooms": 3,
+    "commute_mins": 10,
+    "match_score": 74,
+    "tags": [
+      "Period features",
+      "Character",
+      "Garden"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Colegio Retamar",
+      "type": "secondary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Bilbao",
+      "walk_mins": 18
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 20,
+    "build_year": 1975,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "ES-115",
+    "region": "es",
+    "address": "43 Hill Camino, Getafe",
+    "price": 263000,
+    "type": "Chalet adosado",
+    "bedrooms": 4,
+    "commute_mins": 49,
+    "match_score": 72,
+    "tags": [
+      "Above budget",
+      "Quiet street",
+      "Renovated",
+      "Garden"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CEIP Rufino Blanco",
+      "type": "primary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Fontana",
+      "walk_mins": 13
+    },
+    "parking": "garage",
+    "garden_sqm": 100,
+    "build_year": 1968,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "ES-116",
+    "region": "es",
+    "address": "118 Station Paseo, Getafe",
+    "price": 264000,
+    "type": "Chalet adosado",
+    "bedrooms": 3,
+    "commute_mins": 8,
+    "match_score": 88,
+    "tags": [
+      "Above budget",
+      "Renovated",
+      "Schools",
+      "Parking"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Institut Vila de Gr\u00e0cia",
+      "type": "secondary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Mar de Cristal",
+      "walk_mins": 11
+    },
+    "parking": "garage",
+    "garden_sqm": 100,
+    "build_year": 1941,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "ES-117",
+    "region": "es",
+    "address": "109 Church Calle, Getafe",
+    "price": 309000,
+    "type": "Palacete",
+    "bedrooms": 5,
+    "commute_mins": 10,
+    "match_score": 85,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Gated",
+      "Garden"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CEIP Rufino Blanco",
+      "type": "primary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Sants",
+      "walk_mins": 5
+    },
+    "parking": null,
+    "garden_sqm": 250,
+    "build_year": 1928,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "ES-118",
+    "region": "es",
+    "address": "101 Forest Paseo, Alcobendas",
+    "price": 240000,
+    "type": "Estudio",
+    "bedrooms": 1,
+    "commute_mins": 44,
+    "match_score": 71,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "First home",
+      "Compact"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Thau",
+      "type": "secondary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Tribunal",
+      "walk_mins": 17
+    },
+    "parking": "garage",
+    "garden_sqm": 10,
+    "build_year": 1948,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "ES-119",
+    "region": "es",
+    "address": "69 Bay Paseo, Alcobendas",
+    "price": 254000,
+    "type": "Estudio",
+    "bedrooms": 1,
+    "commute_mins": 49,
+    "match_score": 97,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Low maintenance",
+      "First home"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Colegio Retamar",
+      "type": "secondary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Bilbao",
+      "walk_mins": 3
+    },
+    "parking": "street",
+    "garden_sqm": 10,
+    "build_year": 1901,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "ES-120",
+    "region": "es",
+    "address": "98 Valley Paseo, Alcobendas",
+    "price": 315000,
+    "type": "Reformado",
+    "bedrooms": 2,
+    "commute_mins": 45,
+    "match_score": 94,
+    "tags": [
+      "Within budget",
+      "Garden",
+      "Character",
+      "Parking"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Thau",
+      "type": "secondary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Fontana",
+      "walk_mins": 3
+    },
+    "parking": "underground",
+    "garden_sqm": 60,
+    "build_year": 1931,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "ES-121",
+    "region": "es",
+    "address": "116 Albert Calle, Alcobendas",
+    "price": 327000,
+    "type": "Reformado",
+    "bedrooms": 3,
+    "commute_mins": 21,
+    "match_score": 97,
+    "tags": [
+      "Within budget",
+      "Parking",
+      "Quiet street",
+      "Character"
+    ],
+    "school_rating": "Aceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Institut Vila de Gr\u00e0cia",
+      "type": "secondary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Mar de Cristal",
+      "walk_mins": 6
+    },
+    "parking": null,
+    "garden_sqm": 60,
+    "build_year": 1917,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 1",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "ES-122",
+    "region": "es",
+    "address": "33 Hill Avenida, Alcobendas",
+    "price": 454000,
+    "type": "Chalet adosado",
+    "bedrooms": 3,
+    "commute_mins": 21,
+    "match_score": 97,
+    "tags": [
+      "Above budget",
+      "Schools",
+      "Garage",
+      "Renovated"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "IES Lope de Vega",
+      "type": "secondary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Bilbao",
+      "walk_mins": 12
+    },
+    "parking": "garage",
+    "garden_sqm": 60,
+    "build_year": 1980,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "ES-123",
+    "region": "es",
+    "address": "85 Bay Calle, Alcobendas",
+    "price": 421000,
+    "type": "Piso se\u00f1orial",
+    "bedrooms": 4,
+    "commute_mins": 19,
+    "match_score": 73,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Schools",
+      "Quiet street"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Rius i Taulet",
+      "type": "primary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Mar de Cristal",
+      "walk_mins": 15
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 100,
+    "build_year": 1885,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "ES-124",
+    "region": "es",
+    "address": "40 Meadow Avenida, Alcobendas",
+    "price": 584000,
+    "type": "Villa",
+    "bedrooms": 5,
+    "commute_mins": 10,
+    "match_score": 72,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Garden",
+      "Gated"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "IES Lope de Vega",
+      "type": "secondary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Passeig de Gr\u00e0cia",
+      "walk_mins": 9
+    },
+    "parking": "garage",
+    "garden_sqm": 400,
+    "build_year": 2024,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "ES-125",
+    "region": "es",
+    "address": "107 Oxford Camino, Badalona",
+    "price": 186000,
+    "type": "Piso",
+    "bedrooms": 2,
+    "commute_mins": 18,
+    "match_score": 74,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "Energy efficient",
+      "First home"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "IES Lope de Vega",
+      "type": "secondary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Tres Cantos",
+      "walk_mins": 10
+    },
+    "parking": "street",
+    "garden_sqm": 0,
+    "build_year": 1974,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "ES-126",
+    "region": "es",
+    "address": "82 Hill Carrera, Badalona",
+    "price": 201000,
+    "type": "Piso",
+    "bedrooms": 1,
+    "commute_mins": 20,
+    "match_score": 66,
+    "tags": [
+      "Within budget",
+      "First home",
+      "Modern",
+      "Low maintenance"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CEIP Hortaleza",
+      "type": "primary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Passeig de Gr\u00e0cia",
+      "walk_mins": 16
+    },
+    "parking": "garage",
+    "garden_sqm": 10,
+    "build_year": 1951,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 2",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "ES-127",
+    "region": "es",
+    "address": "36 Queens Carrera, Badalona",
+    "price": 258000,
+    "type": "Bajo con jard\u00edn",
+    "bedrooms": 3,
+    "commute_mins": 14,
+    "match_score": 70,
+    "tags": [
+      "Within budget",
+      "Garden",
+      "Period features",
+      "Character"
+    ],
+    "school_rating": "Aceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CEIP Rufino Blanco",
+      "type": "primary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Passeig de Gr\u00e0cia",
+      "walk_mins": 9
+    },
+    "parking": null,
+    "garden_sqm": 60,
+    "build_year": 1954,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 1",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "ES-128",
+    "region": "es",
+    "address": "79 Harbour Traves\u00eda, Badalona",
+    "price": 270000,
+    "type": "Bajo con jard\u00edn",
+    "bedrooms": 2,
+    "commute_mins": 21,
+    "match_score": 98,
+    "tags": [
+      "Within budget",
+      "Character",
+      "Near station",
+      "Garden"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CEIP Hortaleza",
+      "type": "primary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Passeig de Gr\u00e0cia",
+      "walk_mins": 16
+    },
+    "parking": "garage",
+    "garden_sqm": 80,
+    "build_year": 1940,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "ES-129",
+    "region": "es",
+    "address": "68 Valley Ronda, Badalona",
+    "price": 362000,
+    "type": "Casa unifamiliar",
+    "bedrooms": 3,
+    "commute_mins": 17,
+    "match_score": 78,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Renovated",
+      "Parking"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "IES Lope de Vega",
+      "type": "secondary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Atocha",
+      "walk_mins": 18
+    },
+    "parking": "underground",
+    "garden_sqm": 100,
+    "build_year": 1922,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "ES-130",
+    "region": "es",
+    "address": "48 Oxford Traves\u00eda, Badalona",
+    "price": 353000,
+    "type": "Casa unifamiliar",
+    "bedrooms": 3,
+    "commute_mins": 22,
+    "match_score": 96,
+    "tags": [
+      "Above budget",
+      "Quiet street",
+      "Garden",
+      "Views"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "IES Lope de Vega",
+      "type": "secondary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Passeig de Gr\u00e0cia",
+      "walk_mins": 12
+    },
+    "parking": "driveway",
+    "garden_sqm": 200,
+    "build_year": 1963,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "ES-131",
+    "region": "es",
+    "address": "96 Oxford Plaza, Badalona",
+    "price": 491000,
+    "type": "Palacete",
+    "bedrooms": 4,
+    "commute_mins": 44,
+    "match_score": 84,
+    "tags": [
+      "Above budget",
+      "Architect-designed",
+      "Gated",
+      "Garage"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Colegio Retamar",
+      "type": "secondary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Fontana",
+      "walk_mins": 15
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 400,
+    "build_year": 1896,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "ES-132",
+    "region": "es",
+    "address": "44 Valley Camino, Badalona",
+    "price": 519000,
+    "type": "Palacete",
+    "bedrooms": 5,
+    "commute_mins": 7,
+    "match_score": 73,
+    "tags": [
+      "Above budget",
+      "Architect-designed",
+      "Gated",
+      "Garage"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Colegio Estudio",
+      "type": "secondary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Atocha",
+      "walk_mins": 13
+    },
+    "parking": "street",
+    "garden_sqm": 600,
+    "build_year": 1978,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "ES-133",
+    "region": "es",
+    "address": "48 Church Camino, Pozuelo de Alarc\u00f3n",
+    "price": 460000,
+    "type": "Apartamento",
+    "bedrooms": 2,
+    "commute_mins": 30,
+    "match_score": 74,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "Compact",
+      "First home"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "IES Lope de Vega",
+      "type": "secondary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Fontana",
+      "walk_mins": 18
+    },
+    "parking": "underground",
+    "garden_sqm": 0,
+    "build_year": 1950,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "ES-134",
+    "region": "es",
+    "address": "49 Meadow Camino, Pozuelo de Alarc\u00f3n",
+    "price": 452000,
+    "type": "Piso",
+    "bedrooms": 2,
+    "commute_mins": 22,
+    "match_score": 67,
+    "tags": [
+      "Within budget",
+      "First home",
+      "Energy efficient",
+      "Low maintenance"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Colegio Estudio",
+      "type": "secondary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Mar de Cristal",
+      "walk_mins": 13
+    },
+    "parking": null,
+    "garden_sqm": 15,
+    "build_year": 1972,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "ES-135",
+    "region": "es",
+    "address": "52 Victoria Plaza, Pozuelo de Alarc\u00f3n",
+    "price": 551000,
+    "type": "D\u00faplex",
+    "bedrooms": 2,
+    "commute_mins": 47,
+    "match_score": 72,
+    "tags": [
+      "Within budget",
+      "Quiet street",
+      "Parking",
+      "Near station"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Rius i Taulet",
+      "type": "primary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Atocha",
+      "walk_mins": 16
+    },
+    "parking": "street",
+    "garden_sqm": 60,
+    "build_year": 1972,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "ES-136",
+    "region": "es",
+    "address": "18 Cambridge Paseo, Pozuelo de Alarc\u00f3n",
+    "price": 570000,
+    "type": "Piso 3 hab",
+    "bedrooms": 2,
+    "commute_mins": 46,
+    "match_score": 88,
+    "tags": [
+      "Within budget",
+      "Character",
+      "Quiet street",
+      "Near station"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Thau",
+      "type": "secondary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Fontana",
+      "walk_mins": 10
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 20,
+    "build_year": 1966,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "ES-137",
+    "region": "es",
+    "address": "48 Valley Camino, Pozuelo de Alarc\u00f3n",
+    "price": 710000,
+    "type": "Casa unifamiliar",
+    "bedrooms": 3,
+    "commute_mins": 39,
+    "match_score": 66,
+    "tags": [
+      "Above budget",
+      "Quiet street",
+      "Views",
+      "Garage"
+    ],
+    "school_rating": "Aceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CEIP Hortaleza",
+      "type": "primary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Tribunal",
+      "walk_mins": 9
+    },
+    "parking": "underground",
+    "garden_sqm": 100,
+    "build_year": 1968,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 2",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "ES-138",
+    "region": "es",
+    "address": "3 Station Carrera, Pozuelo de Alarc\u00f3n",
+    "price": 816000,
+    "type": "Casa unifamiliar",
+    "bedrooms": 4,
+    "commute_mins": 14,
+    "match_score": 81,
+    "tags": [
+      "Above budget",
+      "Parking",
+      "Renovated",
+      "Views"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Thau",
+      "type": "secondary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Atocha",
+      "walk_mins": 16
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 60,
+    "build_year": 1993,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "ES-139",
+    "region": "es",
+    "address": "5 Harbour Avenida, Pozuelo de Alarc\u00f3n",
+    "price": 1034000,
+    "type": "\u00c1tico con terraza",
+    "bedrooms": 5,
+    "commute_mins": 50,
+    "match_score": 66,
+    "tags": [
+      "Above budget",
+      "Period features",
+      "Architect-designed",
+      "Garage"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CEIP Hortaleza",
+      "type": "primary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Tres Cantos",
+      "walk_mins": 4
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 600,
+    "build_year": 1979,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "ES-140",
+    "region": "es",
+    "address": "51 Station Paseo, Castelldefels",
+    "price": 274000,
+    "type": "Estudio",
+    "bedrooms": 1,
+    "commute_mins": 29,
+    "match_score": 88,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "First home",
+      "Modern"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Rius i Taulet",
+      "type": "primary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Tres Cantos",
+      "walk_mins": 4
+    },
+    "parking": "street",
+    "garden_sqm": 0,
+    "build_year": 2020,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "ES-141",
+    "region": "es",
+    "address": "100 High Avenida, Castelldefels",
+    "price": 295000,
+    "type": "Piso",
+    "bedrooms": 2,
+    "commute_mins": 20,
+    "match_score": 79,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Compact",
+      "Low maintenance"
+    ],
+    "school_rating": "Bueno",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CEIP Hortaleza",
+      "type": "primary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Tribunal",
+      "walk_mins": 4
+    },
+    "parking": null,
+    "garden_sqm": 0,
+    "build_year": 1929,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "ES-142",
+    "region": "es",
+    "address": "89 Hill Ronda, Castelldefels",
+    "price": 374000,
+    "type": "Piso 3 hab",
+    "bedrooms": 3,
+    "commute_mins": 45,
+    "match_score": 66,
+    "tags": [
+      "Within budget",
+      "Period features",
+      "Parking",
+      "Character"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Thau",
+      "type": "secondary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Tres Cantos",
+      "walk_mins": 16
+    },
+    "parking": "underground",
+    "garden_sqm": 80,
+    "build_year": 1882,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "ES-143",
+    "region": "es",
+    "address": "75 Church Avenida, Castelldefels",
+    "price": 429000,
+    "type": "Reformado",
+    "bedrooms": 2,
+    "commute_mins": 37,
+    "match_score": 73,
+    "tags": [
+      "Parking",
+      "Period features",
+      "Character"
+    ],
+    "school_rating": "Aceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Colegio Estudio",
+      "type": "secondary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Tribunal",
+      "walk_mins": 16
+    },
+    "parking": "street",
+    "garden_sqm": 40,
+    "build_year": 1930,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "ES-144",
+    "region": "es",
+    "address": "81 Oxford Ronda, Castelldefels",
+    "price": 515000,
+    "type": "\u00c1tico",
+    "bedrooms": 4,
+    "commute_mins": 11,
+    "match_score": 88,
+    "tags": [
+      "Above budget",
+      "Renovated",
+      "Quiet street",
+      "Garage"
+    ],
+    "school_rating": "Aceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Rius i Taulet",
+      "type": "primary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Mar de Cristal",
+      "walk_mins": 13
+    },
+    "parking": "street",
+    "garden_sqm": 200,
+    "build_year": 1926,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "ES-145",
+    "region": "es",
+    "address": "57 Hill Traves\u00eda, Castelldefels",
+    "price": 507000,
+    "type": "Chalet adosado",
+    "bedrooms": 4,
+    "commute_mins": 18,
+    "match_score": 84,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Garage",
+      "Parking"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Colegio Retamar",
+      "type": "secondary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Fontana",
+      "walk_mins": 3
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 60,
+    "build_year": 1951,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "ES-146",
+    "region": "es",
+    "address": "70 Oxford Plaza, Castelldefels",
+    "price": 652000,
+    "type": "Finca",
+    "bedrooms": 5,
+    "commute_mins": 47,
+    "match_score": 65,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Garden",
+      "Architect-designed"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Institut Vila de Gr\u00e0cia",
+      "type": "secondary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Passeig de Gr\u00e0cia",
+      "walk_mins": 13
+    },
+    "parking": null,
+    "garden_sqm": 250,
+    "build_year": 2010,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 1",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "ES-147",
+    "region": "es",
+    "address": "84 Church Carrera, Castelldefels",
+    "price": 728000,
+    "type": "\u00c1tico con terraza",
+    "bedrooms": 5,
+    "commute_mins": 32,
+    "match_score": 91,
+    "tags": [
+      "Above budget",
+      "Pool",
+      "Garage",
+      "Period features"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "CEIP Rufino Blanco",
+      "type": "primary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Mar de Cristal",
+      "walk_mins": 17
+    },
+    "parking": null,
+    "garden_sqm": 600,
+    "build_year": 2007,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "moderate"
+  }
+]

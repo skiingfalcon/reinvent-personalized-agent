@@ -1,0 +1,5145 @@
+[
+  {
+    "listing_id": "US-001",
+    "region": "us",
+    "address": "112 Hill Boulevard, South Congress (SoCo)",
+    "price": 340000,
+    "type": "Townhouse",
+    "bedrooms": 1,
+    "commute_mins": 25,
+    "match_score": 96,
+    "tags": [
+      "Within budget",
+      "First home",
+      "Modern",
+      "Compact"
+    ],
+    "school_rating": "Exemplary",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Bouldin Creek Elementary",
+      "type": "primary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Grand Central",
+      "walk_mins": 9
+    },
+    "parking": "underground",
+    "garden_sqm": 10,
+    "build_year": 1900,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 2",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "US-002",
+    "region": "us",
+    "address": "115 Harbour Drive, South Congress (SoCo)",
+    "price": 369000,
+    "type": "Loft",
+    "bedrooms": 2,
+    "commute_mins": 25,
+    "match_score": 80,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Modern",
+      "First home"
+    ],
+    "school_rating": "Recognized",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Crestview Elementary",
+      "type": "primary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Cranford Station",
+      "walk_mins": 18
+    },
+    "parking": "street",
+    "garden_sqm": 15,
+    "build_year": 1958,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 1",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "US-003",
+    "region": "us",
+    "address": "56 Cambridge Place, South Congress (SoCo)",
+    "price": 480000,
+    "type": "Split-level",
+    "bedrooms": 2,
+    "commute_mins": 23,
+    "match_score": 96,
+    "tags": [
+      "Within budget",
+      "Quiet street",
+      "Garden",
+      "Period features"
+    ],
+    "school_rating": "Recognized",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Scarsdale Middle School",
+      "type": "secondary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Cranford Station",
+      "walk_mins": 10
+    },
+    "parking": "driveway",
+    "garden_sqm": 80,
+    "build_year": 1977,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "US-004",
+    "region": "us",
+    "address": "39 Queens Road, South Congress (SoCo)",
+    "price": 514000,
+    "type": "Bungalow",
+    "bedrooms": 2,
+    "commute_mins": 22,
+    "match_score": 77,
+    "tags": [
+      "Within budget",
+      "Character",
+      "Garden",
+      "Parking"
+    ],
+    "school_rating": "Acceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Mamaroneck High School",
+      "type": "secondary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "MetroRail Crestview",
+      "walk_mins": 5
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 40,
+    "build_year": 1915,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "US-005",
+    "region": "us",
+    "address": "44 Albert Avenue, South Congress (SoCo)",
+    "price": 690000,
+    "type": "Victorian",
+    "bedrooms": 4,
+    "commute_mins": 35,
+    "match_score": 77,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Renovated",
+      "Parking"
+    ],
+    "school_rating": "Recognized",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Westlake High",
+      "type": "secondary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Hoboken Terminal",
+      "walk_mins": 10
+    },
+    "parking": "underground",
+    "garden_sqm": 200,
+    "build_year": 1986,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "US-006",
+    "region": "us",
+    "address": "119 Mill Boulevard, South Congress (SoCo)",
+    "price": 726000,
+    "type": "Colonial",
+    "bedrooms": 3,
+    "commute_mins": 5,
+    "match_score": 86,
+    "tags": [
+      "Above budget",
+      "Schools",
+      "Renovated",
+      "Views"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Scarsdale Middle School",
+      "type": "secondary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Montclair Station",
+      "walk_mins": 10
+    },
+    "parking": "underground",
+    "garden_sqm": 60,
+    "build_year": 1980,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "US-007",
+    "region": "us",
+    "address": "24 Church Drive, South Congress (SoCo)",
+    "price": 784000,
+    "type": "Waterfront",
+    "bedrooms": 5,
+    "commute_mins": 41,
+    "match_score": 89,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Architect-designed",
+      "Period features"
+    ],
+    "school_rating": "Recognized",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Scarsdale Middle School",
+      "type": "secondary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Mamaroneck Station",
+      "walk_mins": 8
+    },
+    "parking": "street",
+    "garden_sqm": 150,
+    "build_year": 1939,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 2",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "US-008",
+    "region": "us",
+    "address": "105 River Road, East Austin",
+    "price": 292000,
+    "type": "Condo",
+    "bedrooms": 1,
+    "commute_mins": 15,
+    "match_score": 75,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Energy efficient",
+      "First home"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Barton Hills Elementary",
+      "type": "primary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Penn Station",
+      "walk_mins": 18
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 0,
+    "build_year": 1959,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "US-009",
+    "region": "us",
+    "address": "83 Cambridge Way, East Austin",
+    "price": 357000,
+    "type": "Loft",
+    "bedrooms": 2,
+    "commute_mins": 33,
+    "match_score": 84,
+    "tags": [
+      "Within budget",
+      "First home",
+      "Energy efficient",
+      "Low maintenance"
+    ],
+    "school_rating": "Recognized",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Barton Hills Elementary",
+      "type": "primary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Hoboken Terminal",
+      "walk_mins": 13
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 15,
+    "build_year": 1924,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "US-010",
+    "region": "us",
+    "address": "98 Station Circle, East Austin",
+    "price": 473000,
+    "type": "Cape Cod",
+    "bedrooms": 3,
+    "commute_mins": 30,
+    "match_score": 88,
+    "tags": [
+      "Within budget",
+      "Near station",
+      "Quiet street",
+      "Character"
+    ],
+    "school_rating": "Exemplary",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Austin High School",
+      "type": "secondary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Grand Central",
+      "walk_mins": 11
+    },
+    "parking": null,
+    "garden_sqm": 40,
+    "build_year": 2009,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "US-011",
+    "region": "us",
+    "address": "42 Harbour Road, East Austin",
+    "price": 444000,
+    "type": "Ranch house",
+    "bedrooms": 3,
+    "commute_mins": 45,
+    "match_score": 96,
+    "tags": [
+      "Within budget",
+      "Parking",
+      "Period features",
+      "Garden"
+    ],
+    "school_rating": "Recognized",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Scarsdale Middle School",
+      "type": "secondary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Hoboken Terminal",
+      "walk_mins": 15
+    },
+    "parking": null,
+    "garden_sqm": 60,
+    "build_year": 1901,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "US-012",
+    "region": "us",
+    "address": "23 Elm Drive, East Austin",
+    "price": 541000,
+    "type": "Victorian",
+    "bedrooms": 3,
+    "commute_mins": 16,
+    "match_score": 78,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Views",
+      "Renovated"
+    ],
+    "school_rating": "Recognized",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Montclair Kimberley",
+      "type": "secondary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "MetroRail Crestview",
+      "walk_mins": 8
+    },
+    "parking": "underground",
+    "garden_sqm": 200,
+    "build_year": 1892,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "US-013",
+    "region": "us",
+    "address": "88 Church Road, East Austin",
+    "price": 618000,
+    "type": "New construction",
+    "bedrooms": 3,
+    "commute_mins": 17,
+    "match_score": 79,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Renovated",
+      "Schools"
+    ],
+    "school_rating": "Exemplary",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Mamaroneck High School",
+      "type": "secondary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Montclair Station",
+      "walk_mins": 9
+    },
+    "parking": "underground",
+    "garden_sqm": 150,
+    "build_year": 1922,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "US-014",
+    "region": "us",
+    "address": "50 Harbour Drive, East Austin",
+    "price": 770000,
+    "type": "Mid-century modern",
+    "bedrooms": 5,
+    "commute_mins": 32,
+    "match_score": 79,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Gated",
+      "Garage"
+    ],
+    "school_rating": "Exemplary",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Barton Hills Elementary",
+      "type": "primary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Grand Central",
+      "walk_mins": 6
+    },
+    "parking": "underground",
+    "garden_sqm": 150,
+    "build_year": 1951,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "US-015",
+    "region": "us",
+    "address": "109 River Road, East Austin",
+    "price": 736000,
+    "type": "Tudor",
+    "bedrooms": 4,
+    "commute_mins": 50,
+    "match_score": 69,
+    "tags": [
+      "Above budget",
+      "Architect-designed",
+      "Gated",
+      "Pool"
+    ],
+    "school_rating": "Recognized",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Westlake High",
+      "type": "secondary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Mamaroneck Station",
+      "walk_mins": 13
+    },
+    "parking": null,
+    "garden_sqm": 400,
+    "build_year": 1994,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 2",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "US-016",
+    "region": "us",
+    "address": "31 Harbour Trail, Mueller",
+    "price": 330000,
+    "type": "Condo",
+    "bedrooms": 2,
+    "commute_mins": 44,
+    "match_score": 86,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Modern",
+      "Compact"
+    ],
+    "school_rating": "Exemplary",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Barton Hills Elementary",
+      "type": "primary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Downtown Austin",
+      "walk_mins": 14
+    },
+    "parking": "driveway",
+    "garden_sqm": 0,
+    "build_year": 1961,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "US-017",
+    "region": "us",
+    "address": "9 Church Way, Mueller",
+    "price": 382000,
+    "type": "Studio condo",
+    "bedrooms": 1,
+    "commute_mins": 20,
+    "match_score": 77,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "Energy efficient",
+      "Modern"
+    ],
+    "school_rating": "Exemplary",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Mamaroneck High School",
+      "type": "secondary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Cranford Station",
+      "walk_mins": 10
+    },
+    "parking": "underground",
+    "garden_sqm": 10,
+    "build_year": 1916,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "US-018",
+    "region": "us",
+    "address": "35 Church Way, Mueller",
+    "price": 456000,
+    "type": "Ranch house",
+    "bedrooms": 2,
+    "commute_mins": 24,
+    "match_score": 88,
+    "tags": [
+      "Within budget",
+      "Parking",
+      "Quiet street",
+      "Near station"
+    ],
+    "school_rating": "Recognized",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Westlake High",
+      "type": "secondary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Grand Central",
+      "walk_mins": 16
+    },
+    "parking": "garage",
+    "garden_sqm": 60,
+    "build_year": 1922,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "US-019",
+    "region": "us",
+    "address": "72 River Trail, Mueller",
+    "price": 507000,
+    "type": "Cape Cod",
+    "bedrooms": 3,
+    "commute_mins": 32,
+    "match_score": 69,
+    "tags": [
+      "Within budget",
+      "Character",
+      "Period features",
+      "Quiet street"
+    ],
+    "school_rating": "Recognized",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Barton Hills Elementary",
+      "type": "primary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Mamaroneck Station",
+      "walk_mins": 8
+    },
+    "parking": "street",
+    "garden_sqm": 80,
+    "build_year": 2000,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "US-020",
+    "region": "us",
+    "address": "33 Hill Court, Mueller",
+    "price": 572000,
+    "type": "Victorian",
+    "bedrooms": 4,
+    "commute_mins": 28,
+    "match_score": 96,
+    "tags": [
+      "Above budget",
+      "Schools",
+      "Garden",
+      "Views"
+    ],
+    "school_rating": "Acceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Bouldin Creek Elementary",
+      "type": "primary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Newark Penn",
+      "walk_mins": 5
+    },
+    "parking": "underground",
+    "garden_sqm": 100,
+    "build_year": 1974,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "US-021",
+    "region": "us",
+    "address": "83 Oxford Place, Mueller",
+    "price": 675000,
+    "type": "Craftsman",
+    "bedrooms": 4,
+    "commute_mins": 49,
+    "match_score": 70,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Parking",
+      "Quiet street"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Westlake High",
+      "type": "secondary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Mamaroneck Station",
+      "walk_mins": 7
+    },
+    "parking": "street",
+    "garden_sqm": 60,
+    "build_year": 1988,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "US-022",
+    "region": "us",
+    "address": "13 Bay Avenue, Mueller",
+    "price": 872000,
+    "type": "Waterfront",
+    "bedrooms": 4,
+    "commute_mins": 45,
+    "match_score": 98,
+    "tags": [
+      "Above budget",
+      "Architect-designed",
+      "Pool",
+      "Views"
+    ],
+    "school_rating": "Recognized",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Crestview Elementary",
+      "type": "primary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Penn Station",
+      "walk_mins": 9
+    },
+    "parking": "underground",
+    "garden_sqm": 150,
+    "build_year": 1953,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "US-023",
+    "region": "us",
+    "address": "11 Church Lane, Crestview",
+    "price": 308000,
+    "type": "Townhouse",
+    "bedrooms": 1,
+    "commute_mins": 33,
+    "match_score": 89,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "First home",
+      "Energy efficient"
+    ],
+    "school_rating": "Exemplary",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Mamaroneck High School",
+      "type": "secondary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Penn Station",
+      "walk_mins": 4
+    },
+    "parking": "driveway",
+    "garden_sqm": 15,
+    "build_year": 1896,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "US-024",
+    "region": "us",
+    "address": "48 Albert Road, Crestview",
+    "price": 333000,
+    "type": "Loft",
+    "bedrooms": 1,
+    "commute_mins": 5,
+    "match_score": 85,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Modern",
+      "Low maintenance"
+    ],
+    "school_rating": "Exemplary",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Austin High School",
+      "type": "secondary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "MetroRail Crestview",
+      "walk_mins": 3
+    },
+    "parking": "driveway",
+    "garden_sqm": 15,
+    "build_year": 1982,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 2",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "US-025",
+    "region": "us",
+    "address": "1 Albert Road, Crestview",
+    "price": 488000,
+    "type": "Split-level",
+    "bedrooms": 2,
+    "commute_mins": 13,
+    "match_score": 66,
+    "tags": [
+      "Within budget",
+      "Near station",
+      "Parking",
+      "Character"
+    ],
+    "school_rating": "Acceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Austin High School",
+      "type": "secondary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Bronxville Station",
+      "walk_mins": 11
+    },
+    "parking": "driveway",
+    "garden_sqm": 80,
+    "build_year": 1891,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 1",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "US-026",
+    "region": "us",
+    "address": "107 Valley Road, Crestview",
+    "price": 486000,
+    "type": "Cape Cod",
+    "bedrooms": 3,
+    "commute_mins": 47,
+    "match_score": 94,
+    "tags": [
+      "Within budget",
+      "Near station",
+      "Parking",
+      "Garden"
+    ],
+    "school_rating": "Exemplary",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Barton Hills Elementary",
+      "type": "primary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Hoboken Terminal",
+      "walk_mins": 9
+    },
+    "parking": "garage",
+    "garden_sqm": 80,
+    "build_year": 1909,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 2",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "US-027",
+    "region": "us",
+    "address": "102 Kings Court, Crestview",
+    "price": 563000,
+    "type": "Craftsman",
+    "bedrooms": 4,
+    "commute_mins": 15,
+    "match_score": 69,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Garage",
+      "Schools"
+    ],
+    "school_rating": "Acceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Crestview Elementary",
+      "type": "primary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Hoboken Terminal",
+      "walk_mins": 10
+    },
+    "parking": "driveway",
+    "garden_sqm": 200,
+    "build_year": 1976,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "US-028",
+    "region": "us",
+    "address": "8 Valley Trail, Crestview",
+    "price": 643000,
+    "type": "Craftsman",
+    "bedrooms": 4,
+    "commute_mins": 12,
+    "match_score": 77,
+    "tags": [
+      "Above budget",
+      "Quiet street",
+      "Garage",
+      "Parking"
+    ],
+    "school_rating": "Recognized",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Barton Hills Elementary",
+      "type": "primary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Montclair Station",
+      "walk_mins": 6
+    },
+    "parking": "garage",
+    "garden_sqm": 60,
+    "build_year": 1961,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "US-029",
+    "region": "us",
+    "address": "40 Station Circle, Crestview",
+    "price": 816000,
+    "type": "Tudor",
+    "bedrooms": 5,
+    "commute_mins": 25,
+    "match_score": 82,
+    "tags": [
+      "Above budget",
+      "Architect-designed",
+      "Pool",
+      "Garage"
+    ],
+    "school_rating": "Acceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Westlake High",
+      "type": "secondary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Mamaroneck Station",
+      "walk_mins": 18
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 400,
+    "build_year": 2002,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "US-030",
+    "region": "us",
+    "address": "87 Cambridge Way, Crestview",
+    "price": 908000,
+    "type": "Waterfront",
+    "bedrooms": 4,
+    "commute_mins": 19,
+    "match_score": 90,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Architect-designed",
+      "Garage"
+    ],
+    "school_rating": "Recognized",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Austin High School",
+      "type": "secondary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Penn Station",
+      "walk_mins": 15
+    },
+    "parking": null,
+    "garden_sqm": 600,
+    "build_year": 2015,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "US-031",
+    "region": "us",
+    "address": "87 Oxford Boulevard, Hyde Park",
+    "price": 356000,
+    "type": "Studio condo",
+    "bedrooms": 1,
+    "commute_mins": 41,
+    "match_score": 92,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "First home",
+      "Compact"
+    ],
+    "school_rating": "Acceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Westlake High",
+      "type": "secondary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Newark Penn",
+      "walk_mins": 12
+    },
+    "parking": "street",
+    "garden_sqm": 0,
+    "build_year": 1894,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "US-032",
+    "region": "us",
+    "address": "100 Oxford Way, Hyde Park",
+    "price": 391000,
+    "type": "Condo",
+    "bedrooms": 1,
+    "commute_mins": 45,
+    "match_score": 82,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "Energy efficient",
+      "First home"
+    ],
+    "school_rating": "Acceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Bouldin Creek Elementary",
+      "type": "primary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Grand Central",
+      "walk_mins": 6
+    },
+    "parking": "underground",
+    "garden_sqm": 10,
+    "build_year": 1993,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "US-033",
+    "region": "us",
+    "address": "92 Park Circle, Hyde Park",
+    "price": 503000,
+    "type": "Bungalow",
+    "bedrooms": 2,
+    "commute_mins": 22,
+    "match_score": 90,
+    "tags": [
+      "Within budget",
+      "Period features",
+      "Near station",
+      "Character"
+    ],
+    "school_rating": "Acceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Barton Hills Elementary",
+      "type": "primary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Bronxville Station",
+      "walk_mins": 15
+    },
+    "parking": null,
+    "garden_sqm": 20,
+    "build_year": 1980,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "US-034",
+    "region": "us",
+    "address": "11 Hill Avenue, Hyde Park",
+    "price": 565000,
+    "type": "Bungalow",
+    "bedrooms": 2,
+    "commute_mins": 5,
+    "match_score": 84,
+    "tags": [
+      "Within budget",
+      "Parking",
+      "Quiet street",
+      "Near station"
+    ],
+    "school_rating": "Recognized",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Scarsdale Middle School",
+      "type": "secondary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Montclair Station",
+      "walk_mins": 4
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 20,
+    "build_year": 1923,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "US-035",
+    "region": "us",
+    "address": "110 Mill Drive, Hyde Park",
+    "price": 673000,
+    "type": "Victorian",
+    "bedrooms": 4,
+    "commute_mins": 38,
+    "match_score": 78,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Garden",
+      "Parking"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Crestview Elementary",
+      "type": "primary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Bronxville Station",
+      "walk_mins": 6
+    },
+    "parking": "driveway",
+    "garden_sqm": 100,
+    "build_year": 1951,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "US-036",
+    "region": "us",
+    "address": "54 Albert Boulevard, Hyde Park",
+    "price": 676000,
+    "type": "Victorian",
+    "bedrooms": 3,
+    "commute_mins": 34,
+    "match_score": 92,
+    "tags": [
+      "Above budget",
+      "Quiet street",
+      "Parking",
+      "Garden"
+    ],
+    "school_rating": "Recognized",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Barton Hills Elementary",
+      "type": "primary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Mamaroneck Station",
+      "walk_mins": 7
+    },
+    "parking": null,
+    "garden_sqm": 150,
+    "build_year": 1943,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "US-037",
+    "region": "us",
+    "address": "23 Victoria Circle, Hyde Park",
+    "price": 935000,
+    "type": "Waterfront",
+    "bedrooms": 5,
+    "commute_mins": 26,
+    "match_score": 96,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Gated",
+      "Pool"
+    ],
+    "school_rating": "Exemplary",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Montclair Kimberley",
+      "type": "secondary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Penn Station",
+      "walk_mins": 11
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 150,
+    "build_year": 1969,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "US-038",
+    "region": "us",
+    "address": "49 Queens Trail, Hyde Park",
+    "price": 949000,
+    "type": "Estate",
+    "bedrooms": 5,
+    "commute_mins": 16,
+    "match_score": 68,
+    "tags": [
+      "Above budget",
+      "Period features",
+      "Garage",
+      "Views"
+    ],
+    "school_rating": "Acceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Crestview Elementary",
+      "type": "primary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Cranford Station",
+      "walk_mins": 18
+    },
+    "parking": "underground",
+    "garden_sqm": 250,
+    "build_year": 1974,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "US-039",
+    "region": "us",
+    "address": "22 Elm Trail, Bouldin Creek",
+    "price": 389000,
+    "type": "Studio condo",
+    "bedrooms": 2,
+    "commute_mins": 38,
+    "match_score": 70,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Modern",
+      "Compact"
+    ],
+    "school_rating": "Acceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Mamaroneck High School",
+      "type": "secondary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Mamaroneck Station",
+      "walk_mins": 12
+    },
+    "parking": "driveway",
+    "garden_sqm": 0,
+    "build_year": 2021,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "US-040",
+    "region": "us",
+    "address": "10 Mill Court, Bouldin Creek",
+    "price": 458000,
+    "type": "Townhouse",
+    "bedrooms": 2,
+    "commute_mins": 5,
+    "match_score": 97,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "Compact",
+      "Modern"
+    ],
+    "school_rating": "Recognized",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Mamaroneck High School",
+      "type": "secondary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Downtown Austin",
+      "walk_mins": 14
+    },
+    "parking": null,
+    "garden_sqm": 15,
+    "build_year": 1988,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 1",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "US-041",
+    "region": "us",
+    "address": "115 River Trail, Bouldin Creek",
+    "price": 562000,
+    "type": "Bungalow",
+    "bedrooms": 2,
+    "commute_mins": 24,
+    "match_score": 68,
+    "tags": [
+      "Within budget",
+      "Garden",
+      "Quiet street",
+      "Period features"
+    ],
+    "school_rating": "Recognized",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Scarsdale Middle School",
+      "type": "secondary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Mamaroneck Station",
+      "walk_mins": 9
+    },
+    "parking": null,
+    "garden_sqm": 60,
+    "build_year": 1997,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "US-042",
+    "region": "us",
+    "address": "20 Queens Road, Bouldin Creek",
+    "price": 568000,
+    "type": "Split-level",
+    "bedrooms": 3,
+    "commute_mins": 11,
+    "match_score": 79,
+    "tags": [
+      "Within budget",
+      "Quiet street",
+      "Near station",
+      "Parking"
+    ],
+    "school_rating": "Recognized",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Bouldin Creek Elementary",
+      "type": "primary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Newark Penn",
+      "walk_mins": 5
+    },
+    "parking": "garage",
+    "garden_sqm": 20,
+    "build_year": 1975,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "US-043",
+    "region": "us",
+    "address": "18 Bay Place, Bouldin Creek",
+    "price": 793000,
+    "type": "Victorian",
+    "bedrooms": 4,
+    "commute_mins": 13,
+    "match_score": 86,
+    "tags": [
+      "Above budget",
+      "Renovated",
+      "Views",
+      "Parking"
+    ],
+    "school_rating": "Exemplary",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Crestview Elementary",
+      "type": "primary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Hoboken Terminal",
+      "walk_mins": 14
+    },
+    "parking": "street",
+    "garden_sqm": 150,
+    "build_year": 1930,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "US-044",
+    "region": "us",
+    "address": "55 Oak Trail, Bouldin Creek",
+    "price": 765000,
+    "type": "New construction",
+    "bedrooms": 4,
+    "commute_mins": 13,
+    "match_score": 92,
+    "tags": [
+      "Above budget",
+      "Parking",
+      "Garage",
+      "Quiet street"
+    ],
+    "school_rating": "Recognized",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Barton Hills Elementary",
+      "type": "primary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "MetroRail Crestview",
+      "walk_mins": 7
+    },
+    "parking": "driveway",
+    "garden_sqm": 60,
+    "build_year": 1952,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "US-045",
+    "region": "us",
+    "address": "16 Oxford Boulevard, Bouldin Creek",
+    "price": 929000,
+    "type": "Tudor",
+    "bedrooms": 4,
+    "commute_mins": 21,
+    "match_score": 67,
+    "tags": [
+      "Above budget",
+      "Architect-designed",
+      "Garden",
+      "Period features"
+    ],
+    "school_rating": "Recognized",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Mamaroneck High School",
+      "type": "secondary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Hoboken Terminal",
+      "walk_mins": 18
+    },
+    "parking": "street",
+    "garden_sqm": 250,
+    "build_year": 1917,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "US-046",
+    "region": "us",
+    "address": "36 Bay Court, Bouldin Creek",
+    "price": 992000,
+    "type": "Estate",
+    "bedrooms": 4,
+    "commute_mins": 19,
+    "match_score": 80,
+    "tags": [
+      "Above budget",
+      "Period features",
+      "Pool",
+      "Garden"
+    ],
+    "school_rating": "Recognized",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Crestview Elementary",
+      "type": "primary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Hoboken Terminal",
+      "walk_mins": 4
+    },
+    "parking": null,
+    "garden_sqm": 400,
+    "build_year": 1926,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "US-047",
+    "region": "us",
+    "address": "95 Meadow Court, Barton Hills",
+    "price": 430000,
+    "type": "Loft",
+    "bedrooms": 2,
+    "commute_mins": 21,
+    "match_score": 98,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "First home",
+      "Modern"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Scarsdale Middle School",
+      "type": "secondary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Montclair Station",
+      "walk_mins": 12
+    },
+    "parking": "driveway",
+    "garden_sqm": 0,
+    "build_year": 1940,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "US-048",
+    "region": "us",
+    "address": "54 Queens Circle, Barton Hills",
+    "price": 476000,
+    "type": "Condo",
+    "bedrooms": 1,
+    "commute_mins": 17,
+    "match_score": 87,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "Energy efficient",
+      "Compact"
+    ],
+    "school_rating": "Recognized",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Scarsdale Middle School",
+      "type": "secondary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "MetroRail Crestview",
+      "walk_mins": 13
+    },
+    "parking": "garage",
+    "garden_sqm": 0,
+    "build_year": 1910,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "US-049",
+    "region": "us",
+    "address": "52 Queens Trail, Barton Hills",
+    "price": 621000,
+    "type": "Bungalow",
+    "bedrooms": 3,
+    "commute_mins": 7,
+    "match_score": 78,
+    "tags": [
+      "Within budget",
+      "Near station",
+      "Quiet street",
+      "Garden"
+    ],
+    "school_rating": "Exemplary",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Austin High School",
+      "type": "secondary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Grand Central",
+      "walk_mins": 18
+    },
+    "parking": null,
+    "garden_sqm": 80,
+    "build_year": 1920,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "US-050",
+    "region": "us",
+    "address": "119 Queens Boulevard, Barton Hills",
+    "price": 683000,
+    "type": "Cape Cod",
+    "bedrooms": 3,
+    "commute_mins": 50,
+    "match_score": 68,
+    "tags": [
+      "Parking",
+      "Garden",
+      "Near station"
+    ],
+    "school_rating": "Acceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Montclair Kimberley",
+      "type": "secondary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Cranford Station",
+      "walk_mins": 8
+    },
+    "parking": "street",
+    "garden_sqm": 20,
+    "build_year": 1933,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "US-051",
+    "region": "us",
+    "address": "69 Meadow Road, Barton Hills",
+    "price": 836000,
+    "type": "Victorian",
+    "bedrooms": 4,
+    "commute_mins": 31,
+    "match_score": 71,
+    "tags": [
+      "Above budget",
+      "Renovated",
+      "Garage",
+      "Parking"
+    ],
+    "school_rating": "Acceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Montclair Kimberley",
+      "type": "secondary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Montclair Station",
+      "walk_mins": 3
+    },
+    "parking": "underground",
+    "garden_sqm": 150,
+    "build_year": 1977,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "US-052",
+    "region": "us",
+    "address": "64 Harbour Boulevard, Barton Hills",
+    "price": 810000,
+    "type": "New construction",
+    "bedrooms": 4,
+    "commute_mins": 42,
+    "match_score": 76,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Renovated",
+      "Schools"
+    ],
+    "school_rating": "Exemplary",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Bouldin Creek Elementary",
+      "type": "primary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Penn Station",
+      "walk_mins": 10
+    },
+    "parking": "street",
+    "garden_sqm": 200,
+    "build_year": 2025,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "US-053",
+    "region": "us",
+    "address": "50 Station Street, Barton Hills",
+    "price": 958000,
+    "type": "Tudor",
+    "bedrooms": 4,
+    "commute_mins": 14,
+    "match_score": 65,
+    "tags": [
+      "Above budget",
+      "Architect-designed",
+      "Pool",
+      "Garden"
+    ],
+    "school_rating": "Acceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Barton Hills Elementary",
+      "type": "primary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Hoboken Terminal",
+      "walk_mins": 17
+    },
+    "parking": null,
+    "garden_sqm": 600,
+    "build_year": 1913,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "US-054",
+    "region": "us",
+    "address": "81 Station Circle, Barton Hills",
+    "price": 1068000,
+    "type": "Estate",
+    "bedrooms": 4,
+    "commute_mins": 17,
+    "match_score": 66,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Gated",
+      "Pool"
+    ],
+    "school_rating": "Exemplary",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Westlake High",
+      "type": "secondary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Newark Penn",
+      "walk_mins": 8
+    },
+    "parking": null,
+    "garden_sqm": 400,
+    "build_year": 2019,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "US-055",
+    "region": "us",
+    "address": "46 Forest Avenue, Tarrytown",
+    "price": 528000,
+    "type": "Townhouse",
+    "bedrooms": 1,
+    "commute_mins": 14,
+    "match_score": 86,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Energy efficient",
+      "First home"
+    ],
+    "school_rating": "Exemplary",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Crestview Elementary",
+      "type": "primary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Mamaroneck Station",
+      "walk_mins": 15
+    },
+    "parking": "driveway",
+    "garden_sqm": 0,
+    "build_year": 1901,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "US-056",
+    "region": "us",
+    "address": "41 Oxford Boulevard, Tarrytown",
+    "price": 572000,
+    "type": "Studio condo",
+    "bedrooms": 1,
+    "commute_mins": 44,
+    "match_score": 93,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Modern",
+      "Low maintenance"
+    ],
+    "school_rating": "Acceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Montclair Kimberley",
+      "type": "secondary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Montclair Station",
+      "walk_mins": 11
+    },
+    "parking": "garage",
+    "garden_sqm": 0,
+    "build_year": 1897,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "US-057",
+    "region": "us",
+    "address": "54 River Circle, Tarrytown",
+    "price": 845000,
+    "type": "Split-level",
+    "bedrooms": 2,
+    "commute_mins": 16,
+    "match_score": 96,
+    "tags": [
+      "Within budget",
+      "Period features",
+      "Near station",
+      "Quiet street"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Bouldin Creek Elementary",
+      "type": "primary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Montclair Station",
+      "walk_mins": 18
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 40,
+    "build_year": 1938,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "US-058",
+    "region": "us",
+    "address": "19 Bay Circle, Tarrytown",
+    "price": 856000,
+    "type": "Ranch house",
+    "bedrooms": 2,
+    "commute_mins": 18,
+    "match_score": 80,
+    "tags": [
+      "Garden",
+      "Near station",
+      "Character"
+    ],
+    "school_rating": "Exemplary",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Austin High School",
+      "type": "secondary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Montclair Station",
+      "walk_mins": 7
+    },
+    "parking": "street",
+    "garden_sqm": 40,
+    "build_year": 1894,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "US-059",
+    "region": "us",
+    "address": "73 Mill Place, Tarrytown",
+    "price": 999000,
+    "type": "Colonial",
+    "bedrooms": 3,
+    "commute_mins": 47,
+    "match_score": 76,
+    "tags": [
+      "Above budget",
+      "Parking",
+      "Garage",
+      "Renovated"
+    ],
+    "school_rating": "Recognized",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Barton Hills Elementary",
+      "type": "primary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Newark Penn",
+      "walk_mins": 3
+    },
+    "parking": "underground",
+    "garden_sqm": 60,
+    "build_year": 1915,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "US-060",
+    "region": "us",
+    "address": "55 Queens Boulevard, Tarrytown",
+    "price": 1047000,
+    "type": "Victorian",
+    "bedrooms": 4,
+    "commute_mins": 14,
+    "match_score": 70,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Schools",
+      "Views"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Austin High School",
+      "type": "secondary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Downtown Austin",
+      "walk_mins": 8
+    },
+    "parking": "garage",
+    "garden_sqm": 150,
+    "build_year": 1912,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "US-061",
+    "region": "us",
+    "address": "10 Forest Court, Tarrytown",
+    "price": 1209000,
+    "type": "Waterfront",
+    "bedrooms": 5,
+    "commute_mins": 25,
+    "match_score": 86,
+    "tags": [
+      "Above budget",
+      "Gated",
+      "Views",
+      "Pool"
+    ],
+    "school_rating": "Exemplary",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Bouldin Creek Elementary",
+      "type": "primary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Hoboken Terminal",
+      "walk_mins": 4
+    },
+    "parking": "street",
+    "garden_sqm": 150,
+    "build_year": 1952,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 2",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "US-062",
+    "region": "us",
+    "address": "97 Oxford Lane, Tarrytown",
+    "price": 1303000,
+    "type": "Estate",
+    "bedrooms": 4,
+    "commute_mins": 20,
+    "match_score": 97,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Gated",
+      "Views"
+    ],
+    "school_rating": "Exemplary",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Montclair Kimberley",
+      "type": "secondary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "MetroRail Crestview",
+      "walk_mins": 18
+    },
+    "parking": "driveway",
+    "garden_sqm": 400,
+    "build_year": 1980,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "US-063",
+    "region": "us",
+    "address": "99 Hill Boulevard, Travis Heights",
+    "price": 397000,
+    "type": "Condo",
+    "bedrooms": 1,
+    "commute_mins": 42,
+    "match_score": 98,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Compact",
+      "Modern"
+    ],
+    "school_rating": "Acceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Austin High School",
+      "type": "secondary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Mamaroneck Station",
+      "walk_mins": 7
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 0,
+    "build_year": 2013,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 1",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "US-064",
+    "region": "us",
+    "address": "41 Victoria Boulevard, Travis Heights",
+    "price": 416000,
+    "type": "Studio condo",
+    "bedrooms": 2,
+    "commute_mins": 18,
+    "match_score": 75,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Low maintenance",
+      "Energy efficient"
+    ],
+    "school_rating": "Exemplary",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Barton Hills Elementary",
+      "type": "primary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Penn Station",
+      "walk_mins": 6
+    },
+    "parking": "driveway",
+    "garden_sqm": 0,
+    "build_year": 1973,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "US-065",
+    "region": "us",
+    "address": "66 Albert Trail, Travis Heights",
+    "price": 526000,
+    "type": "Cape Cod",
+    "bedrooms": 3,
+    "commute_mins": 46,
+    "match_score": 88,
+    "tags": [
+      "Within budget",
+      "Character",
+      "Near station",
+      "Period features"
+    ],
+    "school_rating": "Exemplary",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Westlake High",
+      "type": "secondary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "MetroRail Crestview",
+      "walk_mins": 4
+    },
+    "parking": "underground",
+    "garden_sqm": 40,
+    "build_year": 1985,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 1",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "US-066",
+    "region": "us",
+    "address": "60 Valley Road, Travis Heights",
+    "price": 619000,
+    "type": "Bungalow",
+    "bedrooms": 2,
+    "commute_mins": 11,
+    "match_score": 94,
+    "tags": [
+      "Garden",
+      "Parking",
+      "Period features"
+    ],
+    "school_rating": "Exemplary",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Montclair Kimberley",
+      "type": "secondary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Hoboken Terminal",
+      "walk_mins": 15
+    },
+    "parking": null,
+    "garden_sqm": 20,
+    "build_year": 1926,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "US-067",
+    "region": "us",
+    "address": "73 Forest Street, Travis Heights",
+    "price": 684000,
+    "type": "Victorian",
+    "bedrooms": 4,
+    "commute_mins": 18,
+    "match_score": 89,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Quiet street",
+      "Parking"
+    ],
+    "school_rating": "Exemplary",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Scarsdale Middle School",
+      "type": "secondary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "MetroRail Crestview",
+      "walk_mins": 17
+    },
+    "parking": "driveway",
+    "garden_sqm": 100,
+    "build_year": 1990,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "US-068",
+    "region": "us",
+    "address": "107 Church Street, Travis Heights",
+    "price": 715000,
+    "type": "Colonial",
+    "bedrooms": 4,
+    "commute_mins": 10,
+    "match_score": 92,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Garage",
+      "Schools"
+    ],
+    "school_rating": "Recognized",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Westlake High",
+      "type": "secondary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "MetroRail Crestview",
+      "walk_mins": 15
+    },
+    "parking": "driveway",
+    "garden_sqm": 150,
+    "build_year": 1922,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "US-069",
+    "region": "us",
+    "address": "64 Station Court, Travis Heights",
+    "price": 956000,
+    "type": "Tudor",
+    "bedrooms": 4,
+    "commute_mins": 40,
+    "match_score": 91,
+    "tags": [
+      "Above budget",
+      "Architect-designed",
+      "Gated",
+      "Views"
+    ],
+    "school_rating": "Recognized",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Mamaroneck High School",
+      "type": "secondary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "MetroRail Crestview",
+      "walk_mins": 13
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 250,
+    "build_year": 1880,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "US-070",
+    "region": "us",
+    "address": "39 Hill Lane, Travis Heights",
+    "price": 1092000,
+    "type": "Estate",
+    "bedrooms": 5,
+    "commute_mins": 49,
+    "match_score": 72,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Garage",
+      "Architect-designed"
+    ],
+    "school_rating": "Acceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Westlake High",
+      "type": "secondary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Bronxville Station",
+      "walk_mins": 9
+    },
+    "parking": "garage",
+    "garden_sqm": 150,
+    "build_year": 1996,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 1",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "US-071",
+    "region": "us",
+    "address": "104 Church Avenue, Cherrywood",
+    "price": 333000,
+    "type": "Loft",
+    "bedrooms": 2,
+    "commute_mins": 32,
+    "match_score": 66,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Modern",
+      "First home"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Crestview Elementary",
+      "type": "primary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Penn Station",
+      "walk_mins": 16
+    },
+    "parking": "garage",
+    "garden_sqm": 15,
+    "build_year": 1906,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "US-072",
+    "region": "us",
+    "address": "1 Kings Court, Cherrywood",
+    "price": 305000,
+    "type": "Loft",
+    "bedrooms": 1,
+    "commute_mins": 19,
+    "match_score": 97,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "Energy efficient",
+      "Compact"
+    ],
+    "school_rating": "Recognized",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Scarsdale Middle School",
+      "type": "secondary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Cranford Station",
+      "walk_mins": 6
+    },
+    "parking": "driveway",
+    "garden_sqm": 10,
+    "build_year": 1947,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 1",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "US-073",
+    "region": "us",
+    "address": "17 Oxford Road, Cherrywood",
+    "price": 391000,
+    "type": "Cape Cod",
+    "bedrooms": 2,
+    "commute_mins": 28,
+    "match_score": 76,
+    "tags": [
+      "Within budget",
+      "Parking",
+      "Quiet street",
+      "Period features"
+    ],
+    "school_rating": "Recognized",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Crestview Elementary",
+      "type": "primary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Montclair Station",
+      "walk_mins": 16
+    },
+    "parking": "driveway",
+    "garden_sqm": 80,
+    "build_year": 2012,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "US-074",
+    "region": "us",
+    "address": "96 Harbour Boulevard, Cherrywood",
+    "price": 421000,
+    "type": "Ranch house",
+    "bedrooms": 3,
+    "commute_mins": 25,
+    "match_score": 87,
+    "tags": [
+      "Within budget",
+      "Period features",
+      "Garden",
+      "Parking"
+    ],
+    "school_rating": "Exemplary",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Mamaroneck High School",
+      "type": "secondary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "MetroRail Crestview",
+      "walk_mins": 3
+    },
+    "parking": "street",
+    "garden_sqm": 20,
+    "build_year": 1936,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "US-075",
+    "region": "us",
+    "address": "115 Church Boulevard, Cherrywood",
+    "price": 583000,
+    "type": "New construction",
+    "bedrooms": 4,
+    "commute_mins": 14,
+    "match_score": 69,
+    "tags": [
+      "Above budget",
+      "Schools",
+      "Quiet street",
+      "Garden"
+    ],
+    "school_rating": "Recognized",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Austin High School",
+      "type": "secondary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Bronxville Station",
+      "walk_mins": 6
+    },
+    "parking": "driveway",
+    "garden_sqm": 150,
+    "build_year": 1933,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "US-076",
+    "region": "us",
+    "address": "16 Cambridge Court, Cherrywood",
+    "price": 602000,
+    "type": "New construction",
+    "bedrooms": 3,
+    "commute_mins": 48,
+    "match_score": 95,
+    "tags": [
+      "Above budget",
+      "Renovated",
+      "Parking",
+      "Views"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Bouldin Creek Elementary",
+      "type": "primary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Hoboken Terminal",
+      "walk_mins": 17
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 100,
+    "build_year": 2019,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "US-077",
+    "region": "us",
+    "address": "62 Church Drive, Cherrywood",
+    "price": 780000,
+    "type": "Estate",
+    "bedrooms": 4,
+    "commute_mins": 18,
+    "match_score": 87,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Garage",
+      "Architect-designed"
+    ],
+    "school_rating": "Acceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Crestview Elementary",
+      "type": "primary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "MetroRail Crestview",
+      "walk_mins": 3
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 400,
+    "build_year": 1955,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "US-078",
+    "region": "us",
+    "address": "105 Forest Court, Cherrywood",
+    "price": 808000,
+    "type": "Waterfront",
+    "bedrooms": 4,
+    "commute_mins": 48,
+    "match_score": 71,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Gated",
+      "Pool"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Montclair Kimberley",
+      "type": "secondary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Hoboken Terminal",
+      "walk_mins": 12
+    },
+    "parking": "garage",
+    "garden_sqm": 400,
+    "build_year": 1989,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 2",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "US-079",
+    "region": "us",
+    "address": "32 High Avenue, Montclair NJ",
+    "price": 573000,
+    "type": "Condo",
+    "bedrooms": 2,
+    "commute_mins": 42,
+    "match_score": 88,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "First home",
+      "Energy efficient"
+    ],
+    "school_rating": "Recognized",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Bouldin Creek Elementary",
+      "type": "primary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Mamaroneck Station",
+      "walk_mins": 15
+    },
+    "parking": "street",
+    "garden_sqm": 10,
+    "build_year": 1960,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "US-080",
+    "region": "us",
+    "address": "41 High Court, Montclair NJ",
+    "price": 577000,
+    "type": "Studio condo",
+    "bedrooms": 1,
+    "commute_mins": 40,
+    "match_score": 77,
+    "tags": [
+      "Within budget",
+      "First home",
+      "Low maintenance",
+      "Compact"
+    ],
+    "school_rating": "Exemplary",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Barton Hills Elementary",
+      "type": "primary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Hoboken Terminal",
+      "walk_mins": 9
+    },
+    "parking": "garage",
+    "garden_sqm": 10,
+    "build_year": 2007,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "US-081",
+    "region": "us",
+    "address": "83 Church Street, Montclair NJ",
+    "price": 677000,
+    "type": "Cape Cod",
+    "bedrooms": 3,
+    "commute_mins": 41,
+    "match_score": 95,
+    "tags": [
+      "Within budget",
+      "Period features",
+      "Character",
+      "Parking"
+    ],
+    "school_rating": "Exemplary",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Austin High School",
+      "type": "secondary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Mamaroneck Station",
+      "walk_mins": 3
+    },
+    "parking": "garage",
+    "garden_sqm": 20,
+    "build_year": 1957,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "US-082",
+    "region": "us",
+    "address": "14 Bay Court, Montclair NJ",
+    "price": 749000,
+    "type": "Split-level",
+    "bedrooms": 2,
+    "commute_mins": 49,
+    "match_score": 79,
+    "tags": [
+      "Within budget",
+      "Quiet street",
+      "Garden",
+      "Near station"
+    ],
+    "school_rating": "Exemplary",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Scarsdale Middle School",
+      "type": "secondary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Newark Penn",
+      "walk_mins": 14
+    },
+    "parking": null,
+    "garden_sqm": 20,
+    "build_year": 1928,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 2",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "US-083",
+    "region": "us",
+    "address": "41 Meadow Boulevard, Montclair NJ",
+    "price": 1004000,
+    "type": "Colonial",
+    "bedrooms": 3,
+    "commute_mins": 24,
+    "match_score": 91,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Views",
+      "Parking"
+    ],
+    "school_rating": "Acceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Barton Hills Elementary",
+      "type": "primary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Mamaroneck Station",
+      "walk_mins": 15
+    },
+    "parking": "garage",
+    "garden_sqm": 60,
+    "build_year": 1911,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "US-084",
+    "region": "us",
+    "address": "28 High Street, Montclair NJ",
+    "price": 987000,
+    "type": "New construction",
+    "bedrooms": 4,
+    "commute_mins": 10,
+    "match_score": 94,
+    "tags": [
+      "Above budget",
+      "Quiet street",
+      "Parking",
+      "Views"
+    ],
+    "school_rating": "Recognized",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Montclair Kimberley",
+      "type": "secondary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Mamaroneck Station",
+      "walk_mins": 14
+    },
+    "parking": "street",
+    "garden_sqm": 200,
+    "build_year": 2004,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "US-085",
+    "region": "us",
+    "address": "36 Park Place, Montclair NJ",
+    "price": 1346000,
+    "type": "Mid-century modern",
+    "bedrooms": 4,
+    "commute_mins": 13,
+    "match_score": 84,
+    "tags": [
+      "Above budget",
+      "Gated",
+      "Period features",
+      "Architect-designed"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Mamaroneck High School",
+      "type": "secondary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Montclair Station",
+      "walk_mins": 17
+    },
+    "parking": "underground",
+    "garden_sqm": 150,
+    "build_year": 1906,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "US-086",
+    "region": "us",
+    "address": "20 Hill Place, Montclair NJ",
+    "price": 1461000,
+    "type": "Tudor",
+    "bedrooms": 5,
+    "commute_mins": 6,
+    "match_score": 92,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Garden",
+      "Period features"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Scarsdale Middle School",
+      "type": "secondary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Cranford Station",
+      "walk_mins": 14
+    },
+    "parking": "driveway",
+    "garden_sqm": 250,
+    "build_year": 1893,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "US-087",
+    "region": "us",
+    "address": "15 Elm Street, Maplewood NJ",
+    "price": 437000,
+    "type": "Loft",
+    "bedrooms": 2,
+    "commute_mins": 30,
+    "match_score": 82,
+    "tags": [
+      "Within budget",
+      "First home",
+      "Energy efficient",
+      "Compact"
+    ],
+    "school_rating": "Exemplary",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Westlake High",
+      "type": "secondary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Bronxville Station",
+      "walk_mins": 18
+    },
+    "parking": null,
+    "garden_sqm": 0,
+    "build_year": 2016,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "US-088",
+    "region": "us",
+    "address": "24 Forest Circle, Maplewood NJ",
+    "price": 551000,
+    "type": "Loft",
+    "bedrooms": 2,
+    "commute_mins": 49,
+    "match_score": 95,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "Modern",
+      "Energy efficient"
+    ],
+    "school_rating": "Acceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Montclair Kimberley",
+      "type": "secondary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Newark Penn",
+      "walk_mins": 8
+    },
+    "parking": "driveway",
+    "garden_sqm": 10,
+    "build_year": 1941,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "US-089",
+    "region": "us",
+    "address": "112 River Drive, Maplewood NJ",
+    "price": 630000,
+    "type": "Split-level",
+    "bedrooms": 2,
+    "commute_mins": 32,
+    "match_score": 72,
+    "tags": [
+      "Within budget",
+      "Garden",
+      "Parking",
+      "Near station"
+    ],
+    "school_rating": "Exemplary",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Crestview Elementary",
+      "type": "primary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Downtown Austin",
+      "walk_mins": 11
+    },
+    "parking": null,
+    "garden_sqm": 80,
+    "build_year": 2025,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "US-090",
+    "region": "us",
+    "address": "115 Forest Circle, Maplewood NJ",
+    "price": 702000,
+    "type": "Ranch house",
+    "bedrooms": 2,
+    "commute_mins": 33,
+    "match_score": 95,
+    "tags": [
+      "Within budget",
+      "Character",
+      "Near station",
+      "Period features"
+    ],
+    "school_rating": "Exemplary",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Scarsdale Middle School",
+      "type": "secondary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Montclair Station",
+      "walk_mins": 18
+    },
+    "parking": "driveway",
+    "garden_sqm": 60,
+    "build_year": 2012,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "US-091",
+    "region": "us",
+    "address": "117 Cambridge Road, Maplewood NJ",
+    "price": 915000,
+    "type": "Craftsman",
+    "bedrooms": 3,
+    "commute_mins": 41,
+    "match_score": 86,
+    "tags": [
+      "Above budget",
+      "Parking",
+      "Schools",
+      "Garden"
+    ],
+    "school_rating": "Recognized",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Bouldin Creek Elementary",
+      "type": "primary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Montclair Station",
+      "walk_mins": 5
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 100,
+    "build_year": 1986,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "US-092",
+    "region": "us",
+    "address": "37 Victoria Avenue, Maplewood NJ",
+    "price": 834000,
+    "type": "Victorian",
+    "bedrooms": 4,
+    "commute_mins": 23,
+    "match_score": 65,
+    "tags": [
+      "Above budget",
+      "Schools",
+      "Views",
+      "Parking"
+    ],
+    "school_rating": "Recognized",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Barton Hills Elementary",
+      "type": "primary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Downtown Austin",
+      "walk_mins": 7
+    },
+    "parking": null,
+    "garden_sqm": 150,
+    "build_year": 1935,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 2",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "US-093",
+    "region": "us",
+    "address": "94 Bay Drive, Maplewood NJ",
+    "price": 1023000,
+    "type": "Mid-century modern",
+    "bedrooms": 4,
+    "commute_mins": 8,
+    "match_score": 70,
+    "tags": [
+      "Above budget",
+      "Gated",
+      "Period features",
+      "Architect-designed"
+    ],
+    "school_rating": "Recognized",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Montclair Kimberley",
+      "type": "secondary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Penn Station",
+      "walk_mins": 12
+    },
+    "parking": "street",
+    "garden_sqm": 250,
+    "build_year": 1888,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "US-094",
+    "region": "us",
+    "address": "39 Harbour Trail, South Orange NJ",
+    "price": 451000,
+    "type": "Condo",
+    "bedrooms": 2,
+    "commute_mins": 41,
+    "match_score": 76,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "Low maintenance",
+      "Energy efficient"
+    ],
+    "school_rating": "Recognized",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Bouldin Creek Elementary",
+      "type": "primary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Montclair Station",
+      "walk_mins": 9
+    },
+    "parking": "garage",
+    "garden_sqm": 0,
+    "build_year": 1904,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "US-095",
+    "region": "us",
+    "address": "80 Meadow Circle, South Orange NJ",
+    "price": 503000,
+    "type": "Studio condo",
+    "bedrooms": 2,
+    "commute_mins": 31,
+    "match_score": 83,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Compact",
+      "First home"
+    ],
+    "school_rating": "Exemplary",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Bouldin Creek Elementary",
+      "type": "primary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Newark Penn",
+      "walk_mins": 3
+    },
+    "parking": "garage",
+    "garden_sqm": 10,
+    "build_year": 1912,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "US-096",
+    "region": "us",
+    "address": "67 Valley Boulevard, South Orange NJ",
+    "price": 660000,
+    "type": "Cape Cod",
+    "bedrooms": 2,
+    "commute_mins": 46,
+    "match_score": 96,
+    "tags": [
+      "Within budget",
+      "Quiet street",
+      "Period features",
+      "Character"
+    ],
+    "school_rating": "Exemplary",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Barton Hills Elementary",
+      "type": "primary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Montclair Station",
+      "walk_mins": 12
+    },
+    "parking": "street",
+    "garden_sqm": 20,
+    "build_year": 1919,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "US-097",
+    "region": "us",
+    "address": "119 Victoria Avenue, South Orange NJ",
+    "price": 694000,
+    "type": "Ranch house",
+    "bedrooms": 2,
+    "commute_mins": 43,
+    "match_score": 90,
+    "tags": [
+      "Parking",
+      "Garden",
+      "Period features"
+    ],
+    "school_rating": "Recognized",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Barton Hills Elementary",
+      "type": "primary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Cranford Station",
+      "walk_mins": 10
+    },
+    "parking": "street",
+    "garden_sqm": 80,
+    "build_year": 1940,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "US-098",
+    "region": "us",
+    "address": "51 Station Place, South Orange NJ",
+    "price": 841000,
+    "type": "Colonial",
+    "bedrooms": 3,
+    "commute_mins": 14,
+    "match_score": 94,
+    "tags": [
+      "Above budget",
+      "Schools",
+      "Garage",
+      "Views"
+    ],
+    "school_rating": "Recognized",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Mamaroneck High School",
+      "type": "secondary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Penn Station",
+      "walk_mins": 18
+    },
+    "parking": "garage",
+    "garden_sqm": 150,
+    "build_year": 1917,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "US-099",
+    "region": "us",
+    "address": "66 Park Avenue, South Orange NJ",
+    "price": 798000,
+    "type": "New construction",
+    "bedrooms": 3,
+    "commute_mins": 7,
+    "match_score": 74,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Garden",
+      "Parking"
+    ],
+    "school_rating": "Recognized",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Crestview Elementary",
+      "type": "primary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Penn Station",
+      "walk_mins": 17
+    },
+    "parking": "underground",
+    "garden_sqm": 150,
+    "build_year": 2024,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 1",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "US-100",
+    "region": "us",
+    "address": "4 Kings Boulevard, South Orange NJ",
+    "price": 1028000,
+    "type": "Mid-century modern",
+    "bedrooms": 5,
+    "commute_mins": 35,
+    "match_score": 71,
+    "tags": [
+      "Above budget",
+      "Architect-designed",
+      "Views",
+      "Period features"
+    ],
+    "school_rating": "Acceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Westlake High",
+      "type": "secondary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Bronxville Station",
+      "walk_mins": 7
+    },
+    "parking": null,
+    "garden_sqm": 150,
+    "build_year": 2007,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "US-101",
+    "region": "us",
+    "address": "42 Harbour Avenue, South Orange NJ",
+    "price": 1354000,
+    "type": "Tudor",
+    "bedrooms": 5,
+    "commute_mins": 9,
+    "match_score": 89,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Architect-designed",
+      "Gated"
+    ],
+    "school_rating": "Exemplary",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Austin High School",
+      "type": "secondary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Bronxville Station",
+      "walk_mins": 6
+    },
+    "parking": "underground",
+    "garden_sqm": 250,
+    "build_year": 2022,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "US-102",
+    "region": "us",
+    "address": "44 Hill Boulevard, Summit NJ",
+    "price": 566000,
+    "type": "Studio condo",
+    "bedrooms": 1,
+    "commute_mins": 38,
+    "match_score": 96,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "Compact",
+      "Energy efficient"
+    ],
+    "school_rating": "Exemplary",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Mamaroneck High School",
+      "type": "secondary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "MetroRail Crestview",
+      "walk_mins": 6
+    },
+    "parking": "street",
+    "garden_sqm": 0,
+    "build_year": 2001,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "US-103",
+    "region": "us",
+    "address": "106 Queens Lane, Summit NJ",
+    "price": 621000,
+    "type": "Townhouse",
+    "bedrooms": 1,
+    "commute_mins": 9,
+    "match_score": 89,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Energy efficient",
+      "First home"
+    ],
+    "school_rating": "Acceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Barton Hills Elementary",
+      "type": "primary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Penn Station",
+      "walk_mins": 6
+    },
+    "parking": "driveway",
+    "garden_sqm": 0,
+    "build_year": 1897,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "US-104",
+    "region": "us",
+    "address": "27 Albert Circle, Summit NJ",
+    "price": 791000,
+    "type": "Ranch house",
+    "bedrooms": 3,
+    "commute_mins": 42,
+    "match_score": 68,
+    "tags": [
+      "Within budget",
+      "Character",
+      "Period features",
+      "Near station"
+    ],
+    "school_rating": "Exemplary",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Scarsdale Middle School",
+      "type": "secondary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Mamaroneck Station",
+      "walk_mins": 4
+    },
+    "parking": "garage",
+    "garden_sqm": 60,
+    "build_year": 1898,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "US-105",
+    "region": "us",
+    "address": "3 Oak Street, Summit NJ",
+    "price": 809000,
+    "type": "Bungalow",
+    "bedrooms": 2,
+    "commute_mins": 22,
+    "match_score": 77,
+    "tags": [
+      "Within budget",
+      "Quiet street",
+      "Parking",
+      "Character"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Austin High School",
+      "type": "secondary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "MetroRail Crestview",
+      "walk_mins": 18
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 80,
+    "build_year": 1977,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "US-106",
+    "region": "us",
+    "address": "76 Kings Street, Summit NJ",
+    "price": 944000,
+    "type": "New construction",
+    "bedrooms": 4,
+    "commute_mins": 12,
+    "match_score": 91,
+    "tags": [
+      "Above budget",
+      "Parking",
+      "Garage",
+      "Schools"
+    ],
+    "school_rating": "Acceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Scarsdale Middle School",
+      "type": "secondary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "MetroRail Crestview",
+      "walk_mins": 14
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 100,
+    "build_year": 2025,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "US-107",
+    "region": "us",
+    "address": "10 Valley Lane, Summit NJ",
+    "price": 1116000,
+    "type": "Colonial",
+    "bedrooms": 4,
+    "commute_mins": 23,
+    "match_score": 78,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Parking",
+      "Quiet street"
+    ],
+    "school_rating": "Recognized",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Austin High School",
+      "type": "secondary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Montclair Station",
+      "walk_mins": 10
+    },
+    "parking": "underground",
+    "garden_sqm": 60,
+    "build_year": 1971,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "US-108",
+    "region": "us",
+    "address": "48 Elm Boulevard, Summit NJ",
+    "price": 1510000,
+    "type": "Mid-century modern",
+    "bedrooms": 4,
+    "commute_mins": 8,
+    "match_score": 80,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Garage",
+      "Architect-designed"
+    ],
+    "school_rating": "Acceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Crestview Elementary",
+      "type": "primary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Hoboken Terminal",
+      "walk_mins": 11
+    },
+    "parking": "garage",
+    "garden_sqm": 150,
+    "build_year": 1996,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "US-109",
+    "region": "us",
+    "address": "49 Bay Boulevard, Summit NJ",
+    "price": 1630000,
+    "type": "Mid-century modern",
+    "bedrooms": 4,
+    "commute_mins": 8,
+    "match_score": 68,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Pool",
+      "Architect-designed"
+    ],
+    "school_rating": "Acceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Montclair Kimberley",
+      "type": "secondary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Bronxville Station",
+      "walk_mins": 18
+    },
+    "parking": "driveway",
+    "garden_sqm": 250,
+    "build_year": 1888,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "US-110",
+    "region": "us",
+    "address": "96 Mill Drive, Cranford NJ",
+    "price": 458000,
+    "type": "Studio condo",
+    "bedrooms": 1,
+    "commute_mins": 32,
+    "match_score": 65,
+    "tags": [
+      "Within budget",
+      "First home",
+      "Energy efficient",
+      "Low maintenance"
+    ],
+    "school_rating": "Recognized",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Austin High School",
+      "type": "secondary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "MetroRail Crestview",
+      "walk_mins": 12
+    },
+    "parking": "underground",
+    "garden_sqm": 10,
+    "build_year": 1950,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "US-111",
+    "region": "us",
+    "address": "57 Harbour Street, Cranford NJ",
+    "price": 427000,
+    "type": "Loft",
+    "bedrooms": 1,
+    "commute_mins": 47,
+    "match_score": 67,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "First home",
+      "Low maintenance"
+    ],
+    "school_rating": "Recognized",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Montclair Kimberley",
+      "type": "secondary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Bronxville Station",
+      "walk_mins": 6
+    },
+    "parking": "garage",
+    "garden_sqm": 0,
+    "build_year": 2022,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "US-112",
+    "region": "us",
+    "address": "84 Park Street, Cranford NJ",
+    "price": 581000,
+    "type": "Bungalow",
+    "bedrooms": 3,
+    "commute_mins": 16,
+    "match_score": 97,
+    "tags": [
+      "Within budget",
+      "Parking",
+      "Near station",
+      "Quiet street"
+    ],
+    "school_rating": "Recognized",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Montclair Kimberley",
+      "type": "secondary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Mamaroneck Station",
+      "walk_mins": 18
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 20,
+    "build_year": 1961,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "US-113",
+    "region": "us",
+    "address": "74 Bay Court, Cranford NJ",
+    "price": 564000,
+    "type": "Split-level",
+    "bedrooms": 2,
+    "commute_mins": 43,
+    "match_score": 69,
+    "tags": [
+      "Within budget",
+      "Quiet street",
+      "Period features",
+      "Garden"
+    ],
+    "school_rating": "Acceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Mamaroneck High School",
+      "type": "secondary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Montclair Station",
+      "walk_mins": 5
+    },
+    "parking": "garage",
+    "garden_sqm": 40,
+    "build_year": 1952,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "US-114",
+    "region": "us",
+    "address": "66 Meadow Circle, Cranford NJ",
+    "price": 757000,
+    "type": "Victorian",
+    "bedrooms": 4,
+    "commute_mins": 23,
+    "match_score": 87,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Parking",
+      "Quiet street"
+    ],
+    "school_rating": "Exemplary",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Austin High School",
+      "type": "secondary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Penn Station",
+      "walk_mins": 4
+    },
+    "parking": "garage",
+    "garden_sqm": 100,
+    "build_year": 1888,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "US-115",
+    "region": "us",
+    "address": "30 Albert Way, Cranford NJ",
+    "price": 831000,
+    "type": "Craftsman",
+    "bedrooms": 3,
+    "commute_mins": 47,
+    "match_score": 72,
+    "tags": [
+      "Above budget",
+      "Renovated",
+      "Quiet street",
+      "Garage"
+    ],
+    "school_rating": "Acceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Scarsdale Middle School",
+      "type": "secondary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Montclair Station",
+      "walk_mins": 9
+    },
+    "parking": "street",
+    "garden_sqm": 100,
+    "build_year": 1993,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "US-116",
+    "region": "us",
+    "address": "41 Church Avenue, Cranford NJ",
+    "price": 955000,
+    "type": "Estate",
+    "bedrooms": 5,
+    "commute_mins": 31,
+    "match_score": 91,
+    "tags": [
+      "Above budget",
+      "Gated",
+      "Pool",
+      "Period features"
+    ],
+    "school_rating": "Recognized",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Mamaroneck High School",
+      "type": "secondary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Bronxville Station",
+      "walk_mins": 10
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 400,
+    "build_year": 1917,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 1",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "US-117",
+    "region": "us",
+    "address": "116 Cambridge Place, Cranford NJ",
+    "price": 1209000,
+    "type": "Waterfront",
+    "bedrooms": 5,
+    "commute_mins": 21,
+    "match_score": 73,
+    "tags": [
+      "Above budget",
+      "Gated",
+      "Pool",
+      "Garden"
+    ],
+    "school_rating": "Recognized",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Scarsdale Middle School",
+      "type": "secondary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "MetroRail Crestview",
+      "walk_mins": 4
+    },
+    "parking": "underground",
+    "garden_sqm": 600,
+    "build_year": 2022,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "US-118",
+    "region": "us",
+    "address": "76 Cambridge Trail, Westfield NJ",
+    "price": 573000,
+    "type": "Studio condo",
+    "bedrooms": 1,
+    "commute_mins": 33,
+    "match_score": 94,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Low maintenance",
+      "Modern"
+    ],
+    "school_rating": "Recognized",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Bouldin Creek Elementary",
+      "type": "primary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Newark Penn",
+      "walk_mins": 12
+    },
+    "parking": "driveway",
+    "garden_sqm": 0,
+    "build_year": 1992,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "US-119",
+    "region": "us",
+    "address": "74 Albert Trail, Westfield NJ",
+    "price": 535000,
+    "type": "Condo",
+    "bedrooms": 1,
+    "commute_mins": 8,
+    "match_score": 71,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "Low maintenance",
+      "Compact"
+    ],
+    "school_rating": "Recognized",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Bouldin Creek Elementary",
+      "type": "primary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Mamaroneck Station",
+      "walk_mins": 15
+    },
+    "parking": "driveway",
+    "garden_sqm": 0,
+    "build_year": 1922,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "US-120",
+    "region": "us",
+    "address": "63 Cambridge Street, Westfield NJ",
+    "price": 720000,
+    "type": "Ranch house",
+    "bedrooms": 3,
+    "commute_mins": 19,
+    "match_score": 78,
+    "tags": [
+      "Within budget",
+      "Quiet street",
+      "Near station",
+      "Parking"
+    ],
+    "school_rating": "Recognized",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Montclair Kimberley",
+      "type": "secondary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Penn Station",
+      "walk_mins": 9
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 20,
+    "build_year": 1989,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 2",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "US-121",
+    "region": "us",
+    "address": "21 Albert Circle, Westfield NJ",
+    "price": 799000,
+    "type": "Split-level",
+    "bedrooms": 2,
+    "commute_mins": 36,
+    "match_score": 82,
+    "tags": [
+      "Near station",
+      "Garden",
+      "Character"
+    ],
+    "school_rating": "Recognized",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Montclair Kimberley",
+      "type": "secondary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "MetroRail Crestview",
+      "walk_mins": 11
+    },
+    "parking": "underground",
+    "garden_sqm": 40,
+    "build_year": 2011,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "US-122",
+    "region": "us",
+    "address": "26 Church Road, Westfield NJ",
+    "price": 926000,
+    "type": "Victorian",
+    "bedrooms": 3,
+    "commute_mins": 13,
+    "match_score": 98,
+    "tags": [
+      "Above budget",
+      "Schools",
+      "Parking",
+      "Renovated"
+    ],
+    "school_rating": "Acceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Bouldin Creek Elementary",
+      "type": "primary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Grand Central",
+      "walk_mins": 11
+    },
+    "parking": "underground",
+    "garden_sqm": 150,
+    "build_year": 1934,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "US-123",
+    "region": "us",
+    "address": "63 Oxford Road, Westfield NJ",
+    "price": 974000,
+    "type": "Craftsman",
+    "bedrooms": 4,
+    "commute_mins": 44,
+    "match_score": 87,
+    "tags": [
+      "Above budget",
+      "Schools",
+      "Quiet street",
+      "Parking"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Bouldin Creek Elementary",
+      "type": "primary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Bronxville Station",
+      "walk_mins": 14
+    },
+    "parking": "garage",
+    "garden_sqm": 150,
+    "build_year": 1955,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "US-124",
+    "region": "us",
+    "address": "108 Forest Way, Westfield NJ",
+    "price": 1392000,
+    "type": "Mid-century modern",
+    "bedrooms": 4,
+    "commute_mins": 47,
+    "match_score": 91,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Architect-designed",
+      "Garden"
+    ],
+    "school_rating": "Acceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Bouldin Creek Elementary",
+      "type": "primary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "MetroRail Crestview",
+      "walk_mins": 17
+    },
+    "parking": "street",
+    "garden_sqm": 600,
+    "build_year": 1887,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "US-125",
+    "region": "us",
+    "address": "40 Bay Way, Westfield NJ",
+    "price": 1254000,
+    "type": "Waterfront",
+    "bedrooms": 5,
+    "commute_mins": 31,
+    "match_score": 79,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Garden",
+      "Gated"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Bouldin Creek Elementary",
+      "type": "primary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Newark Penn",
+      "walk_mins": 15
+    },
+    "parking": "street",
+    "garden_sqm": 150,
+    "build_year": 2017,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "US-126",
+    "region": "us",
+    "address": "117 Albert Court, Hoboken NJ",
+    "price": 403000,
+    "type": "Condo",
+    "bedrooms": 1,
+    "commute_mins": 27,
+    "match_score": 91,
+    "tags": [
+      "Within budget",
+      "First home",
+      "Low maintenance",
+      "Compact"
+    ],
+    "school_rating": "Exemplary",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Barton Hills Elementary",
+      "type": "primary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Downtown Austin",
+      "walk_mins": 14
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 15,
+    "build_year": 1943,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "US-127",
+    "region": "us",
+    "address": "105 Church Lane, Hoboken NJ",
+    "price": 486000,
+    "type": "Condo",
+    "bedrooms": 2,
+    "commute_mins": 23,
+    "match_score": 69,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Modern",
+      "Energy efficient"
+    ],
+    "school_rating": "Exemplary",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Montclair Kimberley",
+      "type": "secondary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Downtown Austin",
+      "walk_mins": 10
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 0,
+    "build_year": 1986,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "US-128",
+    "region": "us",
+    "address": "38 Church Place, Hoboken NJ",
+    "price": 611000,
+    "type": "Ranch house",
+    "bedrooms": 3,
+    "commute_mins": 25,
+    "match_score": 79,
+    "tags": [
+      "Within budget",
+      "Character",
+      "Period features",
+      "Parking"
+    ],
+    "school_rating": "Recognized",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Bouldin Creek Elementary",
+      "type": "primary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Cranford Station",
+      "walk_mins": 12
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 60,
+    "build_year": 1951,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "US-129",
+    "region": "us",
+    "address": "43 Church Boulevard, Hoboken NJ",
+    "price": 634000,
+    "type": "Cape Cod",
+    "bedrooms": 3,
+    "commute_mins": 39,
+    "match_score": 71,
+    "tags": [
+      "Within budget",
+      "Period features",
+      "Parking",
+      "Near station"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Barton Hills Elementary",
+      "type": "primary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Newark Penn",
+      "walk_mins": 3
+    },
+    "parking": "street",
+    "garden_sqm": 80,
+    "build_year": 1933,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 2",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "US-130",
+    "region": "us",
+    "address": "97 River Circle, Hoboken NJ",
+    "price": 726000,
+    "type": "New construction",
+    "bedrooms": 3,
+    "commute_mins": 21,
+    "match_score": 96,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Garage",
+      "Quiet street"
+    ],
+    "school_rating": "Recognized",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Bouldin Creek Elementary",
+      "type": "primary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Mamaroneck Station",
+      "walk_mins": 7
+    },
+    "parking": "underground",
+    "garden_sqm": 150,
+    "build_year": 1940,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "US-131",
+    "region": "us",
+    "address": "81 River Circle, Hoboken NJ",
+    "price": 814000,
+    "type": "Colonial",
+    "bedrooms": 3,
+    "commute_mins": 13,
+    "match_score": 73,
+    "tags": [
+      "Above budget",
+      "Parking",
+      "Schools",
+      "Garden"
+    ],
+    "school_rating": "Acceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Austin High School",
+      "type": "secondary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Penn Station",
+      "walk_mins": 8
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 200,
+    "build_year": 1987,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "US-132",
+    "region": "us",
+    "address": "119 Park Boulevard, Hoboken NJ",
+    "price": 941000,
+    "type": "Mid-century modern",
+    "bedrooms": 4,
+    "commute_mins": 14,
+    "match_score": 98,
+    "tags": [
+      "Above budget",
+      "Period features",
+      "Gated",
+      "Views"
+    ],
+    "school_rating": "Acceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Montclair Kimberley",
+      "type": "secondary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Cranford Station",
+      "walk_mins": 14
+    },
+    "parking": "garage",
+    "garden_sqm": 400,
+    "build_year": 1882,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 1",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "US-133",
+    "region": "us",
+    "address": "82 Kings Circle, Hoboken NJ",
+    "price": 1024000,
+    "type": "Estate",
+    "bedrooms": 4,
+    "commute_mins": 49,
+    "match_score": 87,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Gated",
+      "Period features"
+    ],
+    "school_rating": "Acceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Barton Hills Elementary",
+      "type": "primary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Cranford Station",
+      "walk_mins": 13
+    },
+    "parking": null,
+    "garden_sqm": 400,
+    "build_year": 1929,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "US-134",
+    "region": "us",
+    "address": "27 Oak Boulevard, Jersey City (Downtown)",
+    "price": 380000,
+    "type": "Loft",
+    "bedrooms": 2,
+    "commute_mins": 11,
+    "match_score": 79,
+    "tags": [
+      "Within budget",
+      "First home",
+      "Compact",
+      "Energy efficient"
+    ],
+    "school_rating": "Exemplary",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Mamaroneck High School",
+      "type": "secondary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Mamaroneck Station",
+      "walk_mins": 11
+    },
+    "parking": null,
+    "garden_sqm": 15,
+    "build_year": 1917,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "US-135",
+    "region": "us",
+    "address": "108 Albert Circle, Jersey City (Downtown)",
+    "price": 443000,
+    "type": "Studio condo",
+    "bedrooms": 1,
+    "commute_mins": 32,
+    "match_score": 98,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "Energy efficient",
+      "First home"
+    ],
+    "school_rating": "Exemplary",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Scarsdale Middle School",
+      "type": "secondary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Montclair Station",
+      "walk_mins": 6
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 15,
+    "build_year": 1934,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "US-136",
+    "region": "us",
+    "address": "23 High Street, Jersey City (Downtown)",
+    "price": 566000,
+    "type": "Cape Cod",
+    "bedrooms": 3,
+    "commute_mins": 46,
+    "match_score": 93,
+    "tags": [
+      "Within budget",
+      "Period features",
+      "Character",
+      "Near station"
+    ],
+    "school_rating": "Recognized",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Crestview Elementary",
+      "type": "primary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Penn Station",
+      "walk_mins": 14
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 40,
+    "build_year": 1929,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "US-137",
+    "region": "us",
+    "address": "63 River Boulevard, Jersey City (Downtown)",
+    "price": 551000,
+    "type": "Split-level",
+    "bedrooms": 2,
+    "commute_mins": 46,
+    "match_score": 71,
+    "tags": [
+      "Within budget",
+      "Near station",
+      "Character",
+      "Quiet street"
+    ],
+    "school_rating": "Exemplary",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Montclair Kimberley",
+      "type": "secondary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Newark Penn",
+      "walk_mins": 4
+    },
+    "parking": "driveway",
+    "garden_sqm": 20,
+    "build_year": 1887,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "US-138",
+    "region": "us",
+    "address": "116 Cambridge Trail, Jersey City (Downtown)",
+    "price": 739000,
+    "type": "Craftsman",
+    "bedrooms": 3,
+    "commute_mins": 33,
+    "match_score": 98,
+    "tags": [
+      "Above budget",
+      "Renovated",
+      "Parking",
+      "Quiet street"
+    ],
+    "school_rating": "Exemplary",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Austin High School",
+      "type": "secondary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Montclair Station",
+      "walk_mins": 11
+    },
+    "parking": "underground",
+    "garden_sqm": 150,
+    "build_year": 1983,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "US-139",
+    "region": "us",
+    "address": "44 Meadow Way, Jersey City (Downtown)",
+    "price": 689000,
+    "type": "Craftsman",
+    "bedrooms": 3,
+    "commute_mins": 7,
+    "match_score": 70,
+    "tags": [
+      "Above budget",
+      "Parking",
+      "Views",
+      "Garden"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Montclair Kimberley",
+      "type": "secondary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Bronxville Station",
+      "walk_mins": 16
+    },
+    "parking": "garage",
+    "garden_sqm": 150,
+    "build_year": 1902,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "US-140",
+    "region": "us",
+    "address": "91 Park Lane, Jersey City (Downtown)",
+    "price": 981000,
+    "type": "Tudor",
+    "bedrooms": 4,
+    "commute_mins": 18,
+    "match_score": 82,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Architect-designed",
+      "Garage"
+    ],
+    "school_rating": "Exemplary",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Crestview Elementary",
+      "type": "primary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Newark Penn",
+      "walk_mins": 10
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 600,
+    "build_year": 1960,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "US-141",
+    "region": "us",
+    "address": "20 Meadow Circle, Jersey City (Downtown)",
+    "price": 949000,
+    "type": "Tudor",
+    "bedrooms": 5,
+    "commute_mins": 21,
+    "match_score": 78,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Architect-designed",
+      "Period features"
+    ],
+    "school_rating": "Acceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Barton Hills Elementary",
+      "type": "primary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Newark Penn",
+      "walk_mins": 14
+    },
+    "parking": "garage",
+    "garden_sqm": 600,
+    "build_year": 1968,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "US-142",
+    "region": "us",
+    "address": "42 Cambridge Avenue, Glen Ridge NJ",
+    "price": 442000,
+    "type": "Townhouse",
+    "bedrooms": 2,
+    "commute_mins": 7,
+    "match_score": 65,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "Energy efficient",
+      "Modern"
+    ],
+    "school_rating": "Exemplary",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Barton Hills Elementary",
+      "type": "primary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Cranford Station",
+      "walk_mins": 18
+    },
+    "parking": "garage",
+    "garden_sqm": 10,
+    "build_year": 2001,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "US-143",
+    "region": "us",
+    "address": "87 Victoria Place, Glen Ridge NJ",
+    "price": 486000,
+    "type": "Studio condo",
+    "bedrooms": 2,
+    "commute_mins": 6,
+    "match_score": 67,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "First home",
+      "Compact"
+    ],
+    "school_rating": "Exemplary",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Scarsdale Middle School",
+      "type": "secondary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Bronxville Station",
+      "walk_mins": 16
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 10,
+    "build_year": 1907,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 1",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "US-144",
+    "region": "us",
+    "address": "59 Park Place, Glen Ridge NJ",
+    "price": 715000,
+    "type": "Cape Cod",
+    "bedrooms": 2,
+    "commute_mins": 43,
+    "match_score": 94,
+    "tags": [
+      "Within budget",
+      "Near station",
+      "Character",
+      "Garden"
+    ],
+    "school_rating": "Exemplary",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Mamaroneck High School",
+      "type": "secondary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Bronxville Station",
+      "walk_mins": 7
+    },
+    "parking": "underground",
+    "garden_sqm": 60,
+    "build_year": 1917,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "US-145",
+    "region": "us",
+    "address": "117 Oxford Way, Glen Ridge NJ",
+    "price": 681000,
+    "type": "Ranch house",
+    "bedrooms": 2,
+    "commute_mins": 20,
+    "match_score": 94,
+    "tags": [
+      "Within budget",
+      "Period features",
+      "Parking",
+      "Character"
+    ],
+    "school_rating": "Acceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Westlake High",
+      "type": "secondary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Cranford Station",
+      "walk_mins": 3
+    },
+    "parking": "street",
+    "garden_sqm": 80,
+    "build_year": 1904,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "US-146",
+    "region": "us",
+    "address": "48 Albert Court, Glen Ridge NJ",
+    "price": 902000,
+    "type": "Craftsman",
+    "bedrooms": 4,
+    "commute_mins": 43,
+    "match_score": 97,
+    "tags": [
+      "Above budget",
+      "Schools",
+      "Views",
+      "Quiet street"
+    ],
+    "school_rating": "Exemplary",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Bouldin Creek Elementary",
+      "type": "primary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Cranford Station",
+      "walk_mins": 14
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 100,
+    "build_year": 1981,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "US-147",
+    "region": "us",
+    "address": "23 Oxford Boulevard, Glen Ridge NJ",
+    "price": 900000,
+    "type": "Colonial",
+    "bedrooms": 4,
+    "commute_mins": 26,
+    "match_score": 98,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Renovated",
+      "Schools"
+    ],
+    "school_rating": "Exemplary",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Bouldin Creek Elementary",
+      "type": "primary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Penn Station",
+      "walk_mins": 7
+    },
+    "parking": "garage",
+    "garden_sqm": 150,
+    "build_year": 1901,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "US-148",
+    "region": "us",
+    "address": "65 River Court, Glen Ridge NJ",
+    "price": 1239000,
+    "type": "Estate",
+    "bedrooms": 5,
+    "commute_mins": 48,
+    "match_score": 86,
+    "tags": [
+      "Above budget",
+      "Pool",
+      "Garden",
+      "Views"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Scarsdale Middle School",
+      "type": "secondary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Downtown Austin",
+      "walk_mins": 15
+    },
+    "parking": "driveway",
+    "garden_sqm": 600,
+    "build_year": 1908,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "US-149",
+    "region": "us",
+    "address": "114 Cambridge Trail, Glen Ridge NJ",
+    "price": 1353000,
+    "type": "Estate",
+    "bedrooms": 5,
+    "commute_mins": 17,
+    "match_score": 81,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Garden",
+      "Architect-designed"
+    ],
+    "school_rating": "Recognized",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Scarsdale Middle School",
+      "type": "secondary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Hoboken Terminal",
+      "walk_mins": 17
+    },
+    "parking": "driveway",
+    "garden_sqm": 150,
+    "build_year": 1955,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "US-150",
+    "region": "us",
+    "address": "94 River Boulevard, Zilker",
+    "price": 464000,
+    "type": "Loft",
+    "bedrooms": 1,
+    "commute_mins": 45,
+    "match_score": 92,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Energy efficient",
+      "First home"
+    ],
+    "school_rating": "Recognized",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Austin High School",
+      "type": "secondary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Bronxville Station",
+      "walk_mins": 14
+    },
+    "parking": "driveway",
+    "garden_sqm": 0,
+    "build_year": 1997,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "US-151",
+    "region": "us",
+    "address": "108 Station Place, Zilker",
+    "price": 521000,
+    "type": "Condo",
+    "bedrooms": 1,
+    "commute_mins": 14,
+    "match_score": 77,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "Energy efficient",
+      "Low maintenance"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Barton Hills Elementary",
+      "type": "primary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Hoboken Terminal",
+      "walk_mins": 13
+    },
+    "parking": "driveway",
+    "garden_sqm": 0,
+    "build_year": 1957,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "US-152",
+    "region": "us",
+    "address": "27 Bay Street, Zilker",
+    "price": 704000,
+    "type": "Ranch house",
+    "bedrooms": 3,
+    "commute_mins": 32,
+    "match_score": 73,
+    "tags": [
+      "Within budget",
+      "Quiet street",
+      "Period features",
+      "Parking"
+    ],
+    "school_rating": "Recognized",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Montclair Kimberley",
+      "type": "secondary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Penn Station",
+      "walk_mins": 4
+    },
+    "parking": "driveway",
+    "garden_sqm": 60,
+    "build_year": 1998,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "US-153",
+    "region": "us",
+    "address": "45 Mill Way, Zilker",
+    "price": 672000,
+    "type": "Bungalow",
+    "bedrooms": 2,
+    "commute_mins": 50,
+    "match_score": 94,
+    "tags": [
+      "Within budget",
+      "Quiet street",
+      "Period features",
+      "Near station"
+    ],
+    "school_rating": "Acceptable",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Scarsdale Middle School",
+      "type": "secondary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Bronxville Station",
+      "walk_mins": 13
+    },
+    "parking": "garage",
+    "garden_sqm": 60,
+    "build_year": 1933,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "US-154",
+    "region": "us",
+    "address": "73 Bay Place, Zilker",
+    "price": 829000,
+    "type": "Colonial",
+    "bedrooms": 4,
+    "commute_mins": 18,
+    "match_score": 66,
+    "tags": [
+      "Above budget",
+      "Schools",
+      "Views",
+      "Renovated"
+    ],
+    "school_rating": "Recognized",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Crestview Elementary",
+      "type": "primary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Mamaroneck Station",
+      "walk_mins": 13
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 100,
+    "build_year": 2005,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "US-155",
+    "region": "us",
+    "address": "99 Station Court, Zilker",
+    "price": 847000,
+    "type": "Colonial",
+    "bedrooms": 3,
+    "commute_mins": 12,
+    "match_score": 85,
+    "tags": [
+      "Above budget",
+      "Quiet street",
+      "Schools",
+      "Garage"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Montclair Kimberley",
+      "type": "secondary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Penn Station",
+      "walk_mins": 15
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 150,
+    "build_year": 2016,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "US-156",
+    "region": "us",
+    "address": "25 Oak Road, Zilker",
+    "price": 1151000,
+    "type": "Waterfront",
+    "bedrooms": 4,
+    "commute_mins": 30,
+    "match_score": 79,
+    "tags": [
+      "Above budget",
+      "Architect-designed",
+      "Garage",
+      "Garden"
+    ],
+    "school_rating": "Exemplary",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Montclair Kimberley",
+      "type": "secondary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Downtown Austin",
+      "walk_mins": 17
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 600,
+    "build_year": 2008,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  }
+]

@@ -1,0 +1,245 @@
+[
+  {
+    "date": "2026-05-28",
+    "amount": 4000,
+    "category": "salary",
+    "merchant": "CABIFY TECH SL",
+    "recurring": true,
+    "description": "Monthly salary",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-05-27",
+    "amount": -1000,
+    "category": "rent",
+    "merchant": "RENT PAYMENT",
+    "recurring": true,
+    "description": "Rent",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-25",
+    "amount": -80,
+    "category": "utilities",
+    "merchant": "UTILITIES",
+    "recurring": true,
+    "description": "Utilities",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-23",
+    "amount": -600,
+    "category": "savings",
+    "merchant": "SAVINGS TRANSFER",
+    "recurring": true,
+    "description": "Monthly savings",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-18",
+    "amount": -40,
+    "category": "transport",
+    "merchant": "METRO MADRID",
+    "recurring": true,
+    "description": "transport spend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-09",
+    "amount": -120,
+    "category": "cafes",
+    "merchant": "LA BARRACA",
+    "recurring": false,
+    "description": "cafes spend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-11",
+    "amount": -40,
+    "category": "fitness",
+    "merchant": "GYMPASS",
+    "recurring": true,
+    "description": "fitness spend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-20",
+    "amount": -280,
+    "category": "groceries",
+    "merchant": "MERCADONA",
+    "recurring": false,
+    "description": "groceries spend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-19",
+    "amount": -200,
+    "category": "dining",
+    "merchant": "RESTAURANTE",
+    "recurring": false,
+    "description": "dining spend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-28",
+    "amount": 4000,
+    "category": "salary",
+    "merchant": "CABIFY TECH SL",
+    "recurring": true,
+    "description": "Monthly salary",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-04-27",
+    "amount": -1000,
+    "category": "rent",
+    "merchant": "RENT PAYMENT",
+    "recurring": true,
+    "description": "Rent",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-25",
+    "amount": -80,
+    "category": "utilities",
+    "merchant": "UTILITIES",
+    "recurring": true,
+    "description": "Utilities",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-23",
+    "amount": -600,
+    "category": "savings",
+    "merchant": "SAVINGS TRANSFER",
+    "recurring": true,
+    "description": "Monthly savings",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-20",
+    "amount": -40,
+    "category": "transport",
+    "merchant": "METRO MADRID",
+    "recurring": true,
+    "description": "transport spend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-24",
+    "amount": -120,
+    "category": "cafes",
+    "merchant": "LA BARRACA",
+    "recurring": false,
+    "description": "cafes spend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-24",
+    "amount": -40,
+    "category": "fitness",
+    "merchant": "GYMPASS",
+    "recurring": true,
+    "description": "fitness spend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-20",
+    "amount": -280,
+    "category": "groceries",
+    "merchant": "MERCADONA",
+    "recurring": false,
+    "description": "groceries spend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-04",
+    "amount": -200,
+    "category": "dining",
+    "merchant": "RESTAURANTE",
+    "recurring": false,
+    "description": "dining spend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-29",
+    "amount": 4000,
+    "category": "salary",
+    "merchant": "CABIFY TECH SL",
+    "recurring": true,
+    "description": "Monthly salary",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-03-28",
+    "amount": -1000,
+    "category": "rent",
+    "merchant": "RENT PAYMENT",
+    "recurring": true,
+    "description": "Rent",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-26",
+    "amount": -80,
+    "category": "utilities",
+    "merchant": "UTILITIES",
+    "recurring": true,
+    "description": "Utilities",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-24",
+    "amount": -600,
+    "category": "savings",
+    "merchant": "SAVINGS TRANSFER",
+    "recurring": true,
+    "description": "Monthly savings",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-10",
+    "amount": -40,
+    "category": "transport",
+    "merchant": "METRO MADRID",
+    "recurring": true,
+    "description": "transport spend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-13",
+    "amount": -120,
+    "category": "cafes",
+    "merchant": "LA BARRACA",
+    "recurring": false,
+    "description": "cafes spend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-08",
+    "amount": -40,
+    "category": "fitness",
+    "merchant": "GYMPASS",
+    "recurring": true,
+    "description": "fitness spend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-05",
+    "amount": -280,
+    "category": "groceries",
+    "merchant": "MERCADONA",
+    "recurring": false,
+    "description": "groceries spend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-10",
+    "amount": -200,
+    "category": "dining",
+    "merchant": "RESTAURANTE",
+    "recurring": false,
+    "description": "dining spend",
+    "transaction_type": "DEBIT"
+  }
+]

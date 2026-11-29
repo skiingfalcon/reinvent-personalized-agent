@@ -1,0 +1,15 @@
+[
+  {
+    "name": "get_property_valuation",
+    "description": "Automated property valuation",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "property_id": {
+          "type": "string",
+          "description": "Property ID"
+        }
+      }
+    }
+  }
+]

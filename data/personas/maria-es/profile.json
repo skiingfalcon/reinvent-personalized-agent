@@ -1,0 +1,79 @@
+{
+  "id": "maria-es",
+  "short_name": "María",
+  "region": "es",
+  "situation": "Upgrading to family home near Barcelona schools",
+  "ob_data": {
+    "readiness": {
+      "score": 85,
+      "agent_message": "Connected via Afterbanks. Dual income and existing equity give you strong options for an upgrade.",
+      "signals": [
+        {
+          "type": "equity",
+          "text": "Current piso equity ~€120k after 7 years"
+        },
+        {
+          "type": "income",
+          "text": "Combined income stable, both permanent contracts"
+        }
+      ]
+    },
+    "affordability": {
+      "income": 88000,
+      "income_source": "Open Banking verified (Afterbanks PSD2 · dual income)",
+      "savings": 145000,
+      "savings_breakdown": [
+        {
+          "name": "Ahorros conjuntos",
+          "amount": 45000
+        },
+        {
+          "name": "Equity piso actual",
+          "amount": 120000
+        }
+      ],
+      "borrowing_power": 352000,
+      "max_property": 497000,
+      "ltv": 70.8,
+      "monthly_payment": 1650,
+      "dti": 0.28,
+      "credit_score": 0,
+      "credit_band": "Clean (ASNEF)",
+      "schemes": [
+        "Deducción por familia numerosa",
+        "ITP reduced for upgraders in Catalonia"
+      ]
+    },
+    "application": {
+      "status": "ready",
+      "verified": [
+        {
+          "item": "Income: €88,000 (dual)",
+          "source": "Afterbanks PSD2",
+          "icon": "✓"
+        },
+        {
+          "item": "Equity: €120,000",
+          "source": "Automated valuation",
+          "icon": "✓"
+        }
+      ]
+    },
+    "best_deal": {
+      "rate": 2.85,
+      "type": "Mixta (2yr fixed + variable)",
+      "monthly": 1650,
+      "total_cost": 396000,
+      "term": "25-year term",
+      "why_right": [
+        "Mixta gives low start while ECB cuts play out",
+        "Equity position means best-tier pricing",
+        "Can amortize early without penalty after fixed period"
+      ],
+      "why_beats": [
+        "Best dual-income rate in Catalonia",
+        "Includes seguro de hogar bundle"
+      ]
+    }
+  }
+}

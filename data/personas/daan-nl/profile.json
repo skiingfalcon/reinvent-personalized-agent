@@ -1,0 +1,80 @@
+{
+  "id": "daan-nl",
+  "short_name": "Daan",
+  "region": "nl",
+  "situation": "Expat professional, first home in Amsterdam",
+  "ob_data": {
+    "readiness": {
+      "score": 75,
+      "agent_message": "Connected via open banking. As a first-time buyer under 35, you qualify for transfer tax exemption — strong start.",
+      "signals": [
+        {
+          "type": "savings",
+          "text": "Regular savings of €1,100/mo"
+        },
+        {
+          "type": "income",
+          "text": "30% ruling applies — net income boosted"
+        }
+      ]
+    },
+    "affordability": {
+      "income": 72000,
+      "income_source": "Open Banking verified (PSD2 · ING)",
+      "savings": 45000,
+      "savings_breakdown": [
+        {
+          "name": "Spaarrekening",
+          "amount": 35000
+        },
+        {
+          "name": "Beleggingsrekening",
+          "amount": 10000
+        }
+      ],
+      "borrowing_power": 360000,
+      "max_property": 405000,
+      "ltv": 100.0,
+      "monthly_payment": 1580,
+      "dti": 0.33,
+      "credit_score": 0,
+      "credit_band": "Clean (BKR)",
+      "schemes": [
+        "0% overdrachtsbelasting (first-time, under 35)",
+        "NHG guarantee (up to €435k)",
+        "100% hypotheek possible in NL"
+      ]
+    },
+    "application": {
+      "status": "ready",
+      "verified": [
+        {
+          "item": "Income: €72,000",
+          "source": "PSD2",
+          "icon": "✓"
+        },
+        {
+          "item": "BKR: Clean",
+          "source": "BKR check",
+          "icon": "✓"
+        }
+      ]
+    },
+    "best_deal": {
+      "rate": 3.65,
+      "type": "10-year fixed (NHG)",
+      "monthly": 1580,
+      "total_cost": 474000,
+      "term": "30-year term",
+      "why_right": [
+        "NHG gives 0.3% rate discount",
+        "No transfer tax saves €8k+ on purchase",
+        "100% financing means savings stay as buffer"
+      ],
+      "why_beats": [
+        "NHG rate 0.3% below market",
+        "Includes NHG borgstelling safety net"
+      ]
+    }
+  }
+}

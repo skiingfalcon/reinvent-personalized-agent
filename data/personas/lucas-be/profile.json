@@ -1,0 +1,79 @@
+{
+  "id": "lucas-be",
+  "short_name": "Lucas",
+  "region": "be",
+  "situation": "Young professional, first home in Brussels",
+  "ob_data": {
+    "readiness": {
+      "score": 78,
+      "agent_message": "I've connected via Isabel. 24 months verified — you're in a good position for your first home.",
+      "signals": [
+        {
+          "type": "savings",
+          "text": "Regular savings of €850/mo for 18 months"
+        },
+        {
+          "type": "income",
+          "text": "Stable salary, no gaps"
+        }
+      ]
+    },
+    "affordability": {
+      "income": 52000,
+      "income_source": "Open Banking verified (Isabel PSD2)",
+      "savings": 38000,
+      "savings_breakdown": [
+        {
+          "name": "Compte épargne",
+          "amount": 28000
+        },
+        {
+          "name": "Assurance-vie",
+          "amount": 10000
+        }
+      ],
+      "borrowing_power": 260000,
+      "max_property": 298000,
+      "ltv": 87.2,
+      "monthly_payment": 1150,
+      "dti": 0.33,
+      "credit_score": 0,
+      "credit_band": "Clean (NBB)",
+      "schemes": [
+        "Reduced registration (6% Flanders)",
+        "Woonbonus deduction"
+      ]
+    },
+    "application": {
+      "status": "ready",
+      "verified": [
+        {
+          "item": "Income: €52,000",
+          "source": "Isabel PSD2",
+          "icon": "✓"
+        },
+        {
+          "item": "Savings: €38,000",
+          "source": "auto-verified",
+          "icon": "✓"
+        }
+      ]
+    },
+    "best_deal": {
+      "rate": 3.15,
+      "type": "10-year fixed",
+      "monthly": 1150,
+      "total_cost": 138000,
+      "term": "25-year term",
+      "why_right": [
+        "Belgian fixed rates are historically low",
+        "10-year gives certainty for your first years",
+        "Woonbonus benefit applies"
+      ],
+      "why_beats": [
+        "€65/mo less than average Belgian bank offer",
+        "No dossierkosten (admin fee waived)"
+      ]
+    }
+  }
+}

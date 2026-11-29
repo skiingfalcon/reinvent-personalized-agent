@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.env.local
+__pycache__/
+*.pyc
+.venv/
+*.zip
+.DS_Store
+.vite/
+.build/
+
+# Vendored Lambda dependencies - created at deploy time, never committed
+backend/api/vendor/

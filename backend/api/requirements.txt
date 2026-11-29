@@ -1,0 +1,5 @@
+# Dependencies vendored into the Lambda package by scripts/deploy.sh.
+#
+# boto3/botocore are provided by the Lambda runtime - do NOT vendor them, it wastes
+# tens of MB and can shadow the runtime's version.
+strands-agents>=0.1.0

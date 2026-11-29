@@ -1,0 +1,79 @@
+{
+  "id": "anke-be",
+  "short_name": "Anke",
+  "region": "be",
+  "situation": "Family upgrading in Antwerp area",
+  "ob_data": {
+    "readiness": {
+      "score": 88,
+      "agent_message": "Connected via Isabel. Your household income and savings put you in a strong position to upgrade.",
+      "signals": [
+        {
+          "type": "savings",
+          "text": "Dual income household with €1,200/mo savings"
+        },
+        {
+          "type": "equity",
+          "text": "Current apartment equity estimated at €80k"
+        }
+      ]
+    },
+    "affordability": {
+      "income": 95000,
+      "income_source": "Open Banking verified (Isabel PSD2 · dual income)",
+      "savings": 95000,
+      "savings_breakdown": [
+        {
+          "name": "Joint savings",
+          "amount": 55000
+        },
+        {
+          "name": "Current home equity",
+          "amount": 80000
+        }
+      ],
+      "borrowing_power": 475000,
+      "max_property": 570000,
+      "ltv": 75.4,
+      "monthly_payment": 1980,
+      "dti": 0.3,
+      "credit_score": 0,
+      "credit_band": "Clean (NBB)",
+      "schemes": [
+        "Meeneembaarheid (transfer registration fees)",
+        "Renovation bonus Flanders"
+      ]
+    },
+    "application": {
+      "status": "ready",
+      "verified": [
+        {
+          "item": "Income: €95,000 (dual)",
+          "source": "Isabel PSD2",
+          "icon": "✓"
+        },
+        {
+          "item": "Equity: €80,000",
+          "source": "valuation estimate",
+          "icon": "✓"
+        }
+      ]
+    },
+    "best_deal": {
+      "rate": 3.05,
+      "type": "15-year fixed",
+      "monthly": 1980,
+      "total_cost": 356400,
+      "term": "25-year term",
+      "why_right": [
+        "Lower rate for upgraders with equity",
+        "Meeneembaarheid saves €12k in registration",
+        "15-year fix matches kids school timeline"
+      ],
+      "why_beats": [
+        "Best rate available for 75% LTV in Belgium",
+        "Includes fire insurance bundle"
+      ]
+    }
+  }
+}

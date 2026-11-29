@@ -1,0 +1,4910 @@
+[
+  {
+    "listing_id": "BE-001",
+    "region": "be",
+    "address": "46 Boulevard Rosiers, Ixelles",
+    "price": 267000,
+    "type": "Appartement",
+    "bedrooms": 1,
+    "commute_mins": 31,
+    "match_score": 95,
+    "tags": [
+      "Within budget",
+      "First home",
+      "Low maintenance",
+      "Energy efficient"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole du Parc",
+      "type": "primary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Bruxelles-Midi",
+      "walk_mins": 10
+    },
+    "parking": null,
+    "garden_sqm": 0,
+    "build_year": 1953,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 1",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "BE-002",
+    "region": "be",
+    "address": "55 Impasse Rivoli, Ixelles",
+    "price": 290000,
+    "type": "Appartement",
+    "bedrooms": 2,
+    "commute_mins": 49,
+    "match_score": 83,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "Low maintenance",
+      "Energy efficient"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Communale",
+      "type": "primary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Mechelen",
+      "walk_mins": 9
+    },
+    "parking": "garage",
+    "garden_sqm": 0,
+    "build_year": 2007,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BE-003",
+    "region": "be",
+    "address": "15 Rue Archives, Ixelles",
+    "price": 404000,
+    "type": "Appartement 2ch",
+    "bedrooms": 2,
+    "commute_mins": 18,
+    "match_score": 86,
+    "tags": [
+      "Within budget",
+      "Near station",
+      "Period features",
+      "Character"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Heilig-Hartcollege",
+      "type": "secondary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Antwerpen-Centraal",
+      "walk_mins": 15
+    },
+    "parking": "street",
+    "garden_sqm": 20,
+    "build_year": 1884,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BE-004",
+    "region": "be",
+    "address": "106 Impasse Temple, Ixelles",
+    "price": 388000,
+    "type": "Maison de rang\u00e9e",
+    "bedrooms": 3,
+    "commute_mins": 46,
+    "match_score": 87,
+    "tags": [
+      "Within budget",
+      "Quiet street",
+      "Near station",
+      "Period features"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Communale",
+      "type": "primary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Mechelen",
+      "walk_mins": 12
+    },
+    "parking": "street",
+    "garden_sqm": 80,
+    "build_year": 2012,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "BE-005",
+    "region": "be",
+    "address": "102 Place Roquette, Ixelles",
+    "price": 477000,
+    "type": "Maison de ma\u00eetre",
+    "bedrooms": 3,
+    "commute_mins": 24,
+    "match_score": 78,
+    "tags": [
+      "Above budget",
+      "Schools",
+      "Garden",
+      "Garage"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Sint-Lievenscollege",
+      "type": "secondary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Schuman",
+      "walk_mins": 5
+    },
+    "parking": "garage",
+    "garden_sqm": 150,
+    "build_year": 1920,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 1",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BE-006",
+    "region": "be",
+    "address": "95 Boulevard Oberkampf, Ixelles",
+    "price": 492000,
+    "type": "Loft",
+    "bedrooms": 3,
+    "commute_mins": 32,
+    "match_score": 71,
+    "tags": [
+      "Above budget",
+      "Renovated",
+      "Quiet street",
+      "Garden"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole du Parc",
+      "type": "primary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Bruxelles-Midi",
+      "walk_mins": 18
+    },
+    "parking": "garage",
+    "garden_sqm": 60,
+    "build_year": 1892,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "BE-007",
+    "region": "be",
+    "address": "96 Avenue Hugo, Ixelles",
+    "price": 682000,
+    "type": "Propri\u00e9t\u00e9 avec parc",
+    "bedrooms": 5,
+    "commute_mins": 10,
+    "match_score": 80,
+    "tags": [
+      "Above budget",
+      "Architect-designed",
+      "Garden",
+      "Views"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Emile Jacqmain",
+      "type": "secondary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Merode",
+      "walk_mins": 17
+    },
+    "parking": null,
+    "garden_sqm": 150,
+    "build_year": 1882,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 2",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "BE-008",
+    "region": "be",
+    "address": "42 Rue Parmentier, Ixelles",
+    "price": 809000,
+    "type": "Propri\u00e9t\u00e9 avec parc",
+    "bedrooms": 5,
+    "commute_mins": 12,
+    "match_score": 73,
+    "tags": [
+      "Above budget",
+      "Architect-designed",
+      "Period features",
+      "Views"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Sint-Lievenscollege",
+      "type": "secondary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Mechelen",
+      "walk_mins": 4
+    },
+    "parking": "street",
+    "garden_sqm": 400,
+    "build_year": 1998,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "BE-009",
+    "region": "be",
+    "address": "81 Square Archives, Uccle",
+    "price": 407000,
+    "type": "Kot r\u00e9nov\u00e9",
+    "bedrooms": 1,
+    "commute_mins": 33,
+    "match_score": 85,
+    "tags": [
+      "Within budget",
+      "First home",
+      "Low maintenance",
+      "Compact"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole du Parc",
+      "type": "primary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Gent-Sint-Pieters",
+      "walk_mins": 15
+    },
+    "parking": null,
+    "garden_sqm": 10,
+    "build_year": 1973,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 1",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "BE-010",
+    "region": "be",
+    "address": "108 Chauss\u00e9e Rosiers, Uccle",
+    "price": 364000,
+    "type": "Flat",
+    "bedrooms": 2,
+    "commute_mins": 41,
+    "match_score": 96,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Energy efficient",
+      "Low maintenance"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Atheneum Antwerpen",
+      "type": "secondary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Namur",
+      "walk_mins": 6
+    },
+    "parking": "garage",
+    "garden_sqm": 0,
+    "build_year": 1887,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BE-011",
+    "region": "be",
+    "address": "80 Impasse Temple, Uccle",
+    "price": 502000,
+    "type": "Rez-de-jardin",
+    "bedrooms": 2,
+    "commute_mins": 23,
+    "match_score": 78,
+    "tags": [
+      "Within budget",
+      "Character",
+      "Near station",
+      "Garden"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Atheneum Antwerpen",
+      "type": "secondary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Merode",
+      "walk_mins": 15
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 20,
+    "build_year": 1956,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "BE-012",
+    "region": "be",
+    "address": "82 Place Turenne, Uccle",
+    "price": 575000,
+    "type": "Maison de rang\u00e9e",
+    "bedrooms": 2,
+    "commute_mins": 36,
+    "match_score": 82,
+    "tags": [
+      "Period features",
+      "Near station",
+      "Parking"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Sint-Lievenscollege",
+      "type": "secondary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Bruxelles-Central",
+      "walk_mins": 7
+    },
+    "parking": null,
+    "garden_sqm": 40,
+    "build_year": 2015,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BE-013",
+    "region": "be",
+    "address": "97 Square Hugo, Uccle",
+    "price": 640000,
+    "type": "Loft",
+    "bedrooms": 3,
+    "commute_mins": 36,
+    "match_score": 80,
+    "tags": [
+      "Above budget",
+      "Parking",
+      "Quiet street",
+      "Views"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Heilig-Hartcollege",
+      "type": "secondary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Leuven",
+      "walk_mins": 8
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 150,
+    "build_year": 1996,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "BE-014",
+    "region": "be",
+    "address": "57 Square Archives, Uccle",
+    "price": 682000,
+    "type": "Loft",
+    "bedrooms": 3,
+    "commute_mins": 29,
+    "match_score": 79,
+    "tags": [
+      "Above budget",
+      "Parking",
+      "Quiet street",
+      "Views"
+    ],
+    "school_rating": "Suffisant",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Communale",
+      "type": "primary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Bruxelles-Central",
+      "walk_mins": 12
+    },
+    "parking": "street",
+    "garden_sqm": 100,
+    "build_year": 1934,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BE-015",
+    "region": "be",
+    "address": "34 Boulevard Voltaire, Uccle",
+    "price": 869000,
+    "type": "Ch\u00e2teau",
+    "bedrooms": 4,
+    "commute_mins": 44,
+    "match_score": 81,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Garage",
+      "Period features"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole du Parc",
+      "type": "primary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Namur",
+      "walk_mins": 16
+    },
+    "parking": "underground",
+    "garden_sqm": 400,
+    "build_year": 1923,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BE-016",
+    "region": "be",
+    "address": "35 Square Roquette, Uccle",
+    "price": 835000,
+    "type": "Ch\u00e2teau",
+    "bedrooms": 4,
+    "commute_mins": 22,
+    "match_score": 80,
+    "tags": [
+      "Above budget",
+      "Architect-designed",
+      "Gated",
+      "Pool"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Communale",
+      "type": "primary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Bruxelles-Midi",
+      "walk_mins": 4
+    },
+    "parking": "underground",
+    "garden_sqm": 250,
+    "build_year": 1899,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BE-017",
+    "region": "be",
+    "address": "64 Place Roquette, Saint-Gilles",
+    "price": 215000,
+    "type": "Studio",
+    "bedrooms": 1,
+    "commute_mins": 42,
+    "match_score": 74,
+    "tags": [
+      "Within budget",
+      "First home",
+      "Energy efficient",
+      "Compact"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool Wilrijk",
+      "type": "primary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Antwerpen-Centraal",
+      "walk_mins": 11
+    },
+    "parking": "driveway",
+    "garden_sqm": 0,
+    "build_year": 1883,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "BE-018",
+    "region": "be",
+    "address": "8 Boulevard Roquette, Saint-Gilles",
+    "price": 247000,
+    "type": "Appartement",
+    "bedrooms": 1,
+    "commute_mins": 29,
+    "match_score": 67,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Energy efficient",
+      "First home"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Heilig-Hartcollege",
+      "type": "secondary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Bruxelles-Midi",
+      "walk_mins": 9
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 0,
+    "build_year": 1965,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BE-019",
+    "region": "be",
+    "address": "103 Rue Voltaire, Saint-Gilles",
+    "price": 335000,
+    "type": "Maison de rang\u00e9e",
+    "bedrooms": 2,
+    "commute_mins": 5,
+    "match_score": 94,
+    "tags": [
+      "Within budget",
+      "Garden",
+      "Near station",
+      "Quiet street"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Emile Jacqmain",
+      "type": "secondary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Porte de Namur",
+      "walk_mins": 13
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 40,
+    "build_year": 1998,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "BE-020",
+    "region": "be",
+    "address": "103 Place Temple, Saint-Gilles",
+    "price": 349000,
+    "type": "Appartement 2ch",
+    "bedrooms": 2,
+    "commute_mins": 39,
+    "match_score": 82,
+    "tags": [
+      "Within budget",
+      "Garden",
+      "Period features",
+      "Quiet street"
+    ],
+    "school_rating": "Suffisant",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Heilig-Hartcollege",
+      "type": "secondary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Schuman",
+      "walk_mins": 18
+    },
+    "parking": "garage",
+    "garden_sqm": 40,
+    "build_year": 1908,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BE-021",
+    "region": "be",
+    "address": "19 Avenue Turenne, Saint-Gilles",
+    "price": 397000,
+    "type": "Maison de ma\u00eetre",
+    "bedrooms": 4,
+    "commute_mins": 24,
+    "match_score": 90,
+    "tags": [
+      "Above budget",
+      "Renovated",
+      "Parking",
+      "Garage"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Sint-Lievenscollege",
+      "type": "secondary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Mechelen",
+      "walk_mins": 7
+    },
+    "parking": "street",
+    "garden_sqm": 100,
+    "build_year": 1967,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BE-022",
+    "region": "be",
+    "address": "29 Boulevard Rosiers, Saint-Gilles",
+    "price": 421000,
+    "type": "Maison de ma\u00eetre",
+    "bedrooms": 4,
+    "commute_mins": 33,
+    "match_score": 91,
+    "tags": [
+      "Above budget",
+      "Parking",
+      "Views",
+      "Renovated"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool Wilrijk",
+      "type": "primary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Antwerpen-Centraal",
+      "walk_mins": 3
+    },
+    "parking": "underground",
+    "garden_sqm": 150,
+    "build_year": 1999,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BE-023",
+    "region": "be",
+    "address": "70 Dr\u00e8ve Roquette, Saint-Gilles",
+    "price": 493000,
+    "type": "Villa",
+    "bedrooms": 5,
+    "commute_mins": 12,
+    "match_score": 83,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Period features",
+      "Gated"
+    ],
+    "school_rating": "Suffisant",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Heilig-Hartcollege",
+      "type": "secondary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Bruxelles-Central",
+      "walk_mins": 6
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 600,
+    "build_year": 2017,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BE-024",
+    "region": "be",
+    "address": "74 Rue Rosiers, Saint-Gilles",
+    "price": 622000,
+    "type": "Propri\u00e9t\u00e9 avec parc",
+    "bedrooms": 5,
+    "commute_mins": 8,
+    "match_score": 83,
+    "tags": [
+      "Above budget",
+      "Pool",
+      "Views",
+      "Garden"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coll\u00e8ge Saint-Pierre",
+      "type": "secondary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Merode",
+      "walk_mins": 12
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 150,
+    "build_year": 1913,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BE-025",
+    "region": "be",
+    "address": "41 Place Marais, Schaerbeek",
+    "price": 188000,
+    "type": "Studio",
+    "bedrooms": 2,
+    "commute_mins": 19,
+    "match_score": 76,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "Energy efficient",
+      "Compact"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Communale",
+      "type": "primary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Merode",
+      "walk_mins": 16
+    },
+    "parking": "underground",
+    "garden_sqm": 0,
+    "build_year": 1882,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "BE-026",
+    "region": "be",
+    "address": "59 Chauss\u00e9e Bretagne, Schaerbeek",
+    "price": 210000,
+    "type": "Kot r\u00e9nov\u00e9",
+    "bedrooms": 1,
+    "commute_mins": 5,
+    "match_score": 72,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "First home",
+      "Modern"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Sint-Lievenscollege",
+      "type": "secondary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Gent-Sint-Pieters",
+      "walk_mins": 4
+    },
+    "parking": null,
+    "garden_sqm": 15,
+    "build_year": 1880,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BE-027",
+    "region": "be",
+    "address": "95 Impasse Charonne, Schaerbeek",
+    "price": 299000,
+    "type": "Maison de rang\u00e9e",
+    "bedrooms": 3,
+    "commute_mins": 5,
+    "match_score": 67,
+    "tags": [
+      "Within budget",
+      "Quiet street",
+      "Parking",
+      "Near station"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coll\u00e8ge Saint-Pierre",
+      "type": "secondary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Schuman",
+      "walk_mins": 15
+    },
+    "parking": null,
+    "garden_sqm": 80,
+    "build_year": 2018,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BE-028",
+    "region": "be",
+    "address": "58 Avenue Parmentier, Schaerbeek",
+    "price": 325000,
+    "type": "Maison de rang\u00e9e",
+    "bedrooms": 3,
+    "commute_mins": 20,
+    "match_score": 71,
+    "tags": [
+      "Near station",
+      "Parking",
+      "Quiet street"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coll\u00e8ge Saint-Pierre",
+      "type": "secondary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Bruxelles-Central",
+      "walk_mins": 11
+    },
+    "parking": null,
+    "garden_sqm": 20,
+    "build_year": 1961,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BE-029",
+    "region": "be",
+    "address": "4 Impasse Temple, Schaerbeek",
+    "price": 381000,
+    "type": "Penthouse",
+    "bedrooms": 4,
+    "commute_mins": 6,
+    "match_score": 89,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Parking",
+      "Renovated"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Sint-Lievenscollege",
+      "type": "secondary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Leuven",
+      "walk_mins": 5
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 200,
+    "build_year": 1944,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 2",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BE-030",
+    "region": "be",
+    "address": "77 Place Voltaire, Schaerbeek",
+    "price": 410000,
+    "type": "Maison 4 fa\u00e7ades",
+    "bedrooms": 3,
+    "commute_mins": 8,
+    "match_score": 74,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Quiet street",
+      "Garden"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Atheneum Antwerpen",
+      "type": "secondary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Leuven",
+      "walk_mins": 7
+    },
+    "parking": "street",
+    "garden_sqm": 100,
+    "build_year": 1888,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BE-031",
+    "region": "be",
+    "address": "12 Boulevard Bretagne, Schaerbeek",
+    "price": 544000,
+    "type": "Propri\u00e9t\u00e9 avec parc",
+    "bedrooms": 5,
+    "commute_mins": 19,
+    "match_score": 71,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Gated",
+      "Views"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Emile Jacqmain",
+      "type": "secondary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Gent-Sint-Pieters",
+      "walk_mins": 12
+    },
+    "parking": "street",
+    "garden_sqm": 400,
+    "build_year": 2021,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BE-032",
+    "region": "be",
+    "address": "4 Rue Hugo, Etterbeek",
+    "price": 274000,
+    "type": "Appartement",
+    "bedrooms": 1,
+    "commute_mins": 23,
+    "match_score": 73,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Low maintenance",
+      "Compact"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Heilig-Hartcollege",
+      "type": "secondary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Bruxelles-Midi",
+      "walk_mins": 4
+    },
+    "parking": "street",
+    "garden_sqm": 0,
+    "build_year": 2013,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "BE-033",
+    "region": "be",
+    "address": "29 Place Faubourg, Etterbeek",
+    "price": 255000,
+    "type": "Studio",
+    "bedrooms": 1,
+    "commute_mins": 27,
+    "match_score": 89,
+    "tags": [
+      "Within budget",
+      "First home",
+      "Modern",
+      "Compact"
+    ],
+    "school_rating": "Suffisant",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole du Parc",
+      "type": "primary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Antwerpen-Centraal",
+      "walk_mins": 11
+    },
+    "parking": null,
+    "garden_sqm": 15,
+    "build_year": 1958,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BE-034",
+    "region": "be",
+    "address": "31 Square Archives, Etterbeek",
+    "price": 356000,
+    "type": "Appartement 2ch",
+    "bedrooms": 3,
+    "commute_mins": 44,
+    "match_score": 91,
+    "tags": [
+      "Within budget",
+      "Character",
+      "Period features",
+      "Parking"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole du Parc",
+      "type": "primary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Namur",
+      "walk_mins": 3
+    },
+    "parking": "garage",
+    "garden_sqm": 80,
+    "build_year": 1984,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "BE-035",
+    "region": "be",
+    "address": "10 Impasse Parmentier, Etterbeek",
+    "price": 406000,
+    "type": "Maison de rang\u00e9e",
+    "bedrooms": 3,
+    "commute_mins": 33,
+    "match_score": 91,
+    "tags": [
+      "Near station",
+      "Period features",
+      "Character"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coll\u00e8ge Saint-Pierre",
+      "type": "secondary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Merode",
+      "walk_mins": 16
+    },
+    "parking": "garage",
+    "garden_sqm": 40,
+    "build_year": 2010,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 2",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BE-036",
+    "region": "be",
+    "address": "41 Place Roquette, Etterbeek",
+    "price": 466000,
+    "type": "Maison de ma\u00eetre",
+    "bedrooms": 3,
+    "commute_mins": 5,
+    "match_score": 78,
+    "tags": [
+      "Above budget",
+      "Quiet street",
+      "Renovated",
+      "Schools"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coll\u00e8ge Saint-Pierre",
+      "type": "secondary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Mechelen",
+      "walk_mins": 12
+    },
+    "parking": null,
+    "garden_sqm": 100,
+    "build_year": 1958,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 1",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BE-037",
+    "region": "be",
+    "address": "99 Avenue Hugo, Etterbeek",
+    "price": 460000,
+    "type": "Maison de ma\u00eetre",
+    "bedrooms": 4,
+    "commute_mins": 21,
+    "match_score": 96,
+    "tags": [
+      "Above budget",
+      "Quiet street",
+      "Parking",
+      "Garden"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Emile Jacqmain",
+      "type": "secondary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Antwerpen-Centraal",
+      "walk_mins": 11
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 150,
+    "build_year": 2020,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "BE-038",
+    "region": "be",
+    "address": "34 Rue Temple, Etterbeek",
+    "price": 618000,
+    "type": "H\u00f4tel de ma\u00eetre",
+    "bedrooms": 4,
+    "commute_mins": 26,
+    "match_score": 71,
+    "tags": [
+      "Above budget",
+      "Period features",
+      "Gated",
+      "Views"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Communale",
+      "type": "primary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Merode",
+      "walk_mins": 5
+    },
+    "parking": null,
+    "garden_sqm": 600,
+    "build_year": 1926,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BE-039",
+    "region": "be",
+    "address": "8 Chauss\u00e9e Libert\u00e9, Forest/Vorst",
+    "price": 208000,
+    "type": "Flat",
+    "bedrooms": 1,
+    "commute_mins": 12,
+    "match_score": 68,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Low maintenance",
+      "Energy efficient"
+    ],
+    "school_rating": "Suffisant",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Heilig-Hartcollege",
+      "type": "secondary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Bruxelles-Central",
+      "walk_mins": 16
+    },
+    "parking": "street",
+    "garden_sqm": 0,
+    "build_year": 1906,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 1",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BE-040",
+    "region": "be",
+    "address": "6 Avenue Parmentier, Forest/Vorst",
+    "price": 250000,
+    "type": "Appartement",
+    "bedrooms": 1,
+    "commute_mins": 5,
+    "match_score": 89,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "Compact",
+      "Modern"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Sint-Lievenscollege",
+      "type": "secondary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Leuven",
+      "walk_mins": 6
+    },
+    "parking": "driveway",
+    "garden_sqm": 15,
+    "build_year": 1893,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "BE-041",
+    "region": "be",
+    "address": "119 Boulevard Archives, Forest/Vorst",
+    "price": 309000,
+    "type": "Duplex",
+    "bedrooms": 3,
+    "commute_mins": 45,
+    "match_score": 98,
+    "tags": [
+      "Within budget",
+      "Character",
+      "Parking",
+      "Near station"
+    ],
+    "school_rating": "Suffisant",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole du Parc",
+      "type": "primary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Bruxelles-Midi",
+      "walk_mins": 17
+    },
+    "parking": "garage",
+    "garden_sqm": 20,
+    "build_year": 2013,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "BE-042",
+    "region": "be",
+    "address": "100 Avenue Archives, Forest/Vorst",
+    "price": 336000,
+    "type": "Maison de rang\u00e9e",
+    "bedrooms": 3,
+    "commute_mins": 11,
+    "match_score": 77,
+    "tags": [
+      "Parking",
+      "Near station",
+      "Quiet street"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Heilig-Hartcollege",
+      "type": "secondary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Bruxelles-Central",
+      "walk_mins": 18
+    },
+    "parking": "driveway",
+    "garden_sqm": 60,
+    "build_year": 1938,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BE-043",
+    "region": "be",
+    "address": "113 Dr\u00e8ve Libert\u00e9, Forest/Vorst",
+    "price": 400000,
+    "type": "Maison de ma\u00eetre",
+    "bedrooms": 4,
+    "commute_mins": 48,
+    "match_score": 75,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Parking",
+      "Garage"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Emile Jacqmain",
+      "type": "secondary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Namur",
+      "walk_mins": 4
+    },
+    "parking": "garage",
+    "garden_sqm": 100,
+    "build_year": 1889,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BE-044",
+    "region": "be",
+    "address": "42 Rue Charonne, Forest/Vorst",
+    "price": 416000,
+    "type": "Maison 4 fa\u00e7ades",
+    "bedrooms": 4,
+    "commute_mins": 29,
+    "match_score": 72,
+    "tags": [
+      "Above budget",
+      "Quiet street",
+      "Views",
+      "Garden"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool Wilrijk",
+      "type": "primary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Namur",
+      "walk_mins": 16
+    },
+    "parking": "driveway",
+    "garden_sqm": 100,
+    "build_year": 1917,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "BE-045",
+    "region": "be",
+    "address": "65 Avenue Rivoli, Forest/Vorst",
+    "price": 525000,
+    "type": "H\u00f4tel de ma\u00eetre",
+    "bedrooms": 4,
+    "commute_mins": 46,
+    "match_score": 66,
+    "tags": [
+      "Above budget",
+      "Architect-designed",
+      "Gated",
+      "Garden"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Communale",
+      "type": "primary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Antwerpen-Centraal",
+      "walk_mins": 9
+    },
+    "parking": "driveway",
+    "garden_sqm": 400,
+    "build_year": 1907,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 2",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "BE-046",
+    "region": "be",
+    "address": "30 Square Rivoli, Forest/Vorst",
+    "price": 629000,
+    "type": "Ch\u00e2teau",
+    "bedrooms": 4,
+    "commute_mins": 28,
+    "match_score": 84,
+    "tags": [
+      "Above budget",
+      "Gated",
+      "Architect-designed",
+      "Period features"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole du Parc",
+      "type": "primary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Mechelen",
+      "walk_mins": 14
+    },
+    "parking": null,
+    "garden_sqm": 250,
+    "build_year": 1903,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "BE-047",
+    "region": "be",
+    "address": "117 Impasse Temple, Woluwe-Saint-Pierre",
+    "price": 425000,
+    "type": "Flat",
+    "bedrooms": 2,
+    "commute_mins": 36,
+    "match_score": 71,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "Modern",
+      "First home"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Heilig-Hartcollege",
+      "type": "secondary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Bruxelles-Midi",
+      "walk_mins": 18
+    },
+    "parking": "street",
+    "garden_sqm": 0,
+    "build_year": 1975,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 1",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BE-048",
+    "region": "be",
+    "address": "55 Impasse Rosiers, Woluwe-Saint-Pierre",
+    "price": 384000,
+    "type": "Flat",
+    "bedrooms": 2,
+    "commute_mins": 47,
+    "match_score": 74,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Low maintenance",
+      "Energy efficient"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool Wilrijk",
+      "type": "primary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Antwerpen-Centraal",
+      "walk_mins": 15
+    },
+    "parking": "driveway",
+    "garden_sqm": 10,
+    "build_year": 1896,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "BE-049",
+    "region": "be",
+    "address": "30 Rue Roquette, Woluwe-Saint-Pierre",
+    "price": 533000,
+    "type": "Maison de rang\u00e9e",
+    "bedrooms": 2,
+    "commute_mins": 21,
+    "match_score": 76,
+    "tags": [
+      "Within budget",
+      "Near station",
+      "Garden",
+      "Parking"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool Wilrijk",
+      "type": "primary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Merode",
+      "walk_mins": 18
+    },
+    "parking": "driveway",
+    "garden_sqm": 80,
+    "build_year": 1898,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 2",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BE-050",
+    "region": "be",
+    "address": "33 Boulevard Voltaire, Woluwe-Saint-Pierre",
+    "price": 583000,
+    "type": "Appartement 2ch",
+    "bedrooms": 2,
+    "commute_mins": 26,
+    "match_score": 93,
+    "tags": [
+      "Period features",
+      "Parking",
+      "Character"
+    ],
+    "school_rating": "Suffisant",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Communale",
+      "type": "primary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Mechelen",
+      "walk_mins": 7
+    },
+    "parking": "garage",
+    "garden_sqm": 80,
+    "build_year": 1932,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "BE-051",
+    "region": "be",
+    "address": "103 Place Archives, Woluwe-Saint-Pierre",
+    "price": 738000,
+    "type": "Loft",
+    "bedrooms": 4,
+    "commute_mins": 31,
+    "match_score": 98,
+    "tags": [
+      "Above budget",
+      "Quiet street",
+      "Schools",
+      "Renovated"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Atheneum Antwerpen",
+      "type": "secondary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Namur",
+      "walk_mins": 9
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 200,
+    "build_year": 1939,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BE-052",
+    "region": "be",
+    "address": "41 Chauss\u00e9e Turenne, Woluwe-Saint-Pierre",
+    "price": 757000,
+    "type": "Loft",
+    "bedrooms": 4,
+    "commute_mins": 48,
+    "match_score": 85,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Garden",
+      "Garage"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Atheneum Antwerpen",
+      "type": "secondary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Porte de Namur",
+      "walk_mins": 16
+    },
+    "parking": "garage",
+    "garden_sqm": 150,
+    "build_year": 1894,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BE-053",
+    "region": "be",
+    "address": "111 Dr\u00e8ve Charonne, Woluwe-Saint-Pierre",
+    "price": 1017000,
+    "type": "Propri\u00e9t\u00e9 avec parc",
+    "bedrooms": 4,
+    "commute_mins": 32,
+    "match_score": 73,
+    "tags": [
+      "Above budget",
+      "Gated",
+      "Period features",
+      "Views"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole du Parc",
+      "type": "primary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Schuman",
+      "walk_mins": 10
+    },
+    "parking": "underground",
+    "garden_sqm": 250,
+    "build_year": 1932,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "BE-054",
+    "region": "be",
+    "address": "79 Square Hugo, Antwerp Zuid",
+    "price": 282000,
+    "type": "Studio",
+    "bedrooms": 2,
+    "commute_mins": 34,
+    "match_score": 83,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Compact",
+      "Low maintenance"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Emile Jacqmain",
+      "type": "secondary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Porte de Namur",
+      "walk_mins": 6
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 0,
+    "build_year": 1983,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "BE-055",
+    "region": "be",
+    "address": "64 Avenue Voltaire, Antwerp Zuid",
+    "price": 249000,
+    "type": "Studio",
+    "bedrooms": 1,
+    "commute_mins": 42,
+    "match_score": 92,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Compact",
+      "First home"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Atheneum Antwerpen",
+      "type": "secondary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Antwerpen-Centraal",
+      "walk_mins": 8
+    },
+    "parking": null,
+    "garden_sqm": 10,
+    "build_year": 1898,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 1",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "BE-056",
+    "region": "be",
+    "address": "49 Chauss\u00e9e Oberkampf, Antwerp Zuid",
+    "price": 376000,
+    "type": "Maison de rang\u00e9e",
+    "bedrooms": 2,
+    "commute_mins": 26,
+    "match_score": 72,
+    "tags": [
+      "Within budget",
+      "Parking",
+      "Near station",
+      "Period features"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coll\u00e8ge Saint-Pierre",
+      "type": "secondary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Bruxelles-Central",
+      "walk_mins": 9
+    },
+    "parking": "street",
+    "garden_sqm": 40,
+    "build_year": 2024,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BE-057",
+    "region": "be",
+    "address": "98 Impasse Libert\u00e9, Antwerp Zuid",
+    "price": 398000,
+    "type": "Maison de rang\u00e9e",
+    "bedrooms": 2,
+    "commute_mins": 21,
+    "match_score": 70,
+    "tags": [
+      "Garden",
+      "Quiet street",
+      "Parking"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coll\u00e8ge Saint-Pierre",
+      "type": "secondary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Antwerpen-Centraal",
+      "walk_mins": 13
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 40,
+    "build_year": 1910,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BE-058",
+    "region": "be",
+    "address": "76 Impasse Faubourg, Antwerp Zuid",
+    "price": 468000,
+    "type": "Penthouse",
+    "bedrooms": 3,
+    "commute_mins": 50,
+    "match_score": 88,
+    "tags": [
+      "Above budget",
+      "Renovated",
+      "Parking",
+      "Schools"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Heilig-Hartcollege",
+      "type": "secondary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Porte de Namur",
+      "walk_mins": 13
+    },
+    "parking": "garage",
+    "garden_sqm": 150,
+    "build_year": 1880,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BE-059",
+    "region": "be",
+    "address": "116 Square Roquette, Antwerp Zuid",
+    "price": 460000,
+    "type": "Maison de ma\u00eetre",
+    "bedrooms": 4,
+    "commute_mins": 6,
+    "match_score": 84,
+    "tags": [
+      "Above budget",
+      "Quiet street",
+      "Parking",
+      "Renovated"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Atheneum Antwerpen",
+      "type": "secondary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Bruxelles-Central",
+      "walk_mins": 6
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 100,
+    "build_year": 1888,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BE-060",
+    "region": "be",
+    "address": "116 Square Temple, Antwerp Zuid",
+    "price": 619000,
+    "type": "H\u00f4tel de ma\u00eetre",
+    "bedrooms": 5,
+    "commute_mins": 17,
+    "match_score": 68,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Gated",
+      "Views"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Sint-Lievenscollege",
+      "type": "secondary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Gent-Sint-Pieters",
+      "walk_mins": 3
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 400,
+    "build_year": 1937,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BE-061",
+    "region": "be",
+    "address": "16 Boulevard Oberkampf, Antwerp Borgerhout",
+    "price": 165000,
+    "type": "Kot r\u00e9nov\u00e9",
+    "bedrooms": 2,
+    "commute_mins": 17,
+    "match_score": 82,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "Energy efficient",
+      "Compact"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Atheneum Antwerpen",
+      "type": "secondary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Leuven",
+      "walk_mins": 15
+    },
+    "parking": null,
+    "garden_sqm": 0,
+    "build_year": 1921,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BE-062",
+    "region": "be",
+    "address": "9 Rue Marais, Antwerp Borgerhout",
+    "price": 195000,
+    "type": "Kot r\u00e9nov\u00e9",
+    "bedrooms": 2,
+    "commute_mins": 14,
+    "match_score": 76,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Energy efficient",
+      "Low maintenance"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Sint-Lievenscollege",
+      "type": "secondary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Porte de Namur",
+      "walk_mins": 9
+    },
+    "parking": "driveway",
+    "garden_sqm": 10,
+    "build_year": 1903,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BE-063",
+    "region": "be",
+    "address": "20 Dr\u00e8ve Faubourg, Antwerp Borgerhout",
+    "price": 234000,
+    "type": "Maison de rang\u00e9e",
+    "bedrooms": 2,
+    "commute_mins": 9,
+    "match_score": 89,
+    "tags": [
+      "Within budget",
+      "Parking",
+      "Period features",
+      "Near station"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Sint-Lievenscollege",
+      "type": "secondary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Bruxelles-Midi",
+      "walk_mins": 14
+    },
+    "parking": "street",
+    "garden_sqm": 60,
+    "build_year": 1886,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 1",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "BE-064",
+    "region": "be",
+    "address": "2 Square Hugo, Antwerp Borgerhout",
+    "price": 251000,
+    "type": "Appartement 2ch",
+    "bedrooms": 2,
+    "commute_mins": 25,
+    "match_score": 82,
+    "tags": [
+      "Within budget",
+      "Parking",
+      "Garden",
+      "Quiet street"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Atheneum Antwerpen",
+      "type": "secondary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Leuven",
+      "walk_mins": 9
+    },
+    "parking": "underground",
+    "garden_sqm": 40,
+    "build_year": 1915,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "BE-065",
+    "region": "be",
+    "address": "91 Place Turenne, Antwerp Borgerhout",
+    "price": 302000,
+    "type": "Maison de ma\u00eetre",
+    "bedrooms": 4,
+    "commute_mins": 21,
+    "match_score": 85,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Renovated",
+      "Garage"
+    ],
+    "school_rating": "Suffisant",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool Wilrijk",
+      "type": "primary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Schuman",
+      "walk_mins": 14
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 60,
+    "build_year": 1908,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "BE-066",
+    "region": "be",
+    "address": "112 Rue Libert\u00e9, Antwerp Borgerhout",
+    "price": 315000,
+    "type": "Maison 4 fa\u00e7ades",
+    "bedrooms": 4,
+    "commute_mins": 45,
+    "match_score": 86,
+    "tags": [
+      "Above budget",
+      "Parking",
+      "Renovated",
+      "Quiet street"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Heilig-Hartcollege",
+      "type": "secondary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Schuman",
+      "walk_mins": 9
+    },
+    "parking": "underground",
+    "garden_sqm": 60,
+    "build_year": 2018,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 1",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BE-067",
+    "region": "be",
+    "address": "85 Boulevard Temple, Antwerp Borgerhout",
+    "price": 370000,
+    "type": "Ch\u00e2teau",
+    "bedrooms": 5,
+    "commute_mins": 49,
+    "match_score": 84,
+    "tags": [
+      "Above budget",
+      "Gated",
+      "Garage",
+      "Garden"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Heilig-Hartcollege",
+      "type": "secondary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Porte de Namur",
+      "walk_mins": 15
+    },
+    "parking": "underground",
+    "garden_sqm": 250,
+    "build_year": 1961,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BE-068",
+    "region": "be",
+    "address": "83 Rue Hugo, Antwerp Wilrijk",
+    "price": 225000,
+    "type": "Studio",
+    "bedrooms": 1,
+    "commute_mins": 11,
+    "match_score": 75,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "Energy efficient",
+      "Compact"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Atheneum Antwerpen",
+      "type": "secondary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Namur",
+      "walk_mins": 8
+    },
+    "parking": "street",
+    "garden_sqm": 15,
+    "build_year": 1950,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BE-069",
+    "region": "be",
+    "address": "25 Boulevard Hugo, Antwerp Wilrijk",
+    "price": 261000,
+    "type": "Appartement",
+    "bedrooms": 1,
+    "commute_mins": 49,
+    "match_score": 95,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Compact",
+      "Low maintenance"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool Wilrijk",
+      "type": "primary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Bruxelles-Central",
+      "walk_mins": 16
+    },
+    "parking": "underground",
+    "garden_sqm": 10,
+    "build_year": 1890,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BE-070",
+    "region": "be",
+    "address": "54 Rue Parmentier, Antwerp Wilrijk",
+    "price": 310000,
+    "type": "Maison de rang\u00e9e",
+    "bedrooms": 2,
+    "commute_mins": 39,
+    "match_score": 98,
+    "tags": [
+      "Within budget",
+      "Period features",
+      "Garden",
+      "Quiet street"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Atheneum Antwerpen",
+      "type": "secondary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Antwerpen-Centraal",
+      "walk_mins": 12
+    },
+    "parking": "garage",
+    "garden_sqm": 80,
+    "build_year": 2004,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BE-071",
+    "region": "be",
+    "address": "35 Dr\u00e8ve Hugo, Antwerp Wilrijk",
+    "price": 339000,
+    "type": "Maison de rang\u00e9e",
+    "bedrooms": 2,
+    "commute_mins": 13,
+    "match_score": 93,
+    "tags": [
+      "Within budget",
+      "Garden",
+      "Near station",
+      "Character"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Heilig-Hartcollege",
+      "type": "secondary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Leuven",
+      "walk_mins": 14
+    },
+    "parking": "underground",
+    "garden_sqm": 80,
+    "build_year": 1917,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "BE-072",
+    "region": "be",
+    "address": "15 Chauss\u00e9e Rosiers, Antwerp Wilrijk",
+    "price": 467000,
+    "type": "Loft",
+    "bedrooms": 3,
+    "commute_mins": 23,
+    "match_score": 76,
+    "tags": [
+      "Above budget",
+      "Parking",
+      "Views",
+      "Garden"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole du Parc",
+      "type": "primary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Mechelen",
+      "walk_mins": 7
+    },
+    "parking": "garage",
+    "garden_sqm": 150,
+    "build_year": 1979,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BE-073",
+    "region": "be",
+    "address": "107 Impasse Bretagne, Antwerp Wilrijk",
+    "price": 482000,
+    "type": "Maison de ma\u00eetre",
+    "bedrooms": 4,
+    "commute_mins": 16,
+    "match_score": 77,
+    "tags": [
+      "Above budget",
+      "Schools",
+      "Garage",
+      "Views"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coll\u00e8ge Saint-Pierre",
+      "type": "secondary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Leuven",
+      "walk_mins": 5
+    },
+    "parking": "driveway",
+    "garden_sqm": 60,
+    "build_year": 1926,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BE-074",
+    "region": "be",
+    "address": "22 Square Oberkampf, Antwerp Wilrijk",
+    "price": 585000,
+    "type": "Propri\u00e9t\u00e9 avec parc",
+    "bedrooms": 4,
+    "commute_mins": 36,
+    "match_score": 83,
+    "tags": [
+      "Above budget",
+      "Pool",
+      "Views",
+      "Garage"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Atheneum Antwerpen",
+      "type": "secondary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Gent-Sint-Pieters",
+      "walk_mins": 14
+    },
+    "parking": "driveway",
+    "garden_sqm": 150,
+    "build_year": 1937,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BE-075",
+    "region": "be",
+    "address": "95 Place Libert\u00e9, Antwerp Wilrijk",
+    "price": 641000,
+    "type": "H\u00f4tel de ma\u00eetre",
+    "bedrooms": 4,
+    "commute_mins": 38,
+    "match_score": 70,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Period features",
+      "Views"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Heilig-Hartcollege",
+      "type": "secondary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Leuven",
+      "walk_mins": 3
+    },
+    "parking": "underground",
+    "garden_sqm": 600,
+    "build_year": 1951,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BE-076",
+    "region": "be",
+    "address": "28 Impasse Voltaire, Ghent Centrum",
+    "price": 286000,
+    "type": "Appartement",
+    "bedrooms": 1,
+    "commute_mins": 48,
+    "match_score": 90,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Compact",
+      "Low maintenance"
+    ],
+    "school_rating": "Suffisant",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Heilig-Hartcollege",
+      "type": "secondary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Bruxelles-Central",
+      "walk_mins": 18
+    },
+    "parking": "garage",
+    "garden_sqm": 0,
+    "build_year": 1901,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 1",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BE-077",
+    "region": "be",
+    "address": "58 Impasse Parmentier, Ghent Centrum",
+    "price": 302000,
+    "type": "Flat",
+    "bedrooms": 2,
+    "commute_mins": 19,
+    "match_score": 75,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "Compact",
+      "First home"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Heilig-Hartcollege",
+      "type": "secondary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Merode",
+      "walk_mins": 14
+    },
+    "parking": null,
+    "garden_sqm": 10,
+    "build_year": 1882,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BE-078",
+    "region": "be",
+    "address": "28 Rue Marais, Ghent Centrum",
+    "price": 338000,
+    "type": "Rez-de-jardin",
+    "bedrooms": 2,
+    "commute_mins": 28,
+    "match_score": 95,
+    "tags": [
+      "Within budget",
+      "Garden",
+      "Parking",
+      "Quiet street"
+    ],
+    "school_rating": "Suffisant",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Heilig-Hartcollege",
+      "type": "secondary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Mechelen",
+      "walk_mins": 13
+    },
+    "parking": "garage",
+    "garden_sqm": 60,
+    "build_year": 1934,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BE-079",
+    "region": "be",
+    "address": "87 Rue Marais, Ghent Centrum",
+    "price": 397000,
+    "type": "Maison de rang\u00e9e",
+    "bedrooms": 2,
+    "commute_mins": 31,
+    "match_score": 95,
+    "tags": [
+      "Quiet street",
+      "Garden",
+      "Period features"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool Wilrijk",
+      "type": "primary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Schuman",
+      "walk_mins": 5
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 60,
+    "build_year": 1986,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "BE-080",
+    "region": "be",
+    "address": "70 Dr\u00e8ve Turenne, Ghent Centrum",
+    "price": 490000,
+    "type": "Maison 4 fa\u00e7ades",
+    "bedrooms": 4,
+    "commute_mins": 6,
+    "match_score": 93,
+    "tags": [
+      "Above budget",
+      "Renovated",
+      "Garden",
+      "Schools"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Communale",
+      "type": "primary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Schuman",
+      "walk_mins": 7
+    },
+    "parking": "garage",
+    "garden_sqm": 200,
+    "build_year": 1980,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "BE-081",
+    "region": "be",
+    "address": "99 Chauss\u00e9e Rosiers, Ghent Centrum",
+    "price": 514000,
+    "type": "Maison 4 fa\u00e7ades",
+    "bedrooms": 4,
+    "commute_mins": 42,
+    "match_score": 70,
+    "tags": [
+      "Above budget",
+      "Schools",
+      "Garden",
+      "Quiet street"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Atheneum Antwerpen",
+      "type": "secondary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Merode",
+      "walk_mins": 8
+    },
+    "parking": "underground",
+    "garden_sqm": 150,
+    "build_year": 1881,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 1",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BE-082",
+    "region": "be",
+    "address": "100 Dr\u00e8ve Rosiers, Ghent Centrum",
+    "price": 649000,
+    "type": "Villa",
+    "bedrooms": 4,
+    "commute_mins": 18,
+    "match_score": 66,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Architect-designed",
+      "Period features"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Sint-Lievenscollege",
+      "type": "secondary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Bruxelles-Midi",
+      "walk_mins": 13
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 400,
+    "build_year": 1925,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BE-083",
+    "region": "be",
+    "address": "50 Dr\u00e8ve Turenne, Ghent Sint-Amandsberg",
+    "price": 185000,
+    "type": "Flat",
+    "bedrooms": 2,
+    "commute_mins": 40,
+    "match_score": 82,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Energy efficient",
+      "Modern"
+    ],
+    "school_rating": "Suffisant",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Communale",
+      "type": "primary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Gent-Sint-Pieters",
+      "walk_mins": 7
+    },
+    "parking": "street",
+    "garden_sqm": 0,
+    "build_year": 1909,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BE-084",
+    "region": "be",
+    "address": "81 Place Voltaire, Ghent Sint-Amandsberg",
+    "price": 225000,
+    "type": "Appartement",
+    "bedrooms": 1,
+    "commute_mins": 46,
+    "match_score": 93,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Compact",
+      "First home"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole du Parc",
+      "type": "primary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Namur",
+      "walk_mins": 9
+    },
+    "parking": "street",
+    "garden_sqm": 15,
+    "build_year": 1887,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "BE-085",
+    "region": "be",
+    "address": "19 Square Bretagne, Ghent Sint-Amandsberg",
+    "price": 274000,
+    "type": "Maison de rang\u00e9e",
+    "bedrooms": 2,
+    "commute_mins": 38,
+    "match_score": 76,
+    "tags": [
+      "Within budget",
+      "Near station",
+      "Character",
+      "Quiet street"
+    ],
+    "school_rating": "Suffisant",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Atheneum Antwerpen",
+      "type": "secondary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Schuman",
+      "walk_mins": 8
+    },
+    "parking": "underground",
+    "garden_sqm": 20,
+    "build_year": 1999,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "BE-086",
+    "region": "be",
+    "address": "59 Rue Turenne, Ghent Sint-Amandsberg",
+    "price": 284000,
+    "type": "Maison de rang\u00e9e",
+    "bedrooms": 2,
+    "commute_mins": 15,
+    "match_score": 76,
+    "tags": [
+      "Within budget",
+      "Garden",
+      "Quiet street",
+      "Near station"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool Wilrijk",
+      "type": "primary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Mechelen",
+      "walk_mins": 7
+    },
+    "parking": "street",
+    "garden_sqm": 20,
+    "build_year": 1947,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "BE-087",
+    "region": "be",
+    "address": "53 Rue Bretagne, Ghent Sint-Amandsberg",
+    "price": 344000,
+    "type": "Maison 4 fa\u00e7ades",
+    "bedrooms": 4,
+    "commute_mins": 5,
+    "match_score": 70,
+    "tags": [
+      "Above budget",
+      "Renovated",
+      "Views",
+      "Parking"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole du Parc",
+      "type": "primary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Antwerpen-Centraal",
+      "walk_mins": 12
+    },
+    "parking": "street",
+    "garden_sqm": 150,
+    "build_year": 1997,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "BE-088",
+    "region": "be",
+    "address": "6 Square Temple, Ghent Sint-Amandsberg",
+    "price": 350000,
+    "type": "Penthouse",
+    "bedrooms": 3,
+    "commute_mins": 44,
+    "match_score": 79,
+    "tags": [
+      "Above budget",
+      "Renovated",
+      "Garage",
+      "Parking"
+    ],
+    "school_rating": "Suffisant",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Heilig-Hartcollege",
+      "type": "secondary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Porte de Namur",
+      "walk_mins": 7
+    },
+    "parking": "garage",
+    "garden_sqm": 100,
+    "build_year": 1945,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BE-089",
+    "region": "be",
+    "address": "36 Dr\u00e8ve Marais, Ghent Sint-Amandsberg",
+    "price": 509000,
+    "type": "Ch\u00e2teau",
+    "bedrooms": 5,
+    "commute_mins": 49,
+    "match_score": 74,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Architect-designed",
+      "Period features"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Communale",
+      "type": "primary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Merode",
+      "walk_mins": 6
+    },
+    "parking": "street",
+    "garden_sqm": 400,
+    "build_year": 1939,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BE-090",
+    "region": "be",
+    "address": "22 Dr\u00e8ve Bretagne, Ghent Sint-Amandsberg",
+    "price": 502000,
+    "type": "Propri\u00e9t\u00e9 avec parc",
+    "bedrooms": 4,
+    "commute_mins": 28,
+    "match_score": 73,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Architect-designed",
+      "Garden"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Communale",
+      "type": "primary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Schuman",
+      "walk_mins": 8
+    },
+    "parking": "garage",
+    "garden_sqm": 250,
+    "build_year": 1986,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BE-091",
+    "region": "be",
+    "address": "32 Place Archives, Leuven Centrum",
+    "price": 235000,
+    "type": "Flat",
+    "bedrooms": 2,
+    "commute_mins": 25,
+    "match_score": 76,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Low maintenance",
+      "First home"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool Wilrijk",
+      "type": "primary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Mechelen",
+      "walk_mins": 18
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 15,
+    "build_year": 1944,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "BE-092",
+    "region": "be",
+    "address": "102 Place Charonne, Leuven Centrum",
+    "price": 260000,
+    "type": "Studio",
+    "bedrooms": 1,
+    "commute_mins": 5,
+    "match_score": 79,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "Compact",
+      "First home"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coll\u00e8ge Saint-Pierre",
+      "type": "secondary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Bruxelles-Central",
+      "walk_mins": 12
+    },
+    "parking": "driveway",
+    "garden_sqm": 15,
+    "build_year": 2024,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BE-093",
+    "region": "be",
+    "address": "43 Boulevard Voltaire, Leuven Centrum",
+    "price": 325000,
+    "type": "Appartement 2ch",
+    "bedrooms": 3,
+    "commute_mins": 13,
+    "match_score": 98,
+    "tags": [
+      "Within budget",
+      "Near station",
+      "Period features",
+      "Character"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coll\u00e8ge Saint-Pierre",
+      "type": "secondary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Schuman",
+      "walk_mins": 13
+    },
+    "parking": "street",
+    "garden_sqm": 40,
+    "build_year": 1966,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BE-094",
+    "region": "be",
+    "address": "79 Dr\u00e8ve Marais, Leuven Centrum",
+    "price": 390000,
+    "type": "Rez-de-jardin",
+    "bedrooms": 2,
+    "commute_mins": 13,
+    "match_score": 71,
+    "tags": [
+      "Garden",
+      "Near station",
+      "Period features"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coll\u00e8ge Saint-Pierre",
+      "type": "secondary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Namur",
+      "walk_mins": 7
+    },
+    "parking": "garage",
+    "garden_sqm": 40,
+    "build_year": 1965,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BE-095",
+    "region": "be",
+    "address": "2 Rue Rosiers, Leuven Centrum",
+    "price": 476000,
+    "type": "Maison de ma\u00eetre",
+    "bedrooms": 4,
+    "commute_mins": 21,
+    "match_score": 96,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Views",
+      "Parking"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole du Parc",
+      "type": "primary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Antwerpen-Centraal",
+      "walk_mins": 10
+    },
+    "parking": "street",
+    "garden_sqm": 200,
+    "build_year": 1923,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BE-096",
+    "region": "be",
+    "address": "39 Boulevard Roquette, Leuven Centrum",
+    "price": 436000,
+    "type": "Maison 4 fa\u00e7ades",
+    "bedrooms": 3,
+    "commute_mins": 49,
+    "match_score": 83,
+    "tags": [
+      "Above budget",
+      "Quiet street",
+      "Schools",
+      "Parking"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Emile Jacqmain",
+      "type": "secondary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Schuman",
+      "walk_mins": 9
+    },
+    "parking": "driveway",
+    "garden_sqm": 60,
+    "build_year": 1994,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BE-097",
+    "region": "be",
+    "address": "101 Impasse Turenne, Leuven Centrum",
+    "price": 525000,
+    "type": "Ch\u00e2teau",
+    "bedrooms": 5,
+    "commute_mins": 39,
+    "match_score": 67,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Gated",
+      "Pool"
+    ],
+    "school_rating": "Suffisant",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Heilig-Hartcollege",
+      "type": "secondary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Antwerpen-Centraal",
+      "walk_mins": 13
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 150,
+    "build_year": 1971,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "BE-098",
+    "region": "be",
+    "address": "94 Avenue Temple, Leuven Centrum",
+    "price": 743000,
+    "type": "Villa",
+    "bedrooms": 5,
+    "commute_mins": 29,
+    "match_score": 93,
+    "tags": [
+      "Above budget",
+      "Period features",
+      "Views",
+      "Gated"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Sint-Lievenscollege",
+      "type": "secondary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Leuven",
+      "walk_mins": 5
+    },
+    "parking": "driveway",
+    "garden_sqm": 150,
+    "build_year": 1980,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BE-099",
+    "region": "be",
+    "address": "78 Boulevard Libert\u00e9, Waterloo",
+    "price": 384000,
+    "type": "Appartement",
+    "bedrooms": 2,
+    "commute_mins": 23,
+    "match_score": 70,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "First home",
+      "Low maintenance"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coll\u00e8ge Saint-Pierre",
+      "type": "secondary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Schuman",
+      "walk_mins": 3
+    },
+    "parking": null,
+    "garden_sqm": 0,
+    "build_year": 1933,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BE-100",
+    "region": "be",
+    "address": "89 Dr\u00e8ve Charonne, Waterloo",
+    "price": 390000,
+    "type": "Appartement",
+    "bedrooms": 1,
+    "commute_mins": 45,
+    "match_score": 78,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Modern",
+      "Compact"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coll\u00e8ge Saint-Pierre",
+      "type": "secondary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Porte de Namur",
+      "walk_mins": 7
+    },
+    "parking": "underground",
+    "garden_sqm": 10,
+    "build_year": 1940,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 1",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "BE-101",
+    "region": "be",
+    "address": "77 Avenue Archives, Waterloo",
+    "price": 458000,
+    "type": "Appartement 2ch",
+    "bedrooms": 3,
+    "commute_mins": 37,
+    "match_score": 83,
+    "tags": [
+      "Within budget",
+      "Quiet street",
+      "Near station",
+      "Period features"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coll\u00e8ge Saint-Pierre",
+      "type": "secondary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Mechelen",
+      "walk_mins": 4
+    },
+    "parking": null,
+    "garden_sqm": 40,
+    "build_year": 1903,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BE-102",
+    "region": "be",
+    "address": "103 Boulevard Libert\u00e9, Waterloo",
+    "price": 498000,
+    "type": "Maison de rang\u00e9e",
+    "bedrooms": 3,
+    "commute_mins": 26,
+    "match_score": 66,
+    "tags": [
+      "Within budget",
+      "Near station",
+      "Garden",
+      "Quiet street"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Atheneum Antwerpen",
+      "type": "secondary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Mechelen",
+      "walk_mins": 8
+    },
+    "parking": "street",
+    "garden_sqm": 20,
+    "build_year": 2000,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BE-103",
+    "region": "be",
+    "address": "74 Place Marais, Waterloo",
+    "price": 671000,
+    "type": "Penthouse",
+    "bedrooms": 4,
+    "commute_mins": 39,
+    "match_score": 96,
+    "tags": [
+      "Above budget",
+      "Renovated",
+      "Garden",
+      "Garage"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Atheneum Antwerpen",
+      "type": "secondary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Gent-Sint-Pieters",
+      "walk_mins": 17
+    },
+    "parking": "garage",
+    "garden_sqm": 150,
+    "build_year": 1913,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "BE-104",
+    "region": "be",
+    "address": "67 Dr\u00e8ve Voltaire, Waterloo",
+    "price": 632000,
+    "type": "Maison 4 fa\u00e7ades",
+    "bedrooms": 3,
+    "commute_mins": 13,
+    "match_score": 86,
+    "tags": [
+      "Above budget",
+      "Parking",
+      "Garage",
+      "Schools"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Heilig-Hartcollege",
+      "type": "secondary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Bruxelles-Midi",
+      "walk_mins": 3
+    },
+    "parking": "garage",
+    "garden_sqm": 100,
+    "build_year": 1940,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BE-105",
+    "region": "be",
+    "address": "104 Chauss\u00e9e Turenne, Waterloo",
+    "price": 778000,
+    "type": "H\u00f4tel de ma\u00eetre",
+    "bedrooms": 4,
+    "commute_mins": 46,
+    "match_score": 66,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Garage",
+      "Period features"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Heilig-Hartcollege",
+      "type": "secondary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Leuven",
+      "walk_mins": 6
+    },
+    "parking": "driveway",
+    "garden_sqm": 150,
+    "build_year": 1914,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BE-106",
+    "region": "be",
+    "address": "45 Impasse Parmentier, Namur Centre",
+    "price": 165000,
+    "type": "Studio",
+    "bedrooms": 2,
+    "commute_mins": 19,
+    "match_score": 83,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "First home",
+      "Modern"
+    ],
+    "school_rating": "Suffisant",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole du Parc",
+      "type": "primary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Schuman",
+      "walk_mins": 15
+    },
+    "parking": "driveway",
+    "garden_sqm": 15,
+    "build_year": 1945,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 2",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "BE-107",
+    "region": "be",
+    "address": "98 Square Marais, Namur Centre",
+    "price": 174000,
+    "type": "Flat",
+    "bedrooms": 2,
+    "commute_mins": 37,
+    "match_score": 90,
+    "tags": [
+      "Within budget",
+      "First home",
+      "Energy efficient",
+      "Low maintenance"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole du Parc",
+      "type": "primary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Bruxelles-Midi",
+      "walk_mins": 6
+    },
+    "parking": "street",
+    "garden_sqm": 10,
+    "build_year": 1974,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BE-108",
+    "region": "be",
+    "address": "58 Boulevard Roquette, Namur Centre",
+    "price": 250000,
+    "type": "Maison de rang\u00e9e",
+    "bedrooms": 3,
+    "commute_mins": 20,
+    "match_score": 91,
+    "tags": [
+      "Within budget",
+      "Character",
+      "Quiet street",
+      "Period features"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Heilig-Hartcollege",
+      "type": "secondary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Bruxelles-Midi",
+      "walk_mins": 7
+    },
+    "parking": null,
+    "garden_sqm": 80,
+    "build_year": 1913,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "BE-109",
+    "region": "be",
+    "address": "7 Square Archives, Namur Centre",
+    "price": 253000,
+    "type": "Duplex",
+    "bedrooms": 2,
+    "commute_mins": 48,
+    "match_score": 93,
+    "tags": [
+      "Within budget",
+      "Near station",
+      "Garden",
+      "Period features"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coll\u00e8ge Saint-Pierre",
+      "type": "secondary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Bruxelles-Midi",
+      "walk_mins": 10
+    },
+    "parking": null,
+    "garden_sqm": 20,
+    "build_year": 1975,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BE-110",
+    "region": "be",
+    "address": "75 Rue Temple, Namur Centre",
+    "price": 308000,
+    "type": "Loft",
+    "bedrooms": 4,
+    "commute_mins": 41,
+    "match_score": 94,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Renovated",
+      "Garage"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Communale",
+      "type": "primary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Bruxelles-Central",
+      "walk_mins": 11
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 150,
+    "build_year": 1900,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BE-111",
+    "region": "be",
+    "address": "71 Rue Temple, Namur Centre",
+    "price": 326000,
+    "type": "Penthouse",
+    "bedrooms": 4,
+    "commute_mins": 29,
+    "match_score": 94,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Views",
+      "Quiet street"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole du Parc",
+      "type": "primary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Merode",
+      "walk_mins": 9
+    },
+    "parking": "street",
+    "garden_sqm": 200,
+    "build_year": 1942,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 1",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "BE-112",
+    "region": "be",
+    "address": "73 Dr\u00e8ve Faubourg, Namur Centre",
+    "price": 428000,
+    "type": "Villa",
+    "bedrooms": 4,
+    "commute_mins": 6,
+    "match_score": 81,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Gated",
+      "Architect-designed"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Emile Jacqmain",
+      "type": "secondary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Mechelen",
+      "walk_mins": 10
+    },
+    "parking": "street",
+    "garden_sqm": 250,
+    "build_year": 2023,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "BE-113",
+    "region": "be",
+    "address": "31 Boulevard Voltaire, Namur Centre",
+    "price": 499000,
+    "type": "Propri\u00e9t\u00e9 avec parc",
+    "bedrooms": 5,
+    "commute_mins": 15,
+    "match_score": 71,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Architect-designed",
+      "Period features"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool Wilrijk",
+      "type": "primary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Porte de Namur",
+      "walk_mins": 8
+    },
+    "parking": "underground",
+    "garden_sqm": 250,
+    "build_year": 1880,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BE-114",
+    "region": "be",
+    "address": "17 Dr\u00e8ve Voltaire, Mechelen",
+    "price": 216000,
+    "type": "Studio",
+    "bedrooms": 2,
+    "commute_mins": 24,
+    "match_score": 93,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Modern",
+      "Low maintenance"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool Wilrijk",
+      "type": "primary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Bruxelles-Midi",
+      "walk_mins": 3
+    },
+    "parking": "garage",
+    "garden_sqm": 0,
+    "build_year": 2025,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "BE-115",
+    "region": "be",
+    "address": "28 Chauss\u00e9e Hugo, Mechelen",
+    "price": 230000,
+    "type": "Studio",
+    "bedrooms": 1,
+    "commute_mins": 23,
+    "match_score": 91,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Low maintenance",
+      "Compact"
+    ],
+    "school_rating": "Suffisant",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Sint-Lievenscollege",
+      "type": "secondary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Gent-Sint-Pieters",
+      "walk_mins": 8
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 15,
+    "build_year": 1888,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 1",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BE-116",
+    "region": "be",
+    "address": "94 Rue Turenne, Mechelen",
+    "price": 326000,
+    "type": "Maison de rang\u00e9e",
+    "bedrooms": 2,
+    "commute_mins": 8,
+    "match_score": 95,
+    "tags": [
+      "Within budget",
+      "Quiet street",
+      "Character",
+      "Parking"
+    ],
+    "school_rating": "Suffisant",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Sint-Lievenscollege",
+      "type": "secondary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Mechelen",
+      "walk_mins": 13
+    },
+    "parking": "driveway",
+    "garden_sqm": 40,
+    "build_year": 1893,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BE-117",
+    "region": "be",
+    "address": "104 Square Turenne, Mechelen",
+    "price": 307000,
+    "type": "Rez-de-jardin",
+    "bedrooms": 3,
+    "commute_mins": 34,
+    "match_score": 90,
+    "tags": [
+      "Within budget",
+      "Period features",
+      "Parking",
+      "Garden"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Heilig-Hartcollege",
+      "type": "secondary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Antwerpen-Centraal",
+      "walk_mins": 3
+    },
+    "parking": "garage",
+    "garden_sqm": 40,
+    "build_year": 1898,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BE-118",
+    "region": "be",
+    "address": "2 Place Bretagne, Mechelen",
+    "price": 392000,
+    "type": "Maison 4 fa\u00e7ades",
+    "bedrooms": 3,
+    "commute_mins": 41,
+    "match_score": 78,
+    "tags": [
+      "Above budget",
+      "Quiet street",
+      "Views",
+      "Renovated"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Communale",
+      "type": "primary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Schuman",
+      "walk_mins": 11
+    },
+    "parking": "garage",
+    "garden_sqm": 150,
+    "build_year": 1991,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "BE-119",
+    "region": "be",
+    "address": "1 Avenue Libert\u00e9, Mechelen",
+    "price": 400000,
+    "type": "Loft",
+    "bedrooms": 3,
+    "commute_mins": 11,
+    "match_score": 93,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Quiet street",
+      "Renovated"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Atheneum Antwerpen",
+      "type": "secondary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Merode",
+      "walk_mins": 6
+    },
+    "parking": "underground",
+    "garden_sqm": 150,
+    "build_year": 1921,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BE-120",
+    "region": "be",
+    "address": "68 Impasse Voltaire, Mechelen",
+    "price": 608000,
+    "type": "Ch\u00e2teau",
+    "bedrooms": 4,
+    "commute_mins": 26,
+    "match_score": 86,
+    "tags": [
+      "Above budget",
+      "Gated",
+      "Period features",
+      "Architect-designed"
+    ],
+    "school_rating": "Suffisant",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Heilig-Hartcollege",
+      "type": "secondary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Porte de Namur",
+      "walk_mins": 5
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 600,
+    "build_year": 1954,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BE-121",
+    "region": "be",
+    "address": "25 Chauss\u00e9e Voltaire, Bruges Centrum",
+    "price": 250000,
+    "type": "Appartement",
+    "bedrooms": 1,
+    "commute_mins": 24,
+    "match_score": 93,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Modern",
+      "Energy efficient"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool Wilrijk",
+      "type": "primary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Schuman",
+      "walk_mins": 15
+    },
+    "parking": "street",
+    "garden_sqm": 15,
+    "build_year": 1981,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BE-122",
+    "region": "be",
+    "address": "64 Dr\u00e8ve Temple, Bruges Centrum",
+    "price": 250000,
+    "type": "Studio",
+    "bedrooms": 2,
+    "commute_mins": 13,
+    "match_score": 85,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "First home",
+      "Energy efficient"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coll\u00e8ge Saint-Pierre",
+      "type": "secondary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Bruxelles-Midi",
+      "walk_mins": 13
+    },
+    "parking": "garage",
+    "garden_sqm": 15,
+    "build_year": 1970,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BE-123",
+    "region": "be",
+    "address": "33 Square Hugo, Bruges Centrum",
+    "price": 350000,
+    "type": "Duplex",
+    "bedrooms": 2,
+    "commute_mins": 38,
+    "match_score": 74,
+    "tags": [
+      "Within budget",
+      "Character",
+      "Garden",
+      "Near station"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool Wilrijk",
+      "type": "primary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Namur",
+      "walk_mins": 7
+    },
+    "parking": "driveway",
+    "garden_sqm": 80,
+    "build_year": 1957,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BE-124",
+    "region": "be",
+    "address": "3 Chauss\u00e9e Marais, Bruges Centrum",
+    "price": 376000,
+    "type": "Rez-de-jardin",
+    "bedrooms": 2,
+    "commute_mins": 17,
+    "match_score": 77,
+    "tags": [
+      "Within budget",
+      "Quiet street",
+      "Parking",
+      "Character"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Heilig-Hartcollege",
+      "type": "secondary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Merode",
+      "walk_mins": 3
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 20,
+    "build_year": 1956,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "BE-125",
+    "region": "be",
+    "address": "77 Impasse Oberkampf, Bruges Centrum",
+    "price": 457000,
+    "type": "Maison 4 fa\u00e7ades",
+    "bedrooms": 3,
+    "commute_mins": 8,
+    "match_score": 96,
+    "tags": [
+      "Above budget",
+      "Parking",
+      "Garage",
+      "Quiet street"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Sint-Lievenscollege",
+      "type": "secondary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Bruxelles-Central",
+      "walk_mins": 5
+    },
+    "parking": "driveway",
+    "garden_sqm": 60,
+    "build_year": 1966,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 2",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BE-126",
+    "region": "be",
+    "address": "82 Chauss\u00e9e Bretagne, Bruges Centrum",
+    "price": 445000,
+    "type": "Penthouse",
+    "bedrooms": 3,
+    "commute_mins": 25,
+    "match_score": 81,
+    "tags": [
+      "Above budget",
+      "Renovated",
+      "Schools",
+      "Views"
+    ],
+    "school_rating": "Suffisant",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coll\u00e8ge Saint-Pierre",
+      "type": "secondary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Porte de Namur",
+      "walk_mins": 14
+    },
+    "parking": null,
+    "garden_sqm": 150,
+    "build_year": 1966,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "BE-127",
+    "region": "be",
+    "address": "25 Place Libert\u00e9, Bruges Centrum",
+    "price": 553000,
+    "type": "Propri\u00e9t\u00e9 avec parc",
+    "bedrooms": 5,
+    "commute_mins": 14,
+    "match_score": 67,
+    "tags": [
+      "Above budget",
+      "Period features",
+      "Gated",
+      "Garage"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coll\u00e8ge Saint-Pierre",
+      "type": "secondary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Gent-Sint-Pieters",
+      "walk_mins": 14
+    },
+    "parking": null,
+    "garden_sqm": 600,
+    "build_year": 2024,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BE-128",
+    "region": "be",
+    "address": "74 Dr\u00e8ve Libert\u00e9, Liege Centre",
+    "price": 150000,
+    "type": "Kot r\u00e9nov\u00e9",
+    "bedrooms": 2,
+    "commute_mins": 9,
+    "match_score": 80,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Low maintenance",
+      "Modern"
+    ],
+    "school_rating": "Suffisant",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Heilig-Hartcollege",
+      "type": "secondary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Leuven",
+      "walk_mins": 9
+    },
+    "parking": "street",
+    "garden_sqm": 10,
+    "build_year": 1923,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BE-129",
+    "region": "be",
+    "address": "108 Chauss\u00e9e Turenne, Liege Centre",
+    "price": 164000,
+    "type": "Kot r\u00e9nov\u00e9",
+    "bedrooms": 2,
+    "commute_mins": 35,
+    "match_score": 70,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Low maintenance",
+      "Modern"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Communale",
+      "type": "primary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Merode",
+      "walk_mins": 6
+    },
+    "parking": null,
+    "garden_sqm": 0,
+    "build_year": 2015,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BE-130",
+    "region": "be",
+    "address": "16 Impasse Bretagne, Liege Centre",
+    "price": 204000,
+    "type": "Duplex",
+    "bedrooms": 3,
+    "commute_mins": 41,
+    "match_score": 97,
+    "tags": [
+      "Within budget",
+      "Parking",
+      "Near station",
+      "Quiet street"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Communale",
+      "type": "primary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Mechelen",
+      "walk_mins": 16
+    },
+    "parking": null,
+    "garden_sqm": 40,
+    "build_year": 1918,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BE-131",
+    "region": "be",
+    "address": "64 Square Temple, Liege Centre",
+    "price": 220000,
+    "type": "Maison de rang\u00e9e",
+    "bedrooms": 3,
+    "commute_mins": 50,
+    "match_score": 77,
+    "tags": [
+      "Within budget",
+      "Period features",
+      "Quiet street",
+      "Character"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool Wilrijk",
+      "type": "primary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Bruxelles-Central",
+      "walk_mins": 17
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 20,
+    "build_year": 1899,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BE-132",
+    "region": "be",
+    "address": "106 Chauss\u00e9e Archives, Liege Centre",
+    "price": 272000,
+    "type": "Maison 4 fa\u00e7ades",
+    "bedrooms": 3,
+    "commute_mins": 42,
+    "match_score": 81,
+    "tags": [
+      "Above budget",
+      "Quiet street",
+      "Renovated",
+      "Garage"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole du Parc",
+      "type": "primary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Namur",
+      "walk_mins": 4
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 100,
+    "build_year": 1993,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BE-133",
+    "region": "be",
+    "address": "20 Dr\u00e8ve Oberkampf, Liege Centre",
+    "price": 254000,
+    "type": "Loft",
+    "bedrooms": 4,
+    "commute_mins": 14,
+    "match_score": 71,
+    "tags": [
+      "Above budget",
+      "Parking",
+      "Garden",
+      "Quiet street"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Sint-Lievenscollege",
+      "type": "secondary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Schuman",
+      "walk_mins": 6
+    },
+    "parking": "street",
+    "garden_sqm": 60,
+    "build_year": 1886,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BE-134",
+    "region": "be",
+    "address": "78 Impasse Parmentier, Liege Centre",
+    "price": 342000,
+    "type": "H\u00f4tel de ma\u00eetre",
+    "bedrooms": 4,
+    "commute_mins": 19,
+    "match_score": 67,
+    "tags": [
+      "Above budget",
+      "Period features",
+      "Gated",
+      "Garage"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool Wilrijk",
+      "type": "primary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Antwerpen-Centraal",
+      "walk_mins": 15
+    },
+    "parking": "underground",
+    "garden_sqm": 400,
+    "build_year": 1960,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BE-135",
+    "region": "be",
+    "address": "43 Square Turenne, Liege Centre",
+    "price": 366000,
+    "type": "Propri\u00e9t\u00e9 avec parc",
+    "bedrooms": 5,
+    "commute_mins": 49,
+    "match_score": 67,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Architect-designed",
+      "Garden"
+    ],
+    "school_rating": "Suffisant",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool Wilrijk",
+      "type": "primary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Bruxelles-Central",
+      "walk_mins": 17
+    },
+    "parking": "driveway",
+    "garden_sqm": 400,
+    "build_year": 1992,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "BE-136",
+    "region": "be",
+    "address": "97 Boulevard Parmentier, Hasselt",
+    "price": 197000,
+    "type": "Studio",
+    "bedrooms": 2,
+    "commute_mins": 24,
+    "match_score": 79,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Modern",
+      "First home"
+    ],
+    "school_rating": "Suffisant",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Emile Jacqmain",
+      "type": "secondary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Merode",
+      "walk_mins": 6
+    },
+    "parking": "driveway",
+    "garden_sqm": 10,
+    "build_year": 1892,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BE-137",
+    "region": "be",
+    "address": "66 Place Faubourg, Hasselt",
+    "price": 226000,
+    "type": "Appartement",
+    "bedrooms": 2,
+    "commute_mins": 42,
+    "match_score": 91,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "First home",
+      "Modern"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool Wilrijk",
+      "type": "primary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Porte de Namur",
+      "walk_mins": 4
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 10,
+    "build_year": 1955,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BE-138",
+    "region": "be",
+    "address": "58 Boulevard Bretagne, Hasselt",
+    "price": 278000,
+    "type": "Rez-de-jardin",
+    "bedrooms": 2,
+    "commute_mins": 18,
+    "match_score": 74,
+    "tags": [
+      "Within budget",
+      "Parking",
+      "Period features",
+      "Near station"
+    ],
+    "school_rating": "Suffisant",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Atheneum Antwerpen",
+      "type": "secondary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Schuman",
+      "walk_mins": 18
+    },
+    "parking": "garage",
+    "garden_sqm": 60,
+    "build_year": 1939,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BE-139",
+    "region": "be",
+    "address": "71 Square Turenne, Hasselt",
+    "price": 303000,
+    "type": "Appartement 2ch",
+    "bedrooms": 2,
+    "commute_mins": 40,
+    "match_score": 81,
+    "tags": [
+      "Parking",
+      "Near station",
+      "Character"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Emile Jacqmain",
+      "type": "secondary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Leuven",
+      "walk_mins": 10
+    },
+    "parking": "street",
+    "garden_sqm": 80,
+    "build_year": 1990,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BE-140",
+    "region": "be",
+    "address": "9 Impasse Voltaire, Hasselt",
+    "price": 372000,
+    "type": "Penthouse",
+    "bedrooms": 4,
+    "commute_mins": 29,
+    "match_score": 86,
+    "tags": [
+      "Above budget",
+      "Quiet street",
+      "Garage",
+      "Garden"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Atheneum Antwerpen",
+      "type": "secondary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Bruxelles-Midi",
+      "walk_mins": 14
+    },
+    "parking": "street",
+    "garden_sqm": 60,
+    "build_year": 1922,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "BE-141",
+    "region": "be",
+    "address": "95 Boulevard Bretagne, Hasselt",
+    "price": 357000,
+    "type": "Maison de ma\u00eetre",
+    "bedrooms": 3,
+    "commute_mins": 22,
+    "match_score": 73,
+    "tags": [
+      "Above budget",
+      "Renovated",
+      "Quiet street",
+      "Parking"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool Wilrijk",
+      "type": "primary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Mechelen",
+      "walk_mins": 11
+    },
+    "parking": "garage",
+    "garden_sqm": 150,
+    "build_year": 1953,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "BE-142",
+    "region": "be",
+    "address": "10 Rue Libert\u00e9, Hasselt",
+    "price": 500000,
+    "type": "Propri\u00e9t\u00e9 avec parc",
+    "bedrooms": 4,
+    "commute_mins": 12,
+    "match_score": 85,
+    "tags": [
+      "Above budget",
+      "Pool",
+      "Garden",
+      "Period features"
+    ],
+    "school_rating": "Suffisant",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Sint-Lievenscollege",
+      "type": "secondary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Mechelen",
+      "walk_mins": 17
+    },
+    "parking": "garage",
+    "garden_sqm": 600,
+    "build_year": 1941,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "BE-143",
+    "region": "be",
+    "address": "79 Avenue Temple, Louvain-la-Neuve",
+    "price": 223000,
+    "type": "Studio",
+    "bedrooms": 1,
+    "commute_mins": 9,
+    "match_score": 74,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "First home",
+      "Low maintenance"
+    ],
+    "school_rating": "Suffisant",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Sint-Lievenscollege",
+      "type": "secondary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Porte de Namur",
+      "walk_mins": 10
+    },
+    "parking": "driveway",
+    "garden_sqm": 0,
+    "build_year": 1950,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BE-144",
+    "region": "be",
+    "address": "63 Boulevard Marais, Louvain-la-Neuve",
+    "price": 213000,
+    "type": "Studio",
+    "bedrooms": 1,
+    "commute_mins": 34,
+    "match_score": 78,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "Low maintenance",
+      "Energy efficient"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Communale",
+      "type": "primary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Mechelen",
+      "walk_mins": 16
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 0,
+    "build_year": 1971,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 2",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BE-145",
+    "region": "be",
+    "address": "9 Chauss\u00e9e Oberkampf, Louvain-la-Neuve",
+    "price": 280000,
+    "type": "Appartement 2ch",
+    "bedrooms": 3,
+    "commute_mins": 21,
+    "match_score": 82,
+    "tags": [
+      "Within budget",
+      "Parking",
+      "Quiet street",
+      "Character"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole du Parc",
+      "type": "primary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Leuven",
+      "walk_mins": 3
+    },
+    "parking": "underground",
+    "garden_sqm": 40,
+    "build_year": 1945,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BE-146",
+    "region": "be",
+    "address": "46 Avenue Hugo, Louvain-la-Neuve",
+    "price": 286000,
+    "type": "Appartement 2ch",
+    "bedrooms": 3,
+    "commute_mins": 19,
+    "match_score": 81,
+    "tags": [
+      "Within budget",
+      "Period features",
+      "Garden",
+      "Character"
+    ],
+    "school_rating": "Suffisant",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole du Parc",
+      "type": "primary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Leuven",
+      "walk_mins": 11
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 60,
+    "build_year": 1997,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BE-147",
+    "region": "be",
+    "address": "7 Square Archives, Louvain-la-Neuve",
+    "price": 378000,
+    "type": "Penthouse",
+    "bedrooms": 3,
+    "commute_mins": 23,
+    "match_score": 68,
+    "tags": [
+      "Above budget",
+      "Parking",
+      "Schools",
+      "Views"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coll\u00e8ge Saint-Pierre",
+      "type": "secondary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Schuman",
+      "walk_mins": 12
+    },
+    "parking": null,
+    "garden_sqm": 60,
+    "build_year": 2017,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "BE-148",
+    "region": "be",
+    "address": "6 Dr\u00e8ve Turenne, Louvain-la-Neuve",
+    "price": 376000,
+    "type": "Maison de ma\u00eetre",
+    "bedrooms": 3,
+    "commute_mins": 19,
+    "match_score": 98,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Garden",
+      "Renovated"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Heilig-Hartcollege",
+      "type": "secondary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Porte de Namur",
+      "walk_mins": 8
+    },
+    "parking": "garage",
+    "garden_sqm": 200,
+    "build_year": 1957,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BE-149",
+    "region": "be",
+    "address": "24 Chauss\u00e9e Voltaire, Louvain-la-Neuve",
+    "price": 538000,
+    "type": "Propri\u00e9t\u00e9 avec parc",
+    "bedrooms": 4,
+    "commute_mins": 20,
+    "match_score": 76,
+    "tags": [
+      "Above budget",
+      "Architect-designed",
+      "Gated",
+      "Garage"
+    ],
+    "school_rating": "Bon",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole du Parc",
+      "type": "primary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Namur",
+      "walk_mins": 8
+    },
+    "parking": "garage",
+    "garden_sqm": 150,
+    "build_year": 1965,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "moderate"
+  }
+]

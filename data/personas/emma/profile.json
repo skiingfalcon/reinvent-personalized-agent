@@ -1,0 +1,44 @@
+{
+  "id": "emma",
+  "name": "Emma Chen",
+  "short_name": "Emma",
+  "age": 24,
+  "situation": "Renting, not ready yet, building deposit",
+  "max_budget": 250000,
+  "readiness": {
+    "score": 55,
+    "signals": [
+      {"type": "savings", "text": "Savings rate: £400/mo (steady but below target)", "icon": "📈"},
+      {"type": "portal", "text": "Occasional property portal browsing (weekends only)", "icon": "🏠"},
+      {"type": "lease", "text": "Lease renewed 2 months ago (18 months remaining)", "icon": "📅"}
+    ],
+    "agent_message": "You're building towards buying but not quite there yet. At your current savings rate, you'll hit a 10% deposit in about 14 months. Want me to help you get there faster?"
+  },
+  "affordability": {
+    "income": 38000,
+    "income_source": "Open Banking verified (single PAYE)",
+    "savings": 15200,
+    "savings_breakdown": [{"name": "Savings Account", "amount": 9200}, {"name": "Lifetime ISA", "amount": 6000}],
+    "borrowing_power": 171000,
+    "max_property": 186200,
+    "ltv": 91.8,
+    "monthly_payment": 890,
+    "dti": 0.8,
+    "credit_score": 712,
+    "credit_band": "Good",
+    "schemes": ["Lifetime ISA bonus: £1,000/yr", "First-time SDLT relief", "Shared Ownership eligible"]
+  },
+  "application": null,
+  "coaching": {
+    "deposit_target": 25000,
+    "months_to_target": 14,
+    "monthly_savings_needed": 700,
+    "current_monthly_savings": 400,
+    "tips": [
+      "Increase LISA contributions to max (£4k/yr) for 25% government bonus",
+      "Your £89/mo gym could switch to £25/mo — saves £768/yr",
+      "Reduce dining out by £100/mo — adds £1,200/yr to deposit",
+      "Consider Shared Ownership — deposit requirement drops to 5%"
+    ]
+  }
+}

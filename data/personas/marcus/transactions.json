@@ -1,0 +1,1109 @@
+[
+  {
+    "date": "2026-03-01",
+    "amount": 5208.33,
+    "category": "salary",
+    "merchant": "DATASTREAM LABS INC",
+    "recurring": true,
+    "description": "Bi-weekly salary 1",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-03-15",
+    "amount": 5208.33,
+    "category": "salary",
+    "merchant": "DATASTREAM LABS INC",
+    "recurring": true,
+    "description": "Bi-weekly salary 2",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-03-01",
+    "amount": -1850.0,
+    "category": "rent",
+    "merchant": "GREYSTAR PROPERTIES",
+    "recurring": true,
+    "description": "Rent ACH",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-02",
+    "amount": -3200.0,
+    "category": "savings_transfer",
+    "merchant": "ALLY BANK SAVINGS",
+    "recurring": true,
+    "description": "Savings transfer",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-03",
+    "amount": -79.99,
+    "category": "fitness",
+    "merchant": "EQUINOX AUSTIN",
+    "recurring": true,
+    "description": "Gym membership",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-04",
+    "amount": -45.0,
+    "category": "subscription",
+    "merchant": "T-MOBILE",
+    "recurring": true,
+    "description": "Phone plan",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-04",
+    "amount": -15.99,
+    "category": "subscription",
+    "merchant": "SPOTIFY PREMIUM",
+    "recurring": true,
+    "description": "Music",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-05",
+    "amount": -130.0,
+    "category": "utilities",
+    "merchant": "AUSTIN ENERGY",
+    "recurring": true,
+    "description": "Electric",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-05",
+    "amount": -50.0,
+    "category": "utilities",
+    "merchant": "AT&T FIBER",
+    "recurring": true,
+    "description": "Internet",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-06",
+    "amount": -145.0,
+    "category": "insurance",
+    "merchant": "GEICO AUTO",
+    "recurring": true,
+    "description": "Car insurance",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-03",
+    "amount": -5.5,
+    "category": "cafe",
+    "merchant": "FIGURE 8 COFFEE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-05",
+    "amount": -7.5,
+    "category": "cafe",
+    "merchant": "CENOTE CAFE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-07",
+    "amount": -6.5,
+    "category": "cafe",
+    "merchant": "CENOTE CAFE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-09",
+    "amount": -5.5,
+    "category": "cafe",
+    "merchant": "FIGURE 8 COFFEE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-11",
+    "amount": -7.5,
+    "category": "cafe",
+    "merchant": "FIGURE 8 COFFEE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-13",
+    "amount": -6.5,
+    "category": "cafe",
+    "merchant": "FIGURE 8 COFFEE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-17",
+    "amount": -7.5,
+    "category": "cafe",
+    "merchant": "FIGURE 8 COFFEE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-19",
+    "amount": -6.5,
+    "category": "cafe",
+    "merchant": "FLEET COFFEE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-21",
+    "amount": -5.5,
+    "category": "cafe",
+    "merchant": "CENOTE CAFE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-23",
+    "amount": -7.5,
+    "category": "cafe",
+    "merchant": "HOUNDSTOOTH COFFEE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-25",
+    "amount": -6.5,
+    "category": "cafe",
+    "merchant": "FIGURE 8 COFFEE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-27",
+    "amount": -5.5,
+    "category": "cafe",
+    "merchant": "FLEET COFFEE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-03",
+    "amount": -15,
+    "category": "fitness",
+    "merchant": "BICYCLE SPORT SHOP",
+    "recurring": false,
+    "description": "Outdoor gear/activity",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-07",
+    "amount": -14,
+    "category": "fitness",
+    "merchant": "BICYCLE SPORT SHOP",
+    "recurring": false,
+    "description": "Outdoor gear/activity",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-10",
+    "amount": -12,
+    "category": "fitness",
+    "merchant": "ROGUE RUNNING",
+    "recurring": false,
+    "description": "Outdoor gear/activity",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-14",
+    "amount": -16,
+    "category": "fitness",
+    "merchant": "ROGUE RUNNING",
+    "recurring": false,
+    "description": "Outdoor gear/activity",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-17",
+    "amount": -14,
+    "category": "fitness",
+    "merchant": "ROGUE RUNNING",
+    "recurring": false,
+    "description": "Outdoor gear/activity",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-21",
+    "amount": -13,
+    "category": "fitness",
+    "merchant": "BICYCLE SPORT SHOP",
+    "recurring": false,
+    "description": "Outdoor gear/activity",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-24",
+    "amount": -16,
+    "category": "fitness",
+    "merchant": "REI CO-OP AUSTIN",
+    "recurring": false,
+    "description": "Outdoor gear/activity",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-28",
+    "amount": -15,
+    "category": "fitness",
+    "merchant": "BICYCLE SPORT SHOP",
+    "recurring": false,
+    "description": "Outdoor gear/activity",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-05",
+    "amount": -30,
+    "category": "dining",
+    "merchant": "TORCHYS TACOS",
+    "recurring": false,
+    "description": "Dining out",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-08",
+    "amount": -33,
+    "category": "dining",
+    "merchant": "RAMEN TATSU-YA",
+    "recurring": false,
+    "description": "Dining out",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-12",
+    "amount": -27,
+    "category": "dining",
+    "merchant": "TORCHYS TACOS",
+    "recurring": false,
+    "description": "Dining out",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-15",
+    "amount": -30,
+    "category": "dining",
+    "merchant": "UCHI AUSTIN",
+    "recurring": false,
+    "description": "Dining out",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-19",
+    "amount": -34,
+    "category": "dining",
+    "merchant": "VERACRUZ ALL NATURAL",
+    "recurring": false,
+    "description": "Dining out",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-22",
+    "amount": -27,
+    "category": "dining",
+    "merchant": "RAMEN TATSU-YA",
+    "recurring": false,
+    "description": "Dining out",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-26",
+    "amount": -31,
+    "category": "dining",
+    "merchant": "VERACRUZ ALL NATURAL",
+    "recurring": false,
+    "description": "Dining out",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-04",
+    "amount": -48.0,
+    "category": "transport",
+    "merchant": "HEB FUEL STATION",
+    "recurring": false,
+    "description": "Gas",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-11",
+    "amount": -48.0,
+    "category": "transport",
+    "merchant": "HEB FUEL STATION",
+    "recurring": false,
+    "description": "Gas",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-18",
+    "amount": -48.0,
+    "category": "transport",
+    "merchant": "HEB FUEL STATION",
+    "recurring": false,
+    "description": "Gas",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-25",
+    "amount": -48.0,
+    "category": "transport",
+    "merchant": "HEB FUEL STATION",
+    "recurring": false,
+    "description": "Gas",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-01",
+    "amount": 5208.33,
+    "category": "salary",
+    "merchant": "DATASTREAM LABS INC",
+    "recurring": true,
+    "description": "Bi-weekly salary 1",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-04-15",
+    "amount": 5208.33,
+    "category": "salary",
+    "merchant": "DATASTREAM LABS INC",
+    "recurring": true,
+    "description": "Bi-weekly salary 2",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-04-01",
+    "amount": -1850.0,
+    "category": "rent",
+    "merchant": "GREYSTAR PROPERTIES",
+    "recurring": true,
+    "description": "Rent ACH",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-02",
+    "amount": -3200.0,
+    "category": "savings_transfer",
+    "merchant": "ALLY BANK SAVINGS",
+    "recurring": true,
+    "description": "Savings transfer",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-03",
+    "amount": -79.99,
+    "category": "fitness",
+    "merchant": "EQUINOX AUSTIN",
+    "recurring": true,
+    "description": "Gym membership",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-04",
+    "amount": -45.0,
+    "category": "subscription",
+    "merchant": "T-MOBILE",
+    "recurring": true,
+    "description": "Phone plan",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-04",
+    "amount": -15.99,
+    "category": "subscription",
+    "merchant": "SPOTIFY PREMIUM",
+    "recurring": true,
+    "description": "Music",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-05",
+    "amount": -130.0,
+    "category": "utilities",
+    "merchant": "AUSTIN ENERGY",
+    "recurring": true,
+    "description": "Electric",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-05",
+    "amount": -50.0,
+    "category": "utilities",
+    "merchant": "AT&T FIBER",
+    "recurring": true,
+    "description": "Internet",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-06",
+    "amount": -145.0,
+    "category": "insurance",
+    "merchant": "GEICO AUTO",
+    "recurring": true,
+    "description": "Car insurance",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-01",
+    "amount": -6.5,
+    "category": "cafe",
+    "merchant": "FIGURE 8 COFFEE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-03",
+    "amount": -5.5,
+    "category": "cafe",
+    "merchant": "HOUNDSTOOTH COFFEE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-07",
+    "amount": -6.5,
+    "category": "cafe",
+    "merchant": "CENOTE CAFE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-09",
+    "amount": -5.5,
+    "category": "cafe",
+    "merchant": "HOUNDSTOOTH COFFEE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-11",
+    "amount": -7.5,
+    "category": "cafe",
+    "merchant": "FIGURE 8 COFFEE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-13",
+    "amount": -6.5,
+    "category": "cafe",
+    "merchant": "FIGURE 8 COFFEE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-15",
+    "amount": -5.5,
+    "category": "cafe",
+    "merchant": "FLEET COFFEE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-17",
+    "amount": -7.5,
+    "category": "cafe",
+    "merchant": "FLEET COFFEE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-21",
+    "amount": -5.5,
+    "category": "cafe",
+    "merchant": "FLEET COFFEE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-23",
+    "amount": -7.5,
+    "category": "cafe",
+    "merchant": "FLEET COFFEE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-25",
+    "amount": -6.5,
+    "category": "cafe",
+    "merchant": "FLEET COFFEE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-27",
+    "amount": -5.5,
+    "category": "cafe",
+    "merchant": "FLEET COFFEE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-03",
+    "amount": -15,
+    "category": "fitness",
+    "merchant": "REI CO-OP AUSTIN",
+    "recurring": false,
+    "description": "Outdoor gear/activity",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-07",
+    "amount": -14,
+    "category": "fitness",
+    "merchant": "REI CO-OP AUSTIN",
+    "recurring": false,
+    "description": "Outdoor gear/activity",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-10",
+    "amount": -12,
+    "category": "fitness",
+    "merchant": "REI CO-OP AUSTIN",
+    "recurring": false,
+    "description": "Outdoor gear/activity",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-14",
+    "amount": -16,
+    "category": "fitness",
+    "merchant": "ROGUE RUNNING",
+    "recurring": false,
+    "description": "Outdoor gear/activity",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-17",
+    "amount": -14,
+    "category": "fitness",
+    "merchant": "ROGUE RUNNING",
+    "recurring": false,
+    "description": "Outdoor gear/activity",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-21",
+    "amount": -13,
+    "category": "fitness",
+    "merchant": "BICYCLE SPORT SHOP",
+    "recurring": false,
+    "description": "Outdoor gear/activity",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-24",
+    "amount": -16,
+    "category": "fitness",
+    "merchant": "REI CO-OP AUSTIN",
+    "recurring": false,
+    "description": "Outdoor gear/activity",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-28",
+    "amount": -15,
+    "category": "fitness",
+    "merchant": "REI CO-OP AUSTIN",
+    "recurring": false,
+    "description": "Outdoor gear/activity",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-05",
+    "amount": -30,
+    "category": "dining",
+    "merchant": "UCHI AUSTIN",
+    "recurring": false,
+    "description": "Dining out",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-08",
+    "amount": -33,
+    "category": "dining",
+    "merchant": "RAMEN TATSU-YA",
+    "recurring": false,
+    "description": "Dining out",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-12",
+    "amount": -27,
+    "category": "dining",
+    "merchant": "RAMEN TATSU-YA",
+    "recurring": false,
+    "description": "Dining out",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-15",
+    "amount": -30,
+    "category": "dining",
+    "merchant": "FRANKLIN BBQ",
+    "recurring": false,
+    "description": "Dining out",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-19",
+    "amount": -34,
+    "category": "dining",
+    "merchant": "TORCHYS TACOS",
+    "recurring": false,
+    "description": "Dining out",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-22",
+    "amount": -27,
+    "category": "dining",
+    "merchant": "UCHI AUSTIN",
+    "recurring": false,
+    "description": "Dining out",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-26",
+    "amount": -31,
+    "category": "dining",
+    "merchant": "FRANKLIN BBQ",
+    "recurring": false,
+    "description": "Dining out",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-04",
+    "amount": -48.0,
+    "category": "transport",
+    "merchant": "HEB FUEL STATION",
+    "recurring": false,
+    "description": "Gas",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-11",
+    "amount": -48.0,
+    "category": "transport",
+    "merchant": "HEB FUEL STATION",
+    "recurring": false,
+    "description": "Gas",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-18",
+    "amount": -48.0,
+    "category": "transport",
+    "merchant": "HEB FUEL STATION",
+    "recurring": false,
+    "description": "Gas",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-25",
+    "amount": -48.0,
+    "category": "transport",
+    "merchant": "HEB FUEL STATION",
+    "recurring": false,
+    "description": "Gas",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-01",
+    "amount": 5208.33,
+    "category": "salary",
+    "merchant": "DATASTREAM LABS INC",
+    "recurring": true,
+    "description": "Bi-weekly salary 1",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-05-15",
+    "amount": 5208.33,
+    "category": "salary",
+    "merchant": "DATASTREAM LABS INC",
+    "recurring": true,
+    "description": "Bi-weekly salary 2",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-05-01",
+    "amount": -1850.0,
+    "category": "rent",
+    "merchant": "GREYSTAR PROPERTIES",
+    "recurring": true,
+    "description": "Rent ACH",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-02",
+    "amount": -3200.0,
+    "category": "savings_transfer",
+    "merchant": "ALLY BANK SAVINGS",
+    "recurring": true,
+    "description": "Savings transfer",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-03",
+    "amount": -79.99,
+    "category": "fitness",
+    "merchant": "EQUINOX AUSTIN",
+    "recurring": true,
+    "description": "Gym membership",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-04",
+    "amount": -45.0,
+    "category": "subscription",
+    "merchant": "T-MOBILE",
+    "recurring": true,
+    "description": "Phone plan",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-04",
+    "amount": -15.99,
+    "category": "subscription",
+    "merchant": "SPOTIFY PREMIUM",
+    "recurring": true,
+    "description": "Music",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-05",
+    "amount": -130.0,
+    "category": "utilities",
+    "merchant": "AUSTIN ENERGY",
+    "recurring": true,
+    "description": "Electric",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-05",
+    "amount": -50.0,
+    "category": "utilities",
+    "merchant": "AT&T FIBER",
+    "recurring": true,
+    "description": "Internet",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-06",
+    "amount": -145.0,
+    "category": "insurance",
+    "merchant": "GEICO AUTO",
+    "recurring": true,
+    "description": "Car insurance",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-01",
+    "amount": -6.5,
+    "category": "cafe",
+    "merchant": "FIGURE 8 COFFEE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-05",
+    "amount": -7.5,
+    "category": "cafe",
+    "merchant": "CENOTE CAFE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-07",
+    "amount": -6.5,
+    "category": "cafe",
+    "merchant": "FIGURE 8 COFFEE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-09",
+    "amount": -5.5,
+    "category": "cafe",
+    "merchant": "CENOTE CAFE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-11",
+    "amount": -7.5,
+    "category": "cafe",
+    "merchant": "FLEET COFFEE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-13",
+    "amount": -6.5,
+    "category": "cafe",
+    "merchant": "HOUNDSTOOTH COFFEE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-15",
+    "amount": -5.5,
+    "category": "cafe",
+    "merchant": "FIGURE 8 COFFEE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-19",
+    "amount": -6.5,
+    "category": "cafe",
+    "merchant": "HOUNDSTOOTH COFFEE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-21",
+    "amount": -5.5,
+    "category": "cafe",
+    "merchant": "HOUNDSTOOTH COFFEE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-23",
+    "amount": -7.5,
+    "category": "cafe",
+    "merchant": "FLEET COFFEE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-25",
+    "amount": -6.5,
+    "category": "cafe",
+    "merchant": "FIGURE 8 COFFEE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-27",
+    "amount": -5.5,
+    "category": "cafe",
+    "merchant": "FIGURE 8 COFFEE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-03",
+    "amount": -15,
+    "category": "fitness",
+    "merchant": "ROGUE RUNNING",
+    "recurring": false,
+    "description": "Outdoor gear/activity",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-07",
+    "amount": -14,
+    "category": "fitness",
+    "merchant": "ROGUE RUNNING",
+    "recurring": false,
+    "description": "Outdoor gear/activity",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-10",
+    "amount": -12,
+    "category": "fitness",
+    "merchant": "ROGUE RUNNING",
+    "recurring": false,
+    "description": "Outdoor gear/activity",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-14",
+    "amount": -16,
+    "category": "fitness",
+    "merchant": "ROGUE RUNNING",
+    "recurring": false,
+    "description": "Outdoor gear/activity",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-17",
+    "amount": -14,
+    "category": "fitness",
+    "merchant": "ROGUE RUNNING",
+    "recurring": false,
+    "description": "Outdoor gear/activity",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-21",
+    "amount": -13,
+    "category": "fitness",
+    "merchant": "BICYCLE SPORT SHOP",
+    "recurring": false,
+    "description": "Outdoor gear/activity",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-24",
+    "amount": -16,
+    "category": "fitness",
+    "merchant": "BICYCLE SPORT SHOP",
+    "recurring": false,
+    "description": "Outdoor gear/activity",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-28",
+    "amount": -15,
+    "category": "fitness",
+    "merchant": "REI CO-OP AUSTIN",
+    "recurring": false,
+    "description": "Outdoor gear/activity",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-05",
+    "amount": -30,
+    "category": "dining",
+    "merchant": "VERACRUZ ALL NATURAL",
+    "recurring": false,
+    "description": "Dining out",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-08",
+    "amount": -33,
+    "category": "dining",
+    "merchant": "FRANKLIN BBQ",
+    "recurring": false,
+    "description": "Dining out",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-12",
+    "amount": -27,
+    "category": "dining",
+    "merchant": "TORCHYS TACOS",
+    "recurring": false,
+    "description": "Dining out",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-15",
+    "amount": -30,
+    "category": "dining",
+    "merchant": "UCHI AUSTIN",
+    "recurring": false,
+    "description": "Dining out",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-19",
+    "amount": -34,
+    "category": "dining",
+    "merchant": "RAMEN TATSU-YA",
+    "recurring": false,
+    "description": "Dining out",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-22",
+    "amount": -27,
+    "category": "dining",
+    "merchant": "RAMEN TATSU-YA",
+    "recurring": false,
+    "description": "Dining out",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-26",
+    "amount": -31,
+    "category": "dining",
+    "merchant": "UCHI AUSTIN",
+    "recurring": false,
+    "description": "Dining out",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-04",
+    "amount": -48.0,
+    "category": "transport",
+    "merchant": "HEB FUEL STATION",
+    "recurring": false,
+    "description": "Gas",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-11",
+    "amount": -48.0,
+    "category": "transport",
+    "merchant": "HEB FUEL STATION",
+    "recurring": false,
+    "description": "Gas",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-18",
+    "amount": -48.0,
+    "category": "transport",
+    "merchant": "HEB FUEL STATION",
+    "recurring": false,
+    "description": "Gas",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-25",
+    "amount": -48.0,
+    "category": "transport",
+    "merchant": "HEB FUEL STATION",
+    "recurring": false,
+    "description": "Gas",
+    "transaction_type": "DEBIT"
+  }
+]

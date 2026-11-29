@@ -1,0 +1,623 @@
+[
+  {
+    "date": "2026-05-28",
+    "amount": 2850.0,
+    "category": "salary",
+    "merchant": "BRIGHTPATH FINANCIAL",
+    "recurring": true,
+    "description": "Monthly salary",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-05-25",
+    "amount": -22.0,
+    "category": "groceries",
+    "merchant": "TESCO EXPRESS",
+    "recurring": false,
+    "description": "Quick bits",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-22",
+    "amount": -15.0,
+    "category": "nightlife",
+    "merchant": "DELIVEROO",
+    "recurring": false,
+    "description": "Late night food",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-21",
+    "amount": -38.0,
+    "category": "nightlife",
+    "merchant": "KING STREET BREW HOUSE",
+    "recurring": false,
+    "description": "Saturday drinks",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-19",
+    "amount": -22.0,
+    "category": "dining",
+    "merchant": "WAGAMAMA BRISTOL",
+    "recurring": false,
+    "description": "Dinner",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-18",
+    "amount": -32.0,
+    "category": "groceries",
+    "merchant": "ALDI BEDMINSTER",
+    "recurring": false,
+    "description": "Weekly shop",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-16",
+    "amount": -8.5,
+    "category": "transport",
+    "merchant": "UBER UK",
+    "recurring": false,
+    "description": "To friend's house",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-14",
+    "amount": -52.0,
+    "category": "nightlife",
+    "merchant": "MOTION BRISTOL",
+    "recurring": false,
+    "description": "Club night",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-13",
+    "amount": -5.5,
+    "category": "cafe",
+    "merchant": "FULL COURT PRESS",
+    "recurring": false,
+    "description": "Flat white",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-12",
+    "amount": -18.0,
+    "category": "dining",
+    "merchant": "NANDOS CABOT CIRCUS",
+    "recurring": false,
+    "description": "Lunch with mates",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-11",
+    "amount": -28.0,
+    "category": "groceries",
+    "merchant": "LIDL BEDMINSTER",
+    "recurring": false,
+    "description": "Weekly shop",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-10",
+    "amount": -25.0,
+    "category": "fitness",
+    "merchant": "THE GYM GROUP",
+    "recurring": true,
+    "description": "Gym membership",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-09",
+    "amount": -12.5,
+    "category": "transport",
+    "merchant": "UBER UK",
+    "recurring": false,
+    "description": "Late night home",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-08",
+    "amount": -28.0,
+    "category": "nightlife",
+    "merchant": "THE LANES BRISTOL",
+    "recurring": false,
+    "description": "Bowling + drinks",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-07",
+    "amount": -45.0,
+    "category": "nightlife",
+    "merchant": "THEKLA BRISTOL",
+    "recurring": false,
+    "description": "Friday night out",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-06",
+    "amount": -4.2,
+    "category": "cafe",
+    "merchant": "PRET A MANGER",
+    "recurring": false,
+    "description": "Morning coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-05",
+    "amount": -72.0,
+    "category": "transport",
+    "merchant": "FIRST BUS MONTHLY",
+    "recurring": true,
+    "description": "Bus pass",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-04",
+    "amount": -7.99,
+    "category": "subscription",
+    "merchant": "NETFLIX.COM",
+    "recurring": true,
+    "description": "Streaming",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-04",
+    "amount": -35.0,
+    "category": "groceries",
+    "merchant": "LIDL BEDMINSTER",
+    "recurring": false,
+    "description": "Weekly shop",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-03",
+    "amount": -35.0,
+    "category": "subscription",
+    "merchant": "THREE MOBILE",
+    "recurring": true,
+    "description": "Phone DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-03",
+    "amount": -10.99,
+    "category": "subscription",
+    "merchant": "SPOTIFY PREMIUM",
+    "recurring": true,
+    "description": "Music",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-02",
+    "amount": -200.0,
+    "category": "savings_transfer",
+    "merchant": "MONZO SAVINGS POT",
+    "recurring": true,
+    "description": "Deposit savings",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-01",
+    "amount": -750.0,
+    "category": "rent",
+    "merchant": "OPENRENT BRISTOL",
+    "recurring": true,
+    "description": "Room rent DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-28",
+    "amount": 2850.0,
+    "category": "salary",
+    "merchant": "BRIGHTPATH FINANCIAL",
+    "recurring": true,
+    "description": "Monthly salary",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-04-25",
+    "amount": -22.0,
+    "category": "groceries",
+    "merchant": "TESCO EXPRESS",
+    "recurring": false,
+    "description": "Quick bits",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-22",
+    "amount": -15.0,
+    "category": "nightlife",
+    "merchant": "DELIVEROO",
+    "recurring": false,
+    "description": "Late night food",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-21",
+    "amount": -38.0,
+    "category": "nightlife",
+    "merchant": "KING STREET BREW HOUSE",
+    "recurring": false,
+    "description": "Saturday drinks",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-19",
+    "amount": -22.0,
+    "category": "dining",
+    "merchant": "WAGAMAMA BRISTOL",
+    "recurring": false,
+    "description": "Dinner",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-18",
+    "amount": -32.0,
+    "category": "groceries",
+    "merchant": "ALDI BEDMINSTER",
+    "recurring": false,
+    "description": "Weekly shop",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-16",
+    "amount": -8.5,
+    "category": "transport",
+    "merchant": "UBER UK",
+    "recurring": false,
+    "description": "To friend's house",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-14",
+    "amount": -52.0,
+    "category": "nightlife",
+    "merchant": "MOTION BRISTOL",
+    "recurring": false,
+    "description": "Club night",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-13",
+    "amount": -5.5,
+    "category": "cafe",
+    "merchant": "FULL COURT PRESS",
+    "recurring": false,
+    "description": "Flat white",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-12",
+    "amount": -18.0,
+    "category": "dining",
+    "merchant": "NANDOS CABOT CIRCUS",
+    "recurring": false,
+    "description": "Lunch with mates",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-11",
+    "amount": -28.0,
+    "category": "groceries",
+    "merchant": "LIDL BEDMINSTER",
+    "recurring": false,
+    "description": "Weekly shop",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-10",
+    "amount": -25.0,
+    "category": "fitness",
+    "merchant": "THE GYM GROUP",
+    "recurring": true,
+    "description": "Gym membership",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-09",
+    "amount": -12.5,
+    "category": "transport",
+    "merchant": "UBER UK",
+    "recurring": false,
+    "description": "Late night home",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-08",
+    "amount": -28.0,
+    "category": "nightlife",
+    "merchant": "THE LANES BRISTOL",
+    "recurring": false,
+    "description": "Bowling + drinks",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-07",
+    "amount": -45.0,
+    "category": "nightlife",
+    "merchant": "THEKLA BRISTOL",
+    "recurring": false,
+    "description": "Friday night out",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-06",
+    "amount": -4.2,
+    "category": "cafe",
+    "merchant": "PRET A MANGER",
+    "recurring": false,
+    "description": "Morning coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-05",
+    "amount": -72.0,
+    "category": "transport",
+    "merchant": "FIRST BUS MONTHLY",
+    "recurring": true,
+    "description": "Bus pass",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-04",
+    "amount": -7.99,
+    "category": "subscription",
+    "merchant": "NETFLIX.COM",
+    "recurring": true,
+    "description": "Streaming",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-04",
+    "amount": -35.0,
+    "category": "groceries",
+    "merchant": "LIDL BEDMINSTER",
+    "recurring": false,
+    "description": "Weekly shop",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-03",
+    "amount": -35.0,
+    "category": "subscription",
+    "merchant": "THREE MOBILE",
+    "recurring": true,
+    "description": "Phone DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-03",
+    "amount": -10.99,
+    "category": "subscription",
+    "merchant": "SPOTIFY PREMIUM",
+    "recurring": true,
+    "description": "Music",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-02",
+    "amount": -200.0,
+    "category": "savings_transfer",
+    "merchant": "MONZO SAVINGS POT",
+    "recurring": true,
+    "description": "Deposit savings",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-01",
+    "amount": -750.0,
+    "category": "rent",
+    "merchant": "OPENRENT BRISTOL",
+    "recurring": true,
+    "description": "Room rent DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-28",
+    "amount": 2850.0,
+    "category": "salary",
+    "merchant": "BRIGHTPATH FINANCIAL",
+    "recurring": true,
+    "description": "Monthly salary",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-03-25",
+    "amount": -22.0,
+    "category": "groceries",
+    "merchant": "TESCO EXPRESS",
+    "recurring": false,
+    "description": "Quick bits",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-22",
+    "amount": -15.0,
+    "category": "nightlife",
+    "merchant": "DELIVEROO",
+    "recurring": false,
+    "description": "Late night food",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-21",
+    "amount": -38.0,
+    "category": "nightlife",
+    "merchant": "KING STREET BREW HOUSE",
+    "recurring": false,
+    "description": "Saturday drinks",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-19",
+    "amount": -22.0,
+    "category": "dining",
+    "merchant": "WAGAMAMA BRISTOL",
+    "recurring": false,
+    "description": "Dinner",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-18",
+    "amount": -32.0,
+    "category": "groceries",
+    "merchant": "ALDI BEDMINSTER",
+    "recurring": false,
+    "description": "Weekly shop",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-16",
+    "amount": -8.5,
+    "category": "transport",
+    "merchant": "UBER UK",
+    "recurring": false,
+    "description": "To friend's house",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-14",
+    "amount": -52.0,
+    "category": "nightlife",
+    "merchant": "MOTION BRISTOL",
+    "recurring": false,
+    "description": "Club night",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-13",
+    "amount": -5.5,
+    "category": "cafe",
+    "merchant": "FULL COURT PRESS",
+    "recurring": false,
+    "description": "Flat white",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-12",
+    "amount": -18.0,
+    "category": "dining",
+    "merchant": "NANDOS CABOT CIRCUS",
+    "recurring": false,
+    "description": "Lunch with mates",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-11",
+    "amount": -28.0,
+    "category": "groceries",
+    "merchant": "LIDL BEDMINSTER",
+    "recurring": false,
+    "description": "Weekly shop",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-10",
+    "amount": -25.0,
+    "category": "fitness",
+    "merchant": "THE GYM GROUP",
+    "recurring": true,
+    "description": "Gym membership",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-09",
+    "amount": -12.5,
+    "category": "transport",
+    "merchant": "UBER UK",
+    "recurring": false,
+    "description": "Late night home",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-08",
+    "amount": -28.0,
+    "category": "nightlife",
+    "merchant": "THE LANES BRISTOL",
+    "recurring": false,
+    "description": "Bowling + drinks",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-07",
+    "amount": -45.0,
+    "category": "nightlife",
+    "merchant": "THEKLA BRISTOL",
+    "recurring": false,
+    "description": "Friday night out",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-06",
+    "amount": -4.2,
+    "category": "cafe",
+    "merchant": "PRET A MANGER",
+    "recurring": false,
+    "description": "Morning coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-05",
+    "amount": -72.0,
+    "category": "transport",
+    "merchant": "FIRST BUS MONTHLY",
+    "recurring": true,
+    "description": "Bus pass",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-04",
+    "amount": -7.99,
+    "category": "subscription",
+    "merchant": "NETFLIX.COM",
+    "recurring": true,
+    "description": "Streaming",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-04",
+    "amount": -35.0,
+    "category": "groceries",
+    "merchant": "LIDL BEDMINSTER",
+    "recurring": false,
+    "description": "Weekly shop",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-03",
+    "amount": -35.0,
+    "category": "subscription",
+    "merchant": "THREE MOBILE",
+    "recurring": true,
+    "description": "Phone DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-03",
+    "amount": -10.99,
+    "category": "subscription",
+    "merchant": "SPOTIFY PREMIUM",
+    "recurring": true,
+    "description": "Music",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-02",
+    "amount": -200.0,
+    "category": "savings_transfer",
+    "merchant": "MONZO SAVINGS POT",
+    "recurring": true,
+    "description": "Deposit savings",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-01",
+    "amount": -750.0,
+    "category": "rent",
+    "merchant": "OPENRENT BRISTOL",
+    "recurring": true,
+    "description": "Room rent DD",
+    "transaction_type": "DEBIT"
+  }
+]

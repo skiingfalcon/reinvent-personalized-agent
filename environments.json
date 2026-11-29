@@ -1,0 +1,11 @@
+{
+  "_comment": "Environment registry. The workshop environment resolves region and account from the active credentials, so it works in any account.",
+  "workshop": {
+    "mode": "workshop",
+    "region": "auto",
+    "account": "auto",
+    "description": "Workshop Studio - ephemeral participant account (resolved at runtime)",
+    "model": "us.amazon.nova-pro-v1:0"
+  },
+  "_model_comment": "SINGLE SOURCE OF TRUTH for the Bedrock model. deploy.sh reads it from here and passes it to the CDK application as bedrockModel context; CDK then configures the API Lambda and direct-code AgentCore Runtime consistently. Change it here only. Must be an Amazon-owned model: Workshop Studio accounts block AWS Marketplace subscriptions at the SCP level, so Anthropic/Meta/Cohere/AI21 models return AccessDenied on Converse."
+}

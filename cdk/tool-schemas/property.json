@@ -1,0 +1,23 @@
+[
+  {
+    "name": "search_property_listings",
+    "description": "Search property listings by criteria",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "max_price": {
+          "type": "number",
+          "description": "Maximum price"
+        },
+        "region": {
+          "type": "string",
+          "description": "Region code"
+        },
+        "count": {
+          "type": "number",
+          "description": "Max results"
+        }
+      }
+    }
+  }
+]

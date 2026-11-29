@@ -1,0 +1,270 @@
+{
+  "id": "liam",
+  "ob_data": {
+    "readiness": {
+      "score": 88,
+      "signals": [
+        {
+          "type": "savings",
+          "text": "Savings rate increased 45% in 12 months (detected from AIS)",
+          "icon": "\ud83d\udcc8"
+        },
+        {
+          "type": "portal",
+          "text": "Property portal app subscription (detected from DD)",
+          "icon": "\ud83c\udfe0"
+        },
+        {
+          "type": "salary",
+          "text": "Salary increase 8% (verified from credits)",
+          "icon": "\ud83d\udcbc"
+        },
+        {
+          "type": "fhss",
+          "text": "FHSS contributions detected ($42k released from super)",
+          "icon": "\ud83c\udfe6"
+        }
+      ],
+      "agent_message": "I've connected to your accounts via CDR. Based on 24 months of verified data, you're in a strong position to buy."
+    },
+    "affordability": {
+      "income": 150000,
+      "income_source": "Open Banking verified (CDR \u00b7 2 accounts)",
+      "savings": 200000,
+      "savings_breakdown": [
+        {
+          "name": "ING Savings Maximiser",
+          "amount": 150000
+        },
+        {
+          "name": "FHSS (Super release)",
+          "amount": 50000
+        }
+      ],
+      "borrowing_power": 900000,
+      "max_property": 1100000,
+      "ltv": 81.0,
+      "monthly_payment": 5200,
+      "dti": 0.42,
+      "credit_score": null,
+      "credit_band": null,
+      "schemes": [
+        "First Home Guarantee (5% deposit, cap $1.5M in Sydney)",
+        "FHSS: $42k released from super",
+        "NSW stamp duty exempt (property under $800k)"
+      ]
+    },
+    "application": {
+      "status": "ready",
+      "verified": [
+        {
+          "item": "Income: $150,000",
+          "source": "CDR (2 accounts)",
+          "icon": "\u2713"
+        },
+        {
+          "item": "Expenditure: $4,800/mo",
+          "source": "auto-categorised from CDR",
+          "icon": "\u2713"
+        },
+        {
+          "item": "Deposit: $200,000",
+          "source": "savings + FHSS release confirmed",
+          "icon": "\u2713"
+        }
+      ],
+      "remaining": [
+        {
+          "item": "Credit check (a credit bureau)",
+          "icon": "\ud83d\udcc4"
+        },
+        {
+          "item": "Upload ID (passport or licence)",
+          "icon": "\ud83d\udcc4"
+        },
+        {
+          "item": "Property valuation (auto-booked via Valtrove)",
+          "icon": "\ud83d\udcc4"
+        }
+      ],
+      "form_fields": [
+        {
+          "section": "Personal Details",
+          "fields": [
+            {
+              "label": "Full Name",
+              "value": "Liam Chen",
+              "source": "CDR \u00b7 Matched across 2 linked accounts"
+            },
+            {
+              "label": "Date of Birth",
+              "value": "22/07/1996",
+              "source": "CDR \u00b7 From bank account registration records"
+            },
+            {
+              "label": "Nationality",
+              "value": "Australian citizen",
+              "source": "CDR \u00b7 AU account type and domestic address"
+            },
+            {
+              "label": "Current Address",
+              "value": "Unit 8, 45 Campbell Parade, Bondi Beach NSW 2026",
+              "source": "Australia Post \u00b7 Cross-referenced with statement address"
+            },
+            {
+              "label": "Time at Address",
+              "value": "1 year 10 months",
+              "source": "CDR \u00b7 First rent payment to this agent: Jul 2024"
+            },
+            {
+              "label": "Residential Status",
+              "value": "Renting (private)",
+              "source": "CDR \u00b7 Monthly rent transfer to Ray White Bondi"
+            }
+          ]
+        },
+        {
+          "section": "Employment & Income",
+          "fields": [
+            {
+              "label": "Employment Status",
+              "value": "Employed (full-time)",
+              "source": "CDR \u00b7 Regular salary from same employer for 28 months"
+            },
+            {
+              "label": "Employer",
+              "value": "Harbour Digital",
+              "source": "CDR \u00b7 Extracted from salary credit reference field"
+            },
+            {
+              "label": "Time at Employer",
+              "value": "2 years 4 months",
+              "source": "CDR \u00b7 First Harbour Digital salary credit detected Jan 2024"
+            },
+            {
+              "label": "Annual Income",
+              "value": "$150,000",
+              "source": "CDR \u00b7 Averaged from 12 consecutive monthly deposits"
+            },
+            {
+              "label": "Other Income",
+              "value": "None",
+              "source": "CDR \u00b7 No other regular credits above $500 detected"
+            }
+          ]
+        },
+        {
+          "section": "Expenditure & Commitments",
+          "fields": [
+            {
+              "label": "Monthly Rent",
+              "value": "$2,600",
+              "source": "CDR \u00b7 Transfer, consistent for 22 months"
+            },
+            {
+              "label": "Strata/Council Rates",
+              "value": "$0 (tenant)",
+              "source": "CDR \u00b7 No rates payments detected"
+            },
+            {
+              "label": "Utilities",
+              "value": "$240/mo",
+              "source": "CDR \u00b7 AGL Energy $175 + Sydney Water $65"
+            },
+            {
+              "label": "Insurance",
+              "value": "$165/mo",
+              "source": "CDR \u00b7 NRMA Car $110 + HCF Health $55"
+            },
+            {
+              "label": "Subscriptions",
+              "value": "$95/mo",
+              "source": "CDR \u00b7 Telstra $59 + Netflix $17 + Spotify $13 + Surfline $6"
+            },
+            {
+              "label": "Existing Loans",
+              "value": "None",
+              "source": "Credit bureau \u00b7 No active personal loans on file"
+            },
+            {
+              "label": "Credit Cards",
+              "value": "None active",
+              "source": "Credit bureau \u00b7 No credit card balances in 12 months"
+            },
+            {
+              "label": "Dependants",
+              "value": "None",
+              "source": "CDR \u00b7 No childcare or dependent payments detected"
+            }
+          ]
+        },
+        {
+          "section": "Deposit & Savings",
+          "fields": [
+            {
+              "label": "Total Deposit",
+              "value": "$200,000",
+              "source": "CDR \u00b7 ING Savings $150,000 + FHSS release $50,000"
+            },
+            {
+              "label": "Deposit Source",
+              "value": "Personal savings + FHSS",
+              "source": "CDR \u00b7 Gradual accumulation, FHSS release confirmed via ATO"
+            },
+            {
+              "label": "Savings Rate",
+              "value": "$2,800/mo",
+              "source": "CDR \u00b7 Consistent transfer to ING for 18 months"
+            }
+          ]
+        },
+        {
+          "section": "Bank Statements",
+          "fields": [
+            {
+              "label": "Statements",
+              "value": "24 months, 2 accounts",
+              "source": "CDR \u00b7 CommBank everyday + ING savings"
+            }
+          ]
+        }
+      ],
+      "still_required": [
+        {
+          "label": "Photo ID",
+          "value": "Passport or driver licence"
+        },
+        {
+          "label": "Credit Check",
+          "value": "One click via a credit bureau"
+        },
+        {
+          "label": "Property Valuation",
+          "value": "Auto-booked via Valtrove on property selection"
+        }
+      ],
+      "agent_message": "I've verified your income from CommBank via CDR. No payslips needed."
+    },
+    "best_deal": {
+      "rate": 5.99,
+      "type": "2-year fixed",
+      "monthly": 5200,
+      "total_cost": 124800,
+      "term": "30-year term",
+      "why_right": [
+        "Fixed rate locks in repayments while you settle into your first home",
+        "2-year term gives flexibility to refinance when RBA cuts flow through",
+        "100% offset account included \u2014 your $2,800/mo savings habit reduces interest daily"
+      ],
+      "why_beats": [
+        "$135/mo less than the Big 4 average (6.23%) for your LVR bracket",
+        "RBA cash rate at 3.85% \u2014 market pricing 2 more cuts by mid-2026"
+      ],
+      "alternatives": [
+        "Variable rate is 6.15% today \u2014 saves $50/mo but rises if RBA pauses",
+        "3-year fix at 5.79% saves $65/mo but $12,000 break cost if you refinance early",
+        "68% of first home buyers in Sydney chose a 2-year fix this quarter"
+      ]
+    }
+  }
+}

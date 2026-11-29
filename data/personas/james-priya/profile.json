@@ -1,0 +1,46 @@
+{
+  "id": "james-priya",
+  "name": "James & Priya Patel",
+  "short_name": "James & Priya",
+  "age": 35,
+  "situation": "Couple, second home, self-employed + employed",
+  "max_budget": 550000,
+  "readiness": {
+    "score": 82,
+    "signals": [
+      {"type": "equity", "text": "Current property equity: £95k (strong deposit base)", "icon": "🏠"},
+      {"type": "income", "text": "Combined income £112k (employed + self-employed)", "icon": "💼"},
+      {"type": "portal", "text": "Property portal alerts active for 4-bed in Surrey", "icon": "🔍"},
+      {"type": "family", "text": "Second child due in 4 months — space needed", "icon": "👶"}
+    ],
+    "agent_message": "You're in a strong position to upsize. Your equity plus savings gives you a £140k deposit. The main consideration is Priya's self-employed income — I'll need 2 years of SA302s or we can verify via Open Banking."
+  },
+  "affordability": {
+    "income": 112000,
+    "income_source": "Open Banking verified (James: PAYE £72k, Priya: Self-employed £40k avg)",
+    "savings": 45000,
+    "savings_breakdown": [{"name": "Joint Savings", "amount": 45000}, {"name": "Current Property Equity", "amount": 95000}],
+    "borrowing_power": 470000,
+    "max_property": 610000,
+    "ltv": 77.0,
+    "monthly_payment": 2450,
+    "dti": 3.2,
+    "credit_score": 698,
+    "credit_band": "Good",
+    "schemes": []
+  },
+  "application": {
+    "status": "ready",
+    "verified": [
+      {"item": "James income: £72,000", "source": "Open Banking AIS (PAYE verified)", "icon": "✓"},
+      {"item": "Priya income: £40,000 avg", "source": "Open Banking AIS (2yr self-employed)", "icon": "✓"},
+      {"item": "Joint expenditure: £3,200/mo", "source": "auto-categorised from AIS", "icon": "✓"},
+      {"item": "Deposit: £140,000", "source": "savings + equity confirmed", "icon": "✓"}
+    ],
+    "remaining": [
+      {"item": "Priya SA302 (2 years)", "icon": "📄"},
+      {"item": "Property valuation (current + new)", "icon": "📄"}
+    ],
+    "agent_message": "James is straightforward. For Priya's self-employed income, I've verified 2 years of trading via Open Banking — most lenders will accept this without SA302s."
+  }
+}

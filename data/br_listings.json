@@ -1,0 +1,4882 @@
+[
+  {
+    "listing_id": "BR-001",
+    "region": "br",
+    "address": "76 Oxford Avenida, Pinheiros",
+    "price": 821000,
+    "type": "1 quarto",
+    "bedrooms": 1,
+    "commute_mins": 19,
+    "match_score": 67,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Modern",
+      "First home"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Col\u00e9gio Santo Agostinho",
+      "type": "secondary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Tatuap\u00e9",
+      "walk_mins": 13
+    },
+    "parking": "underground",
+    "garden_sqm": 15,
+    "build_year": 1939,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BR-002",
+    "region": "br",
+    "address": "51 Meadow Alameda, Pinheiros",
+    "price": 902000,
+    "type": "1 quarto",
+    "bedrooms": 1,
+    "commute_mins": 24,
+    "match_score": 90,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "First home",
+      "Modern"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Col\u00e9gio Santo Agostinho",
+      "type": "secondary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Moema",
+      "walk_mins": 17
+    },
+    "parking": null,
+    "garden_sqm": 0,
+    "build_year": 1998,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "BR-003",
+    "region": "br",
+    "address": "66 Mill Rua, Pinheiros",
+    "price": 1193000,
+    "type": "Cobertura linear",
+    "bedrooms": 2,
+    "commute_mins": 26,
+    "match_score": 79,
+    "tags": [
+      "Within budget",
+      "Parking",
+      "Garden",
+      "Period features"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Col\u00e9gio Santo Agostinho",
+      "type": "secondary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Tatuap\u00e9",
+      "walk_mins": 7
+    },
+    "parking": "driveway",
+    "garden_sqm": 80,
+    "build_year": 2019,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 2",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BR-004",
+    "region": "br",
+    "address": "113 Church Alameda, Pinheiros",
+    "price": 1115000,
+    "type": "Apartamento 2q",
+    "bedrooms": 3,
+    "commute_mins": 20,
+    "match_score": 84,
+    "tags": [
+      "Within budget",
+      "Character",
+      "Near station",
+      "Period features"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Eleva",
+      "type": "primary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Vila Madalena",
+      "walk_mins": 12
+    },
+    "parking": null,
+    "garden_sqm": 60,
+    "build_year": 1918,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "BR-005",
+    "region": "br",
+    "address": "65 Elm Estrada, Pinheiros",
+    "price": 1341000,
+    "type": "Casa em condom\u00ednio",
+    "bedrooms": 3,
+    "commute_mins": 26,
+    "match_score": 84,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Schools",
+      "Renovated"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola M\u00f3bile",
+      "type": "primary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Vila Madalena",
+      "walk_mins": 18
+    },
+    "parking": "street",
+    "garden_sqm": 150,
+    "build_year": 1944,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BR-006",
+    "region": "br",
+    "address": "110 Oak Rua, Pinheiros",
+    "price": 1402000,
+    "type": "Penthouse",
+    "bedrooms": 4,
+    "commute_mins": 20,
+    "match_score": 89,
+    "tags": [
+      "Above budget",
+      "Renovated",
+      "Quiet street",
+      "Schools"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola M\u00f3bile",
+      "type": "primary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Tatuap\u00e9",
+      "walk_mins": 6
+    },
+    "parking": "street",
+    "garden_sqm": 200,
+    "build_year": 1959,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BR-007",
+    "region": "br",
+    "address": "15 Victoria Rua, Pinheiros",
+    "price": 2005000,
+    "type": "Cobertura triplex",
+    "bedrooms": 4,
+    "commute_mins": 19,
+    "match_score": 82,
+    "tags": [
+      "Above budget",
+      "Architect-designed",
+      "Gated",
+      "Pool"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Parque",
+      "type": "primary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Consola\u00e7\u00e3o",
+      "walk_mins": 16
+    },
+    "parking": null,
+    "garden_sqm": 400,
+    "build_year": 1957,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "BR-008",
+    "region": "br",
+    "address": "14 River Rua, Pinheiros",
+    "price": 2125000,
+    "type": "Casa de praia",
+    "bedrooms": 5,
+    "commute_mins": 15,
+    "match_score": 95,
+    "tags": [
+      "Above budget",
+      "Gated",
+      "Period features",
+      "Views"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola M\u00f3bile",
+      "type": "primary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Faria Lima",
+      "walk_mins": 14
+    },
+    "parking": "driveway",
+    "garden_sqm": 150,
+    "build_year": 1995,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BR-009",
+    "region": "br",
+    "address": "95 Oak Viela, Vila Madalena",
+    "price": 619000,
+    "type": "Kitnet",
+    "bedrooms": 2,
+    "commute_mins": 48,
+    "match_score": 92,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Low maintenance",
+      "Modern"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Parque",
+      "type": "primary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "General Os\u00f3rio",
+      "walk_mins": 11
+    },
+    "parking": "underground",
+    "garden_sqm": 0,
+    "build_year": 1926,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "BR-010",
+    "region": "br",
+    "address": "64 Meadow Estrada, Vila Madalena",
+    "price": 682000,
+    "type": "Flat",
+    "bedrooms": 2,
+    "commute_mins": 34,
+    "match_score": 76,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Low maintenance",
+      "Modern"
+    ],
+    "school_rating": "Regular",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola M\u00f3bile",
+      "type": "primary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Jardim Oce\u00e2nico",
+      "walk_mins": 17
+    },
+    "parking": "garage",
+    "garden_sqm": 15,
+    "build_year": 1897,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BR-011",
+    "region": "br",
+    "address": "28 Queens Travessa, Vila Madalena",
+    "price": 916000,
+    "type": "Garden",
+    "bedrooms": 2,
+    "commute_mins": 16,
+    "match_score": 82,
+    "tags": [
+      "Within budget",
+      "Parking",
+      "Near station",
+      "Quiet street"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Col\u00e9gio Bandeirantes",
+      "type": "secondary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Tatuap\u00e9",
+      "walk_mins": 12
+    },
+    "parking": null,
+    "garden_sqm": 40,
+    "build_year": 1982,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BR-012",
+    "region": "br",
+    "address": "65 Kings Largo, Vila Madalena",
+    "price": 995000,
+    "type": "Garden",
+    "bedrooms": 2,
+    "commute_mins": 46,
+    "match_score": 95,
+    "tags": [
+      "Quiet street",
+      "Period features",
+      "Character"
+    ],
+    "school_rating": "Regular",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Col\u00e9gio Santo Agostinho",
+      "type": "secondary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Botafogo",
+      "walk_mins": 17
+    },
+    "parking": null,
+    "garden_sqm": 60,
+    "build_year": 1888,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BR-013",
+    "region": "br",
+    "address": "32 Bay Estrada, Vila Madalena",
+    "price": 1146000,
+    "type": "Casa em condom\u00ednio",
+    "bedrooms": 4,
+    "commute_mins": 11,
+    "match_score": 84,
+    "tags": [
+      "Above budget",
+      "Parking",
+      "Garage",
+      "Views"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Vera Cruz",
+      "type": "primary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Jardim Oce\u00e2nico",
+      "walk_mins": 11
+    },
+    "parking": "driveway",
+    "garden_sqm": 60,
+    "build_year": 1965,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BR-014",
+    "region": "br",
+    "address": "72 Bay Viela, Vila Madalena",
+    "price": 1256000,
+    "type": "Penthouse",
+    "bedrooms": 3,
+    "commute_mins": 7,
+    "match_score": 78,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Parking",
+      "Renovated"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Parque",
+      "type": "primary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Jardim Oce\u00e2nico",
+      "walk_mins": 8
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 60,
+    "build_year": 1913,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 1",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BR-015",
+    "region": "br",
+    "address": "15 Oak Viela, Vila Madalena",
+    "price": 1529000,
+    "type": "Propriedade",
+    "bedrooms": 4,
+    "commute_mins": 21,
+    "match_score": 80,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Period features",
+      "Garden"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Col\u00e9gio Santo Agostinho",
+      "type": "secondary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "General Os\u00f3rio",
+      "walk_mins": 16
+    },
+    "parking": "street",
+    "garden_sqm": 400,
+    "build_year": 2018,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "BR-016",
+    "region": "br",
+    "address": "47 Cambridge Pra\u00e7a, Vila Madalena",
+    "price": 1649000,
+    "type": "Mans\u00e3o",
+    "bedrooms": 4,
+    "commute_mins": 38,
+    "match_score": 82,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Garden",
+      "Gated"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola M\u00f3bile",
+      "type": "primary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "General Os\u00f3rio",
+      "walk_mins": 5
+    },
+    "parking": "garage",
+    "garden_sqm": 600,
+    "build_year": 1950,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 1",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BR-017",
+    "region": "br",
+    "address": "106 Kings Rua, Jardins",
+    "price": 1258000,
+    "type": "Apartamento studio",
+    "bedrooms": 1,
+    "commute_mins": 13,
+    "match_score": 90,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "Low maintenance",
+      "Energy efficient"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola M\u00f3bile",
+      "type": "primary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Moema",
+      "walk_mins": 6
+    },
+    "parking": "garage",
+    "garden_sqm": 15,
+    "build_year": 2016,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BR-018",
+    "region": "br",
+    "address": "58 Kings Alameda, Jardins",
+    "price": 1388000,
+    "type": "Kitnet",
+    "bedrooms": 1,
+    "commute_mins": 14,
+    "match_score": 73,
+    "tags": [
+      "Within budget",
+      "First home",
+      "Compact",
+      "Low maintenance"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Parque",
+      "type": "primary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Brooklin",
+      "walk_mins": 15
+    },
+    "parking": "garage",
+    "garden_sqm": 0,
+    "build_year": 1899,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 2",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BR-019",
+    "region": "br",
+    "address": "74 Elm Alameda, Jardins",
+    "price": 1665000,
+    "type": "Apartamento 2q",
+    "bedrooms": 2,
+    "commute_mins": 7,
+    "match_score": 72,
+    "tags": [
+      "Within budget",
+      "Quiet street",
+      "Period features",
+      "Parking"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Vera Cruz",
+      "type": "primary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Jardim Oce\u00e2nico",
+      "walk_mins": 18
+    },
+    "parking": "street",
+    "garden_sqm": 40,
+    "build_year": 2020,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "BR-020",
+    "region": "br",
+    "address": "108 Forest Travessa, Jardins",
+    "price": 1681000,
+    "type": "Cobertura linear",
+    "bedrooms": 2,
+    "commute_mins": 35,
+    "match_score": 93,
+    "tags": [
+      "Within budget",
+      "Character",
+      "Quiet street",
+      "Near station"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Eleva",
+      "type": "primary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Brooklin",
+      "walk_mins": 6
+    },
+    "parking": "driveway",
+    "garden_sqm": 20,
+    "build_year": 1922,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BR-021",
+    "region": "br",
+    "address": "39 Harbour Estrada, Jardins",
+    "price": 2279000,
+    "type": "Penthouse",
+    "bedrooms": 4,
+    "commute_mins": 24,
+    "match_score": 80,
+    "tags": [
+      "Above budget",
+      "Schools",
+      "Parking",
+      "Garage"
+    ],
+    "school_rating": "Regular",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola M\u00f3bile",
+      "type": "primary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Botafogo",
+      "walk_mins": 8
+    },
+    "parking": "garage",
+    "garden_sqm": 60,
+    "build_year": 1998,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BR-022",
+    "region": "br",
+    "address": "107 Forest Alameda, Jardins",
+    "price": 2177000,
+    "type": "Casa em condom\u00ednio",
+    "bedrooms": 4,
+    "commute_mins": 38,
+    "match_score": 68,
+    "tags": [
+      "Above budget",
+      "Schools",
+      "Garden",
+      "Garage"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola M\u00f3bile",
+      "type": "primary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Consola\u00e7\u00e3o",
+      "walk_mins": 14
+    },
+    "parking": "driveway",
+    "garden_sqm": 100,
+    "build_year": 2016,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "BR-023",
+    "region": "br",
+    "address": "49 Mill Alameda, Jardins",
+    "price": 2731000,
+    "type": "Propriedade",
+    "bedrooms": 5,
+    "commute_mins": 5,
+    "match_score": 88,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Pool",
+      "Architect-designed"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Vera Cruz",
+      "type": "primary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Tatuap\u00e9",
+      "walk_mins": 18
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 600,
+    "build_year": 1919,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BR-024",
+    "region": "br",
+    "address": "63 Bay Largo, Moema",
+    "price": 851000,
+    "type": "Apartamento studio",
+    "bedrooms": 2,
+    "commute_mins": 14,
+    "match_score": 65,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Low maintenance",
+      "Compact"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola M\u00f3bile",
+      "type": "primary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Botafogo",
+      "walk_mins": 6
+    },
+    "parking": "underground",
+    "garden_sqm": 15,
+    "build_year": 1896,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "BR-025",
+    "region": "br",
+    "address": "46 Forest Travessa, Moema",
+    "price": 1077000,
+    "type": "Kitnet",
+    "bedrooms": 1,
+    "commute_mins": 24,
+    "match_score": 66,
+    "tags": [
+      "Within budget",
+      "First home",
+      "Energy efficient",
+      "Modern"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Col\u00e9gio Santo Agostinho",
+      "type": "secondary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Consola\u00e7\u00e3o",
+      "walk_mins": 13
+    },
+    "parking": "street",
+    "garden_sqm": 15,
+    "build_year": 1990,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BR-026",
+    "region": "br",
+    "address": "111 Victoria Pra\u00e7a, Moema",
+    "price": 1343000,
+    "type": "Cobertura linear",
+    "bedrooms": 3,
+    "commute_mins": 17,
+    "match_score": 74,
+    "tags": [
+      "Within budget",
+      "Near station",
+      "Garden",
+      "Period features"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Col\u00e9gio Santo Agostinho",
+      "type": "secondary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Jardim Oce\u00e2nico",
+      "walk_mins": 4
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 80,
+    "build_year": 2005,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BR-027",
+    "region": "br",
+    "address": "40 Meadow Travessa, Moema",
+    "price": 1315000,
+    "type": "Apartamento 2q",
+    "bedrooms": 2,
+    "commute_mins": 30,
+    "match_score": 90,
+    "tags": [
+      "Within budget",
+      "Near station",
+      "Period features",
+      "Quiet street"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola M\u00f3bile",
+      "type": "primary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Jardim Oce\u00e2nico",
+      "walk_mins": 4
+    },
+    "parking": null,
+    "garden_sqm": 60,
+    "build_year": 1950,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BR-028",
+    "region": "br",
+    "address": "81 Elm Travessa, Moema",
+    "price": 1782000,
+    "type": "Casa em condom\u00ednio",
+    "bedrooms": 3,
+    "commute_mins": 34,
+    "match_score": 76,
+    "tags": [
+      "Above budget",
+      "Parking",
+      "Garden",
+      "Schools"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Parque",
+      "type": "primary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Botafogo",
+      "walk_mins": 10
+    },
+    "parking": "garage",
+    "garden_sqm": 150,
+    "build_year": 1959,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "BR-029",
+    "region": "br",
+    "address": "17 Mill Travessa, Moema",
+    "price": 1692000,
+    "type": "Penthouse",
+    "bedrooms": 4,
+    "commute_mins": 50,
+    "match_score": 85,
+    "tags": [
+      "Above budget",
+      "Parking",
+      "Garage",
+      "Garden"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola M\u00f3bile",
+      "type": "primary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Consola\u00e7\u00e3o",
+      "walk_mins": 10
+    },
+    "parking": null,
+    "garden_sqm": 200,
+    "build_year": 2004,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BR-030",
+    "region": "br",
+    "address": "17 Kings Largo, Moema",
+    "price": 2142000,
+    "type": "Propriedade",
+    "bedrooms": 5,
+    "commute_mins": 14,
+    "match_score": 97,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Garden",
+      "Architect-designed"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Col\u00e9gio Santo Agostinho",
+      "type": "secondary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "General Os\u00f3rio",
+      "walk_mins": 15
+    },
+    "parking": "garage",
+    "garden_sqm": 150,
+    "build_year": 2012,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "BR-031",
+    "region": "br",
+    "address": "56 Park Travessa, Vila Mariana",
+    "price": 709000,
+    "type": "1 quarto",
+    "bedrooms": 1,
+    "commute_mins": 44,
+    "match_score": 97,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "Energy efficient",
+      "Low maintenance"
+    ],
+    "school_rating": "Regular",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Col\u00e9gio Militar",
+      "type": "secondary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Vila Madalena",
+      "walk_mins": 6
+    },
+    "parking": "underground",
+    "garden_sqm": 10,
+    "build_year": 1913,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 1",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "BR-032",
+    "region": "br",
+    "address": "6 Mill Pra\u00e7a, Vila Mariana",
+    "price": 639000,
+    "type": "Flat",
+    "bedrooms": 1,
+    "commute_mins": 47,
+    "match_score": 68,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "Compact",
+      "Energy efficient"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Eleva",
+      "type": "primary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Tatuap\u00e9",
+      "walk_mins": 13
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 15,
+    "build_year": 2023,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 2",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BR-033",
+    "region": "br",
+    "address": "98 Station Viela, Vila Mariana",
+    "price": 931000,
+    "type": "Sobrado",
+    "bedrooms": 3,
+    "commute_mins": 17,
+    "match_score": 68,
+    "tags": [
+      "Within budget",
+      "Near station",
+      "Quiet street",
+      "Garden"
+    ],
+    "school_rating": "Regular",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Parque",
+      "type": "primary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Tatuap\u00e9",
+      "walk_mins": 4
+    },
+    "parking": "street",
+    "garden_sqm": 20,
+    "build_year": 1918,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BR-034",
+    "region": "br",
+    "address": "120 Cambridge Rua, Vila Mariana",
+    "price": 956000,
+    "type": "Apartamento 2q",
+    "bedrooms": 2,
+    "commute_mins": 47,
+    "match_score": 67,
+    "tags": [
+      "Within budget",
+      "Period features",
+      "Quiet street",
+      "Near station"
+    ],
+    "school_rating": "Regular",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Vera Cruz",
+      "type": "primary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Tatuap\u00e9",
+      "walk_mins": 6
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 20,
+    "build_year": 1977,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 1",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BR-035",
+    "region": "br",
+    "address": "81 Harbour Travessa, Vila Mariana",
+    "price": 1183000,
+    "type": "Cobertura duplex",
+    "bedrooms": 3,
+    "commute_mins": 5,
+    "match_score": 78,
+    "tags": [
+      "Above budget",
+      "Renovated",
+      "Garden",
+      "Quiet street"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola M\u00f3bile",
+      "type": "primary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Consola\u00e7\u00e3o",
+      "walk_mins": 8
+    },
+    "parking": "garage",
+    "garden_sqm": 200,
+    "build_year": 1952,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BR-036",
+    "region": "br",
+    "address": "34 River Viela, Vila Mariana",
+    "price": 1171000,
+    "type": "Apartamento 3q",
+    "bedrooms": 4,
+    "commute_mins": 38,
+    "match_score": 81,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Quiet street",
+      "Views"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Eleva",
+      "type": "primary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Vila Madalena",
+      "walk_mins": 14
+    },
+    "parking": null,
+    "garden_sqm": 200,
+    "build_year": 1991,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BR-037",
+    "region": "br",
+    "address": "32 Hill Avenida, Vila Mariana",
+    "price": 1656000,
+    "type": "Propriedade",
+    "bedrooms": 5,
+    "commute_mins": 11,
+    "match_score": 68,
+    "tags": [
+      "Above budget",
+      "Pool",
+      "Garden",
+      "Views"
+    ],
+    "school_rating": "Regular",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Vera Cruz",
+      "type": "primary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Tatuap\u00e9",
+      "walk_mins": 14
+    },
+    "parking": "underground",
+    "garden_sqm": 400,
+    "build_year": 1992,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 2",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "BR-038",
+    "region": "br",
+    "address": "89 Station Estrada, Tatuap\u00e9",
+    "price": 460000,
+    "type": "Kitnet",
+    "bedrooms": 2,
+    "commute_mins": 18,
+    "match_score": 75,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "Compact",
+      "Modern"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Parque",
+      "type": "primary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Saens Pe\u00f1a",
+      "walk_mins": 18
+    },
+    "parking": null,
+    "garden_sqm": 0,
+    "build_year": 1975,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BR-039",
+    "region": "br",
+    "address": "73 Oxford Estrada, Tatuap\u00e9",
+    "price": 479000,
+    "type": "Apartamento studio",
+    "bedrooms": 1,
+    "commute_mins": 13,
+    "match_score": 94,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "First home",
+      "Low maintenance"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Eleva",
+      "type": "primary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "General Os\u00f3rio",
+      "walk_mins": 13
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 10,
+    "build_year": 2010,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BR-040",
+    "region": "br",
+    "address": "80 Oak Travessa, Tatuap\u00e9",
+    "price": 589000,
+    "type": "Sobrado",
+    "bedrooms": 2,
+    "commute_mins": 20,
+    "match_score": 96,
+    "tags": [
+      "Within budget",
+      "Quiet street",
+      "Garden",
+      "Character"
+    ],
+    "school_rating": "Regular",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Parque",
+      "type": "primary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Faria Lima",
+      "walk_mins": 3
+    },
+    "parking": "underground",
+    "garden_sqm": 60,
+    "build_year": 1951,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BR-041",
+    "region": "br",
+    "address": "58 Oxford Largo, Tatuap\u00e9",
+    "price": 640000,
+    "type": "Sobrado",
+    "bedrooms": 3,
+    "commute_mins": 14,
+    "match_score": 68,
+    "tags": [
+      "Within budget",
+      "Quiet street",
+      "Near station",
+      "Period features"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola M\u00f3bile",
+      "type": "primary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Botafogo",
+      "walk_mins": 6
+    },
+    "parking": "street",
+    "garden_sqm": 40,
+    "build_year": 1912,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "BR-042",
+    "region": "br",
+    "address": "99 Albert Rua, Tatuap\u00e9",
+    "price": 744000,
+    "type": "Casa em condom\u00ednio",
+    "bedrooms": 4,
+    "commute_mins": 33,
+    "match_score": 69,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Garage",
+      "Quiet street"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Vera Cruz",
+      "type": "primary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Consola\u00e7\u00e3o",
+      "walk_mins": 5
+    },
+    "parking": "garage",
+    "garden_sqm": 60,
+    "build_year": 1990,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "BR-043",
+    "region": "br",
+    "address": "107 Victoria Pra\u00e7a, Tatuap\u00e9",
+    "price": 858000,
+    "type": "Cobertura duplex",
+    "bedrooms": 4,
+    "commute_mins": 36,
+    "match_score": 84,
+    "tags": [
+      "Above budget",
+      "Schools",
+      "Garden",
+      "Garage"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Col\u00e9gio Bandeirantes",
+      "type": "secondary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Jardim Oce\u00e2nico",
+      "walk_mins": 9
+    },
+    "parking": null,
+    "garden_sqm": 200,
+    "build_year": 1917,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BR-044",
+    "region": "br",
+    "address": "87 Meadow Viela, Tatuap\u00e9",
+    "price": 949000,
+    "type": "Propriedade",
+    "bedrooms": 5,
+    "commute_mins": 20,
+    "match_score": 72,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Garage",
+      "Gated"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola M\u00f3bile",
+      "type": "primary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Vila Madalena",
+      "walk_mins": 14
+    },
+    "parking": null,
+    "garden_sqm": 600,
+    "build_year": 1943,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 1",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "BR-045",
+    "region": "br",
+    "address": "29 Church Pra\u00e7a, Alphaville",
+    "price": 674000,
+    "type": "1 quarto",
+    "bedrooms": 2,
+    "commute_mins": 42,
+    "match_score": 82,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "Energy efficient",
+      "Low maintenance"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Col\u00e9gio Santo Agostinho",
+      "type": "secondary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Moema",
+      "walk_mins": 7
+    },
+    "parking": "street",
+    "garden_sqm": 0,
+    "build_year": 1897,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "BR-046",
+    "region": "br",
+    "address": "54 Meadow Rua, Alphaville",
+    "price": 850000,
+    "type": "Apartamento studio",
+    "bedrooms": 2,
+    "commute_mins": 49,
+    "match_score": 82,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Compact",
+      "Low maintenance"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Parque",
+      "type": "primary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Consola\u00e7\u00e3o",
+      "walk_mins": 6
+    },
+    "parking": "garage",
+    "garden_sqm": 10,
+    "build_year": 1996,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BR-047",
+    "region": "br",
+    "address": "102 Harbour Rua, Alphaville",
+    "price": 1011000,
+    "type": "Cobertura linear",
+    "bedrooms": 2,
+    "commute_mins": 21,
+    "match_score": 82,
+    "tags": [
+      "Within budget",
+      "Period features",
+      "Parking",
+      "Quiet street"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Eleva",
+      "type": "primary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Tatuap\u00e9",
+      "walk_mins": 13
+    },
+    "parking": "street",
+    "garden_sqm": 60,
+    "build_year": 1934,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BR-048",
+    "region": "br",
+    "address": "29 Bay Alameda, Alphaville",
+    "price": 1092000,
+    "type": "Sobrado",
+    "bedrooms": 2,
+    "commute_mins": 50,
+    "match_score": 93,
+    "tags": [
+      "Within budget",
+      "Parking",
+      "Period features",
+      "Character"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Parque",
+      "type": "primary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Tatuap\u00e9",
+      "walk_mins": 5
+    },
+    "parking": "street",
+    "garden_sqm": 20,
+    "build_year": 1896,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BR-049",
+    "region": "br",
+    "address": "50 Oak Pra\u00e7a, Alphaville",
+    "price": 1318000,
+    "type": "Penthouse",
+    "bedrooms": 3,
+    "commute_mins": 6,
+    "match_score": 68,
+    "tags": [
+      "Above budget",
+      "Renovated",
+      "Garden",
+      "Parking"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Graded School",
+      "type": "secondary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Moema",
+      "walk_mins": 16
+    },
+    "parking": "garage",
+    "garden_sqm": 200,
+    "build_year": 1954,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BR-050",
+    "region": "br",
+    "address": "98 River Travessa, Alphaville",
+    "price": 1397000,
+    "type": "Penthouse",
+    "bedrooms": 3,
+    "commute_mins": 5,
+    "match_score": 85,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Schools",
+      "Views"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Parque",
+      "type": "primary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Tatuap\u00e9",
+      "walk_mins": 3
+    },
+    "parking": "driveway",
+    "garden_sqm": 200,
+    "build_year": 1930,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BR-051",
+    "region": "br",
+    "address": "109 Harbour Viela, Alphaville",
+    "price": 1772000,
+    "type": "Mans\u00e3o",
+    "bedrooms": 5,
+    "commute_mins": 8,
+    "match_score": 82,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Views",
+      "Architect-designed"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Col\u00e9gio Bandeirantes",
+      "type": "secondary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "General Os\u00f3rio",
+      "walk_mins": 8
+    },
+    "parking": "street",
+    "garden_sqm": 400,
+    "build_year": 1939,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BR-052",
+    "region": "br",
+    "address": "45 Oxford Travessa, Alphaville",
+    "price": 2052000,
+    "type": "Casa de praia",
+    "bedrooms": 4,
+    "commute_mins": 35,
+    "match_score": 72,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Garden",
+      "Architect-designed"
+    ],
+    "school_rating": "Regular",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Col\u00e9gio Bandeirantes",
+      "type": "secondary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Botafogo",
+      "walk_mins": 14
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 600,
+    "build_year": 2002,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "BR-053",
+    "region": "br",
+    "address": "85 Queens Avenida, Leblon",
+    "price": 1391000,
+    "type": "1 quarto",
+    "bedrooms": 2,
+    "commute_mins": 50,
+    "match_score": 70,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "Low maintenance",
+      "First home"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Col\u00e9gio Santo Agostinho",
+      "type": "secondary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Botafogo",
+      "walk_mins": 15
+    },
+    "parking": "driveway",
+    "garden_sqm": 0,
+    "build_year": 1931,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BR-054",
+    "region": "br",
+    "address": "4 Meadow Viela, Leblon",
+    "price": 1542000,
+    "type": "Apartamento studio",
+    "bedrooms": 2,
+    "commute_mins": 40,
+    "match_score": 77,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Low maintenance",
+      "Compact"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Vera Cruz",
+      "type": "primary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Saens Pe\u00f1a",
+      "walk_mins": 13
+    },
+    "parking": "driveway",
+    "garden_sqm": 0,
+    "build_year": 1980,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 1",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "BR-055",
+    "region": "br",
+    "address": "47 Mill Largo, Leblon",
+    "price": 2140000,
+    "type": "Sobrado",
+    "bedrooms": 2,
+    "commute_mins": 28,
+    "match_score": 68,
+    "tags": [
+      "Within budget",
+      "Character",
+      "Parking",
+      "Period features"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola M\u00f3bile",
+      "type": "primary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Faria Lima",
+      "walk_mins": 10
+    },
+    "parking": null,
+    "garden_sqm": 80,
+    "build_year": 1924,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "BR-056",
+    "region": "br",
+    "address": "110 Oak Travessa, Leblon",
+    "price": 1996000,
+    "type": "Apartamento 2q",
+    "bedrooms": 2,
+    "commute_mins": 32,
+    "match_score": 68,
+    "tags": [
+      "Within budget",
+      "Parking",
+      "Quiet street",
+      "Character"
+    ],
+    "school_rating": "Regular",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Vera Cruz",
+      "type": "primary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Tatuap\u00e9",
+      "walk_mins": 17
+    },
+    "parking": "underground",
+    "garden_sqm": 20,
+    "build_year": 2022,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "BR-057",
+    "region": "br",
+    "address": "81 Cambridge Viela, Leblon",
+    "price": 2654000,
+    "type": "Casa em condom\u00ednio",
+    "bedrooms": 4,
+    "commute_mins": 13,
+    "match_score": 85,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Views",
+      "Renovated"
+    ],
+    "school_rating": "Regular",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Parque",
+      "type": "primary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Botafogo",
+      "walk_mins": 4
+    },
+    "parking": "garage",
+    "garden_sqm": 200,
+    "build_year": 1897,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "BR-058",
+    "region": "br",
+    "address": "34 Bay Avenida, Leblon",
+    "price": 2965000,
+    "type": "Cobertura duplex",
+    "bedrooms": 4,
+    "commute_mins": 10,
+    "match_score": 80,
+    "tags": [
+      "Above budget",
+      "Schools",
+      "Garden",
+      "Parking"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Graded School",
+      "type": "secondary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "General Os\u00f3rio",
+      "walk_mins": 18
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 100,
+    "build_year": 1928,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BR-059",
+    "region": "br",
+    "address": "117 Park Avenida, Leblon",
+    "price": 3138000,
+    "type": "Propriedade",
+    "bedrooms": 4,
+    "commute_mins": 14,
+    "match_score": 89,
+    "tags": [
+      "Above budget",
+      "Architect-designed",
+      "Garage",
+      "Views"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Parque",
+      "type": "primary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Jardim Oce\u00e2nico",
+      "walk_mins": 10
+    },
+    "parking": "street",
+    "garden_sqm": 600,
+    "build_year": 1998,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BR-060",
+    "region": "br",
+    "address": "112 Church Avenida, Leblon",
+    "price": 4230000,
+    "type": "Casa de praia",
+    "bedrooms": 4,
+    "commute_mins": 44,
+    "match_score": 84,
+    "tags": [
+      "Above budget",
+      "Architect-designed",
+      "Period features",
+      "Views"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Graded School",
+      "type": "secondary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "General Os\u00f3rio",
+      "walk_mins": 12
+    },
+    "parking": "street",
+    "garden_sqm": 150,
+    "build_year": 1891,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "BR-061",
+    "region": "br",
+    "address": "74 Mill Avenida, Botafogo",
+    "price": 551000,
+    "type": "Flat",
+    "bedrooms": 2,
+    "commute_mins": 49,
+    "match_score": 66,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "Energy efficient",
+      "Modern"
+    ],
+    "school_rating": "Regular",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Eleva",
+      "type": "primary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Jardim Oce\u00e2nico",
+      "walk_mins": 15
+    },
+    "parking": "underground",
+    "garden_sqm": 15,
+    "build_year": 1948,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BR-062",
+    "region": "br",
+    "address": "99 Harbour Travessa, Botafogo",
+    "price": 571000,
+    "type": "Flat",
+    "bedrooms": 1,
+    "commute_mins": 18,
+    "match_score": 77,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "First home",
+      "Energy efficient"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Col\u00e9gio Santo Agostinho",
+      "type": "secondary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Botafogo",
+      "walk_mins": 12
+    },
+    "parking": "driveway",
+    "garden_sqm": 10,
+    "build_year": 2005,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BR-063",
+    "region": "br",
+    "address": "84 Bay Estrada, Botafogo",
+    "price": 731000,
+    "type": "Cobertura linear",
+    "bedrooms": 3,
+    "commute_mins": 9,
+    "match_score": 71,
+    "tags": [
+      "Within budget",
+      "Period features",
+      "Garden",
+      "Parking"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Vera Cruz",
+      "type": "primary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Saens Pe\u00f1a",
+      "walk_mins": 15
+    },
+    "parking": "street",
+    "garden_sqm": 40,
+    "build_year": 1973,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "BR-064",
+    "region": "br",
+    "address": "6 Hill Estrada, Botafogo",
+    "price": 791000,
+    "type": "Apartamento 2q",
+    "bedrooms": 2,
+    "commute_mins": 20,
+    "match_score": 98,
+    "tags": [
+      "Within budget",
+      "Near station",
+      "Character",
+      "Parking"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Col\u00e9gio Bandeirantes",
+      "type": "secondary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Brooklin",
+      "walk_mins": 8
+    },
+    "parking": null,
+    "garden_sqm": 40,
+    "build_year": 1923,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BR-065",
+    "region": "br",
+    "address": "107 Bay Avenida, Botafogo",
+    "price": 1102000,
+    "type": "Casa em condom\u00ednio",
+    "bedrooms": 3,
+    "commute_mins": 35,
+    "match_score": 75,
+    "tags": [
+      "Above budget",
+      "Renovated",
+      "Garden",
+      "Quiet street"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Col\u00e9gio Santo Agostinho",
+      "type": "secondary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Faria Lima",
+      "walk_mins": 17
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 200,
+    "build_year": 1990,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BR-066",
+    "region": "br",
+    "address": "113 High Alameda, Botafogo",
+    "price": 989000,
+    "type": "Casa em condom\u00ednio",
+    "bedrooms": 3,
+    "commute_mins": 6,
+    "match_score": 68,
+    "tags": [
+      "Above budget",
+      "Quiet street",
+      "Garage",
+      "Renovated"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Eleva",
+      "type": "primary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Vila Madalena",
+      "walk_mins": 6
+    },
+    "parking": "street",
+    "garden_sqm": 100,
+    "build_year": 1987,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "BR-067",
+    "region": "br",
+    "address": "109 Forest Rua, Botafogo",
+    "price": 1234000,
+    "type": "Casa de praia",
+    "bedrooms": 4,
+    "commute_mins": 50,
+    "match_score": 72,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Pool",
+      "Views"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Parque",
+      "type": "primary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "General Os\u00f3rio",
+      "walk_mins": 11
+    },
+    "parking": "underground",
+    "garden_sqm": 250,
+    "build_year": 1981,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BR-068",
+    "region": "br",
+    "address": "75 Oak Estrada, Tijuca",
+    "price": 381000,
+    "type": "Flat",
+    "bedrooms": 2,
+    "commute_mins": 5,
+    "match_score": 66,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "First home",
+      "Low maintenance"
+    ],
+    "school_rating": "Regular",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Col\u00e9gio Militar",
+      "type": "secondary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Moema",
+      "walk_mins": 11
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 0,
+    "build_year": 1953,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BR-069",
+    "region": "br",
+    "address": "84 Forest Viela, Tijuca",
+    "price": 359000,
+    "type": "1 quarto",
+    "bedrooms": 1,
+    "commute_mins": 14,
+    "match_score": 91,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "Compact",
+      "Energy efficient"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Graded School",
+      "type": "secondary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Consola\u00e7\u00e3o",
+      "walk_mins": 7
+    },
+    "parking": "underground",
+    "garden_sqm": 10,
+    "build_year": 1929,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "BR-070",
+    "region": "br",
+    "address": "90 River Pra\u00e7a, Tijuca",
+    "price": 526000,
+    "type": "Garden",
+    "bedrooms": 2,
+    "commute_mins": 47,
+    "match_score": 90,
+    "tags": [
+      "Within budget",
+      "Near station",
+      "Period features",
+      "Character"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Col\u00e9gio Bandeirantes",
+      "type": "secondary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Moema",
+      "walk_mins": 17
+    },
+    "parking": "driveway",
+    "garden_sqm": 60,
+    "build_year": 1930,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "BR-071",
+    "region": "br",
+    "address": "57 Valley Pra\u00e7a, Tijuca",
+    "price": 559000,
+    "type": "Apartamento 2q",
+    "bedrooms": 3,
+    "commute_mins": 25,
+    "match_score": 66,
+    "tags": [
+      "Near station",
+      "Quiet street",
+      "Parking"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Graded School",
+      "type": "secondary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Consola\u00e7\u00e3o",
+      "walk_mins": 17
+    },
+    "parking": null,
+    "garden_sqm": 20,
+    "build_year": 1945,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BR-072",
+    "region": "br",
+    "address": "95 Meadow Largo, Tijuca",
+    "price": 606000,
+    "type": "Penthouse",
+    "bedrooms": 3,
+    "commute_mins": 13,
+    "match_score": 91,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Garage",
+      "Renovated"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Col\u00e9gio Santo Agostinho",
+      "type": "secondary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Jardim Oce\u00e2nico",
+      "walk_mins": 14
+    },
+    "parking": "driveway",
+    "garden_sqm": 60,
+    "build_year": 1993,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BR-073",
+    "region": "br",
+    "address": "1 Hill Largo, Tijuca",
+    "price": 741000,
+    "type": "Apartamento 3q",
+    "bedrooms": 4,
+    "commute_mins": 6,
+    "match_score": 94,
+    "tags": [
+      "Above budget",
+      "Parking",
+      "Schools",
+      "Garage"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Col\u00e9gio Militar",
+      "type": "secondary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Moema",
+      "walk_mins": 16
+    },
+    "parking": null,
+    "garden_sqm": 60,
+    "build_year": 1969,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "BR-074",
+    "region": "br",
+    "address": "36 Station Viela, Tijuca",
+    "price": 941000,
+    "type": "Cobertura triplex",
+    "bedrooms": 4,
+    "commute_mins": 37,
+    "match_score": 72,
+    "tags": [
+      "Above budget",
+      "Architect-designed",
+      "Gated",
+      "Garden"
+    ],
+    "school_rating": "Regular",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Parque",
+      "type": "primary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "General Os\u00f3rio",
+      "walk_mins": 16
+    },
+    "parking": "street",
+    "garden_sqm": 600,
+    "build_year": 2002,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "BR-075",
+    "region": "br",
+    "address": "74 Oxford Estrada, Tijuca",
+    "price": 953000,
+    "type": "Casa de praia",
+    "bedrooms": 4,
+    "commute_mins": 38,
+    "match_score": 80,
+    "tags": [
+      "Above budget",
+      "Period features",
+      "Views",
+      "Gated"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola M\u00f3bile",
+      "type": "primary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Brooklin",
+      "walk_mins": 7
+    },
+    "parking": "underground",
+    "garden_sqm": 250,
+    "build_year": 2025,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BR-076",
+    "region": "br",
+    "address": "82 Victoria Largo, Ipanema",
+    "price": 1214000,
+    "type": "1 quarto",
+    "bedrooms": 2,
+    "commute_mins": 48,
+    "match_score": 79,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Energy efficient",
+      "Low maintenance"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Col\u00e9gio Militar",
+      "type": "secondary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "General Os\u00f3rio",
+      "walk_mins": 6
+    },
+    "parking": "garage",
+    "garden_sqm": 0,
+    "build_year": 1970,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BR-077",
+    "region": "br",
+    "address": "86 Oxford Avenida, Ipanema",
+    "price": 1177000,
+    "type": "1 quarto",
+    "bedrooms": 1,
+    "commute_mins": 45,
+    "match_score": 95,
+    "tags": [
+      "Within budget",
+      "First home",
+      "Modern",
+      "Low maintenance"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Col\u00e9gio Bandeirantes",
+      "type": "secondary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Saens Pe\u00f1a",
+      "walk_mins": 14
+    },
+    "parking": "driveway",
+    "garden_sqm": 0,
+    "build_year": 1935,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BR-078",
+    "region": "br",
+    "address": "20 High Travessa, Ipanema",
+    "price": 1757000,
+    "type": "Cobertura linear",
+    "bedrooms": 3,
+    "commute_mins": 34,
+    "match_score": 97,
+    "tags": [
+      "Within budget",
+      "Near station",
+      "Garden",
+      "Quiet street"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Graded School",
+      "type": "secondary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Vila Madalena",
+      "walk_mins": 13
+    },
+    "parking": "driveway",
+    "garden_sqm": 40,
+    "build_year": 1883,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BR-079",
+    "region": "br",
+    "address": "37 Mill Estrada, Ipanema",
+    "price": 1777000,
+    "type": "Garden",
+    "bedrooms": 3,
+    "commute_mins": 19,
+    "match_score": 81,
+    "tags": [
+      "Within budget",
+      "Parking",
+      "Near station",
+      "Period features"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Vera Cruz",
+      "type": "primary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Consola\u00e7\u00e3o",
+      "walk_mins": 13
+    },
+    "parking": "underground",
+    "garden_sqm": 60,
+    "build_year": 1893,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "BR-080",
+    "region": "br",
+    "address": "6 Station Viela, Ipanema",
+    "price": 2068000,
+    "type": "Penthouse",
+    "bedrooms": 4,
+    "commute_mins": 44,
+    "match_score": 95,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Renovated",
+      "Views"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Eleva",
+      "type": "primary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Faria Lima",
+      "walk_mins": 14
+    },
+    "parking": null,
+    "garden_sqm": 100,
+    "build_year": 1929,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BR-081",
+    "region": "br",
+    "address": "57 Station Viela, Ipanema",
+    "price": 2407000,
+    "type": "Casa em condom\u00ednio",
+    "bedrooms": 4,
+    "commute_mins": 15,
+    "match_score": 74,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Parking",
+      "Schools"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Vera Cruz",
+      "type": "primary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Brooklin",
+      "walk_mins": 5
+    },
+    "parking": "street",
+    "garden_sqm": 150,
+    "build_year": 2018,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BR-082",
+    "region": "br",
+    "address": "55 River Rua, Ipanema",
+    "price": 2798000,
+    "type": "Casa de praia",
+    "bedrooms": 4,
+    "commute_mins": 21,
+    "match_score": 96,
+    "tags": [
+      "Above budget",
+      "Period features",
+      "Views",
+      "Garden"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Eleva",
+      "type": "primary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Moema",
+      "walk_mins": 13
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 400,
+    "build_year": 1959,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "BR-083",
+    "region": "br",
+    "address": "8 Cambridge Estrada, Barra da Tijuca",
+    "price": 516000,
+    "type": "Kitnet",
+    "bedrooms": 1,
+    "commute_mins": 6,
+    "match_score": 86,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "Energy efficient",
+      "Modern"
+    ],
+    "school_rating": "Regular",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Col\u00e9gio Santo Agostinho",
+      "type": "secondary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Botafogo",
+      "walk_mins": 15
+    },
+    "parking": null,
+    "garden_sqm": 0,
+    "build_year": 1982,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BR-084",
+    "region": "br",
+    "address": "115 Station Alameda, Barra da Tijuca",
+    "price": 511000,
+    "type": "Flat",
+    "bedrooms": 1,
+    "commute_mins": 16,
+    "match_score": 89,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "First home",
+      "Energy efficient"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Col\u00e9gio Bandeirantes",
+      "type": "secondary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Faria Lima",
+      "walk_mins": 9
+    },
+    "parking": "underground",
+    "garden_sqm": 0,
+    "build_year": 1898,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "BR-085",
+    "region": "br",
+    "address": "115 Mill Alameda, Barra da Tijuca",
+    "price": 751000,
+    "type": "Cobertura linear",
+    "bedrooms": 2,
+    "commute_mins": 12,
+    "match_score": 97,
+    "tags": [
+      "Within budget",
+      "Period features",
+      "Garden",
+      "Parking"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Col\u00e9gio Bandeirantes",
+      "type": "secondary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Moema",
+      "walk_mins": 3
+    },
+    "parking": "underground",
+    "garden_sqm": 80,
+    "build_year": 1998,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "BR-086",
+    "region": "br",
+    "address": "54 Victoria Rua, Barra da Tijuca",
+    "price": 755000,
+    "type": "Apartamento 2q",
+    "bedrooms": 3,
+    "commute_mins": 39,
+    "match_score": 81,
+    "tags": [
+      "Within budget",
+      "Period features",
+      "Parking",
+      "Quiet street"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola M\u00f3bile",
+      "type": "primary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Consola\u00e7\u00e3o",
+      "walk_mins": 4
+    },
+    "parking": "underground",
+    "garden_sqm": 20,
+    "build_year": 1987,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BR-087",
+    "region": "br",
+    "address": "28 Valley Estrada, Barra da Tijuca",
+    "price": 909000,
+    "type": "Casa em condom\u00ednio",
+    "bedrooms": 3,
+    "commute_mins": 49,
+    "match_score": 94,
+    "tags": [
+      "Above budget",
+      "Parking",
+      "Views",
+      "Garage"
+    ],
+    "school_rating": "Regular",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Col\u00e9gio Bandeirantes",
+      "type": "secondary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Tatuap\u00e9",
+      "walk_mins": 17
+    },
+    "parking": "driveway",
+    "garden_sqm": 150,
+    "build_year": 2000,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BR-088",
+    "region": "br",
+    "address": "52 Forest Rua, Barra da Tijuca",
+    "price": 938000,
+    "type": "Penthouse",
+    "bedrooms": 4,
+    "commute_mins": 35,
+    "match_score": 73,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Parking",
+      "Quiet street"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola M\u00f3bile",
+      "type": "primary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Saens Pe\u00f1a",
+      "walk_mins": 16
+    },
+    "parking": "street",
+    "garden_sqm": 150,
+    "build_year": 1982,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BR-089",
+    "region": "br",
+    "address": "49 River Pra\u00e7a, Barra da Tijuca",
+    "price": 1129000,
+    "type": "Mans\u00e3o",
+    "bedrooms": 5,
+    "commute_mins": 9,
+    "match_score": 88,
+    "tags": [
+      "Above budget",
+      "Architect-designed",
+      "Gated",
+      "Pool"
+    ],
+    "school_rating": "Regular",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Graded School",
+      "type": "secondary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Faria Lima",
+      "walk_mins": 15
+    },
+    "parking": null,
+    "garden_sqm": 600,
+    "build_year": 1916,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BR-090",
+    "region": "br",
+    "address": "1 River Avenida, Barra da Tijuca",
+    "price": 1244000,
+    "type": "Mans\u00e3o",
+    "bedrooms": 5,
+    "commute_mins": 20,
+    "match_score": 65,
+    "tags": [
+      "Above budget",
+      "Gated",
+      "Garden",
+      "Architect-designed"
+    ],
+    "school_rating": "Regular",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Eleva",
+      "type": "primary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "General Os\u00f3rio",
+      "walk_mins": 15
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 600,
+    "build_year": 1982,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BR-091",
+    "region": "br",
+    "address": "83 Bay Pra\u00e7a, Santa Teresa",
+    "price": 291000,
+    "type": "Flat",
+    "bedrooms": 1,
+    "commute_mins": 8,
+    "match_score": 70,
+    "tags": [
+      "Within budget",
+      "First home",
+      "Modern",
+      "Energy efficient"
+    ],
+    "school_rating": "Regular",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Col\u00e9gio Militar",
+      "type": "secondary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Botafogo",
+      "walk_mins": 16
+    },
+    "parking": null,
+    "garden_sqm": 15,
+    "build_year": 1963,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "BR-092",
+    "region": "br",
+    "address": "88 Forest Travessa, Santa Teresa",
+    "price": 370000,
+    "type": "Apartamento studio",
+    "bedrooms": 1,
+    "commute_mins": 36,
+    "match_score": 76,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "Compact",
+      "Energy efficient"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Eleva",
+      "type": "primary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Faria Lima",
+      "walk_mins": 3
+    },
+    "parking": null,
+    "garden_sqm": 10,
+    "build_year": 1883,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BR-093",
+    "region": "br",
+    "address": "8 Church Pra\u00e7a, Santa Teresa",
+    "price": 434000,
+    "type": "Sobrado",
+    "bedrooms": 3,
+    "commute_mins": 43,
+    "match_score": 90,
+    "tags": [
+      "Within budget",
+      "Character",
+      "Parking",
+      "Near station"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Graded School",
+      "type": "secondary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Moema",
+      "walk_mins": 12
+    },
+    "parking": null,
+    "garden_sqm": 80,
+    "build_year": 1969,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BR-094",
+    "region": "br",
+    "address": "108 Albert Largo, Santa Teresa",
+    "price": 435000,
+    "type": "Garden",
+    "bedrooms": 2,
+    "commute_mins": 44,
+    "match_score": 96,
+    "tags": [
+      "Within budget",
+      "Near station",
+      "Quiet street",
+      "Period features"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Parque",
+      "type": "primary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Saens Pe\u00f1a",
+      "walk_mins": 15
+    },
+    "parking": "garage",
+    "garden_sqm": 20,
+    "build_year": 1957,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BR-095",
+    "region": "br",
+    "address": "43 Meadow Rua, Santa Teresa",
+    "price": 578000,
+    "type": "Penthouse",
+    "bedrooms": 4,
+    "commute_mins": 37,
+    "match_score": 92,
+    "tags": [
+      "Above budget",
+      "Parking",
+      "Garage",
+      "Garden"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Col\u00e9gio Bandeirantes",
+      "type": "secondary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Botafogo",
+      "walk_mins": 15
+    },
+    "parking": "street",
+    "garden_sqm": 150,
+    "build_year": 1946,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BR-096",
+    "region": "br",
+    "address": "10 Cambridge Travessa, Santa Teresa",
+    "price": 566000,
+    "type": "Penthouse",
+    "bedrooms": 3,
+    "commute_mins": 49,
+    "match_score": 91,
+    "tags": [
+      "Above budget",
+      "Quiet street",
+      "Garage",
+      "Schools"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Col\u00e9gio Bandeirantes",
+      "type": "secondary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Brooklin",
+      "walk_mins": 5
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 100,
+    "build_year": 1933,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "BR-097",
+    "region": "br",
+    "address": "92 Church Alameda, Santa Teresa",
+    "price": 797000,
+    "type": "Mans\u00e3o",
+    "bedrooms": 5,
+    "commute_mins": 21,
+    "match_score": 83,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Views",
+      "Architect-designed"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Col\u00e9gio Santo Agostinho",
+      "type": "secondary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Moema",
+      "walk_mins": 7
+    },
+    "parking": "underground",
+    "garden_sqm": 150,
+    "build_year": 1945,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BR-098",
+    "region": "br",
+    "address": "64 Valley Largo, Campinas Centro",
+    "price": 336000,
+    "type": "Apartamento studio",
+    "bedrooms": 2,
+    "commute_mins": 11,
+    "match_score": 68,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "Compact",
+      "First home"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola M\u00f3bile",
+      "type": "primary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Brooklin",
+      "walk_mins": 18
+    },
+    "parking": "driveway",
+    "garden_sqm": 15,
+    "build_year": 1916,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BR-099",
+    "region": "br",
+    "address": "93 Bay Travessa, Campinas Centro",
+    "price": 368000,
+    "type": "Flat",
+    "bedrooms": 2,
+    "commute_mins": 23,
+    "match_score": 65,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "Compact",
+      "Energy efficient"
+    ],
+    "school_rating": "Regular",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Col\u00e9gio Militar",
+      "type": "secondary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Moema",
+      "walk_mins": 17
+    },
+    "parking": "driveway",
+    "garden_sqm": 10,
+    "build_year": 1991,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BR-100",
+    "region": "br",
+    "address": "53 Church Avenida, Campinas Centro",
+    "price": 494000,
+    "type": "Apartamento 2q",
+    "bedrooms": 3,
+    "commute_mins": 38,
+    "match_score": 88,
+    "tags": [
+      "Within budget",
+      "Quiet street",
+      "Character",
+      "Near station"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Col\u00e9gio Bandeirantes",
+      "type": "secondary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Vila Madalena",
+      "walk_mins": 11
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 40,
+    "build_year": 1982,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "BR-101",
+    "region": "br",
+    "address": "82 Kings Pra\u00e7a, Campinas Centro",
+    "price": 536000,
+    "type": "Apartamento 2q",
+    "bedrooms": 2,
+    "commute_mins": 44,
+    "match_score": 80,
+    "tags": [
+      "Parking",
+      "Garden",
+      "Period features"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Col\u00e9gio Militar",
+      "type": "secondary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Brooklin",
+      "walk_mins": 13
+    },
+    "parking": "street",
+    "garden_sqm": 40,
+    "build_year": 1992,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "BR-102",
+    "region": "br",
+    "address": "70 Oxford Rua, Campinas Centro",
+    "price": 628000,
+    "type": "Cobertura duplex",
+    "bedrooms": 4,
+    "commute_mins": 31,
+    "match_score": 91,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Garden",
+      "Parking"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Parque",
+      "type": "primary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Vila Madalena",
+      "walk_mins": 7
+    },
+    "parking": "driveway",
+    "garden_sqm": 100,
+    "build_year": 1956,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BR-103",
+    "region": "br",
+    "address": "22 Bay Viela, Campinas Centro",
+    "price": 632000,
+    "type": "Penthouse",
+    "bedrooms": 4,
+    "commute_mins": 25,
+    "match_score": 67,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Quiet street",
+      "Renovated"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Col\u00e9gio Militar",
+      "type": "secondary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Vila Madalena",
+      "walk_mins": 8
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 100,
+    "build_year": 1949,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BR-104",
+    "region": "br",
+    "address": "27 Oak Alameda, Campinas Centro",
+    "price": 837000,
+    "type": "Casa de praia",
+    "bedrooms": 5,
+    "commute_mins": 7,
+    "match_score": 78,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Architect-designed",
+      "Garage"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Eleva",
+      "type": "primary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Consola\u00e7\u00e3o",
+      "walk_mins": 10
+    },
+    "parking": "garage",
+    "garden_sqm": 250,
+    "build_year": 2013,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "BR-105",
+    "region": "br",
+    "address": "72 Queens Travessa, Campinas Centro",
+    "price": 985000,
+    "type": "Propriedade",
+    "bedrooms": 5,
+    "commute_mins": 16,
+    "match_score": 93,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Architect-designed",
+      "Garage"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola M\u00f3bile",
+      "type": "primary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Consola\u00e7\u00e3o",
+      "walk_mins": 15
+    },
+    "parking": "underground",
+    "garden_sqm": 600,
+    "build_year": 1881,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BR-106",
+    "region": "br",
+    "address": "28 Hill Largo, Niter\u00f3i Centro",
+    "price": 326000,
+    "type": "1 quarto",
+    "bedrooms": 2,
+    "commute_mins": 26,
+    "match_score": 87,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "First home",
+      "Modern"
+    ],
+    "school_rating": "Regular",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Graded School",
+      "type": "secondary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Consola\u00e7\u00e3o",
+      "walk_mins": 7
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 0,
+    "build_year": 2000,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "BR-107",
+    "region": "br",
+    "address": "75 Harbour Estrada, Niter\u00f3i Centro",
+    "price": 338000,
+    "type": "Kitnet",
+    "bedrooms": 1,
+    "commute_mins": 6,
+    "match_score": 67,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "Modern",
+      "First home"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Col\u00e9gio Militar",
+      "type": "secondary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Consola\u00e7\u00e3o",
+      "walk_mins": 4
+    },
+    "parking": null,
+    "garden_sqm": 10,
+    "build_year": 1906,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 1",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BR-108",
+    "region": "br",
+    "address": "64 High Travessa, Niter\u00f3i Centro",
+    "price": 419000,
+    "type": "Apartamento 2q",
+    "bedrooms": 3,
+    "commute_mins": 46,
+    "match_score": 76,
+    "tags": [
+      "Within budget",
+      "Period features",
+      "Quiet street",
+      "Garden"
+    ],
+    "school_rating": "Regular",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola M\u00f3bile",
+      "type": "primary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Botafogo",
+      "walk_mins": 13
+    },
+    "parking": "street",
+    "garden_sqm": 60,
+    "build_year": 1898,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BR-109",
+    "region": "br",
+    "address": "63 Oak Viela, Niter\u00f3i Centro",
+    "price": 446000,
+    "type": "Garden",
+    "bedrooms": 3,
+    "commute_mins": 47,
+    "match_score": 85,
+    "tags": [
+      "Within budget",
+      "Character",
+      "Quiet street",
+      "Near station"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Graded School",
+      "type": "secondary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Consola\u00e7\u00e3o",
+      "walk_mins": 11
+    },
+    "parking": null,
+    "garden_sqm": 80,
+    "build_year": 1901,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "BR-110",
+    "region": "br",
+    "address": "70 Station Rua, Niter\u00f3i Centro",
+    "price": 572000,
+    "type": "Cobertura duplex",
+    "bedrooms": 3,
+    "commute_mins": 10,
+    "match_score": 88,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Schools",
+      "Quiet street"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Graded School",
+      "type": "secondary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Consola\u00e7\u00e3o",
+      "walk_mins": 10
+    },
+    "parking": "street",
+    "garden_sqm": 60,
+    "build_year": 1997,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BR-111",
+    "region": "br",
+    "address": "64 Meadow Largo, Niter\u00f3i Centro",
+    "price": 554000,
+    "type": "Apartamento 3q",
+    "bedrooms": 4,
+    "commute_mins": 37,
+    "match_score": 86,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Quiet street",
+      "Schools"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola M\u00f3bile",
+      "type": "primary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Vila Madalena",
+      "walk_mins": 15
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 150,
+    "build_year": 1974,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BR-112",
+    "region": "br",
+    "address": "95 Mill Largo, Niter\u00f3i Centro",
+    "price": 688000,
+    "type": "Cobertura triplex",
+    "bedrooms": 5,
+    "commute_mins": 12,
+    "match_score": 68,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Period features",
+      "Garage"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Col\u00e9gio Militar",
+      "type": "secondary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Brooklin",
+      "walk_mins": 12
+    },
+    "parking": "underground",
+    "garden_sqm": 250,
+    "build_year": 2015,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "BR-113",
+    "region": "br",
+    "address": "98 Harbour Pra\u00e7a, Brooklin",
+    "price": 732000,
+    "type": "Apartamento studio",
+    "bedrooms": 1,
+    "commute_mins": 28,
+    "match_score": 77,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "Compact",
+      "Energy efficient"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola M\u00f3bile",
+      "type": "primary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "General Os\u00f3rio",
+      "walk_mins": 13
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 0,
+    "build_year": 2020,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "BR-114",
+    "region": "br",
+    "address": "103 Valley Avenida, Brooklin",
+    "price": 708000,
+    "type": "1 quarto",
+    "bedrooms": 1,
+    "commute_mins": 23,
+    "match_score": 67,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Low maintenance",
+      "First home"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Col\u00e9gio Militar",
+      "type": "secondary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Faria Lima",
+      "walk_mins": 9
+    },
+    "parking": "underground",
+    "garden_sqm": 0,
+    "build_year": 1922,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 1",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BR-115",
+    "region": "br",
+    "address": "103 Kings Pra\u00e7a, Brooklin",
+    "price": 942000,
+    "type": "Apartamento 2q",
+    "bedrooms": 3,
+    "commute_mins": 10,
+    "match_score": 81,
+    "tags": [
+      "Within budget",
+      "Character",
+      "Period features",
+      "Garden"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Col\u00e9gio Santo Agostinho",
+      "type": "secondary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Botafogo",
+      "walk_mins": 13
+    },
+    "parking": "underground",
+    "garden_sqm": 20,
+    "build_year": 1973,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "BR-116",
+    "region": "br",
+    "address": "114 Hill Travessa, Brooklin",
+    "price": 979000,
+    "type": "Sobrado",
+    "bedrooms": 3,
+    "commute_mins": 10,
+    "match_score": 70,
+    "tags": [
+      "Within budget",
+      "Parking",
+      "Garden",
+      "Quiet street"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Col\u00e9gio Santo Agostinho",
+      "type": "secondary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Saens Pe\u00f1a",
+      "walk_mins": 12
+    },
+    "parking": null,
+    "garden_sqm": 20,
+    "build_year": 1903,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 2",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BR-117",
+    "region": "br",
+    "address": "25 Oxford Largo, Brooklin",
+    "price": 1273000,
+    "type": "Cobertura duplex",
+    "bedrooms": 4,
+    "commute_mins": 24,
+    "match_score": 78,
+    "tags": [
+      "Above budget",
+      "Renovated",
+      "Quiet street",
+      "Garden"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Eleva",
+      "type": "primary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Consola\u00e7\u00e3o",
+      "walk_mins": 6
+    },
+    "parking": "garage",
+    "garden_sqm": 60,
+    "build_year": 1918,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BR-118",
+    "region": "br",
+    "address": "31 Park Travessa, Brooklin",
+    "price": 1310000,
+    "type": "Casa em condom\u00ednio",
+    "bedrooms": 3,
+    "commute_mins": 46,
+    "match_score": 66,
+    "tags": [
+      "Above budget",
+      "Quiet street",
+      "Schools",
+      "Garage"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Parque",
+      "type": "primary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Brooklin",
+      "walk_mins": 6
+    },
+    "parking": "driveway",
+    "garden_sqm": 60,
+    "build_year": 1947,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BR-119",
+    "region": "br",
+    "address": "10 High Viela, Brooklin",
+    "price": 1482000,
+    "type": "Propriedade",
+    "bedrooms": 5,
+    "commute_mins": 27,
+    "match_score": 72,
+    "tags": [
+      "Above budget",
+      "Gated",
+      "Architect-designed",
+      "Garage"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Col\u00e9gio Bandeirantes",
+      "type": "secondary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Saens Pe\u00f1a",
+      "walk_mins": 14
+    },
+    "parking": null,
+    "garden_sqm": 250,
+    "build_year": 1930,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 2",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "BR-120",
+    "region": "br",
+    "address": "117 Oxford Viela, Brooklin",
+    "price": 1624000,
+    "type": "Mans\u00e3o",
+    "bedrooms": 4,
+    "commute_mins": 41,
+    "match_score": 80,
+    "tags": [
+      "Above budget",
+      "Pool",
+      "Gated",
+      "Garden"
+    ],
+    "school_rating": "Regular",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Graded School",
+      "type": "secondary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Botafogo",
+      "walk_mins": 16
+    },
+    "parking": "street",
+    "garden_sqm": 600,
+    "build_year": 1943,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "BR-121",
+    "region": "br",
+    "address": "44 Victoria Estrada, Flamengo",
+    "price": 438000,
+    "type": "1 quarto",
+    "bedrooms": 1,
+    "commute_mins": 22,
+    "match_score": 83,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "First home",
+      "Compact"
+    ],
+    "school_rating": "Regular",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Col\u00e9gio Bandeirantes",
+      "type": "secondary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Brooklin",
+      "walk_mins": 9
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 10,
+    "build_year": 2014,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BR-122",
+    "region": "br",
+    "address": "41 High Avenida, Flamengo",
+    "price": 496000,
+    "type": "Kitnet",
+    "bedrooms": 1,
+    "commute_mins": 41,
+    "match_score": 72,
+    "tags": [
+      "Within budget",
+      "First home",
+      "Low maintenance",
+      "Modern"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola M\u00f3bile",
+      "type": "primary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Consola\u00e7\u00e3o",
+      "walk_mins": 13
+    },
+    "parking": "garage",
+    "garden_sqm": 10,
+    "build_year": 1886,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BR-123",
+    "region": "br",
+    "address": "33 Cambridge Estrada, Flamengo",
+    "price": 637000,
+    "type": "Cobertura linear",
+    "bedrooms": 3,
+    "commute_mins": 17,
+    "match_score": 98,
+    "tags": [
+      "Within budget",
+      "Parking",
+      "Quiet street",
+      "Garden"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Graded School",
+      "type": "secondary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Jardim Oce\u00e2nico",
+      "walk_mins": 7
+    },
+    "parking": "garage",
+    "garden_sqm": 60,
+    "build_year": 1987,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BR-124",
+    "region": "br",
+    "address": "52 Station Rua, Flamengo",
+    "price": 657000,
+    "type": "Garden",
+    "bedrooms": 3,
+    "commute_mins": 10,
+    "match_score": 81,
+    "tags": [
+      "Garden",
+      "Period features",
+      "Character"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Col\u00e9gio Santo Agostinho",
+      "type": "secondary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Faria Lima",
+      "walk_mins": 10
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 40,
+    "build_year": 1957,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "BR-125",
+    "region": "br",
+    "address": "50 High Rua, Flamengo",
+    "price": 729000,
+    "type": "Casa em condom\u00ednio",
+    "bedrooms": 4,
+    "commute_mins": 16,
+    "match_score": 89,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Renovated",
+      "Schools"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Vera Cruz",
+      "type": "primary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "General Os\u00f3rio",
+      "walk_mins": 15
+    },
+    "parking": null,
+    "garden_sqm": 60,
+    "build_year": 2012,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BR-126",
+    "region": "br",
+    "address": "12 Oak Pra\u00e7a, Flamengo",
+    "price": 845000,
+    "type": "Apartamento 3q",
+    "bedrooms": 4,
+    "commute_mins": 29,
+    "match_score": 77,
+    "tags": [
+      "Above budget",
+      "Quiet street",
+      "Parking",
+      "Schools"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Eleva",
+      "type": "primary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "General Os\u00f3rio",
+      "walk_mins": 15
+    },
+    "parking": "underground",
+    "garden_sqm": 200,
+    "build_year": 1949,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BR-127",
+    "region": "br",
+    "address": "103 Queens Estrada, Flamengo",
+    "price": 1130000,
+    "type": "Casa de praia",
+    "bedrooms": 4,
+    "commute_mins": 19,
+    "match_score": 73,
+    "tags": [
+      "Above budget",
+      "Architect-designed",
+      "Garage",
+      "Gated"
+    ],
+    "school_rating": "Regular",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Col\u00e9gio Bandeirantes",
+      "type": "secondary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Vila Madalena",
+      "walk_mins": 16
+    },
+    "parking": null,
+    "garden_sqm": 600,
+    "build_year": 1993,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BR-128",
+    "region": "br",
+    "address": "103 Oak Pra\u00e7a, Perdizes",
+    "price": 599000,
+    "type": "Apartamento studio",
+    "bedrooms": 2,
+    "commute_mins": 21,
+    "match_score": 80,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "Compact",
+      "First home"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Col\u00e9gio Bandeirantes",
+      "type": "secondary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Jardim Oce\u00e2nico",
+      "walk_mins": 16
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 0,
+    "build_year": 1944,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "BR-129",
+    "region": "br",
+    "address": "55 Victoria Largo, Perdizes",
+    "price": 672000,
+    "type": "Flat",
+    "bedrooms": 2,
+    "commute_mins": 16,
+    "match_score": 73,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Modern",
+      "First home"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola M\u00f3bile",
+      "type": "primary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Jardim Oce\u00e2nico",
+      "walk_mins": 13
+    },
+    "parking": "underground",
+    "garden_sqm": 10,
+    "build_year": 2001,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 1",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "BR-130",
+    "region": "br",
+    "address": "87 Bay Avenida, Perdizes",
+    "price": 811000,
+    "type": "Cobertura linear",
+    "bedrooms": 2,
+    "commute_mins": 50,
+    "match_score": 78,
+    "tags": [
+      "Within budget",
+      "Character",
+      "Period features",
+      "Near station"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Vera Cruz",
+      "type": "primary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Saens Pe\u00f1a",
+      "walk_mins": 11
+    },
+    "parking": "street",
+    "garden_sqm": 40,
+    "build_year": 1921,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BR-131",
+    "region": "br",
+    "address": "95 Elm Travessa, Perdizes",
+    "price": 872000,
+    "type": "Apartamento 2q",
+    "bedrooms": 2,
+    "commute_mins": 5,
+    "match_score": 82,
+    "tags": [
+      "Within budget",
+      "Near station",
+      "Quiet street",
+      "Character"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola M\u00f3bile",
+      "type": "primary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Brooklin",
+      "walk_mins": 7
+    },
+    "parking": "driveway",
+    "garden_sqm": 80,
+    "build_year": 2023,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BR-132",
+    "region": "br",
+    "address": "118 Bay Alameda, Perdizes",
+    "price": 999000,
+    "type": "Cobertura duplex",
+    "bedrooms": 3,
+    "commute_mins": 45,
+    "match_score": 85,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Garage",
+      "Schools"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Parque",
+      "type": "primary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Saens Pe\u00f1a",
+      "walk_mins": 18
+    },
+    "parking": "driveway",
+    "garden_sqm": 100,
+    "build_year": 1996,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "BR-133",
+    "region": "br",
+    "address": "49 Station Avenida, Perdizes",
+    "price": 1072000,
+    "type": "Cobertura duplex",
+    "bedrooms": 3,
+    "commute_mins": 9,
+    "match_score": 97,
+    "tags": [
+      "Above budget",
+      "Schools",
+      "Garden",
+      "Views"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Col\u00e9gio Bandeirantes",
+      "type": "secondary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Saens Pe\u00f1a",
+      "walk_mins": 6
+    },
+    "parking": null,
+    "garden_sqm": 150,
+    "build_year": 1997,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "BR-134",
+    "region": "br",
+    "address": "32 Albert Alameda, Perdizes",
+    "price": 1489000,
+    "type": "Casa de praia",
+    "bedrooms": 4,
+    "commute_mins": 20,
+    "match_score": 71,
+    "tags": [
+      "Above budget",
+      "Pool",
+      "Garden",
+      "Architect-designed"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola M\u00f3bile",
+      "type": "primary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Saens Pe\u00f1a",
+      "walk_mins": 18
+    },
+    "parking": null,
+    "garden_sqm": 400,
+    "build_year": 2022,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "BR-135",
+    "region": "br",
+    "address": "98 Station Alameda, Consola\u00e7\u00e3o",
+    "price": 516000,
+    "type": "Apartamento studio",
+    "bedrooms": 2,
+    "commute_mins": 14,
+    "match_score": 65,
+    "tags": [
+      "Within budget",
+      "First home",
+      "Modern",
+      "Low maintenance"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Graded School",
+      "type": "secondary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Moema",
+      "walk_mins": 9
+    },
+    "parking": "street",
+    "garden_sqm": 0,
+    "build_year": 2000,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "BR-136",
+    "region": "br",
+    "address": "93 Valley Pra\u00e7a, Consola\u00e7\u00e3o",
+    "price": 552000,
+    "type": "Kitnet",
+    "bedrooms": 2,
+    "commute_mins": 42,
+    "match_score": 93,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Low maintenance",
+      "Energy efficient"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Parque",
+      "type": "primary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Consola\u00e7\u00e3o",
+      "walk_mins": 18
+    },
+    "parking": "underground",
+    "garden_sqm": 10,
+    "build_year": 1925,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 1",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BR-137",
+    "region": "br",
+    "address": "76 River Pra\u00e7a, Consola\u00e7\u00e3o",
+    "price": 670000,
+    "type": "Sobrado",
+    "bedrooms": 3,
+    "commute_mins": 25,
+    "match_score": 95,
+    "tags": [
+      "Within budget",
+      "Period features",
+      "Character",
+      "Quiet street"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola M\u00f3bile",
+      "type": "primary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Consola\u00e7\u00e3o",
+      "walk_mins": 18
+    },
+    "parking": "driveway",
+    "garden_sqm": 40,
+    "build_year": 1880,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BR-138",
+    "region": "br",
+    "address": "57 Kings Travessa, Consola\u00e7\u00e3o",
+    "price": 741000,
+    "type": "Cobertura linear",
+    "bedrooms": 2,
+    "commute_mins": 16,
+    "match_score": 65,
+    "tags": [
+      "Within budget",
+      "Parking",
+      "Near station",
+      "Period features"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Graded School",
+      "type": "secondary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Jardim Oce\u00e2nico",
+      "walk_mins": 4
+    },
+    "parking": "underground",
+    "garden_sqm": 60,
+    "build_year": 1888,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "BR-139",
+    "region": "br",
+    "address": "62 Elm Rua, Consola\u00e7\u00e3o",
+    "price": 972000,
+    "type": "Cobertura duplex",
+    "bedrooms": 4,
+    "commute_mins": 14,
+    "match_score": 87,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Schools",
+      "Garage"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Col\u00e9gio Santo Agostinho",
+      "type": "secondary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "General Os\u00f3rio",
+      "walk_mins": 15
+    },
+    "parking": "garage",
+    "garden_sqm": 150,
+    "build_year": 1984,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "BR-140",
+    "region": "br",
+    "address": "97 Station Travessa, Consola\u00e7\u00e3o",
+    "price": 918000,
+    "type": "Penthouse",
+    "bedrooms": 4,
+    "commute_mins": 14,
+    "match_score": 67,
+    "tags": [
+      "Above budget",
+      "Schools",
+      "Parking",
+      "Views"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola Eleva",
+      "type": "primary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Tatuap\u00e9",
+      "walk_mins": 10
+    },
+    "parking": "street",
+    "garden_sqm": 100,
+    "build_year": 2000,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BR-141",
+    "region": "br",
+    "address": "52 Mill Avenida, Consola\u00e7\u00e3o",
+    "price": 1308000,
+    "type": "Casa de praia",
+    "bedrooms": 4,
+    "commute_mins": 18,
+    "match_score": 88,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Gated",
+      "Architect-designed"
+    ],
+    "school_rating": "Regular",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola M\u00f3bile",
+      "type": "primary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Faria Lima",
+      "walk_mins": 9
+    },
+    "parking": "garage",
+    "garden_sqm": 400,
+    "build_year": 2020,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BR-142",
+    "region": "br",
+    "address": "86 Harbour Travessa, Laranjeiras",
+    "price": 386000,
+    "type": "1 quarto",
+    "bedrooms": 1,
+    "commute_mins": 39,
+    "match_score": 75,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "First home",
+      "Low maintenance"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Col\u00e9gio Bandeirantes",
+      "type": "secondary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Tatuap\u00e9",
+      "walk_mins": 14
+    },
+    "parking": "driveway",
+    "garden_sqm": 0,
+    "build_year": 1887,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "BR-143",
+    "region": "br",
+    "address": "89 Oak Largo, Laranjeiras",
+    "price": 424000,
+    "type": "Flat",
+    "bedrooms": 1,
+    "commute_mins": 21,
+    "match_score": 80,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "Energy efficient",
+      "Modern"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Col\u00e9gio Santo Agostinho",
+      "type": "secondary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Brooklin",
+      "walk_mins": 4
+    },
+    "parking": null,
+    "garden_sqm": 15,
+    "build_year": 2010,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BR-144",
+    "region": "br",
+    "address": "54 Church Estrada, Laranjeiras",
+    "price": 577000,
+    "type": "Garden",
+    "bedrooms": 2,
+    "commute_mins": 5,
+    "match_score": 84,
+    "tags": [
+      "Within budget",
+      "Near station",
+      "Garden",
+      "Period features"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Graded School",
+      "type": "secondary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Tatuap\u00e9",
+      "walk_mins": 15
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 40,
+    "build_year": 2016,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "BR-145",
+    "region": "br",
+    "address": "117 Victoria Estrada, Laranjeiras",
+    "price": 571000,
+    "type": "Garden",
+    "bedrooms": 2,
+    "commute_mins": 16,
+    "match_score": 78,
+    "tags": [
+      "Within budget",
+      "Parking",
+      "Near station",
+      "Garden"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Col\u00e9gio Militar",
+      "type": "secondary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Consola\u00e7\u00e3o",
+      "walk_mins": 15
+    },
+    "parking": "underground",
+    "garden_sqm": 60,
+    "build_year": 1986,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "BR-146",
+    "region": "br",
+    "address": "66 High Estrada, Laranjeiras",
+    "price": 668000,
+    "type": "Casa em condom\u00ednio",
+    "bedrooms": 3,
+    "commute_mins": 25,
+    "match_score": 67,
+    "tags": [
+      "Above budget",
+      "Renovated",
+      "Views",
+      "Garage"
+    ],
+    "school_rating": "Excelente",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Col\u00e9gio Militar",
+      "type": "secondary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Tatuap\u00e9",
+      "walk_mins": 16
+    },
+    "parking": "street",
+    "garden_sqm": 200,
+    "build_year": 1903,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "BR-147",
+    "region": "br",
+    "address": "55 Oak Viela, Laranjeiras",
+    "price": 776000,
+    "type": "Penthouse",
+    "bedrooms": 3,
+    "commute_mins": 29,
+    "match_score": 71,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Parking",
+      "Garage"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Escola M\u00f3bile",
+      "type": "primary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Botafogo",
+      "walk_mins": 8
+    },
+    "parking": null,
+    "garden_sqm": 100,
+    "build_year": 1888,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "BR-148",
+    "region": "br",
+    "address": "81 Church Pra\u00e7a, Laranjeiras",
+    "price": 939000,
+    "type": "Propriedade",
+    "bedrooms": 4,
+    "commute_mins": 14,
+    "match_score": 95,
+    "tags": [
+      "Above budget",
+      "Gated",
+      "Period features",
+      "Architect-designed"
+    ],
+    "school_rating": "Bom",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Graded School",
+      "type": "secondary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "General Os\u00f3rio",
+      "walk_mins": 17
+    },
+    "parking": null,
+    "garden_sqm": 400,
+    "build_year": 1885,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  }
+]

@@ -1,0 +1,4943 @@
+[
+  {
+    "listing_id": "NL-001",
+    "region": "nl",
+    "address": "99 Elm pad, De Pijp",
+    "price": 428000,
+    "type": "Benedenwoning",
+    "bedrooms": 2,
+    "commute_mins": 27,
+    "match_score": 85,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Modern",
+      "Low maintenance"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "De Kraanvogel",
+      "type": "primary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Haarlem",
+      "walk_mins": 16
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 15,
+    "build_year": 1887,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "NL-002",
+    "region": "nl",
+    "address": "80 Hill gracht, De Pijp",
+    "price": 403000,
+    "type": "Appartement",
+    "bedrooms": 1,
+    "commute_mins": 33,
+    "match_score": 67,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "Low maintenance",
+      "Energy efficient"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool De Pijp",
+      "type": "primary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Sloterdijk",
+      "walk_mins": 17
+    },
+    "parking": "street",
+    "garden_sqm": 10,
+    "build_year": 1962,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "NL-003",
+    "region": "nl",
+    "address": "88 Oxford plein, De Pijp",
+    "price": 497000,
+    "type": "Etagewoning",
+    "bedrooms": 3,
+    "commute_mins": 19,
+    "match_score": 67,
+    "tags": [
+      "Within budget",
+      "Quiet street",
+      "Period features",
+      "Character"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coornhert Lyceum",
+      "type": "secondary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Haarlem",
+      "walk_mins": 11
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 20,
+    "build_year": 1995,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "NL-004",
+    "region": "nl",
+    "address": "56 Station steeg, De Pijp",
+    "price": 569000,
+    "type": "Hoekwoning",
+    "bedrooms": 3,
+    "commute_mins": 29,
+    "match_score": 70,
+    "tags": [
+      "Within budget",
+      "Parking",
+      "Period features",
+      "Quiet street"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool Jordaan",
+      "type": "primary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Amsterdam Centraal",
+      "walk_mins": 4
+    },
+    "parking": null,
+    "garden_sqm": 80,
+    "build_year": 1927,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "NL-005",
+    "region": "nl",
+    "address": "48 Valley weg, De Pijp",
+    "price": 643000,
+    "type": "Twee-onder-een-kap",
+    "bedrooms": 4,
+    "commute_mins": 50,
+    "match_score": 91,
+    "tags": [
+      "Above budget",
+      "Renovated",
+      "Garage",
+      "Garden"
+    ],
+    "school_rating": "Voldoende",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool De Pijp",
+      "type": "primary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Sloterdijk",
+      "walk_mins": 4
+    },
+    "parking": "underground",
+    "garden_sqm": 100,
+    "build_year": 1982,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "NL-006",
+    "region": "nl",
+    "address": "70 Cambridge laan, De Pijp",
+    "price": 727000,
+    "type": "Herenhuis",
+    "bedrooms": 3,
+    "commute_mins": 35,
+    "match_score": 68,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Renovated",
+      "Parking"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "International School",
+      "type": "secondary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Amstel",
+      "walk_mins": 6
+    },
+    "parking": "underground",
+    "garden_sqm": 200,
+    "build_year": 1903,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "NL-007",
+    "region": "nl",
+    "address": "10 Oak dreef, De Pijp",
+    "price": 944000,
+    "type": "Villa",
+    "bedrooms": 4,
+    "commute_mins": 27,
+    "match_score": 65,
+    "tags": [
+      "Above budget",
+      "Gated",
+      "Period features",
+      "Pool"
+    ],
+    "school_rating": "Voldoende",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Utrechts Stedelijk Gymnasium",
+      "type": "secondary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Amsterdam Zuid",
+      "walk_mins": 10
+    },
+    "parking": "driveway",
+    "garden_sqm": 600,
+    "build_year": 1917,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "NL-008",
+    "region": "nl",
+    "address": "86 High straat, Jordaan",
+    "price": 392000,
+    "type": "Appartement",
+    "bedrooms": 2,
+    "commute_mins": 18,
+    "match_score": 95,
+    "tags": [
+      "Within budget",
+      "First home",
+      "Modern",
+      "Compact"
+    ],
+    "school_rating": "Voldoende",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Montessori Lyceum",
+      "type": "secondary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Amsterdam Zuid",
+      "walk_mins": 11
+    },
+    "parking": null,
+    "garden_sqm": 0,
+    "build_year": 2000,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "NL-009",
+    "region": "nl",
+    "address": "76 Church plein, Jordaan",
+    "price": 469000,
+    "type": "Studio",
+    "bedrooms": 1,
+    "commute_mins": 29,
+    "match_score": 92,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Low maintenance",
+      "Modern"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool Jordaan",
+      "type": "primary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Amsterdam Zuid",
+      "walk_mins": 8
+    },
+    "parking": "garage",
+    "garden_sqm": 0,
+    "build_year": 1903,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "NL-010",
+    "region": "nl",
+    "address": "55 Kings weg, Jordaan",
+    "price": 607000,
+    "type": "Tussenwoning",
+    "bedrooms": 2,
+    "commute_mins": 47,
+    "match_score": 72,
+    "tags": [
+      "Within budget",
+      "Garden",
+      "Parking",
+      "Character"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "International School",
+      "type": "secondary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Sloterdijk",
+      "walk_mins": 9
+    },
+    "parking": "underground",
+    "garden_sqm": 80,
+    "build_year": 1967,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 1",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "NL-011",
+    "region": "nl",
+    "address": "102 Oak singel, Jordaan",
+    "price": 649000,
+    "type": "Tussenwoning",
+    "bedrooms": 3,
+    "commute_mins": 40,
+    "match_score": 98,
+    "tags": [
+      "Within budget",
+      "Character",
+      "Parking",
+      "Garden"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Berlage Lyceum",
+      "type": "secondary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Leiden",
+      "walk_mins": 3
+    },
+    "parking": "garage",
+    "garden_sqm": 40,
+    "build_year": 1950,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "NL-012",
+    "region": "nl",
+    "address": "105 Oak singel, Jordaan",
+    "price": 748000,
+    "type": "Penthouse",
+    "bedrooms": 4,
+    "commute_mins": 21,
+    "match_score": 86,
+    "tags": [
+      "Above budget",
+      "Schools",
+      "Quiet street",
+      "Garage"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Berlage Lyceum",
+      "type": "secondary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Amstel",
+      "walk_mins": 11
+    },
+    "parking": null,
+    "garden_sqm": 150,
+    "build_year": 1985,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "NL-013",
+    "region": "nl",
+    "address": "120 Bay dreef, Jordaan",
+    "price": 792000,
+    "type": "Penthouse",
+    "bedrooms": 3,
+    "commute_mins": 21,
+    "match_score": 76,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Parking",
+      "Quiet street"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Montessori Lyceum",
+      "type": "secondary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Sloterdijk",
+      "walk_mins": 5
+    },
+    "parking": "street",
+    "garden_sqm": 150,
+    "build_year": 2016,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "NL-014",
+    "region": "nl",
+    "address": "101 Mill singel, Jordaan",
+    "price": 1106000,
+    "type": "Villa",
+    "bedrooms": 4,
+    "commute_mins": 30,
+    "match_score": 93,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Pool",
+      "Views"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coornhert Lyceum",
+      "type": "secondary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Eindhoven",
+      "walk_mins": 15
+    },
+    "parking": null,
+    "garden_sqm": 250,
+    "build_year": 1910,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 1",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "NL-015",
+    "region": "nl",
+    "address": "21 River dreef, Jordaan",
+    "price": 1225000,
+    "type": "Woonboerderij",
+    "bedrooms": 5,
+    "commute_mins": 43,
+    "match_score": 83,
+    "tags": [
+      "Above budget",
+      "Pool",
+      "Architect-designed",
+      "Garden"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Montessori Lyceum",
+      "type": "secondary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Leiden",
+      "walk_mins": 16
+    },
+    "parking": "street",
+    "garden_sqm": 600,
+    "build_year": 1896,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 1",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "NL-016",
+    "region": "nl",
+    "address": "58 Station weg, Amsterdam-Zuid",
+    "price": 460000,
+    "type": "Bovenwoning",
+    "bedrooms": 2,
+    "commute_mins": 17,
+    "match_score": 88,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "First home",
+      "Modern"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Utrechts Stedelijk Gymnasium",
+      "type": "secondary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Utrecht Centraal",
+      "walk_mins": 15
+    },
+    "parking": "driveway",
+    "garden_sqm": 10,
+    "build_year": 1918,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "NL-017",
+    "region": "nl",
+    "address": "114 Meadow weg, Amsterdam-Zuid",
+    "price": 520000,
+    "type": "Appartement",
+    "bedrooms": 1,
+    "commute_mins": 31,
+    "match_score": 82,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "First home",
+      "Compact"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Berlage Lyceum",
+      "type": "secondary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Rotterdam Centraal",
+      "walk_mins": 12
+    },
+    "parking": "underground",
+    "garden_sqm": 0,
+    "build_year": 1937,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "NL-018",
+    "region": "nl",
+    "address": "12 River gracht, Amsterdam-Zuid",
+    "price": 669000,
+    "type": "Tussenwoning",
+    "bedrooms": 2,
+    "commute_mins": 48,
+    "match_score": 98,
+    "tags": [
+      "Within budget",
+      "Garden",
+      "Parking",
+      "Near station"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "De Kraanvogel",
+      "type": "primary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Eindhoven",
+      "walk_mins": 12
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 80,
+    "build_year": 1907,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "NL-019",
+    "region": "nl",
+    "address": "28 Hill kade, Amsterdam-Zuid",
+    "price": 718000,
+    "type": "Maisonnette",
+    "bedrooms": 3,
+    "commute_mins": 38,
+    "match_score": 98,
+    "tags": [
+      "Within budget",
+      "Quiet street",
+      "Period features",
+      "Near station"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool Jordaan",
+      "type": "primary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Haarlem",
+      "walk_mins": 14
+    },
+    "parking": "street",
+    "garden_sqm": 60,
+    "build_year": 1930,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "NL-020",
+    "region": "nl",
+    "address": "71 Park pad, Amsterdam-Zuid",
+    "price": 872000,
+    "type": "Twee-onder-een-kap",
+    "bedrooms": 3,
+    "commute_mins": 12,
+    "match_score": 97,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Garden",
+      "Parking"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool De Pijp",
+      "type": "primary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Eindhoven",
+      "walk_mins": 3
+    },
+    "parking": "street",
+    "garden_sqm": 150,
+    "build_year": 1881,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "NL-021",
+    "region": "nl",
+    "address": "10 Oxford gracht, Amsterdam-Zuid",
+    "price": 933000,
+    "type": "Penthouse",
+    "bedrooms": 3,
+    "commute_mins": 24,
+    "match_score": 88,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Renovated",
+      "Parking"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Utrechts Stedelijk Gymnasium",
+      "type": "secondary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Amstel",
+      "walk_mins": 5
+    },
+    "parking": "street",
+    "garden_sqm": 150,
+    "build_year": 1906,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "NL-022",
+    "region": "nl",
+    "address": "76 Oxford steeg, Amsterdam-Zuid",
+    "price": 1089000,
+    "type": "Villa",
+    "bedrooms": 5,
+    "commute_mins": 21,
+    "match_score": 84,
+    "tags": [
+      "Above budget",
+      "Gated",
+      "Pool",
+      "Garden"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "International School",
+      "type": "secondary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Amsterdam Centraal",
+      "walk_mins": 3
+    },
+    "parking": "underground",
+    "garden_sqm": 250,
+    "build_year": 1998,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "NL-023",
+    "region": "nl",
+    "address": "97 High straat, Amsterdam-Oost",
+    "price": 317000,
+    "type": "Studio",
+    "bedrooms": 1,
+    "commute_mins": 19,
+    "match_score": 84,
+    "tags": [
+      "Within budget",
+      "First home",
+      "Energy efficient",
+      "Modern"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "International School",
+      "type": "secondary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Leiden",
+      "walk_mins": 8
+    },
+    "parking": "driveway",
+    "garden_sqm": 15,
+    "build_year": 1957,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "NL-024",
+    "region": "nl",
+    "address": "118 Hill gracht, Amsterdam-Oost",
+    "price": 363000,
+    "type": "Benedenwoning",
+    "bedrooms": 2,
+    "commute_mins": 37,
+    "match_score": 73,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "Low maintenance",
+      "Energy efficient"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool Jordaan",
+      "type": "primary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Amsterdam Centraal",
+      "walk_mins": 6
+    },
+    "parking": "driveway",
+    "garden_sqm": 10,
+    "build_year": 1891,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "NL-025",
+    "region": "nl",
+    "address": "59 River dreef, Amsterdam-Oost",
+    "price": 454000,
+    "type": "Hoekwoning",
+    "bedrooms": 3,
+    "commute_mins": 33,
+    "match_score": 81,
+    "tags": [
+      "Within budget",
+      "Near station",
+      "Garden",
+      "Character"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Berlage Lyceum",
+      "type": "secondary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Leiden",
+      "walk_mins": 9
+    },
+    "parking": "garage",
+    "garden_sqm": 80,
+    "build_year": 1884,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "NL-026",
+    "region": "nl",
+    "address": "62 Queens pad, Amsterdam-Oost",
+    "price": 500000,
+    "type": "Maisonnette",
+    "bedrooms": 2,
+    "commute_mins": 29,
+    "match_score": 93,
+    "tags": [
+      "Within budget",
+      "Parking",
+      "Quiet street",
+      "Near station"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Montessori Lyceum",
+      "type": "secondary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Utrecht Centraal",
+      "walk_mins": 6
+    },
+    "parking": "garage",
+    "garden_sqm": 40,
+    "build_year": 1946,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 2",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "NL-027",
+    "region": "nl",
+    "address": "26 Queens kade, Amsterdam-Oost",
+    "price": 593000,
+    "type": "Vrijstaand",
+    "bedrooms": 4,
+    "commute_mins": 47,
+    "match_score": 78,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Garage",
+      "Quiet street"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Berlage Lyceum",
+      "type": "secondary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Den Haag Centraal",
+      "walk_mins": 15
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 60,
+    "build_year": 1950,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "NL-028",
+    "region": "nl",
+    "address": "72 Oxford gracht, Amsterdam-Oost",
+    "price": 610000,
+    "type": "Herenhuis",
+    "bedrooms": 3,
+    "commute_mins": 21,
+    "match_score": 81,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Parking",
+      "Schools"
+    ],
+    "school_rating": "Voldoende",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Montessori Lyceum",
+      "type": "secondary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Amsterdam Zuid",
+      "walk_mins": 15
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 60,
+    "build_year": 1904,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "NL-029",
+    "region": "nl",
+    "address": "63 Harbour singel, Amsterdam-Oost",
+    "price": 849000,
+    "type": "Landhuis",
+    "bedrooms": 4,
+    "commute_mins": 44,
+    "match_score": 92,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Pool",
+      "Gated"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "International School",
+      "type": "secondary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Eindhoven",
+      "walk_mins": 6
+    },
+    "parking": "garage",
+    "garden_sqm": 250,
+    "build_year": 2001,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "NL-030",
+    "region": "nl",
+    "address": "110 High weg, Amsterdam-Noord",
+    "price": 275000,
+    "type": "Studio",
+    "bedrooms": 1,
+    "commute_mins": 36,
+    "match_score": 77,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "Compact",
+      "Modern"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coornhert Lyceum",
+      "type": "secondary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Sloterdijk",
+      "walk_mins": 14
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 10,
+    "build_year": 1883,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 1",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "NL-031",
+    "region": "nl",
+    "address": "80 Church weg, Amsterdam-Noord",
+    "price": 293000,
+    "type": "Appartement",
+    "bedrooms": 1,
+    "commute_mins": 19,
+    "match_score": 81,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "First home",
+      "Compact"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool De Pijp",
+      "type": "primary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Rotterdam Centraal",
+      "walk_mins": 3
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 0,
+    "build_year": 1883,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "NL-032",
+    "region": "nl",
+    "address": "50 Park dreef, Amsterdam-Noord",
+    "price": 417000,
+    "type": "Tussenwoning",
+    "bedrooms": 3,
+    "commute_mins": 24,
+    "match_score": 67,
+    "tags": [
+      "Within budget",
+      "Quiet street",
+      "Garden",
+      "Period features"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool De Pijp",
+      "type": "primary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Rotterdam Centraal",
+      "walk_mins": 10
+    },
+    "parking": "underground",
+    "garden_sqm": 80,
+    "build_year": 1980,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "NL-033",
+    "region": "nl",
+    "address": "14 Cambridge plein, Amsterdam-Noord",
+    "price": 426000,
+    "type": "Etagewoning",
+    "bedrooms": 3,
+    "commute_mins": 48,
+    "match_score": 93,
+    "tags": [
+      "Quiet street",
+      "Near station",
+      "Period features"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Montessori Lyceum",
+      "type": "secondary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Amsterdam Centraal",
+      "walk_mins": 15
+    },
+    "parking": "street",
+    "garden_sqm": 60,
+    "build_year": 1920,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 1",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "NL-034",
+    "region": "nl",
+    "address": "87 River steeg, Amsterdam-Noord",
+    "price": 472000,
+    "type": "Herenhuis",
+    "bedrooms": 4,
+    "commute_mins": 18,
+    "match_score": 77,
+    "tags": [
+      "Above budget",
+      "Quiet street",
+      "Garage",
+      "Schools"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Montessori Lyceum",
+      "type": "secondary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Den Haag Centraal",
+      "walk_mins": 16
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 60,
+    "build_year": 1976,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 2",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "NL-035",
+    "region": "nl",
+    "address": "95 Hill plein, Amsterdam-Noord",
+    "price": 553000,
+    "type": "Twee-onder-een-kap",
+    "bedrooms": 4,
+    "commute_mins": 8,
+    "match_score": 93,
+    "tags": [
+      "Above budget",
+      "Schools",
+      "Renovated",
+      "Views"
+    ],
+    "school_rating": "Voldoende",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Montessori Lyceum",
+      "type": "secondary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Den Haag Centraal",
+      "walk_mins": 7
+    },
+    "parking": "underground",
+    "garden_sqm": 200,
+    "build_year": 1979,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 2",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "NL-036",
+    "region": "nl",
+    "address": "31 River dreef, Amsterdam-Noord",
+    "price": 726000,
+    "type": "Landhuis",
+    "bedrooms": 5,
+    "commute_mins": 45,
+    "match_score": 75,
+    "tags": [
+      "Above budget",
+      "Gated",
+      "Views",
+      "Garden"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "International School",
+      "type": "secondary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Leiden",
+      "walk_mins": 11
+    },
+    "parking": "underground",
+    "garden_sqm": 400,
+    "build_year": 1881,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "NL-037",
+    "region": "nl",
+    "address": "119 Meadow singel, Haarlem",
+    "price": 311000,
+    "type": "Bovenwoning",
+    "bedrooms": 2,
+    "commute_mins": 33,
+    "match_score": 77,
+    "tags": [
+      "Within budget",
+      "First home",
+      "Compact",
+      "Low maintenance"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Utrechts Stedelijk Gymnasium",
+      "type": "secondary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Leiden",
+      "walk_mins": 18
+    },
+    "parking": "underground",
+    "garden_sqm": 0,
+    "build_year": 1910,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "NL-038",
+    "region": "nl",
+    "address": "108 Albert straat, Haarlem",
+    "price": 336000,
+    "type": "Appartement",
+    "bedrooms": 2,
+    "commute_mins": 34,
+    "match_score": 71,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "Compact",
+      "First home"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "International School",
+      "type": "secondary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Amsterdam Centraal",
+      "walk_mins": 5
+    },
+    "parking": "underground",
+    "garden_sqm": 15,
+    "build_year": 1916,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "NL-039",
+    "region": "nl",
+    "address": "116 High dreef, Haarlem",
+    "price": 425000,
+    "type": "Etagewoning",
+    "bedrooms": 2,
+    "commute_mins": 30,
+    "match_score": 95,
+    "tags": [
+      "Within budget",
+      "Near station",
+      "Period features",
+      "Quiet street"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "De Kraanvogel",
+      "type": "primary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Leiden",
+      "walk_mins": 11
+    },
+    "parking": null,
+    "garden_sqm": 40,
+    "build_year": 1965,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "NL-040",
+    "region": "nl",
+    "address": "76 River dreef, Haarlem",
+    "price": 483000,
+    "type": "Maisonnette",
+    "bedrooms": 2,
+    "commute_mins": 16,
+    "match_score": 95,
+    "tags": [
+      "Quiet street",
+      "Garden",
+      "Character"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "De Kraanvogel",
+      "type": "primary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Den Haag Centraal",
+      "walk_mins": 18
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 80,
+    "build_year": 1930,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "NL-041",
+    "region": "nl",
+    "address": "4 Hill singel, Haarlem",
+    "price": 536000,
+    "type": "Herenhuis",
+    "bedrooms": 4,
+    "commute_mins": 22,
+    "match_score": 95,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Garage",
+      "Parking"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "De Kraanvogel",
+      "type": "primary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Amstel",
+      "walk_mins": 13
+    },
+    "parking": "garage",
+    "garden_sqm": 100,
+    "build_year": 2000,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "NL-042",
+    "region": "nl",
+    "address": "90 Kings gracht, Haarlem",
+    "price": 613000,
+    "type": "Vrijstaand",
+    "bedrooms": 3,
+    "commute_mins": 11,
+    "match_score": 96,
+    "tags": [
+      "Above budget",
+      "Parking",
+      "Schools",
+      "Views"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "International School",
+      "type": "secondary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Sloterdijk",
+      "walk_mins": 7
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 150,
+    "build_year": 1994,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "NL-043",
+    "region": "nl",
+    "address": "57 Queens pad, Haarlem",
+    "price": 821000,
+    "type": "Villa",
+    "bedrooms": 5,
+    "commute_mins": 46,
+    "match_score": 97,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Garden",
+      "Pool"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Utrechts Stedelijk Gymnasium",
+      "type": "secondary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Amsterdam Zuid",
+      "walk_mins": 16
+    },
+    "parking": null,
+    "garden_sqm": 400,
+    "build_year": 1938,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 2",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "NL-044",
+    "region": "nl",
+    "address": "103 Kings kade, Haarlem",
+    "price": 831000,
+    "type": "Woonboerderij",
+    "bedrooms": 5,
+    "commute_mins": 21,
+    "match_score": 70,
+    "tags": [
+      "Above budget",
+      "Period features",
+      "Garden",
+      "Garage"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Montessori Lyceum",
+      "type": "secondary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Eindhoven",
+      "walk_mins": 4
+    },
+    "parking": "garage",
+    "garden_sqm": 600,
+    "build_year": 2012,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "NL-045",
+    "region": "nl",
+    "address": "16 Park plein, Utrecht Centrum",
+    "price": 334000,
+    "type": "Benedenwoning",
+    "bedrooms": 1,
+    "commute_mins": 17,
+    "match_score": 78,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Compact",
+      "Modern"
+    ],
+    "school_rating": "Voldoende",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Montessori Lyceum",
+      "type": "secondary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Amsterdam Centraal",
+      "walk_mins": 14
+    },
+    "parking": null,
+    "garden_sqm": 10,
+    "build_year": 1913,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "NL-046",
+    "region": "nl",
+    "address": "103 Harbour weg, Utrecht Centrum",
+    "price": 316000,
+    "type": "Bovenwoning",
+    "bedrooms": 1,
+    "commute_mins": 27,
+    "match_score": 78,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "Compact",
+      "First home"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool Jordaan",
+      "type": "primary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Rotterdam Centraal",
+      "walk_mins": 3
+    },
+    "parking": null,
+    "garden_sqm": 0,
+    "build_year": 1910,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 2",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "NL-047",
+    "region": "nl",
+    "address": "73 Elm gracht, Utrecht Centrum",
+    "price": 397000,
+    "type": "Maisonnette",
+    "bedrooms": 2,
+    "commute_mins": 17,
+    "match_score": 87,
+    "tags": [
+      "Within budget",
+      "Near station",
+      "Period features",
+      "Parking"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool De Pijp",
+      "type": "primary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Amstel",
+      "walk_mins": 4
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 60,
+    "build_year": 1953,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "NL-048",
+    "region": "nl",
+    "address": "56 Mill kade, Utrecht Centrum",
+    "price": 429000,
+    "type": "Etagewoning",
+    "bedrooms": 2,
+    "commute_mins": 50,
+    "match_score": 87,
+    "tags": [
+      "Within budget",
+      "Character",
+      "Garden",
+      "Parking"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Utrechts Stedelijk Gymnasium",
+      "type": "secondary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Rotterdam Centraal",
+      "walk_mins": 6
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 40,
+    "build_year": 1967,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "NL-049",
+    "region": "nl",
+    "address": "50 Albert laan, Utrecht Centrum",
+    "price": 553000,
+    "type": "Penthouse",
+    "bedrooms": 4,
+    "commute_mins": 20,
+    "match_score": 65,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Renovated",
+      "Quiet street"
+    ],
+    "school_rating": "Voldoende",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Berlage Lyceum",
+      "type": "secondary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Amstel",
+      "walk_mins": 16
+    },
+    "parking": "driveway",
+    "garden_sqm": 150,
+    "build_year": 2011,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "NL-050",
+    "region": "nl",
+    "address": "48 Hill plein, Utrecht Centrum",
+    "price": 584000,
+    "type": "Herenhuis",
+    "bedrooms": 4,
+    "commute_mins": 31,
+    "match_score": 97,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Schools",
+      "Views"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coornhert Lyceum",
+      "type": "secondary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Amsterdam Centraal",
+      "walk_mins": 13
+    },
+    "parking": null,
+    "garden_sqm": 150,
+    "build_year": 2009,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "NL-051",
+    "region": "nl",
+    "address": "109 Meadow kade, Utrecht Centrum",
+    "price": 709000,
+    "type": "Landhuis",
+    "bedrooms": 5,
+    "commute_mins": 36,
+    "match_score": 80,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Architect-designed",
+      "Garden"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coornhert Lyceum",
+      "type": "secondary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Rotterdam Centraal",
+      "walk_mins": 14
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 250,
+    "build_year": 2000,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "NL-052",
+    "region": "nl",
+    "address": "16 Albert weg, Utrecht Centrum",
+    "price": 786000,
+    "type": "Landhuis",
+    "bedrooms": 5,
+    "commute_mins": 41,
+    "match_score": 88,
+    "tags": [
+      "Above budget",
+      "Pool",
+      "Gated",
+      "Garage"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool Jordaan",
+      "type": "primary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Eindhoven",
+      "walk_mins": 6
+    },
+    "parking": "street",
+    "garden_sqm": 600,
+    "build_year": 1967,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "NL-053",
+    "region": "nl",
+    "address": "36 River laan, Utrecht Leidsche Rijn",
+    "price": 280000,
+    "type": "Appartement",
+    "bedrooms": 2,
+    "commute_mins": 14,
+    "match_score": 68,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "Low maintenance",
+      "Compact"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "De Kraanvogel",
+      "type": "primary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Utrecht Centraal",
+      "walk_mins": 15
+    },
+    "parking": "driveway",
+    "garden_sqm": 10,
+    "build_year": 1952,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "NL-054",
+    "region": "nl",
+    "address": "72 Cambridge steeg, Utrecht Leidsche Rijn",
+    "price": 286000,
+    "type": "Benedenwoning",
+    "bedrooms": 2,
+    "commute_mins": 32,
+    "match_score": 65,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "Modern",
+      "Energy efficient"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Montessori Lyceum",
+      "type": "secondary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Amsterdam Zuid",
+      "walk_mins": 9
+    },
+    "parking": "underground",
+    "garden_sqm": 15,
+    "build_year": 1903,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "NL-055",
+    "region": "nl",
+    "address": "114 Forest straat, Utrecht Leidsche Rijn",
+    "price": 405000,
+    "type": "Tussenwoning",
+    "bedrooms": 2,
+    "commute_mins": 10,
+    "match_score": 80,
+    "tags": [
+      "Within budget",
+      "Parking",
+      "Garden",
+      "Period features"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Utrechts Stedelijk Gymnasium",
+      "type": "secondary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Rotterdam Centraal",
+      "walk_mins": 13
+    },
+    "parking": "underground",
+    "garden_sqm": 40,
+    "build_year": 1987,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "NL-056",
+    "region": "nl",
+    "address": "37 Elm straat, Utrecht Leidsche Rijn",
+    "price": 438000,
+    "type": "Maisonnette",
+    "bedrooms": 2,
+    "commute_mins": 28,
+    "match_score": 77,
+    "tags": [
+      "Garden",
+      "Character",
+      "Parking"
+    ],
+    "school_rating": "Voldoende",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "International School",
+      "type": "secondary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Sloterdijk",
+      "walk_mins": 5
+    },
+    "parking": "underground",
+    "garden_sqm": 20,
+    "build_year": 1940,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "NL-057",
+    "region": "nl",
+    "address": "52 Queens gracht, Utrecht Leidsche Rijn",
+    "price": 482000,
+    "type": "Vrijstaand",
+    "bedrooms": 3,
+    "commute_mins": 38,
+    "match_score": 73,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Schools",
+      "Quiet street"
+    ],
+    "school_rating": "Voldoende",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Montessori Lyceum",
+      "type": "secondary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Amsterdam Zuid",
+      "walk_mins": 12
+    },
+    "parking": null,
+    "garden_sqm": 200,
+    "build_year": 2019,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "NL-058",
+    "region": "nl",
+    "address": "98 Forest dreef, Utrecht Leidsche Rijn",
+    "price": 542000,
+    "type": "Twee-onder-een-kap",
+    "bedrooms": 4,
+    "commute_mins": 23,
+    "match_score": 92,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Renovated",
+      "Garden"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "De Kraanvogel",
+      "type": "primary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Leiden",
+      "walk_mins": 16
+    },
+    "parking": "street",
+    "garden_sqm": 100,
+    "build_year": 1993,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "NL-059",
+    "region": "nl",
+    "address": "104 Albert plein, Utrecht Leidsche Rijn",
+    "price": 604000,
+    "type": "Woonboerderij",
+    "bedrooms": 4,
+    "commute_mins": 24,
+    "match_score": 92,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Gated",
+      "Pool"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool Jordaan",
+      "type": "primary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Amstel",
+      "walk_mins": 5
+    },
+    "parking": "driveway",
+    "garden_sqm": 150,
+    "build_year": 1916,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 2",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "NL-060",
+    "region": "nl",
+    "address": "86 Queens weg, Utrecht Leidsche Rijn",
+    "price": 632000,
+    "type": "Grachtenpand",
+    "bedrooms": 5,
+    "commute_mins": 42,
+    "match_score": 89,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Architect-designed",
+      "Period features"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool Jordaan",
+      "type": "primary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Den Haag Centraal",
+      "walk_mins": 5
+    },
+    "parking": "garage",
+    "garden_sqm": 250,
+    "build_year": 1915,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "NL-061",
+    "region": "nl",
+    "address": "88 Harbour plein, Amstelveen",
+    "price": 347000,
+    "type": "Studio",
+    "bedrooms": 2,
+    "commute_mins": 18,
+    "match_score": 90,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Low maintenance",
+      "Compact"
+    ],
+    "school_rating": "Voldoende",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool Jordaan",
+      "type": "primary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Eindhoven",
+      "walk_mins": 13
+    },
+    "parking": "underground",
+    "garden_sqm": 10,
+    "build_year": 1975,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "NL-062",
+    "region": "nl",
+    "address": "5 Bay plein, Amstelveen",
+    "price": 398000,
+    "type": "Appartement",
+    "bedrooms": 1,
+    "commute_mins": 13,
+    "match_score": 71,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "First home",
+      "Compact"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool Jordaan",
+      "type": "primary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Eindhoven",
+      "walk_mins": 11
+    },
+    "parking": "garage",
+    "garden_sqm": 15,
+    "build_year": 1970,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "NL-063",
+    "region": "nl",
+    "address": "86 Albert straat, Amstelveen",
+    "price": 482000,
+    "type": "Tussenwoning",
+    "bedrooms": 2,
+    "commute_mins": 33,
+    "match_score": 91,
+    "tags": [
+      "Within budget",
+      "Parking",
+      "Garden",
+      "Near station"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coornhert Lyceum",
+      "type": "secondary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Eindhoven",
+      "walk_mins": 14
+    },
+    "parking": "underground",
+    "garden_sqm": 20,
+    "build_year": 1905,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "NL-064",
+    "region": "nl",
+    "address": "27 Valley gracht, Amstelveen",
+    "price": 568000,
+    "type": "Maisonnette",
+    "bedrooms": 2,
+    "commute_mins": 16,
+    "match_score": 71,
+    "tags": [
+      "Period features",
+      "Parking",
+      "Quiet street"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Montessori Lyceum",
+      "type": "secondary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Sloterdijk",
+      "walk_mins": 16
+    },
+    "parking": "garage",
+    "garden_sqm": 20,
+    "build_year": 1890,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "NL-065",
+    "region": "nl",
+    "address": "109 River weg, Amstelveen",
+    "price": 686000,
+    "type": "Penthouse",
+    "bedrooms": 4,
+    "commute_mins": 13,
+    "match_score": 66,
+    "tags": [
+      "Above budget",
+      "Schools",
+      "Views",
+      "Garage"
+    ],
+    "school_rating": "Voldoende",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool De Pijp",
+      "type": "primary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Amstel",
+      "walk_mins": 14
+    },
+    "parking": "street",
+    "garden_sqm": 60,
+    "build_year": 1969,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "NL-066",
+    "region": "nl",
+    "address": "10 Forest straat, Amstelveen",
+    "price": 643000,
+    "type": "Vrijstaand",
+    "bedrooms": 4,
+    "commute_mins": 7,
+    "match_score": 74,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Renovated",
+      "Garage"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coornhert Lyceum",
+      "type": "secondary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Amsterdam Centraal",
+      "walk_mins": 18
+    },
+    "parking": null,
+    "garden_sqm": 60,
+    "build_year": 1982,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "NL-067",
+    "region": "nl",
+    "address": "23 Bay singel, Amstelveen",
+    "price": 833000,
+    "type": "Grachtenpand",
+    "bedrooms": 5,
+    "commute_mins": 20,
+    "match_score": 91,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Period features",
+      "Garage"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Montessori Lyceum",
+      "type": "secondary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Amsterdam Centraal",
+      "walk_mins": 10
+    },
+    "parking": "garage",
+    "garden_sqm": 150,
+    "build_year": 1891,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "NL-068",
+    "region": "nl",
+    "address": "52 Elm dreef, Amstelveen",
+    "price": 935000,
+    "type": "Woonboerderij",
+    "bedrooms": 5,
+    "commute_mins": 14,
+    "match_score": 74,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Garage",
+      "Pool"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coornhert Lyceum",
+      "type": "secondary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Eindhoven",
+      "walk_mins": 13
+    },
+    "parking": "underground",
+    "garden_sqm": 250,
+    "build_year": 1960,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "NL-069",
+    "region": "nl",
+    "address": "47 Meadow gracht, Leiden",
+    "price": 316000,
+    "type": "Studio",
+    "bedrooms": 2,
+    "commute_mins": 25,
+    "match_score": 79,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "First home",
+      "Low maintenance"
+    ],
+    "school_rating": "Voldoende",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "De Kraanvogel",
+      "type": "primary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Amsterdam Zuid",
+      "walk_mins": 8
+    },
+    "parking": "street",
+    "garden_sqm": 15,
+    "build_year": 1884,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "NL-070",
+    "region": "nl",
+    "address": "23 Queens singel, Leiden",
+    "price": 295000,
+    "type": "Benedenwoning",
+    "bedrooms": 1,
+    "commute_mins": 8,
+    "match_score": 91,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "Compact",
+      "Modern"
+    ],
+    "school_rating": "Voldoende",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "De Kraanvogel",
+      "type": "primary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Sloterdijk",
+      "walk_mins": 9
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 0,
+    "build_year": 1965,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "NL-071",
+    "region": "nl",
+    "address": "93 Kings gracht, Leiden",
+    "price": 367000,
+    "type": "Tussenwoning",
+    "bedrooms": 2,
+    "commute_mins": 50,
+    "match_score": 91,
+    "tags": [
+      "Within budget",
+      "Garden",
+      "Near station",
+      "Parking"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coornhert Lyceum",
+      "type": "secondary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Amstel",
+      "walk_mins": 13
+    },
+    "parking": "street",
+    "garden_sqm": 60,
+    "build_year": 1881,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 1",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "NL-072",
+    "region": "nl",
+    "address": "57 Station straat, Leiden",
+    "price": 432000,
+    "type": "Hoekwoning",
+    "bedrooms": 2,
+    "commute_mins": 12,
+    "match_score": 76,
+    "tags": [
+      "Period features",
+      "Garden",
+      "Parking"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool Jordaan",
+      "type": "primary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Leiden",
+      "walk_mins": 17
+    },
+    "parking": "underground",
+    "garden_sqm": 80,
+    "build_year": 1923,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "NL-073",
+    "region": "nl",
+    "address": "4 Elm laan, Leiden",
+    "price": 552000,
+    "type": "Penthouse",
+    "bedrooms": 4,
+    "commute_mins": 38,
+    "match_score": 87,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Garden",
+      "Renovated"
+    ],
+    "school_rating": "Voldoende",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool De Pijp",
+      "type": "primary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Eindhoven",
+      "walk_mins": 17
+    },
+    "parking": "driveway",
+    "garden_sqm": 100,
+    "build_year": 1901,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "NL-074",
+    "region": "nl",
+    "address": "74 Cambridge gracht, Leiden",
+    "price": 511000,
+    "type": "Vrijstaand",
+    "bedrooms": 4,
+    "commute_mins": 46,
+    "match_score": 94,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Schools",
+      "Garage"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "De Kraanvogel",
+      "type": "primary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Amsterdam Centraal",
+      "walk_mins": 12
+    },
+    "parking": "underground",
+    "garden_sqm": 100,
+    "build_year": 2007,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "NL-075",
+    "region": "nl",
+    "address": "101 Station laan, Leiden",
+    "price": 701000,
+    "type": "Woonboerderij",
+    "bedrooms": 5,
+    "commute_mins": 32,
+    "match_score": 92,
+    "tags": [
+      "Above budget",
+      "Period features",
+      "Architect-designed",
+      "Garage"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Montessori Lyceum",
+      "type": "secondary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Utrecht Centraal",
+      "walk_mins": 6
+    },
+    "parking": null,
+    "garden_sqm": 600,
+    "build_year": 1910,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "NL-076",
+    "region": "nl",
+    "address": "60 River dreef, Leiden",
+    "price": 739000,
+    "type": "Villa",
+    "bedrooms": 4,
+    "commute_mins": 46,
+    "match_score": 68,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Pool",
+      "Architect-designed"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "De Kraanvogel",
+      "type": "primary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Amsterdam Centraal",
+      "walk_mins": 9
+    },
+    "parking": "driveway",
+    "garden_sqm": 600,
+    "build_year": 1998,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "NL-077",
+    "region": "nl",
+    "address": "20 Cambridge straat, Zaandam",
+    "price": 278000,
+    "type": "Appartement",
+    "bedrooms": 1,
+    "commute_mins": 24,
+    "match_score": 72,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "Modern",
+      "Energy efficient"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool Jordaan",
+      "type": "primary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Amsterdam Centraal",
+      "walk_mins": 17
+    },
+    "parking": "driveway",
+    "garden_sqm": 10,
+    "build_year": 1982,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "NL-078",
+    "region": "nl",
+    "address": "71 Station weg, Zaandam",
+    "price": 286000,
+    "type": "Bovenwoning",
+    "bedrooms": 2,
+    "commute_mins": 27,
+    "match_score": 96,
+    "tags": [
+      "Within budget",
+      "First home",
+      "Energy efficient",
+      "Modern"
+    ],
+    "school_rating": "Voldoende",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool De Pijp",
+      "type": "primary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Den Haag Centraal",
+      "walk_mins": 11
+    },
+    "parking": "garage",
+    "garden_sqm": 15,
+    "build_year": 1947,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 1",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "NL-079",
+    "region": "nl",
+    "address": "8 Queens singel, Zaandam",
+    "price": 351000,
+    "type": "Hoekwoning",
+    "bedrooms": 3,
+    "commute_mins": 39,
+    "match_score": 92,
+    "tags": [
+      "Within budget",
+      "Garden",
+      "Parking",
+      "Character"
+    ],
+    "school_rating": "Voldoende",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "International School",
+      "type": "secondary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Rotterdam Centraal",
+      "walk_mins": 18
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 20,
+    "build_year": 1911,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "NL-080",
+    "region": "nl",
+    "address": "66 Cambridge dreef, Zaandam",
+    "price": 348000,
+    "type": "Tussenwoning",
+    "bedrooms": 2,
+    "commute_mins": 20,
+    "match_score": 79,
+    "tags": [
+      "Within budget",
+      "Quiet street",
+      "Period features",
+      "Parking"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Berlage Lyceum",
+      "type": "secondary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Haarlem",
+      "walk_mins": 10
+    },
+    "parking": "driveway",
+    "garden_sqm": 60,
+    "build_year": 1964,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "NL-081",
+    "region": "nl",
+    "address": "58 Meadow gracht, Zaandam",
+    "price": 422000,
+    "type": "Herenhuis",
+    "bedrooms": 4,
+    "commute_mins": 12,
+    "match_score": 75,
+    "tags": [
+      "Above budget",
+      "Quiet street",
+      "Views",
+      "Renovated"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Montessori Lyceum",
+      "type": "secondary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Amstel",
+      "walk_mins": 15
+    },
+    "parking": "street",
+    "garden_sqm": 150,
+    "build_year": 1936,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "NL-082",
+    "region": "nl",
+    "address": "27 Mill laan, Zaandam",
+    "price": 476000,
+    "type": "Herenhuis",
+    "bedrooms": 4,
+    "commute_mins": 28,
+    "match_score": 84,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Renovated",
+      "Schools"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Berlage Lyceum",
+      "type": "secondary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Rotterdam Centraal",
+      "walk_mins": 18
+    },
+    "parking": "driveway",
+    "garden_sqm": 200,
+    "build_year": 1961,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "NL-083",
+    "region": "nl",
+    "address": "58 Bay plein, Zaandam",
+    "price": 608000,
+    "type": "Villa",
+    "bedrooms": 5,
+    "commute_mins": 7,
+    "match_score": 76,
+    "tags": [
+      "Above budget",
+      "Period features",
+      "Views",
+      "Gated"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Montessori Lyceum",
+      "type": "secondary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Eindhoven",
+      "walk_mins": 4
+    },
+    "parking": "driveway",
+    "garden_sqm": 400,
+    "build_year": 1930,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 2",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "NL-084",
+    "region": "nl",
+    "address": "110 Meadow dreef, Hilversum",
+    "price": 354000,
+    "type": "Studio",
+    "bedrooms": 1,
+    "commute_mins": 30,
+    "match_score": 95,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "First home",
+      "Modern"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coornhert Lyceum",
+      "type": "secondary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Haarlem",
+      "walk_mins": 11
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 0,
+    "build_year": 1929,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "NL-085",
+    "region": "nl",
+    "address": "42 Elm dreef, Hilversum",
+    "price": 348000,
+    "type": "Appartement",
+    "bedrooms": 1,
+    "commute_mins": 18,
+    "match_score": 77,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Modern",
+      "Compact"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Montessori Lyceum",
+      "type": "secondary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Sloterdijk",
+      "walk_mins": 14
+    },
+    "parking": "garage",
+    "garden_sqm": 10,
+    "build_year": 1974,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "NL-086",
+    "region": "nl",
+    "address": "102 Forest singel, Hilversum",
+    "price": 510000,
+    "type": "Etagewoning",
+    "bedrooms": 2,
+    "commute_mins": 24,
+    "match_score": 75,
+    "tags": [
+      "Within budget",
+      "Parking",
+      "Garden",
+      "Near station"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Utrechts Stedelijk Gymnasium",
+      "type": "secondary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Rotterdam Centraal",
+      "walk_mins": 16
+    },
+    "parking": "underground",
+    "garden_sqm": 40,
+    "build_year": 1943,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "NL-087",
+    "region": "nl",
+    "address": "119 Hill steeg, Hilversum",
+    "price": 506000,
+    "type": "Tussenwoning",
+    "bedrooms": 2,
+    "commute_mins": 22,
+    "match_score": 69,
+    "tags": [
+      "Within budget",
+      "Character",
+      "Period features",
+      "Garden"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool Jordaan",
+      "type": "primary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Den Haag Centraal",
+      "walk_mins": 13
+    },
+    "parking": "garage",
+    "garden_sqm": 80,
+    "build_year": 1971,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "NL-088",
+    "region": "nl",
+    "address": "33 Hill laan, Hilversum",
+    "price": 607000,
+    "type": "Vrijstaand",
+    "bedrooms": 3,
+    "commute_mins": 15,
+    "match_score": 86,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Schools",
+      "Garden"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Montessori Lyceum",
+      "type": "secondary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Leiden",
+      "walk_mins": 18
+    },
+    "parking": null,
+    "garden_sqm": 150,
+    "build_year": 1929,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "NL-089",
+    "region": "nl",
+    "address": "91 Park plein, Hilversum",
+    "price": 639000,
+    "type": "Vrijstaand",
+    "bedrooms": 3,
+    "commute_mins": 32,
+    "match_score": 84,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Quiet street",
+      "Garden"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Utrechts Stedelijk Gymnasium",
+      "type": "secondary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Amstel",
+      "walk_mins": 17
+    },
+    "parking": "street",
+    "garden_sqm": 100,
+    "build_year": 1923,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "NL-090",
+    "region": "nl",
+    "address": "110 Bay weg, Hilversum",
+    "price": 862000,
+    "type": "Villa",
+    "bedrooms": 4,
+    "commute_mins": 23,
+    "match_score": 85,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Period features",
+      "Views"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool De Pijp",
+      "type": "primary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Leiden",
+      "walk_mins": 5
+    },
+    "parking": null,
+    "garden_sqm": 400,
+    "build_year": 1910,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "NL-091",
+    "region": "nl",
+    "address": "32 Harbour singel, Hilversum",
+    "price": 897000,
+    "type": "Villa",
+    "bedrooms": 5,
+    "commute_mins": 32,
+    "match_score": 85,
+    "tags": [
+      "Above budget",
+      "Period features",
+      "Garden",
+      "Gated"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool Jordaan",
+      "type": "primary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Den Haag Centraal",
+      "walk_mins": 12
+    },
+    "parking": null,
+    "garden_sqm": 150,
+    "build_year": 1986,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "NL-092",
+    "region": "nl",
+    "address": "38 Valley weg, Den Haag Centrum",
+    "price": 315000,
+    "type": "Benedenwoning",
+    "bedrooms": 1,
+    "commute_mins": 11,
+    "match_score": 81,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "First home",
+      "Compact"
+    ],
+    "school_rating": "Voldoende",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool De Pijp",
+      "type": "primary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Haarlem",
+      "walk_mins": 13
+    },
+    "parking": null,
+    "garden_sqm": 10,
+    "build_year": 1912,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "NL-093",
+    "region": "nl",
+    "address": "61 Oak singel, Den Haag Centrum",
+    "price": 283000,
+    "type": "Studio",
+    "bedrooms": 2,
+    "commute_mins": 5,
+    "match_score": 84,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "First home",
+      "Modern"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Montessori Lyceum",
+      "type": "secondary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Rotterdam Centraal",
+      "walk_mins": 11
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 15,
+    "build_year": 1930,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "NL-094",
+    "region": "nl",
+    "address": "31 Elm gracht, Den Haag Centrum",
+    "price": 397000,
+    "type": "Etagewoning",
+    "bedrooms": 3,
+    "commute_mins": 39,
+    "match_score": 88,
+    "tags": [
+      "Within budget",
+      "Garden",
+      "Period features",
+      "Character"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "De Kraanvogel",
+      "type": "primary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Eindhoven",
+      "walk_mins": 5
+    },
+    "parking": null,
+    "garden_sqm": 60,
+    "build_year": 2006,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "NL-095",
+    "region": "nl",
+    "address": "29 Station pad, Den Haag Centrum",
+    "price": 429000,
+    "type": "Hoekwoning",
+    "bedrooms": 3,
+    "commute_mins": 27,
+    "match_score": 75,
+    "tags": [
+      "Quiet street",
+      "Parking",
+      "Period features"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coornhert Lyceum",
+      "type": "secondary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Amsterdam Zuid",
+      "walk_mins": 9
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 40,
+    "build_year": 1928,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "NL-096",
+    "region": "nl",
+    "address": "106 Bay laan, Den Haag Centrum",
+    "price": 527000,
+    "type": "Penthouse",
+    "bedrooms": 4,
+    "commute_mins": 22,
+    "match_score": 76,
+    "tags": [
+      "Above budget",
+      "Renovated",
+      "Views",
+      "Parking"
+    ],
+    "school_rating": "Voldoende",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Montessori Lyceum",
+      "type": "secondary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Haarlem",
+      "walk_mins": 17
+    },
+    "parking": null,
+    "garden_sqm": 100,
+    "build_year": 1928,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "NL-097",
+    "region": "nl",
+    "address": "49 Bay pad, Den Haag Centrum",
+    "price": 542000,
+    "type": "Vrijstaand",
+    "bedrooms": 4,
+    "commute_mins": 36,
+    "match_score": 91,
+    "tags": [
+      "Above budget",
+      "Quiet street",
+      "Garage",
+      "Renovated"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "De Kraanvogel",
+      "type": "primary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Rotterdam Centraal",
+      "walk_mins": 12
+    },
+    "parking": null,
+    "garden_sqm": 150,
+    "build_year": 1940,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "NL-098",
+    "region": "nl",
+    "address": "45 Station kade, Den Haag Centrum",
+    "price": 741000,
+    "type": "Landhuis",
+    "bedrooms": 5,
+    "commute_mins": 22,
+    "match_score": 91,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Garden",
+      "Garage"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Montessori Lyceum",
+      "type": "secondary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Utrecht Centraal",
+      "walk_mins": 13
+    },
+    "parking": "underground",
+    "garden_sqm": 150,
+    "build_year": 1970,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "NL-099",
+    "region": "nl",
+    "address": "19 Queens gracht, Rotterdam Centrum",
+    "price": 256000,
+    "type": "Benedenwoning",
+    "bedrooms": 1,
+    "commute_mins": 30,
+    "match_score": 73,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Modern",
+      "First home"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Utrechts Stedelijk Gymnasium",
+      "type": "secondary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Sloterdijk",
+      "walk_mins": 13
+    },
+    "parking": "underground",
+    "garden_sqm": 15,
+    "build_year": 2004,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 1",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "NL-100",
+    "region": "nl",
+    "address": "10 Harbour weg, Rotterdam Centrum",
+    "price": 296000,
+    "type": "Bovenwoning",
+    "bedrooms": 1,
+    "commute_mins": 38,
+    "match_score": 85,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "First home",
+      "Energy efficient"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool De Pijp",
+      "type": "primary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Eindhoven",
+      "walk_mins": 10
+    },
+    "parking": "garage",
+    "garden_sqm": 15,
+    "build_year": 1942,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "NL-101",
+    "region": "nl",
+    "address": "32 Victoria singel, Rotterdam Centrum",
+    "price": 328000,
+    "type": "Hoekwoning",
+    "bedrooms": 2,
+    "commute_mins": 15,
+    "match_score": 88,
+    "tags": [
+      "Within budget",
+      "Quiet street",
+      "Character",
+      "Garden"
+    ],
+    "school_rating": "Voldoende",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "International School",
+      "type": "secondary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Amsterdam Centraal",
+      "walk_mins": 13
+    },
+    "parking": null,
+    "garden_sqm": 40,
+    "build_year": 1889,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "NL-102",
+    "region": "nl",
+    "address": "37 Forest steeg, Rotterdam Centrum",
+    "price": 371000,
+    "type": "Maisonnette",
+    "bedrooms": 3,
+    "commute_mins": 33,
+    "match_score": 95,
+    "tags": [
+      "Within budget",
+      "Garden",
+      "Period features",
+      "Quiet street"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Berlage Lyceum",
+      "type": "secondary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Utrecht Centraal",
+      "walk_mins": 16
+    },
+    "parking": "street",
+    "garden_sqm": 40,
+    "build_year": 1912,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "NL-103",
+    "region": "nl",
+    "address": "9 Victoria straat, Rotterdam Centrum",
+    "price": 467000,
+    "type": "Penthouse",
+    "bedrooms": 3,
+    "commute_mins": 24,
+    "match_score": 72,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Garden",
+      "Views"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Montessori Lyceum",
+      "type": "secondary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Amsterdam Zuid",
+      "walk_mins": 16
+    },
+    "parking": null,
+    "garden_sqm": 200,
+    "build_year": 1940,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "NL-104",
+    "region": "nl",
+    "address": "102 Hill laan, Rotterdam Centrum",
+    "price": 510000,
+    "type": "Penthouse",
+    "bedrooms": 3,
+    "commute_mins": 14,
+    "match_score": 96,
+    "tags": [
+      "Above budget",
+      "Renovated",
+      "Views",
+      "Schools"
+    ],
+    "school_rating": "Voldoende",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Montessori Lyceum",
+      "type": "secondary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Haarlem",
+      "walk_mins": 16
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 200,
+    "build_year": 1996,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "NL-105",
+    "region": "nl",
+    "address": "65 Kings dreef, Rotterdam Centrum",
+    "price": 644000,
+    "type": "Landhuis",
+    "bedrooms": 5,
+    "commute_mins": 47,
+    "match_score": 67,
+    "tags": [
+      "Above budget",
+      "Period features",
+      "Gated",
+      "Garage"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool De Pijp",
+      "type": "primary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Utrecht Centraal",
+      "walk_mins": 5
+    },
+    "parking": "driveway",
+    "garden_sqm": 400,
+    "build_year": 1909,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "NL-106",
+    "region": "nl",
+    "address": "104 Hill plein, Rotterdam Centrum",
+    "price": 635000,
+    "type": "Woonboerderij",
+    "bedrooms": 5,
+    "commute_mins": 12,
+    "match_score": 86,
+    "tags": [
+      "Above budget",
+      "Architect-designed",
+      "Gated",
+      "Garden"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Berlage Lyceum",
+      "type": "secondary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Eindhoven",
+      "walk_mins": 12
+    },
+    "parking": "street",
+    "garden_sqm": 600,
+    "build_year": 2025,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "NL-107",
+    "region": "nl",
+    "address": "109 Harbour singel, Delft",
+    "price": 308000,
+    "type": "Bovenwoning",
+    "bedrooms": 1,
+    "commute_mins": 43,
+    "match_score": 65,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Modern",
+      "Low maintenance"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "International School",
+      "type": "secondary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Haarlem",
+      "walk_mins": 17
+    },
+    "parking": null,
+    "garden_sqm": 0,
+    "build_year": 1999,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "NL-108",
+    "region": "nl",
+    "address": "90 Hill pad, Delft",
+    "price": 312000,
+    "type": "Benedenwoning",
+    "bedrooms": 1,
+    "commute_mins": 48,
+    "match_score": 75,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "First home",
+      "Compact"
+    ],
+    "school_rating": "Voldoende",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Utrechts Stedelijk Gymnasium",
+      "type": "secondary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Rotterdam Centraal",
+      "walk_mins": 13
+    },
+    "parking": "underground",
+    "garden_sqm": 15,
+    "build_year": 1914,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "NL-109",
+    "region": "nl",
+    "address": "13 Victoria straat, Delft",
+    "price": 404000,
+    "type": "Hoekwoning",
+    "bedrooms": 3,
+    "commute_mins": 36,
+    "match_score": 92,
+    "tags": [
+      "Within budget",
+      "Period features",
+      "Garden",
+      "Near station"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool De Pijp",
+      "type": "primary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Amsterdam Zuid",
+      "walk_mins": 12
+    },
+    "parking": "garage",
+    "garden_sqm": 80,
+    "build_year": 1900,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 1",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "NL-110",
+    "region": "nl",
+    "address": "30 Park gracht, Delft",
+    "price": 459000,
+    "type": "Hoekwoning",
+    "bedrooms": 2,
+    "commute_mins": 36,
+    "match_score": 85,
+    "tags": [
+      "Garden",
+      "Near station",
+      "Quiet street"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Berlage Lyceum",
+      "type": "secondary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Leiden",
+      "walk_mins": 18
+    },
+    "parking": null,
+    "garden_sqm": 80,
+    "build_year": 1953,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "NL-111",
+    "region": "nl",
+    "address": "80 Hill steeg, Delft",
+    "price": 525000,
+    "type": "Twee-onder-een-kap",
+    "bedrooms": 4,
+    "commute_mins": 47,
+    "match_score": 74,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Garden",
+      "Garage"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coornhert Lyceum",
+      "type": "secondary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Sloterdijk",
+      "walk_mins": 9
+    },
+    "parking": "garage",
+    "garden_sqm": 200,
+    "build_year": 1921,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 1",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "NL-112",
+    "region": "nl",
+    "address": "66 Park laan, Delft",
+    "price": 531000,
+    "type": "Vrijstaand",
+    "bedrooms": 3,
+    "commute_mins": 37,
+    "match_score": 94,
+    "tags": [
+      "Above budget",
+      "Parking",
+      "Garden",
+      "Garage"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool Jordaan",
+      "type": "primary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Leiden",
+      "walk_mins": 7
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 150,
+    "build_year": 1900,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "NL-113",
+    "region": "nl",
+    "address": "12 High weg, Delft",
+    "price": 659000,
+    "type": "Grachtenpand",
+    "bedrooms": 4,
+    "commute_mins": 27,
+    "match_score": 72,
+    "tags": [
+      "Above budget",
+      "Gated",
+      "Architect-designed",
+      "Views"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool Jordaan",
+      "type": "primary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Eindhoven",
+      "walk_mins": 3
+    },
+    "parking": "driveway",
+    "garden_sqm": 400,
+    "build_year": 1946,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "NL-114",
+    "region": "nl",
+    "address": "21 Harbour singel, Eindhoven Centrum",
+    "price": 244000,
+    "type": "Appartement",
+    "bedrooms": 2,
+    "commute_mins": 20,
+    "match_score": 80,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Modern",
+      "First home"
+    ],
+    "school_rating": "Voldoende",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool Jordaan",
+      "type": "primary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Sloterdijk",
+      "walk_mins": 4
+    },
+    "parking": "driveway",
+    "garden_sqm": 0,
+    "build_year": 1931,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "NL-115",
+    "region": "nl",
+    "address": "27 Albert dreef, Eindhoven Centrum",
+    "price": 242000,
+    "type": "Studio",
+    "bedrooms": 1,
+    "commute_mins": 48,
+    "match_score": 74,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "Energy efficient",
+      "Modern"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Utrechts Stedelijk Gymnasium",
+      "type": "secondary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Sloterdijk",
+      "walk_mins": 11
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 0,
+    "build_year": 1912,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "NL-116",
+    "region": "nl",
+    "address": "44 River straat, Eindhoven Centrum",
+    "price": 326000,
+    "type": "Maisonnette",
+    "bedrooms": 2,
+    "commute_mins": 13,
+    "match_score": 85,
+    "tags": [
+      "Within budget",
+      "Character",
+      "Quiet street",
+      "Garden"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "International School",
+      "type": "secondary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Rotterdam Centraal",
+      "walk_mins": 10
+    },
+    "parking": "garage",
+    "garden_sqm": 60,
+    "build_year": 2010,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "NL-117",
+    "region": "nl",
+    "address": "5 Bay kade, Eindhoven Centrum",
+    "price": 357000,
+    "type": "Maisonnette",
+    "bedrooms": 3,
+    "commute_mins": 16,
+    "match_score": 83,
+    "tags": [
+      "Period features",
+      "Character",
+      "Quiet street"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coornhert Lyceum",
+      "type": "secondary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Eindhoven",
+      "walk_mins": 18
+    },
+    "parking": null,
+    "garden_sqm": 80,
+    "build_year": 1991,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "NL-118",
+    "region": "nl",
+    "address": "3 Station steeg, Eindhoven Centrum",
+    "price": 422000,
+    "type": "Twee-onder-een-kap",
+    "bedrooms": 4,
+    "commute_mins": 47,
+    "match_score": 73,
+    "tags": [
+      "Above budget",
+      "Schools",
+      "Renovated",
+      "Quiet street"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "De Kraanvogel",
+      "type": "primary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Rotterdam Centraal",
+      "walk_mins": 9
+    },
+    "parking": null,
+    "garden_sqm": 150,
+    "build_year": 1945,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "NL-119",
+    "region": "nl",
+    "address": "51 Cambridge weg, Eindhoven Centrum",
+    "price": 463000,
+    "type": "Herenhuis",
+    "bedrooms": 4,
+    "commute_mins": 10,
+    "match_score": 71,
+    "tags": [
+      "Above budget",
+      "Renovated",
+      "Views",
+      "Garage"
+    ],
+    "school_rating": "Voldoende",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool Jordaan",
+      "type": "primary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Amsterdam Centraal",
+      "walk_mins": 7
+    },
+    "parking": "garage",
+    "garden_sqm": 200,
+    "build_year": 1955,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "NL-120",
+    "region": "nl",
+    "address": "12 Meadow dreef, Eindhoven Centrum",
+    "price": 598000,
+    "type": "Grachtenpand",
+    "bedrooms": 4,
+    "commute_mins": 48,
+    "match_score": 81,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Pool",
+      "Period features"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coornhert Lyceum",
+      "type": "secondary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Haarlem",
+      "walk_mins": 11
+    },
+    "parking": "garage",
+    "garden_sqm": 600,
+    "build_year": 1947,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "NL-121",
+    "region": "nl",
+    "address": "116 Park straat, Groningen Centrum",
+    "price": 226000,
+    "type": "Benedenwoning",
+    "bedrooms": 2,
+    "commute_mins": 17,
+    "match_score": 78,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Compact",
+      "Modern"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool De Pijp",
+      "type": "primary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Eindhoven",
+      "walk_mins": 7
+    },
+    "parking": "street",
+    "garden_sqm": 0,
+    "build_year": 1980,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "NL-122",
+    "region": "nl",
+    "address": "3 Oak plein, Groningen Centrum",
+    "price": 212000,
+    "type": "Studio",
+    "bedrooms": 2,
+    "commute_mins": 22,
+    "match_score": 73,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Low maintenance",
+      "Modern"
+    ],
+    "school_rating": "Voldoende",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool Jordaan",
+      "type": "primary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Rotterdam Centraal",
+      "walk_mins": 6
+    },
+    "parking": "street",
+    "garden_sqm": 15,
+    "build_year": 2016,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "NL-123",
+    "region": "nl",
+    "address": "105 High dreef, Groningen Centrum",
+    "price": 295000,
+    "type": "Maisonnette",
+    "bedrooms": 3,
+    "commute_mins": 33,
+    "match_score": 73,
+    "tags": [
+      "Within budget",
+      "Parking",
+      "Near station",
+      "Quiet street"
+    ],
+    "school_rating": "Voldoende",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool Jordaan",
+      "type": "primary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Eindhoven",
+      "walk_mins": 11
+    },
+    "parking": "garage",
+    "garden_sqm": 60,
+    "build_year": 2013,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "NL-124",
+    "region": "nl",
+    "address": "113 Oxford steeg, Groningen Centrum",
+    "price": 325000,
+    "type": "Hoekwoning",
+    "bedrooms": 3,
+    "commute_mins": 5,
+    "match_score": 86,
+    "tags": [
+      "Period features",
+      "Parking",
+      "Garden"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Montessori Lyceum",
+      "type": "secondary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Den Haag Centraal",
+      "walk_mins": 18
+    },
+    "parking": "garage",
+    "garden_sqm": 40,
+    "build_year": 1897,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "NL-125",
+    "region": "nl",
+    "address": "109 Station gracht, Groningen Centrum",
+    "price": 368000,
+    "type": "Vrijstaand",
+    "bedrooms": 3,
+    "commute_mins": 9,
+    "match_score": 73,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Schools",
+      "Quiet street"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "De Kraanvogel",
+      "type": "primary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Haarlem",
+      "walk_mins": 14
+    },
+    "parking": "garage",
+    "garden_sqm": 200,
+    "build_year": 1929,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "NL-126",
+    "region": "nl",
+    "address": "11 Station weg, Groningen Centrum",
+    "price": 401000,
+    "type": "Vrijstaand",
+    "bedrooms": 4,
+    "commute_mins": 38,
+    "match_score": 98,
+    "tags": [
+      "Above budget",
+      "Quiet street",
+      "Garden",
+      "Schools"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Montessori Lyceum",
+      "type": "secondary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Den Haag Centraal",
+      "walk_mins": 3
+    },
+    "parking": "driveway",
+    "garden_sqm": 60,
+    "build_year": 1968,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "NL-127",
+    "region": "nl",
+    "address": "26 Valley straat, Groningen Centrum",
+    "price": 575000,
+    "type": "Landhuis",
+    "bedrooms": 4,
+    "commute_mins": 18,
+    "match_score": 98,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Pool",
+      "Views"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool De Pijp",
+      "type": "primary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Rotterdam Centraal",
+      "walk_mins": 14
+    },
+    "parking": null,
+    "garden_sqm": 250,
+    "build_year": 1991,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "NL-128",
+    "region": "nl",
+    "address": "42 Valley plein, Groningen Centrum",
+    "price": 630000,
+    "type": "Woonboerderij",
+    "bedrooms": 5,
+    "commute_mins": 12,
+    "match_score": 86,
+    "tags": [
+      "Above budget",
+      "Period features",
+      "Architect-designed",
+      "Gated"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "International School",
+      "type": "secondary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Amsterdam Centraal",
+      "walk_mins": 17
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 600,
+    "build_year": 1966,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "NL-129",
+    "region": "nl",
+    "address": "6 Kings kade, Muiden",
+    "price": 315000,
+    "type": "Studio",
+    "bedrooms": 1,
+    "commute_mins": 44,
+    "match_score": 82,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "Energy efficient",
+      "First home"
+    ],
+    "school_rating": "Voldoende",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coornhert Lyceum",
+      "type": "secondary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Den Haag Centraal",
+      "walk_mins": 17
+    },
+    "parking": "driveway",
+    "garden_sqm": 0,
+    "build_year": 1891,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 1",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "NL-130",
+    "region": "nl",
+    "address": "58 Forest kade, Muiden",
+    "price": 345000,
+    "type": "Studio",
+    "bedrooms": 2,
+    "commute_mins": 41,
+    "match_score": 69,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Modern",
+      "Compact"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coornhert Lyceum",
+      "type": "secondary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Amsterdam Zuid",
+      "walk_mins": 15
+    },
+    "parking": null,
+    "garden_sqm": 15,
+    "build_year": 1981,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 1",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "NL-131",
+    "region": "nl",
+    "address": "95 Cambridge kade, Muiden",
+    "price": 518000,
+    "type": "Maisonnette",
+    "bedrooms": 3,
+    "commute_mins": 39,
+    "match_score": 98,
+    "tags": [
+      "Within budget",
+      "Garden",
+      "Near station",
+      "Parking"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Utrechts Stedelijk Gymnasium",
+      "type": "secondary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Haarlem",
+      "walk_mins": 18
+    },
+    "parking": "driveway",
+    "garden_sqm": 40,
+    "build_year": 1943,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 2",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "NL-132",
+    "region": "nl",
+    "address": "86 River weg, Muiden",
+    "price": 489000,
+    "type": "Tussenwoning",
+    "bedrooms": 2,
+    "commute_mins": 29,
+    "match_score": 78,
+    "tags": [
+      "Within budget",
+      "Period features",
+      "Quiet street",
+      "Parking"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Utrechts Stedelijk Gymnasium",
+      "type": "secondary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Amsterdam Zuid",
+      "walk_mins": 14
+    },
+    "parking": "garage",
+    "garden_sqm": 40,
+    "build_year": 1910,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "NL-133",
+    "region": "nl",
+    "address": "49 Oak straat, Muiden",
+    "price": 665000,
+    "type": "Twee-onder-een-kap",
+    "bedrooms": 3,
+    "commute_mins": 6,
+    "match_score": 65,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Parking",
+      "Views"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Utrechts Stedelijk Gymnasium",
+      "type": "secondary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Eindhoven",
+      "walk_mins": 6
+    },
+    "parking": "garage",
+    "garden_sqm": 150,
+    "build_year": 2017,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "NL-134",
+    "region": "nl",
+    "address": "105 River straat, Muiden",
+    "price": 603000,
+    "type": "Twee-onder-een-kap",
+    "bedrooms": 4,
+    "commute_mins": 20,
+    "match_score": 67,
+    "tags": [
+      "Above budget",
+      "Quiet street",
+      "Renovated",
+      "Garage"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool Jordaan",
+      "type": "primary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Rotterdam Centraal",
+      "walk_mins": 7
+    },
+    "parking": null,
+    "garden_sqm": 200,
+    "build_year": 1886,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "NL-135",
+    "region": "nl",
+    "address": "31 Harbour pad, Muiden",
+    "price": 749000,
+    "type": "Landhuis",
+    "bedrooms": 4,
+    "commute_mins": 8,
+    "match_score": 92,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Gated",
+      "Garage"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coornhert Lyceum",
+      "type": "secondary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Sloterdijk",
+      "walk_mins": 18
+    },
+    "parking": null,
+    "garden_sqm": 600,
+    "build_year": 1971,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 1",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "NL-136",
+    "region": "nl",
+    "address": "33 Forest laan, Muiden",
+    "price": 996000,
+    "type": "Landhuis",
+    "bedrooms": 5,
+    "commute_mins": 12,
+    "match_score": 97,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Views",
+      "Garage"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Montessori Lyceum",
+      "type": "secondary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Leiden",
+      "walk_mins": 12
+    },
+    "parking": "garage",
+    "garden_sqm": 150,
+    "build_year": 1924,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "NL-137",
+    "region": "nl",
+    "address": "66 Cambridge kade, Amersfoort",
+    "price": 245000,
+    "type": "Bovenwoning",
+    "bedrooms": 1,
+    "commute_mins": 12,
+    "match_score": 91,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Compact",
+      "First home"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Utrechts Stedelijk Gymnasium",
+      "type": "secondary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Sloterdijk",
+      "walk_mins": 3
+    },
+    "parking": "garage",
+    "garden_sqm": 0,
+    "build_year": 1898,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "NL-138",
+    "region": "nl",
+    "address": "63 Oxford dreef, Amersfoort",
+    "price": 298000,
+    "type": "Studio",
+    "bedrooms": 2,
+    "commute_mins": 25,
+    "match_score": 88,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Energy efficient",
+      "Modern"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool Jordaan",
+      "type": "primary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Amstel",
+      "walk_mins": 5
+    },
+    "parking": "underground",
+    "garden_sqm": 10,
+    "build_year": 1990,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 1",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "NL-139",
+    "region": "nl",
+    "address": "37 Forest steeg, Amersfoort",
+    "price": 369000,
+    "type": "Etagewoning",
+    "bedrooms": 3,
+    "commute_mins": 37,
+    "match_score": 98,
+    "tags": [
+      "Within budget",
+      "Character",
+      "Near station",
+      "Parking"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Utrechts Stedelijk Gymnasium",
+      "type": "secondary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Utrecht Centraal",
+      "walk_mins": 12
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 80,
+    "build_year": 1914,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "NL-140",
+    "region": "nl",
+    "address": "101 Hill gracht, Amersfoort",
+    "price": 389000,
+    "type": "Hoekwoning",
+    "bedrooms": 3,
+    "commute_mins": 14,
+    "match_score": 92,
+    "tags": [
+      "Within budget",
+      "Near station",
+      "Quiet street",
+      "Character"
+    ],
+    "school_rating": "Voldoende",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Montessori Lyceum",
+      "type": "secondary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Amsterdam Centraal",
+      "walk_mins": 5
+    },
+    "parking": "driveway",
+    "garden_sqm": 80,
+    "build_year": 1888,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "NL-141",
+    "region": "nl",
+    "address": "115 Station laan, Amersfoort",
+    "price": 451000,
+    "type": "Penthouse",
+    "bedrooms": 3,
+    "commute_mins": 15,
+    "match_score": 72,
+    "tags": [
+      "Above budget",
+      "Parking",
+      "Garden",
+      "Quiet street"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool De Pijp",
+      "type": "primary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Leiden",
+      "walk_mins": 4
+    },
+    "parking": "driveway",
+    "garden_sqm": 100,
+    "build_year": 1885,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "NL-142",
+    "region": "nl",
+    "address": "120 Cambridge kade, Amersfoort",
+    "price": 500000,
+    "type": "Herenhuis",
+    "bedrooms": 4,
+    "commute_mins": 13,
+    "match_score": 94,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Garage",
+      "Renovated"
+    ],
+    "school_rating": "Voldoende",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coornhert Lyceum",
+      "type": "secondary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Rotterdam Centraal",
+      "walk_mins": 15
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 200,
+    "build_year": 1934,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "NL-143",
+    "region": "nl",
+    "address": "60 Mill pad, Amersfoort",
+    "price": 713000,
+    "type": "Grachtenpand",
+    "bedrooms": 5,
+    "commute_mins": 27,
+    "match_score": 85,
+    "tags": [
+      "Above budget",
+      "Architect-designed",
+      "Garage",
+      "Period features"
+    ],
+    "school_rating": "Voldoende",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool Jordaan",
+      "type": "primary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Den Haag Centraal",
+      "walk_mins": 10
+    },
+    "parking": "garage",
+    "garden_sqm": 150,
+    "build_year": 1891,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "NL-144",
+    "region": "nl",
+    "address": "76 High dreef, Blaricum",
+    "price": 487000,
+    "type": "Studio",
+    "bedrooms": 1,
+    "commute_mins": 45,
+    "match_score": 92,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Modern",
+      "Compact"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "De Kraanvogel",
+      "type": "primary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Den Haag Centraal",
+      "walk_mins": 9
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 15,
+    "build_year": 1892,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "NL-145",
+    "region": "nl",
+    "address": "116 Oxford plein, Blaricum",
+    "price": 500000,
+    "type": "Studio",
+    "bedrooms": 1,
+    "commute_mins": 5,
+    "match_score": 75,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Low maintenance",
+      "First home"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "International School",
+      "type": "secondary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Amstel",
+      "walk_mins": 8
+    },
+    "parking": "underground",
+    "garden_sqm": 10,
+    "build_year": 1949,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "NL-146",
+    "region": "nl",
+    "address": "17 Kings plein, Blaricum",
+    "price": 582000,
+    "type": "Etagewoning",
+    "bedrooms": 3,
+    "commute_mins": 45,
+    "match_score": 70,
+    "tags": [
+      "Within budget",
+      "Garden",
+      "Quiet street",
+      "Parking"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "International School",
+      "type": "secondary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Sloterdijk",
+      "walk_mins": 14
+    },
+    "parking": null,
+    "garden_sqm": 40,
+    "build_year": 1940,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "NL-147",
+    "region": "nl",
+    "address": "95 Park gracht, Blaricum",
+    "price": 644000,
+    "type": "Maisonnette",
+    "bedrooms": 3,
+    "commute_mins": 14,
+    "match_score": 97,
+    "tags": [
+      "Within budget",
+      "Character",
+      "Garden",
+      "Period features"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coornhert Lyceum",
+      "type": "secondary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Amstel",
+      "walk_mins": 9
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 60,
+    "build_year": 2024,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 1",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "NL-148",
+    "region": "nl",
+    "address": "97 River dreef, Blaricum",
+    "price": 767000,
+    "type": "Herenhuis",
+    "bedrooms": 3,
+    "commute_mins": 6,
+    "match_score": 79,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Quiet street",
+      "Parking"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Berlage Lyceum",
+      "type": "secondary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Eindhoven",
+      "walk_mins": 6
+    },
+    "parking": "garage",
+    "garden_sqm": 100,
+    "build_year": 1970,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "NL-149",
+    "region": "nl",
+    "address": "14 Kings plein, Blaricum",
+    "price": 836000,
+    "type": "Penthouse",
+    "bedrooms": 4,
+    "commute_mins": 19,
+    "match_score": 78,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Schools",
+      "Garden"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Utrechts Stedelijk Gymnasium",
+      "type": "secondary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Rotterdam Centraal",
+      "walk_mins": 6
+    },
+    "parking": "underground",
+    "garden_sqm": 200,
+    "build_year": 1912,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "NL-150",
+    "region": "nl",
+    "address": "80 Forest pad, Blaricum",
+    "price": 1078000,
+    "type": "Villa",
+    "bedrooms": 4,
+    "commute_mins": 46,
+    "match_score": 86,
+    "tags": [
+      "Above budget",
+      "Architect-designed",
+      "Garage",
+      "Period features"
+    ],
+    "school_rating": "Goed",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Basisschool De Pijp",
+      "type": "primary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Haarlem",
+      "walk_mins": 10
+    },
+    "parking": "street",
+    "garden_sqm": 600,
+    "build_year": 1953,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 1",
+    "noise": "quiet residential"
+  }
+]

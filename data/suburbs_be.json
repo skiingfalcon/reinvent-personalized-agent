@@ -1,0 +1,1166 @@
+{
+  "be": [
+    {
+      "name": "Ixelles",
+      "base_scores": {
+        "schools": 75,
+        "commute": 90,
+        "nature": 60,
+        "safety": 72,
+        "cafes": 95,
+        "community": 78
+      },
+      "median_price": 420000,
+      "growth_10yr": "4.1%",
+      "days_on_market": 35,
+      "narrative": "Trendy Brussels commune with vibrant cafe scene, EU quarter nearby, and excellent public transport.",
+      "schools": [
+        {
+          "name": "Lycee Emile Jacqmain",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 10
+        },
+        {
+          "name": "Ecole du Parc",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 7
+        }
+      ],
+      "stations": [
+        {
+          "name": "Porte de Namur",
+          "walk_mins": 5,
+          "lines": [
+            "Metro 2/6"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "71",
+        "54"
+      ],
+      "parking": "limited street",
+      "noise_level": "moderate",
+      "flood_risk": "none",
+      "gp_surgeries": 3,
+      "supermarkets": [
+        "Delhaize",
+        "Carrefour Express"
+      ],
+      "parks": [
+        "Bois de la Cambre",
+        "Parc Tenbosch"
+      ],
+      "broadband": "fibre",
+      "demographics": "young professionals",
+      "avg_garden_size": "small",
+      "crime_rate": "low"
+    },
+    {
+      "name": "Uccle",
+      "base_scores": {
+        "schools": 88,
+        "commute": 70,
+        "nature": 85,
+        "safety": 88,
+        "cafes": 65,
+        "community": 82
+      },
+      "median_price": 550000,
+      "growth_10yr": "3.8%",
+      "days_on_market": 42,
+      "narrative": "Green residential commune in south Brussels, excellent schools, large gardens, family-oriented.",
+      "schools": [
+        {
+          "name": "College Saint-Pierre",
+          "type": "secondary",
+          "rating": "Excellent",
+          "walk_mins": 8
+        },
+        {
+          "name": "Ecole du Bois",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 5
+        }
+      ],
+      "stations": [
+        {
+          "name": "Fort Jaco",
+          "walk_mins": 12,
+          "lines": [
+            "Tram 92"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "43",
+        "38"
+      ],
+      "parking": "driveways",
+      "noise_level": "low",
+      "flood_risk": "none",
+      "gp_surgeries": 4,
+      "supermarkets": [
+        "Colruyt",
+        "Bio-Planet"
+      ],
+      "parks": [
+        "Parc de Wolvendael",
+        "Foret de Soignes"
+      ],
+      "broadband": "fibre",
+      "demographics": "established families",
+      "avg_garden_size": "large",
+      "crime_rate": "very low"
+    },
+    {
+      "name": "Saint-Gilles",
+      "base_scores": {
+        "schools": 68,
+        "commute": 92,
+        "nature": 55,
+        "safety": 65,
+        "cafes": 92,
+        "community": 75
+      },
+      "median_price": 350000,
+      "growth_10yr": "5.2%",
+      "days_on_market": 28,
+      "narrative": "Multicultural commune near Midi station with art nouveau architecture and buzzing nightlife.",
+      "schools": [
+        {
+          "name": "Athenee Royal",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 9
+        },
+        {
+          "name": "Ecole Communale",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 6
+        }
+      ],
+      "stations": [
+        {
+          "name": "Midi/Zuid",
+          "walk_mins": 8,
+          "lines": [
+            "Metro 2/6",
+            "Thalys",
+            "Eurostar"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "51",
+        "48"
+      ],
+      "parking": "very limited",
+      "noise_level": "moderate",
+      "flood_risk": "none",
+      "gp_surgeries": 2,
+      "supermarkets": [
+        "Lidl",
+        "Proxy Delhaize"
+      ],
+      "parks": [
+        "Parc Pierre Paulus",
+        "Place Bethlehem"
+      ],
+      "broadband": "fibre",
+      "demographics": "young creatives",
+      "avg_garden_size": "none",
+      "crime_rate": "moderate"
+    },
+    {
+      "name": "Schaerbeek",
+      "base_scores": {
+        "schools": 72,
+        "commute": 85,
+        "nature": 65,
+        "safety": 68,
+        "cafes": 78,
+        "community": 72
+      },
+      "median_price": 310000,
+      "growth_10yr": "4.8%",
+      "days_on_market": 30,
+      "narrative": "Up-and-coming commune with beautiful art nouveau streets, diverse community, and improving amenities.",
+      "schools": [
+        {
+          "name": "Athenee Fernand Blum",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 11
+        },
+        {
+          "name": "Ecole des Pagodes",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 8
+        }
+      ],
+      "stations": [
+        {
+          "name": "Meiser",
+          "walk_mins": 6,
+          "lines": [
+            "Metro 1"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "65",
+        "29"
+      ],
+      "parking": "street parking",
+      "noise_level": "moderate",
+      "flood_risk": "none",
+      "gp_surgeries": 3,
+      "supermarkets": [
+        "Aldi",
+        "Colruyt"
+      ],
+      "parks": [
+        "Parc Josaphat",
+        "Parc du Cinquantenaire"
+      ],
+      "broadband": "fibre",
+      "demographics": "young families",
+      "avg_garden_size": "medium",
+      "crime_rate": "moderate"
+    },
+    {
+      "name": "Etterbeek",
+      "base_scores": {
+        "schools": 78,
+        "commute": 88,
+        "nature": 62,
+        "safety": 76,
+        "cafes": 82,
+        "community": 74
+      },
+      "median_price": 390000,
+      "growth_10yr": "3.5%",
+      "days_on_market": 38,
+      "narrative": "Central commune between EU institutions and Cinquantenaire park, good mix of residential and urban.",
+      "schools": [
+        {
+          "name": "Lycee Jean Absil",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 10
+        },
+        {
+          "name": "Ecole du Cinquantenaire",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 6
+        }
+      ],
+      "stations": [
+        {
+          "name": "Merode",
+          "walk_mins": 4,
+          "lines": [
+            "Metro 1/5"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "36",
+        "80"
+      ],
+      "parking": "underground parking",
+      "noise_level": "low",
+      "flood_risk": "none",
+      "gp_surgeries": 3,
+      "supermarkets": [
+        "Carrefour",
+        "Match"
+      ],
+      "parks": [
+        "Parc du Cinquantenaire",
+        "Square Ambiorix"
+      ],
+      "broadband": "fibre",
+      "demographics": "EU professionals",
+      "avg_garden_size": "small",
+      "crime_rate": "low"
+    },
+    {
+      "name": "Forest/Vorst",
+      "base_scores": {
+        "schools": 70,
+        "commute": 82,
+        "nature": 72,
+        "safety": 70,
+        "cafes": 72,
+        "community": 76
+      },
+      "median_price": 330000,
+      "growth_10yr": "4.5%",
+      "days_on_market": 32,
+      "narrative": "Leafy commune south of city centre with good parks, village atmosphere, and rising popularity.",
+      "schools": [
+        {
+          "name": "Institut Saint-Denis",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 12
+        },
+        {
+          "name": "Ecole du Bempt",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 7
+        }
+      ],
+      "stations": [
+        {
+          "name": "Forest Midi",
+          "walk_mins": 10,
+          "lines": [
+            "Tram 82"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "50",
+        "54"
+      ],
+      "parking": "mostly street",
+      "noise_level": "low",
+      "flood_risk": "low",
+      "gp_surgeries": 2,
+      "supermarkets": [
+        "Delhaize",
+        "Aldi"
+      ],
+      "parks": [
+        "Parc de Forest",
+        "Parc Duden"
+      ],
+      "broadband": "fibre",
+      "demographics": "young families",
+      "avg_garden_size": "medium",
+      "crime_rate": "low"
+    },
+    {
+      "name": "Woluwe-Saint-Pierre",
+      "base_scores": {
+        "schools": 90,
+        "commute": 72,
+        "nature": 82,
+        "safety": 90,
+        "cafes": 60,
+        "community": 85
+      },
+      "median_price": 580000,
+      "growth_10yr": "3.2%",
+      "days_on_market": 48,
+      "narrative": "Prestigious eastern commune with top schools, large properties, and proximity to Foret de Soignes.",
+      "schools": [
+        {
+          "name": "College Don Bosco",
+          "type": "secondary",
+          "rating": "Excellent",
+          "walk_mins": 6
+        },
+        {
+          "name": "Ecole du Chant d Oiseau",
+          "type": "primary",
+          "rating": "Excellent",
+          "walk_mins": 5
+        }
+      ],
+      "stations": [
+        {
+          "name": "Stockel",
+          "walk_mins": 8,
+          "lines": [
+            "Metro 1"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "36",
+        "42"
+      ],
+      "parking": "driveways and garages",
+      "noise_level": "very low",
+      "flood_risk": "none",
+      "gp_surgeries": 3,
+      "supermarkets": [
+        "Carrefour",
+        "Rob"
+      ],
+      "parks": [
+        "Parc de Woluwe",
+        "Foret de Soignes"
+      ],
+      "broadband": "fibre",
+      "demographics": "affluent families",
+      "avg_garden_size": "large",
+      "crime_rate": "very low"
+    },
+    {
+      "name": "Antwerp Zuid",
+      "base_scores": {
+        "schools": 75,
+        "commute": 85,
+        "nature": 58,
+        "safety": 74,
+        "cafes": 90,
+        "community": 80
+      },
+      "median_price": 380000,
+      "growth_10yr": "5.0%",
+      "days_on_market": 30,
+      "narrative": "Trendy south Antwerp with museum district, fashion scene, and excellent restaurants.",
+      "schools": [
+        {
+          "name": "Atheneum Antwerpen",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 10
+        },
+        {
+          "name": "Stedelijke Basisschool",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 8
+        }
+      ],
+      "stations": [
+        {
+          "name": "Antwerpen-Centraal",
+          "walk_mins": 12,
+          "lines": [
+            "IC/IR"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "12",
+        "24"
+      ],
+      "parking": "limited",
+      "noise_level": "moderate",
+      "flood_risk": "none",
+      "gp_surgeries": 3,
+      "supermarkets": [
+        "Albert Heijn",
+        "Delhaize"
+      ],
+      "parks": [
+        "Stadspark",
+        "Middelheim Park"
+      ],
+      "broadband": "fibre",
+      "demographics": "urban professionals",
+      "avg_garden_size": "none",
+      "crime_rate": "low"
+    },
+    {
+      "name": "Antwerp Borgerhout",
+      "base_scores": {
+        "schools": 65,
+        "commute": 82,
+        "nature": 55,
+        "safety": 62,
+        "cafes": 72,
+        "community": 70
+      },
+      "median_price": 260000,
+      "growth_10yr": "6.2%",
+      "days_on_market": 25,
+      "narrative": "Diverse neighbourhood near Ring with emerging creative scene and affordable housing stock.",
+      "schools": [
+        {
+          "name": "KTA Borgerhout",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 8
+        },
+        {
+          "name": "Basisschool Park",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 6
+        }
+      ],
+      "stations": [
+        {
+          "name": "Borgerhout",
+          "walk_mins": 5,
+          "lines": [
+            "Tram 9/24"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "30",
+        "31"
+      ],
+      "parking": "street",
+      "noise_level": "moderate",
+      "flood_risk": "none",
+      "gp_surgeries": 2,
+      "supermarkets": [
+        "Lidl",
+        "Aldi"
+      ],
+      "parks": [
+        "Rivierenhof",
+        "Te Boelaerpark"
+      ],
+      "broadband": "fibre",
+      "demographics": "mixed diverse",
+      "avg_garden_size": "small",
+      "crime_rate": "moderate"
+    },
+    {
+      "name": "Antwerp Wilrijk",
+      "base_scores": {
+        "schools": 82,
+        "commute": 75,
+        "nature": 78,
+        "safety": 84,
+        "cafes": 62,
+        "community": 80
+      },
+      "median_price": 360000,
+      "growth_10yr": "4.2%",
+      "days_on_market": 38,
+      "narrative": "Residential suburb south of Antwerp with university campus, good schools, and green spaces.",
+      "schools": [
+        {
+          "name": "Sint-Lievenscollege",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 7
+        },
+        {
+          "name": "Basisschool Wilrijk",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 5
+        }
+      ],
+      "stations": [
+        {
+          "name": "Antwerpen-Zuid",
+          "walk_mins": 15,
+          "lines": [
+            "IC"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "17",
+        "32"
+      ],
+      "parking": "driveways",
+      "noise_level": "low",
+      "flood_risk": "none",
+      "gp_surgeries": 3,
+      "supermarkets": [
+        "Colruyt",
+        "Carrefour"
+      ],
+      "parks": [
+        "Steytelinckpark",
+        "Nachtegalenpark"
+      ],
+      "broadband": "fibre",
+      "demographics": "families with children",
+      "avg_garden_size": "large",
+      "crime_rate": "low"
+    },
+    {
+      "name": "Ghent Centrum",
+      "base_scores": {
+        "schools": 78,
+        "commute": 80,
+        "nature": 60,
+        "safety": 76,
+        "cafes": 92,
+        "community": 82
+      },
+      "median_price": 395000,
+      "growth_10yr": "4.0%",
+      "days_on_market": 32,
+      "narrative": "Historic city centre with car-free streets, vibrant student life, and canal-side living.",
+      "schools": [
+        {
+          "name": "Atheneum Gent",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 8
+        },
+        {
+          "name": "Freinetschool",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 6
+        }
+      ],
+      "stations": [
+        {
+          "name": "Gent-Sint-Pieters",
+          "walk_mins": 10,
+          "lines": [
+            "IC/IR"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "1",
+        "3"
+      ],
+      "parking": "very limited",
+      "noise_level": "moderate",
+      "flood_risk": "low",
+      "gp_surgeries": 3,
+      "supermarkets": [
+        "Delhaize",
+        "Bio-Planet"
+      ],
+      "parks": [
+        "Blaarmeersen",
+        "Citadelpark"
+      ],
+      "broadband": "fibre",
+      "demographics": "students and professionals",
+      "avg_garden_size": "none",
+      "crime_rate": "low"
+    },
+    {
+      "name": "Ghent Sint-Amandsberg",
+      "base_scores": {
+        "schools": 74,
+        "commute": 78,
+        "nature": 72,
+        "safety": 78,
+        "cafes": 68,
+        "community": 80
+      },
+      "median_price": 295000,
+      "growth_10yr": "4.8%",
+      "days_on_market": 30,
+      "narrative": "Residential neighbourhood east of centre with good parks, community feel, and more space.",
+      "schools": [
+        {
+          "name": "Middenschool",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 10
+        },
+        {
+          "name": "Vrije Basisschool",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 5
+        }
+      ],
+      "stations": [
+        {
+          "name": "Gent-Dampoort",
+          "walk_mins": 8,
+          "lines": [
+            "IR"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "5",
+        "38"
+      ],
+      "parking": "mostly driveways",
+      "noise_level": "low",
+      "flood_risk": "none",
+      "gp_surgeries": 2,
+      "supermarkets": [
+        "Aldi",
+        "Spar"
+      ],
+      "parks": [
+        "Rozebroeken",
+        "Dampoortpark"
+      ],
+      "broadband": "fibre",
+      "demographics": "young families",
+      "avg_garden_size": "medium",
+      "crime_rate": "low"
+    },
+    {
+      "name": "Leuven Centrum",
+      "base_scores": {
+        "schools": 82,
+        "commute": 75,
+        "nature": 60,
+        "safety": 80,
+        "cafes": 88,
+        "community": 78
+      },
+      "median_price": 375000,
+      "growth_10yr": "3.5%",
+      "days_on_market": 35,
+      "narrative": "University city with medieval charm, vibrant student scene, and excellent rail connections to Brussels.",
+      "schools": [
+        {
+          "name": "Heilig-Hartcollege",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 6
+        },
+        {
+          "name": "Paridaensinstituut",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 8
+        }
+      ],
+      "stations": [
+        {
+          "name": "Leuven",
+          "walk_mins": 5,
+          "lines": [
+            "IC Brussels 15min"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "1",
+        "2"
+      ],
+      "parking": "underground",
+      "noise_level": "low",
+      "flood_risk": "none",
+      "gp_surgeries": 3,
+      "supermarkets": [
+        "Delhaize",
+        "Carrefour"
+      ],
+      "parks": [
+        "Stadspark",
+        "Abdij van Park"
+      ],
+      "broadband": "fibre",
+      "demographics": "students and academics",
+      "avg_garden_size": "small",
+      "crime_rate": "low"
+    },
+    {
+      "name": "Waterloo",
+      "base_scores": {
+        "schools": 88,
+        "commute": 65,
+        "nature": 82,
+        "safety": 90,
+        "cafes": 60,
+        "community": 84
+      },
+      "median_price": 520000,
+      "growth_10yr": "3.0%",
+      "days_on_market": 50,
+      "narrative": "Upmarket town south of Brussels with international schools, large homes, and historic battlefield.",
+      "schools": [
+        {
+          "name": "International School",
+          "type": "secondary",
+          "rating": "Excellent",
+          "walk_mins": 8
+        },
+        {
+          "name": "Ecole Saint-Jean",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 5
+        }
+      ],
+      "stations": [
+        {
+          "name": "Waterloo",
+          "walk_mins": 15,
+          "lines": [
+            "S-train to Brussels"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "W",
+        "365"
+      ],
+      "parking": "garages",
+      "noise_level": "very low",
+      "flood_risk": "none",
+      "gp_surgeries": 4,
+      "supermarkets": [
+        "Carrefour",
+        "Delhaize"
+      ],
+      "parks": [
+        "Parc de la Dodaine",
+        "Foret de Soignes"
+      ],
+      "broadband": "fibre",
+      "demographics": "international families",
+      "avg_garden_size": "large",
+      "crime_rate": "very low"
+    },
+    {
+      "name": "Namur Centre",
+      "base_scores": {
+        "schools": 75,
+        "commute": 70,
+        "nature": 80,
+        "safety": 82,
+        "cafes": 72,
+        "community": 80
+      },
+      "median_price": 265000,
+      "growth_10yr": "3.8%",
+      "days_on_market": 40,
+      "narrative": "Walloon capital at confluence of Sambre and Meuse, with citadel views and relaxed lifestyle.",
+      "schools": [
+        {
+          "name": "Athenee Royal",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 8
+        },
+        {
+          "name": "Ecole Communale",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 6
+        }
+      ],
+      "stations": [
+        {
+          "name": "Namur",
+          "walk_mins": 8,
+          "lines": [
+            "IC Brussels 55min"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "4",
+        "24"
+      ],
+      "parking": "driveways",
+      "noise_level": "low",
+      "flood_risk": "medium",
+      "gp_surgeries": 3,
+      "supermarkets": [
+        "Colruyt",
+        "Match"
+      ],
+      "parks": [
+        "Citadelle",
+        "Parc Louise-Marie"
+      ],
+      "broadband": "fibre",
+      "demographics": "mixed families",
+      "avg_garden_size": "medium",
+      "crime_rate": "low"
+    },
+    {
+      "name": "Mechelen",
+      "base_scores": {
+        "schools": 80,
+        "commute": 82,
+        "nature": 72,
+        "safety": 78,
+        "cafes": 75,
+        "community": 82
+      },
+      "median_price": 340000,
+      "growth_10yr": "4.5%",
+      "days_on_market": 32,
+      "narrative": "Charming city between Brussels and Antwerp with medieval centre, good schools, and fast connections.",
+      "schools": [
+        {
+          "name": "Sint-Romboutscollege",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 7
+        },
+        {
+          "name": "Basisschool Centrum",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 5
+        }
+      ],
+      "stations": [
+        {
+          "name": "Mechelen",
+          "walk_mins": 6,
+          "lines": [
+            "IC Brussels 20min, Antwerp 15min"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "1",
+        "500"
+      ],
+      "parking": "mixed",
+      "noise_level": "low",
+      "flood_risk": "low",
+      "gp_surgeries": 3,
+      "supermarkets": [
+        "Albert Heijn",
+        "Delhaize"
+      ],
+      "parks": [
+        "Kruidtuin",
+        "Vrijbroekpark"
+      ],
+      "broadband": "fibre",
+      "demographics": "commuter families",
+      "avg_garden_size": "medium",
+      "crime_rate": "low"
+    },
+    {
+      "name": "Bruges Centrum",
+      "base_scores": {
+        "schools": 78,
+        "commute": 60,
+        "nature": 65,
+        "safety": 85,
+        "cafes": 85,
+        "community": 80
+      },
+      "median_price": 380000,
+      "growth_10yr": "2.8%",
+      "days_on_market": 45,
+      "narrative": "UNESCO heritage city with canal-side living, tourism-driven economy, and unique historic character.",
+      "schools": [
+        {
+          "name": "Sint-Lodewijkscollege",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 8
+        },
+        {
+          "name": "Vrije Basisschool",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 6
+        }
+      ],
+      "stations": [
+        {
+          "name": "Brugge",
+          "walk_mins": 10,
+          "lines": [
+            "IC Brussels 60min"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "4",
+        "14"
+      ],
+      "parking": "limited",
+      "noise_level": "low",
+      "flood_risk": "medium",
+      "gp_surgeries": 2,
+      "supermarkets": [
+        "Carrefour",
+        "Proxy"
+      ],
+      "parks": [
+        "Minnewater",
+        "Koningin Astridpark"
+      ],
+      "broadband": "fibre",
+      "demographics": "mixed",
+      "avg_garden_size": "small",
+      "crime_rate": "very low"
+    },
+    {
+      "name": "Liege Centre",
+      "base_scores": {
+        "schools": 70,
+        "commute": 72,
+        "nature": 62,
+        "safety": 65,
+        "cafes": 78,
+        "community": 72
+      },
+      "median_price": 220000,
+      "growth_10yr": "5.5%",
+      "days_on_market": 28,
+      "narrative": "Industrial city reinventing itself with new TGV station, university quarter, and affordable housing.",
+      "schools": [
+        {
+          "name": "Athenee de Liege",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 10
+        },
+        {
+          "name": "Ecole Communale",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 7
+        }
+      ],
+      "stations": [
+        {
+          "name": "Liege-Guillemins",
+          "walk_mins": 8,
+          "lines": [
+            "Thalys/IC"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "1",
+        "48"
+      ],
+      "parking": "street",
+      "noise_level": "moderate",
+      "flood_risk": "medium",
+      "gp_surgeries": 3,
+      "supermarkets": [
+        "Delhaize",
+        "Lidl"
+      ],
+      "parks": [
+        "Parc de la Boverie",
+        "Parc d Avroy"
+      ],
+      "broadband": "fibre",
+      "demographics": "students and young professionals",
+      "avg_garden_size": "small",
+      "crime_rate": "moderate"
+    },
+    {
+      "name": "Hasselt",
+      "base_scores": {
+        "schools": 78,
+        "commute": 68,
+        "nature": 75,
+        "safety": 82,
+        "cafes": 70,
+        "community": 80
+      },
+      "median_price": 290000,
+      "growth_10yr": "3.5%",
+      "days_on_market": 38,
+      "narrative": "Limburg capital with fashion outlets, Japanese garden, and affordable family homes with gardens.",
+      "schools": [
+        {
+          "name": "Virga Jessecollege",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 8
+        },
+        {
+          "name": "Basisschool Hasselt",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 5
+        }
+      ],
+      "stations": [
+        {
+          "name": "Hasselt",
+          "walk_mins": 6,
+          "lines": [
+            "IC Brussels 70min"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "1",
+        "2"
+      ],
+      "parking": "driveways",
+      "noise_level": "low",
+      "flood_risk": "none",
+      "gp_surgeries": 3,
+      "supermarkets": [
+        "Colruyt",
+        "Aldi"
+      ],
+      "parks": [
+        "Japanse Tuin",
+        "Domein Kiewit"
+      ],
+      "broadband": "fibre",
+      "demographics": "families",
+      "avg_garden_size": "large",
+      "crime_rate": "low"
+    },
+    {
+      "name": "Louvain-la-Neuve",
+      "base_scores": {
+        "schools": 80,
+        "commute": 72,
+        "nature": 78,
+        "safety": 85,
+        "cafes": 75,
+        "community": 82
+      },
+      "median_price": 310000,
+      "growth_10yr": "3.2%",
+      "days_on_market": 40,
+      "narrative": "Purpose-built university town (car-free centre) with young population, innovation, and green spaces.",
+      "schools": [
+        {
+          "name": "Martin V",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 8
+        },
+        {
+          "name": "Ecole Sainte-Croix",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 6
+        }
+      ],
+      "stations": [
+        {
+          "name": "LLN",
+          "walk_mins": 5,
+          "lines": [
+            "S-train Brussels 35min"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "1",
+        "13"
+      ],
+      "parking": "peripheral parking",
+      "noise_level": "very low",
+      "flood_risk": "none",
+      "gp_surgeries": 2,
+      "supermarkets": [
+        "Carrefour",
+        "Delhaize"
+      ],
+      "parks": [
+        "Bois de Lauzelle",
+        "Lac de Louvain-la-Neuve"
+      ],
+      "broadband": "fibre",
+      "demographics": "students and young families",
+      "avg_garden_size": "medium",
+      "crime_rate": "very low"
+    }
+  ]
+}

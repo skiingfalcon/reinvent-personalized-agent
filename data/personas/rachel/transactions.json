@@ -1,0 +1,1271 @@
+[
+  {
+    "date": "2026-03-01",
+    "amount": 6875.0,
+    "category": "salary",
+    "merchant": "OGILVY GROUP INC",
+    "recurring": true,
+    "description": "Rachel bi-weekly 1",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-03-15",
+    "amount": 6875.0,
+    "category": "salary",
+    "merchant": "OGILVY GROUP INC",
+    "recurring": true,
+    "description": "Rachel bi-weekly 2",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-03-01",
+    "amount": 3333.33,
+    "category": "salary",
+    "merchant": "SPOTIFY USA INC",
+    "recurring": true,
+    "description": "Mike bi-weekly 1",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-03-15",
+    "amount": 3333.33,
+    "category": "salary",
+    "merchant": "SPOTIFY USA INC",
+    "recurring": true,
+    "description": "Mike bi-weekly 2",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-03-01",
+    "amount": -2850.0,
+    "category": "mortgage",
+    "merchant": "WELLS FARGO HOME LENDING",
+    "recurring": true,
+    "description": "Mortgage payment",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-01",
+    "amount": -680.0,
+    "category": "housing",
+    "merchant": "ATLANTIC AVE CONDO ASSOC",
+    "recurring": true,
+    "description": "HOA/maintenance",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-02",
+    "amount": -4000.0,
+    "category": "savings_transfer",
+    "merchant": "SCHWAB BROKERAGE",
+    "recurring": true,
+    "description": "Investment transfer",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-03",
+    "amount": -2400.0,
+    "category": "childcare",
+    "merchant": "BRIGHT HORIZONS BROOKLYN",
+    "recurring": true,
+    "description": "Childcare",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-04",
+    "amount": -180.0,
+    "category": "utilities",
+    "merchant": "CONED ELECTRIC",
+    "recurring": true,
+    "description": "Electric",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-04",
+    "amount": -100.0,
+    "category": "utilities",
+    "merchant": "SPECTRUM INTERNET",
+    "recurring": true,
+    "description": "Internet/cable",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-05",
+    "amount": -220.0,
+    "category": "insurance",
+    "merchant": "ALLSTATE AUTO",
+    "recurring": true,
+    "description": "Auto insurance x2",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-05",
+    "amount": -100.0,
+    "category": "insurance",
+    "merchant": "LEMONADE CONDO",
+    "recurring": true,
+    "description": "Condo insurance",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-06",
+    "amount": -55.0,
+    "category": "subscription",
+    "merchant": "VERIZON WIRELESS",
+    "recurring": true,
+    "description": "Family phone plan",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-03",
+    "amount": -6.0,
+    "category": "cafe",
+    "merchant": "BLUE BOTTLE COFFEE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-05",
+    "amount": -8.0,
+    "category": "cafe",
+    "merchant": "BLUE BOTTLE COFFEE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-09",
+    "amount": -6.0,
+    "category": "cafe",
+    "merchant": "BLUE BOTTLE COFFEE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-11",
+    "amount": -8.0,
+    "category": "cafe",
+    "merchant": "DEVOCION BROOKLYN",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-13",
+    "amount": -7.0,
+    "category": "cafe",
+    "merchant": "DEVOCION BROOKLYN",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-17",
+    "amount": -8.0,
+    "category": "cafe",
+    "merchant": "BLUE BOTTLE COFFEE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-19",
+    "amount": -7.0,
+    "category": "cafe",
+    "merchant": "BLUE BOTTLE COFFEE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-23",
+    "amount": -8.0,
+    "category": "cafe",
+    "merchant": "SEY COFFEE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-25",
+    "amount": -7.0,
+    "category": "cafe",
+    "merchant": "DEVOCION BROOKLYN",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-27",
+    "amount": -6.0,
+    "category": "cafe",
+    "merchant": "DEVOCION BROOKLYN",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-02",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-03",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-04",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-05",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-06",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-09",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-10",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-11",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-12",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-13",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-16",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-17",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-18",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-19",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-20",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-23",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-24",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-25",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-26",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-27",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-06",
+    "amount": -71,
+    "category": "dining",
+    "merchant": "ROBERTA'S PIZZA",
+    "recurring": false,
+    "description": "Family dinner",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-13",
+    "amount": -78,
+    "category": "dining",
+    "merchant": "LUCALI BROOKLYN",
+    "recurring": false,
+    "description": "Family dinner",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-20",
+    "amount": -70,
+    "category": "dining",
+    "merchant": "OLMSTED RESTAURANT",
+    "recurring": false,
+    "description": "Family dinner",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-27",
+    "amount": -77,
+    "category": "dining",
+    "merchant": "LUCALI BROOKLYN",
+    "recurring": false,
+    "description": "Family dinner",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-01",
+    "amount": 6875.0,
+    "category": "salary",
+    "merchant": "OGILVY GROUP INC",
+    "recurring": true,
+    "description": "Rachel bi-weekly 1",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-04-15",
+    "amount": 6875.0,
+    "category": "salary",
+    "merchant": "OGILVY GROUP INC",
+    "recurring": true,
+    "description": "Rachel bi-weekly 2",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-04-01",
+    "amount": 3333.33,
+    "category": "salary",
+    "merchant": "SPOTIFY USA INC",
+    "recurring": true,
+    "description": "Mike bi-weekly 1",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-04-15",
+    "amount": 3333.33,
+    "category": "salary",
+    "merchant": "SPOTIFY USA INC",
+    "recurring": true,
+    "description": "Mike bi-weekly 2",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-04-01",
+    "amount": -2850.0,
+    "category": "mortgage",
+    "merchant": "WELLS FARGO HOME LENDING",
+    "recurring": true,
+    "description": "Mortgage payment",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-01",
+    "amount": -680.0,
+    "category": "housing",
+    "merchant": "ATLANTIC AVE CONDO ASSOC",
+    "recurring": true,
+    "description": "HOA/maintenance",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-02",
+    "amount": -4000.0,
+    "category": "savings_transfer",
+    "merchant": "SCHWAB BROKERAGE",
+    "recurring": true,
+    "description": "Investment transfer",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-03",
+    "amount": -2400.0,
+    "category": "childcare",
+    "merchant": "BRIGHT HORIZONS BROOKLYN",
+    "recurring": true,
+    "description": "Childcare",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-04",
+    "amount": -180.0,
+    "category": "utilities",
+    "merchant": "CONED ELECTRIC",
+    "recurring": true,
+    "description": "Electric",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-04",
+    "amount": -100.0,
+    "category": "utilities",
+    "merchant": "SPECTRUM INTERNET",
+    "recurring": true,
+    "description": "Internet/cable",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-05",
+    "amount": -220.0,
+    "category": "insurance",
+    "merchant": "ALLSTATE AUTO",
+    "recurring": true,
+    "description": "Auto insurance x2",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-05",
+    "amount": -100.0,
+    "category": "insurance",
+    "merchant": "LEMONADE CONDO",
+    "recurring": true,
+    "description": "Condo insurance",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-06",
+    "amount": -55.0,
+    "category": "subscription",
+    "merchant": "VERIZON WIRELESS",
+    "recurring": true,
+    "description": "Family phone plan",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-01",
+    "amount": -7.0,
+    "category": "cafe",
+    "merchant": "STUMPTOWN COFFEE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-03",
+    "amount": -6.0,
+    "category": "cafe",
+    "merchant": "STUMPTOWN COFFEE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-07",
+    "amount": -7.0,
+    "category": "cafe",
+    "merchant": "BLUE BOTTLE COFFEE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-09",
+    "amount": -6.0,
+    "category": "cafe",
+    "merchant": "SEY COFFEE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-13",
+    "amount": -7.0,
+    "category": "cafe",
+    "merchant": "SEY COFFEE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-15",
+    "amount": -6.0,
+    "category": "cafe",
+    "merchant": "STUMPTOWN COFFEE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-17",
+    "amount": -8.0,
+    "category": "cafe",
+    "merchant": "DEVOCION BROOKLYN",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-21",
+    "amount": -6.0,
+    "category": "cafe",
+    "merchant": "SEY COFFEE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-23",
+    "amount": -8.0,
+    "category": "cafe",
+    "merchant": "SEY COFFEE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-27",
+    "amount": -6.0,
+    "category": "cafe",
+    "merchant": "BLUE BOTTLE COFFEE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-01",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-02",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-03",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-06",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-07",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-08",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-09",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-10",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-13",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-14",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-15",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-16",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-17",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-20",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-21",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-22",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-23",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-24",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-27",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-28",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-06",
+    "amount": -71,
+    "category": "dining",
+    "merchant": "ROBERTA'S PIZZA",
+    "recurring": false,
+    "description": "Family dinner",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-13",
+    "amount": -78,
+    "category": "dining",
+    "merchant": "LUCALI BROOKLYN",
+    "recurring": false,
+    "description": "Family dinner",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-20",
+    "amount": -70,
+    "category": "dining",
+    "merchant": "ROBERTA'S PIZZA",
+    "recurring": false,
+    "description": "Family dinner",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-27",
+    "amount": -77,
+    "category": "dining",
+    "merchant": "ROBERTA'S PIZZA",
+    "recurring": false,
+    "description": "Family dinner",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-01",
+    "amount": 6875.0,
+    "category": "salary",
+    "merchant": "OGILVY GROUP INC",
+    "recurring": true,
+    "description": "Rachel bi-weekly 1",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-05-15",
+    "amount": 6875.0,
+    "category": "salary",
+    "merchant": "OGILVY GROUP INC",
+    "recurring": true,
+    "description": "Rachel bi-weekly 2",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-05-01",
+    "amount": 3333.33,
+    "category": "salary",
+    "merchant": "SPOTIFY USA INC",
+    "recurring": true,
+    "description": "Mike bi-weekly 1",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-05-15",
+    "amount": 3333.33,
+    "category": "salary",
+    "merchant": "SPOTIFY USA INC",
+    "recurring": true,
+    "description": "Mike bi-weekly 2",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-05-01",
+    "amount": -2850.0,
+    "category": "mortgage",
+    "merchant": "WELLS FARGO HOME LENDING",
+    "recurring": true,
+    "description": "Mortgage payment",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-01",
+    "amount": -680.0,
+    "category": "housing",
+    "merchant": "ATLANTIC AVE CONDO ASSOC",
+    "recurring": true,
+    "description": "HOA/maintenance",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-02",
+    "amount": -4000.0,
+    "category": "savings_transfer",
+    "merchant": "SCHWAB BROKERAGE",
+    "recurring": true,
+    "description": "Investment transfer",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-03",
+    "amount": -2400.0,
+    "category": "childcare",
+    "merchant": "BRIGHT HORIZONS BROOKLYN",
+    "recurring": true,
+    "description": "Childcare",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-04",
+    "amount": -180.0,
+    "category": "utilities",
+    "merchant": "CONED ELECTRIC",
+    "recurring": true,
+    "description": "Electric",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-04",
+    "amount": -100.0,
+    "category": "utilities",
+    "merchant": "SPECTRUM INTERNET",
+    "recurring": true,
+    "description": "Internet/cable",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-05",
+    "amount": -220.0,
+    "category": "insurance",
+    "merchant": "ALLSTATE AUTO",
+    "recurring": true,
+    "description": "Auto insurance x2",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-05",
+    "amount": -100.0,
+    "category": "insurance",
+    "merchant": "LEMONADE CONDO",
+    "recurring": true,
+    "description": "Condo insurance",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-06",
+    "amount": -55.0,
+    "category": "subscription",
+    "merchant": "VERIZON WIRELESS",
+    "recurring": true,
+    "description": "Family phone plan",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-01",
+    "amount": -7.0,
+    "category": "cafe",
+    "merchant": "DEVOCION BROOKLYN",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-05",
+    "amount": -8.0,
+    "category": "cafe",
+    "merchant": "DEVOCION BROOKLYN",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-07",
+    "amount": -7.0,
+    "category": "cafe",
+    "merchant": "SEY COFFEE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-11",
+    "amount": -8.0,
+    "category": "cafe",
+    "merchant": "BLUE BOTTLE COFFEE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-13",
+    "amount": -7.0,
+    "category": "cafe",
+    "merchant": "DEVOCION BROOKLYN",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-15",
+    "amount": -6.0,
+    "category": "cafe",
+    "merchant": "BLUE BOTTLE COFFEE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-19",
+    "amount": -7.0,
+    "category": "cafe",
+    "merchant": "STUMPTOWN COFFEE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-21",
+    "amount": -6.0,
+    "category": "cafe",
+    "merchant": "BLUE BOTTLE COFFEE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-25",
+    "amount": -7.0,
+    "category": "cafe",
+    "merchant": "SEY COFFEE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-27",
+    "amount": -6.0,
+    "category": "cafe",
+    "merchant": "BLUE BOTTLE COFFEE",
+    "recurring": false,
+    "description": "Coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-01",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-04",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-05",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-06",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-07",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-08",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-11",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-12",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-13",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-14",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-15",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-18",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-19",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-20",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-21",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-22",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-25",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-26",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-27",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-28",
+    "amount": -2.9,
+    "category": "transport",
+    "merchant": "MTA METROCARD",
+    "recurring": false,
+    "description": "Subway",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-06",
+    "amount": -71,
+    "category": "dining",
+    "merchant": "PETER LUGER STEAK",
+    "recurring": false,
+    "description": "Family dinner",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-13",
+    "amount": -78,
+    "category": "dining",
+    "merchant": "PETER LUGER STEAK",
+    "recurring": false,
+    "description": "Family dinner",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-20",
+    "amount": -70,
+    "category": "dining",
+    "merchant": "ROBERTA'S PIZZA",
+    "recurring": false,
+    "description": "Family dinner",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-27",
+    "amount": -77,
+    "category": "dining",
+    "merchant": "ROBERTA'S PIZZA",
+    "recurring": false,
+    "description": "Family dinner",
+    "transaction_type": "DEBIT"
+  }
+]

@@ -1,0 +1,451 @@
+{
+  "uk": {
+    "currency": "\u00a3",
+    "currency_code": "GBP",
+    "partners": {
+      "open_banking": "Open banking provider",
+      "credit": "Credit bureau",
+      "property": "Property portal",
+      "valuation": "Domuval",
+      "title": "HM Land Registry",
+      "insurance": "Home insurance provider"
+    },
+    "schemes": [
+      "Lifetime ISA bonus: \u00a31,000",
+      "First-time SDLT relief"
+    ],
+    "terminology": {
+      "mortgage": "Mortgage",
+      "deposit_pct": 15,
+      "multiplier": 4.5,
+      "central_bank": "Bank of England"
+    },
+    "journey_stages": [
+      "Dream and Discover",
+      "Finance and Apply",
+      "Transact and Settle",
+      "Protect and Insure",
+      "Move and Set Up",
+      "Refinance"
+    ],
+    "market": {
+      "median_price": 290000,
+      "avg_rate": 4.2,
+      "avg_days": 28,
+      "trend": "+3.2% YoY",
+      "growth_pct": 3.2,
+      "insights": [
+        "BoE held rates at 4.5% \u2014 fixed deals stabilising",
+        "First-time buyer activity up 12% this quarter",
+        "Bristol/Bath corridor seeing strongest growth in SW England"
+      ]
+    },
+    "costs": {
+      "stamp_duty_pct": 0.02,
+      "legal": 2000,
+      "moving": 3000,
+      "label_stamp": "Stamp Duty (SDLT)",
+      "label_legal": "Solicitor / Conveyancing"
+    }
+  },
+  "au": {
+    "currency": "$",
+    "currency_code": "AUD",
+    "partners": {
+      "open_banking": "Open banking provider (CDR)",
+      "credit": "Credit bureau",
+      "property": "Property portal",
+      "valuation": "Valtrove",
+      "title": "State Land Registry",
+      "insurance": "Home insurance provider"
+    },
+    "schemes": [
+      "First Home Guarantee (5% deposit)",
+      "FHSS: up to $50k from super",
+      "Stamp duty concession (first home)"
+    ],
+    "terminology": {
+      "mortgage": "Home Loan",
+      "deposit_pct": 20,
+      "multiplier": 6,
+      "central_bank": "RBA"
+    },
+    "journey_stages": [
+      "Dream and Discover",
+      "Finance and Apply",
+      "Settle via PEXA",
+      "Protect and Insure",
+      "Move and Set Up",
+      "Refinance"
+    ],
+    "market": {
+      "median_price": 860000,
+      "avg_rate": 5.99,
+      "avg_days": 25,
+      "trend": "+5.1% YoY",
+      "growth_pct": 5.1,
+      "insights": [
+        "RBA cut cash rate to 3.85% \u2014 2 more cuts priced in by mid-2026",
+        "FHSS cap increased to $50k \u2014 releasing more super for deposits",
+        "Sydney clearance rates at 72% \u2014 seller's market easing"
+      ]
+    },
+    "costs": {
+      "stamp_duty_pct": 0.04,
+      "legal": 3000,
+      "moving": 5000,
+      "label_stamp": "Stamp Duty (transfer duty)",
+      "label_legal": "Conveyancer / Solicitor"
+    }
+  },
+  "us": {
+    "currency": "$",
+    "currency_code": "USD",
+    "partners": {
+      "open_banking": "Open banking provider",
+      "credit": "Credit score provider",
+      "property": "Property portal",
+      "valuation": "Automated valuation provider",
+      "title": "Title Company",
+      "insurance": "Home insurance provider"
+    },
+    "schemes": [
+      "FHA loan (3.5% down, 580+ credit)",
+      "Conventional 97 (3% down)",
+      "VA loan (0% down, veterans)"
+    ],
+    "terminology": {
+      "mortgage": "Mortgage",
+      "deposit_pct": 20,
+      "multiplier": 4,
+      "central_bank": "the Fed"
+    },
+    "journey_stages": [
+      "Dream and Discover",
+      "Finance and Apply",
+      "Close with Escrow",
+      "Protect and Insure",
+      "Move and Set Up",
+      "Refinance"
+    ],
+    "market": {
+      "median_price": 420000,
+      "avg_rate": 6.625,
+      "avg_days": 22,
+      "trend": "+4.8% YoY",
+      "growth_pct": 4.8,
+      "insights": [
+        "Fed signalling 2 rate cuts in 2026 \u2014 mortgage rates may dip below 6%",
+        "Austin inventory up 18% \u2014 shifting toward buyer's market",
+        "FHA loan limits raised to $806k in high-cost areas"
+      ]
+    },
+    "costs": {
+      "stamp_duty_pct": 0.01,
+      "legal": 4000,
+      "moving": 3000,
+      "label_stamp": "Closing Costs (title + escrow)",
+      "label_legal": "Attorney / Title Company"
+    }
+  },
+  "sg": {
+    "currency": "S$",
+    "currency_code": "SGD",
+    "partners": {
+      "open_banking": "SGFinDex",
+      "credit": "CBS (Credit Bureau)",
+      "property": "Property portal",
+      "valuation": "Automated valuation provider",
+      "title": "SLA (Singapore Land Authority)",
+      "insurance": "Home insurance provider"
+    },
+    "schemes": [
+      "CPF OA for down payment (up to 100% for HDB)",
+      "HDB Concessionary Loan (2.6%)",
+      "Enhanced CPF Housing Grant ($80k max)"
+    ],
+    "terminology": {
+      "mortgage": "Home Loan",
+      "deposit_pct": 25,
+      "multiplier": 5,
+      "central_bank": "MAS"
+    },
+    "journey_stages": [
+      "Dream and Discover",
+      "Finance and Apply",
+      "Exercise Option / Complete",
+      "Protect and Insure",
+      "Move and Set Up",
+      "Refinance"
+    ],
+    "market": {
+      "median_price": 550000,
+      "avg_rate": 3.45,
+      "avg_days": 45,
+      "trend": "+2.8% YoY",
+      "growth_pct": 2.8,
+      "insights": [
+        "MAS tightened TDSR to 55% \u2014 borrowing power slightly reduced",
+        "BTO supply increased 23% this launch \u2014 shorter wait times",
+        "Resale HDB prices hit record \u2014 upgraders benefiting from equity"
+      ]
+    },
+    "costs": {
+      "stamp_duty_pct": 0.03,
+      "legal": 3000,
+      "moving": 2000,
+      "label_stamp": "BSD (Buyer's Stamp Duty)",
+      "label_legal": "Conveyancing Lawyer"
+    }
+  },
+  "fr": {
+    "currency": "\u20ac",
+    "currency_code": "EUR",
+    "partners": {
+      "open_banking": "Open banking provider (DSP2)",
+      "credit": "Banque de France (FICP)",
+      "property": "Property portal",
+      "valuation": "Automated valuation provider",
+      "title": "Notaire",
+      "insurance": "Assurance Emprunteur"
+    },
+    "schemes": [
+      "PTZ (Pret a Taux Zero) \u2014 0% interest, first-time buyers",
+      "PAS (Pret d'Accession Sociale)",
+      "APL (Aide Personnalisee au Logement)"
+    ],
+    "terminology": {
+      "mortgage": "Credit Immobilier",
+      "deposit_pct": 10,
+      "multiplier": 5.5,
+      "central_bank": "BCE"
+    },
+    "journey_stages": [
+      "Dream and Discover",
+      "Finance and Apply",
+      "Sign at Notaire",
+      "Protect and Insure",
+      "Move and Set Up",
+      "Refinance"
+    ],
+    "market": {
+      "median_price": 350000,
+      "avg_rate": 3.45,
+      "avg_days": 60,
+      "trend": "+1.2% YoY",
+      "growth_pct": 1.2,
+      "insights": [
+        "BCE maintient les taux \u2014 credit immobilier stable a 3.4%",
+        "PTZ elargi aux zones B2 et C \u2014 plus de communes eligibles",
+        "Paris intra-muros en baisse de 2% \u2014 banlieue en hausse de 4%"
+      ]
+    },
+    "costs": {
+      "stamp_duty_pct": 0.07,
+      "legal": 0,
+      "moving": 3000,
+      "label_stamp": "Frais de notaire (7-8%)",
+      "label_legal": "Included in notaire fees"
+    }
+  },
+  "be": {
+    "currency": "€",
+    "currency_code": "EUR",
+    "partners": {
+      "open_banking": "Open banking provider (PSD2)",
+      "credit": "NBB (Centrale des Credits)",
+      "property": "Property portal",
+      "valuation": "Automated valuation provider",
+      "title": "Notaire",
+      "insurance": "Home insurance provider"
+    },
+    "schemes": [
+      "Woonbonus (Flanders housing bonus)",
+      "Chèque-habitat (Wallonia)",
+      "Reduced registration fees (first home)"
+    ],
+    "terminology": {
+      "mortgage": "Hypothecair Krediet",
+      "deposit_pct": 20,
+      "multiplier": 5,
+      "central_bank": "ECB"
+    },
+    "journey_stages": [
+      "Dream and Discover",
+      "Finance and Apply",
+      "Sign at Notaire",
+      "Protect and Insure",
+      "Move and Set Up",
+      "Refinance"
+    ],
+    "market": {
+      "median_price": 320000,
+      "avg_rate": 3.2,
+      "avg_days": 45,
+      "trend": "+2.4% YoY",
+      "growth_pct": 2.4,
+      "insights": [
+        "ECB rate cuts easing borrowing conditions",
+        "Brussels apartment prices stabilising after 2-year rise",
+        "Antwerp outperforming with +4% growth in family homes"
+      ]
+    },
+    "costs": {
+      "stamp_duty_pct": 0.06,
+      "legal": 0,
+      "moving": 2500,
+      "label_stamp": "Registration fees (6-12.5%)",
+      "label_legal": "Included in notaire fees"
+    }
+  },
+  "es": {
+    "currency": "€",
+    "currency_code": "EUR",
+    "partners": {
+      "open_banking": "Open banking provider (PSD2)",
+      "credit": "Credit bureau",
+      "property": "Property portal",
+      "valuation": "Automated valuation provider",
+      "title": "Registro de la Propiedad",
+      "insurance": "Home insurance provider"
+    },
+    "schemes": [
+      "ICO Aval Joven (government guarantee, under 35)",
+      "Deducción por vivienda habitual (tax deduction)",
+      "Reduced ITP for first-time buyers (some regions)"
+    ],
+    "terminology": {
+      "mortgage": "Hipoteca",
+      "deposit_pct": 20,
+      "multiplier": 5,
+      "central_bank": "ECB"
+    },
+    "journey_stages": [
+      "Dream and Discover",
+      "Finance and Apply",
+      "Sign at Notario",
+      "Protect and Insure",
+      "Move and Set Up",
+      "Refinance"
+    ],
+    "market": {
+      "median_price": 280000,
+      "avg_rate": 3.1,
+      "avg_days": 55,
+      "trend": "+5.8% YoY",
+      "growth_pct": 5.8,
+      "insights": [
+        "Spain property market strongest in EU — 5.8% growth",
+        "Madrid and Barcelona seeing double-digit gains in prime areas",
+        "New housing law capping rent increases at 3%"
+      ]
+    },
+    "costs": {
+      "stamp_duty_pct": 0.08,
+      "legal": 1500,
+      "moving": 2000,
+      "label_stamp": "ITP (Impuesto Transmisiones Patrimoniales)",
+      "label_legal": "Notario + Registro"
+    }
+  },
+  "br": {
+    "currency": "R$",
+    "currency_code": "BRL",
+    "partners": {
+      "open_banking": "Open Finance Brasil",
+      "credit": "Credit bureau",
+      "property": "Property portal",
+      "valuation": "Automated valuation provider",
+      "title": "Cartório de Registro",
+      "insurance": "Home insurance provider"
+    },
+    "schemes": [
+      "Minha Casa Minha Vida (government subsidy)",
+      "FGTS (workers fund for deposit)",
+      "SBPE fixed-rate credit lines"
+    ],
+    "terminology": {
+      "mortgage": "Financiamento Imobiliário",
+      "deposit_pct": 20,
+      "multiplier": 4,
+      "central_bank": "Banco Central"
+    },
+    "journey_stages": [
+      "Dream and Discover",
+      "Finance and Apply",
+      "Sign at Cartório",
+      "Protect and Insure",
+      "Move and Set Up",
+      "Refinance"
+    ],
+    "market": {
+      "median_price": 650000,
+      "avg_rate": 10.5,
+      "avg_days": 60,
+      "trend": "+6.2% YoY",
+      "growth_pct": 6.2,
+      "insights": [
+        "Selic rate stable at 10.5% — fixed-rate mortgages attractive",
+        "São Paulo luxury segment up 12% driven by tech sector",
+        "FGTS limits increased — more first-time buyers qualifying"
+      ]
+    },
+    "costs": {
+      "stamp_duty_pct": 0.03,
+      "legal": 5000,
+      "moving": 4000,
+      "label_stamp": "ITBI (Imposto Transmissão)",
+      "label_legal": "Cartório + Despachante"
+    }
+  },
+  "nl": {
+    "currency": "€",
+    "currency_code": "EUR",
+    "partners": {
+      "open_banking": "Open banking provider (PSD2)",
+      "credit": "BKR",
+      "property": "Property portal",
+      "valuation": "Automated valuation provider",
+      "title": "Kadaster",
+      "insurance": "Home insurance provider"
+    },
+    "schemes": [
+      "NHG (Nationale Hypotheek Garantie, up to €435k)",
+      "Starterslening (starter loan, interest-free)",
+      "Transfer tax exemption (first-time, under 35)"
+    ],
+    "terminology": {
+      "mortgage": "Hypotheek",
+      "deposit_pct": 0,
+      "multiplier": 5,
+      "central_bank": "ECB"
+    },
+    "journey_stages": [
+      "Dream and Discover",
+      "Finance and Apply",
+      "Sign at Notaris",
+      "Protect and Insure",
+      "Move and Set Up",
+      "Refinance"
+    ],
+    "market": {
+      "median_price": 440000,
+      "avg_rate": 3.8,
+      "avg_days": 22,
+      "trend": "+7.1% YoY",
+      "growth_pct": 7.1,
+      "insights": [
+        "Dutch market surging — average home sells in 22 days",
+        "NHG limit raised to €435k — more buyers qualifying for guarantee",
+        "Amsterdam overbidding averaging 5% above asking"
+      ]
+    },
+    "costs": {
+      "stamp_duty_pct": 0.02,
+      "legal": 2000,
+      "moving": 2500,
+      "label_stamp": "Overdrachtsbelasting (2%)",
+      "label_legal": "Notaris"
+    }
+  }
+}

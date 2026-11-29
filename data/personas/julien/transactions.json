@@ -1,0 +1,650 @@
+[
+  {
+    "date": "2026-03-28",
+    "amount": 3250.0,
+    "category": "salary",
+    "merchant": "CAPGEMINI FRANCE SA",
+    "recurring": true,
+    "description": "Salaire net mensuel",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-03-01",
+    "amount": -1100.0,
+    "category": "rent",
+    "merchant": "FONCIA GESTION",
+    "recurring": true,
+    "description": "Loyer",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-02",
+    "amount": -800.0,
+    "category": "savings_transfer",
+    "merchant": "LIVRET A BNP PARIBAS",
+    "recurring": true,
+    "description": "Epargne mensuelle",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-03",
+    "amount": -39.9,
+    "category": "fitness",
+    "merchant": "BASIC FIT BASTILLE",
+    "recurring": true,
+    "description": "Salle de sport",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-04",
+    "amount": -19.99,
+    "category": "subscription",
+    "merchant": "FREE MOBILE",
+    "recurring": true,
+    "description": "Forfait mobile",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-04",
+    "amount": -24.99,
+    "category": "subscription",
+    "merchant": "CANAL PLUS",
+    "recurring": true,
+    "description": "TV",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-05",
+    "amount": -65.0,
+    "category": "insurance",
+    "merchant": "MAIF ASSURANCE",
+    "recurring": true,
+    "description": "Auto",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-05",
+    "amount": -86.4,
+    "category": "transport",
+    "merchant": "NAVIGO RATP",
+    "recurring": true,
+    "description": "Pass Navigo mensuel",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-03",
+    "amount": -4.5,
+    "category": "cafe",
+    "merchant": "CAFE OBERKAMPF",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-05",
+    "amount": -4.5,
+    "category": "cafe",
+    "merchant": "COUTUME CAFE",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-07",
+    "amount": -4.5,
+    "category": "cafe",
+    "merchant": "BOOT CAFE PARIS",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-09",
+    "amount": -4.5,
+    "category": "cafe",
+    "merchant": "COUTUME CAFE",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-11",
+    "amount": -4.5,
+    "category": "cafe",
+    "merchant": "CAFE OBERKAMPF",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-13",
+    "amount": -4.5,
+    "category": "cafe",
+    "merchant": "TELESCOPE CAFE",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-17",
+    "amount": -4.5,
+    "category": "cafe",
+    "merchant": "COUTUME CAFE",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-19",
+    "amount": -4.5,
+    "category": "cafe",
+    "merchant": "CAFE OBERKAMPF",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-21",
+    "amount": -4.5,
+    "category": "cafe",
+    "merchant": "TELESCOPE CAFE",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-23",
+    "amount": -4.5,
+    "category": "cafe",
+    "merchant": "TELESCOPE CAFE",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-25",
+    "amount": -4.5,
+    "category": "cafe",
+    "merchant": "CAFE OBERKAMPF",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-27",
+    "amount": -4.5,
+    "category": "cafe",
+    "merchant": "BOOT CAFE PARIS",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-05",
+    "amount": -33,
+    "category": "dining",
+    "merchant": "PINK MAMMA",
+    "recurring": false,
+    "description": "Restaurant",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-12",
+    "amount": -32,
+    "category": "dining",
+    "merchant": "LE BOUILLON CHARTIER",
+    "recurring": false,
+    "description": "Restaurant",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-19",
+    "amount": -31,
+    "category": "dining",
+    "merchant": "PINK MAMMA",
+    "recurring": false,
+    "description": "Restaurant",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-26",
+    "amount": -30,
+    "category": "dining",
+    "merchant": "BREIZH CAFE",
+    "recurring": false,
+    "description": "Restaurant",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-28",
+    "amount": 3250.0,
+    "category": "salary",
+    "merchant": "CAPGEMINI FRANCE SA",
+    "recurring": true,
+    "description": "Salaire net mensuel",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-04-01",
+    "amount": -1100.0,
+    "category": "rent",
+    "merchant": "FONCIA GESTION",
+    "recurring": true,
+    "description": "Loyer",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-02",
+    "amount": -800.0,
+    "category": "savings_transfer",
+    "merchant": "LIVRET A BNP PARIBAS",
+    "recurring": true,
+    "description": "Epargne mensuelle",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-03",
+    "amount": -39.9,
+    "category": "fitness",
+    "merchant": "BASIC FIT BASTILLE",
+    "recurring": true,
+    "description": "Salle de sport",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-04",
+    "amount": -19.99,
+    "category": "subscription",
+    "merchant": "FREE MOBILE",
+    "recurring": true,
+    "description": "Forfait mobile",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-04",
+    "amount": -24.99,
+    "category": "subscription",
+    "merchant": "CANAL PLUS",
+    "recurring": true,
+    "description": "TV",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-05",
+    "amount": -65.0,
+    "category": "insurance",
+    "merchant": "MAIF ASSURANCE",
+    "recurring": true,
+    "description": "Auto",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-05",
+    "amount": -86.4,
+    "category": "transport",
+    "merchant": "NAVIGO RATP",
+    "recurring": true,
+    "description": "Pass Navigo mensuel",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-01",
+    "amount": -4.5,
+    "category": "cafe",
+    "merchant": "TELESCOPE CAFE",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-03",
+    "amount": -4.5,
+    "category": "cafe",
+    "merchant": "CAFE OBERKAMPF",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-07",
+    "amount": -4.5,
+    "category": "cafe",
+    "merchant": "BOOT CAFE PARIS",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-09",
+    "amount": -4.5,
+    "category": "cafe",
+    "merchant": "BOOT CAFE PARIS",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-11",
+    "amount": -4.5,
+    "category": "cafe",
+    "merchant": "COUTUME CAFE",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-13",
+    "amount": -4.5,
+    "category": "cafe",
+    "merchant": "COUTUME CAFE",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-15",
+    "amount": -4.5,
+    "category": "cafe",
+    "merchant": "TELESCOPE CAFE",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-17",
+    "amount": -4.5,
+    "category": "cafe",
+    "merchant": "CAFE OBERKAMPF",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-21",
+    "amount": -4.5,
+    "category": "cafe",
+    "merchant": "COUTUME CAFE",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-23",
+    "amount": -4.5,
+    "category": "cafe",
+    "merchant": "TELESCOPE CAFE",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-25",
+    "amount": -4.5,
+    "category": "cafe",
+    "merchant": "TELESCOPE CAFE",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-27",
+    "amount": -4.5,
+    "category": "cafe",
+    "merchant": "BOOT CAFE PARIS",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-05",
+    "amount": -33,
+    "category": "dining",
+    "merchant": "LE BOUILLON CHARTIER",
+    "recurring": false,
+    "description": "Restaurant",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-12",
+    "amount": -32,
+    "category": "dining",
+    "merchant": "PINK MAMMA",
+    "recurring": false,
+    "description": "Restaurant",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-19",
+    "amount": -31,
+    "category": "dining",
+    "merchant": "BREIZH CAFE",
+    "recurring": false,
+    "description": "Restaurant",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-26",
+    "amount": -30,
+    "category": "dining",
+    "merchant": "LE BOUILLON CHARTIER",
+    "recurring": false,
+    "description": "Restaurant",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-28",
+    "amount": 3250.0,
+    "category": "salary",
+    "merchant": "CAPGEMINI FRANCE SA",
+    "recurring": true,
+    "description": "Salaire net mensuel",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-05-01",
+    "amount": -1100.0,
+    "category": "rent",
+    "merchant": "FONCIA GESTION",
+    "recurring": true,
+    "description": "Loyer",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-02",
+    "amount": -800.0,
+    "category": "savings_transfer",
+    "merchant": "LIVRET A BNP PARIBAS",
+    "recurring": true,
+    "description": "Epargne mensuelle",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-03",
+    "amount": -39.9,
+    "category": "fitness",
+    "merchant": "BASIC FIT BASTILLE",
+    "recurring": true,
+    "description": "Salle de sport",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-04",
+    "amount": -19.99,
+    "category": "subscription",
+    "merchant": "FREE MOBILE",
+    "recurring": true,
+    "description": "Forfait mobile",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-04",
+    "amount": -24.99,
+    "category": "subscription",
+    "merchant": "CANAL PLUS",
+    "recurring": true,
+    "description": "TV",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-05",
+    "amount": -65.0,
+    "category": "insurance",
+    "merchant": "MAIF ASSURANCE",
+    "recurring": true,
+    "description": "Auto",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-05",
+    "amount": -86.4,
+    "category": "transport",
+    "merchant": "NAVIGO RATP",
+    "recurring": true,
+    "description": "Pass Navigo mensuel",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-01",
+    "amount": -4.5,
+    "category": "cafe",
+    "merchant": "COUTUME CAFE",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-05",
+    "amount": -4.5,
+    "category": "cafe",
+    "merchant": "BOOT CAFE PARIS",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-07",
+    "amount": -4.5,
+    "category": "cafe",
+    "merchant": "BOOT CAFE PARIS",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-09",
+    "amount": -4.5,
+    "category": "cafe",
+    "merchant": "CAFE OBERKAMPF",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-11",
+    "amount": -4.5,
+    "category": "cafe",
+    "merchant": "CAFE OBERKAMPF",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-13",
+    "amount": -4.5,
+    "category": "cafe",
+    "merchant": "COUTUME CAFE",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-15",
+    "amount": -4.5,
+    "category": "cafe",
+    "merchant": "TELESCOPE CAFE",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-19",
+    "amount": -4.5,
+    "category": "cafe",
+    "merchant": "TELESCOPE CAFE",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-21",
+    "amount": -4.5,
+    "category": "cafe",
+    "merchant": "TELESCOPE CAFE",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-23",
+    "amount": -4.5,
+    "category": "cafe",
+    "merchant": "BOOT CAFE PARIS",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-25",
+    "amount": -4.5,
+    "category": "cafe",
+    "merchant": "BOOT CAFE PARIS",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-27",
+    "amount": -4.5,
+    "category": "cafe",
+    "merchant": "CAFE OBERKAMPF",
+    "recurring": false,
+    "description": "Cafe",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-05",
+    "amount": -33,
+    "category": "dining",
+    "merchant": "BREIZH CAFE",
+    "recurring": false,
+    "description": "Restaurant",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-12",
+    "amount": -32,
+    "category": "dining",
+    "merchant": "BREIZH CAFE",
+    "recurring": false,
+    "description": "Restaurant",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-19",
+    "amount": -31,
+    "category": "dining",
+    "merchant": "LE BOUILLON CHARTIER",
+    "recurring": false,
+    "description": "Restaurant",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-26",
+    "amount": -30,
+    "category": "dining",
+    "merchant": "PINK MAMMA",
+    "recurring": false,
+    "description": "Restaurant",
+    "transaction_type": "DEBIT"
+  }
+]

@@ -1,0 +1,101 @@
+{
+  "id": "claire",
+  "ob_data": {
+    "readiness": {
+      "score": 88,
+      "signals": [
+        {"type": "equity", "text": "Existing apartment equity estimated €180k", "icon": "🏠"},
+        {"type": "savings", "text": "Combined savings €95k (Livret A + Assurance Vie)", "icon": "📈"},
+        {"type": "salary", "text": "Dual income verified (€110k combined)", "icon": "💼"},
+        {"type": "portal", "text": "Property portal searches active (Versailles, Saint-Germain)", "icon": "👀"}
+      ],
+      "agent_message": "J'ai connecte vos comptes via DSP2. Avec votre plus-value et vos deux revenus, vous pouvez viser une maison en banlieue."
+    },
+    "affordability": {
+      "income": 110000,
+      "income_source": "Open Banking verified (Bankin' DSP2 · 3 accounts, dual income)",
+      "savings": 275000,
+      "savings_breakdown": [{"name": "Livret A + LDD", "amount": 45000}, {"name": "Assurance Vie", "amount": 50000}, {"name": "Existing equity (est.)", "amount": 180000}],
+      "borrowing_power": 500000,
+      "max_property": 775000,
+      "ltv": 64.5,
+      "monthly_payment": 2850,
+      "dti": 0.31,
+      "credit_score": null,
+      "credit_band": null,
+      "schemes": ["Existing apartment equity: ~€180k", "PEL rate guarantee on portion", "No PTZ (not first-time buyer)"]
+    },
+    "application": {
+      "status": "ready",
+      "verified": [
+        {"item": "Revenus: €110,000 (dual)", "source": "Bankin' DSP2 (3 accounts)", "icon": "✓"},
+        {"item": "Charges: €4,200/mois", "source": "auto-categorised from DSP2", "icon": "✓"},
+        {"item": "Apport: €275,000 (epargne + plus-value)", "source": "DSP2 + automated valuation estimate", "icon": "✓"}
+      ],
+      "remaining": [
+        {"item": "FICP check (both applicants)", "icon": "📄"},
+        {"item": "Upload CNI (both)", "icon": "📄"},
+        {"item": "Existing property valuation (agent)", "icon": "📄"}
+      ],
+      "form_fields": [
+        {"section": "Etat Civil", "fields": [
+          {"label": "Nom (Emprunteur 1)", "value": "Claire Dupont", "source": "DSP2 · Matched across 3 accounts"},
+          {"label": "Nom (Emprunteur 2)", "value": "Thomas Dupont", "source": "DSP2 · Joint account holder verified"},
+          {"label": "Situation Familiale", "value": "Maries, 2 enfants", "source": "DSP2 · Allocations CAF detectees"},
+          {"label": "Adresse Actuelle", "value": "15 Rue de Rivoli, 75004 Paris", "source": "Notaire · Propriete existante confirmee"},
+          {"label": "Duree a l'Adresse", "value": "5 ans 8 mois", "source": "DSP2 · Prets immobilier depuis Jan 2021"},
+          {"label": "Statut", "value": "Proprietaire (credit en cours)", "source": "DSP2 · Mensualite credit detectee"}
+        ]},
+        {"section": "Emploi & Revenus", "fields": [
+          {"label": "Emploi (Emprunteur 1)", "value": "CDI — Directrice Marketing", "source": "DSP2 · Salaire regulier L'Oreal depuis 6 ans"},
+          {"label": "Revenu (Emprunteur 1)", "value": "€72,000", "source": "DSP2 · Averaged from 12 monthly deposits"},
+          {"label": "Emploi (Emprunteur 2)", "value": "CDI — Ingenieur DevOps", "source": "DSP2 · Salaire regulier Thales depuis 4 ans"},
+          {"label": "Revenu (Emprunteur 2)", "value": "€38,000", "source": "DSP2 · Averaged from 12 monthly deposits"},
+          {"label": "Revenus Combines", "value": "€110,000", "source": "DSP2 · Both CDI verified"}
+        ]},
+        {"section": "Charges & Engagements", "fields": [
+          {"label": "Credit Immobilier Actuel", "value": "€1,450/mois", "source": "DSP2 · BNP Paribas, €120k restant"},
+          {"label": "Charges Copropriete", "value": "€280/mois", "source": "DSP2 · Prelevement syndic trimestriel"},
+          {"label": "Creche/Garde", "value": "€650/mois", "source": "DSP2 · Creche municipale, 2 enfants"},
+          {"label": "Assurances", "value": "€180/mois", "source": "DSP2 · AXA Auto €110 + MRH €70"},
+          {"label": "Abonnements", "value": "€90/mois", "source": "DSP2 · Orange €40 + Canal+ €25 + Navigo x2 €25"}
+        ]},
+        {"section": "Apport & Epargne", "fields": [
+          {"label": "Epargne Liquide", "value": "€95,000", "source": "DSP2 · Livret A + LDD + Assurance Vie"},
+          {"label": "Plus-Value Estimee", "value": "~€180,000", "source": "Automated valuation · Appartement €300k, credit restant €120k"},
+          {"label": "Capacite d'Epargne", "value": "€1,500/mois", "source": "DSP2 · Virement regulier depuis 3 ans"}
+        ]},
+        {"section": "Releves Bancaires", "fields": [
+          {"label": "Releves", "value": "24 mois, 3 comptes", "source": "DSP2 · BNP courant + Livret A + Assurance Vie"}
+        ]}
+      ],
+      "still_required": [
+        {"label": "CNI (les deux)", "value": "Carte nationale d'identite en cours de validite"},
+        {"label": "Verification FICP", "value": "Consultation Banque de France (les deux)"},
+        {"label": "Estimation Bien Actuel", "value": "Mandat d'estimation par agence"}
+      ],
+      "agent_message": "J'ai verifie vos deux revenus et votre credit actuel via DSP2. Plus-value estimee par un service d'estimation."
+    },
+    "best_deal": {
+      "rate": 3.35,
+      "type": "25 ans fixe",
+      "monthly": 2850,
+      "total_cost": 102600,
+      "term": "25 ans",
+      "why_right": [
+        "Taux fixe garanti sur 25 ans — standard francais, aucun risque",
+        "LTV faible (64%) vous donne acces aux meilleurs taux",
+        "Pret relais possible pour acheter avant de vendre"
+      ],
+      "why_beats": [
+        "€120/mois de moins que la moyenne du marche pour votre profil",
+        "Assurance emprunteur competitive grace a votre age et sante"
+      ],
+      "alternatives": [
+        "20 ans a 3.25% — €350/mois de plus mais €22k d'interets en moins",
+        "Pret relais + 25 ans — acheter avant de vendre, cout €3k supplementaire",
+        "69% des secundo-accedants en IDF choisissent 25 ans fixe"
+      ]
+    }
+  }
+}

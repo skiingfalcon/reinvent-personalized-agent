@@ -1,0 +1,7 @@
+# Pinned deliberately: the code asset is built fresh on every `cdk deploy`, so open
+# ranges silently pick up whatever is newest on PyPI that day. That is how the
+# mcp 2.x rename (streamablehttp_client -> streamable_http_client) broke a
+# previously working runtime with an ImportError at Runtime start.
+strands-agents==1.55.1
+bedrock-agentcore==1.23.0
+boto3==1.43.93

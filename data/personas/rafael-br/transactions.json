@@ -1,0 +1,245 @@
+[
+  {
+    "date": "2026-05-28",
+    "amount": 15000,
+    "category": "salary",
+    "merchant": "NUBANK SA",
+    "recurring": true,
+    "description": "Monthly salary",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-05-27",
+    "amount": -3750,
+    "category": "rent",
+    "merchant": "RENT PAYMENT",
+    "recurring": true,
+    "description": "Rent",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-25",
+    "amount": -300,
+    "category": "utilities",
+    "merchant": "UTILITIES",
+    "recurring": true,
+    "description": "Utilities",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-23",
+    "amount": -2250,
+    "category": "savings",
+    "merchant": "SAVINGS TRANSFER",
+    "recurring": true,
+    "description": "Monthly savings",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-12",
+    "amount": -450,
+    "category": "transport",
+    "merchant": "UBER/99",
+    "recurring": true,
+    "description": "transport spend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-06",
+    "amount": -300,
+    "category": "cafes",
+    "merchant": "STARBUCKS",
+    "recurring": false,
+    "description": "cafes spend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-09",
+    "amount": -150,
+    "category": "fitness",
+    "merchant": "SMARTFIT",
+    "recurring": true,
+    "description": "fitness spend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-23",
+    "amount": -900,
+    "category": "groceries",
+    "merchant": "PAO DE ACUCAR",
+    "recurring": false,
+    "description": "groceries spend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-15",
+    "amount": -750,
+    "category": "dining",
+    "merchant": "IFOOD/RESTAURANTE",
+    "recurring": false,
+    "description": "dining spend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-28",
+    "amount": 15000,
+    "category": "salary",
+    "merchant": "NUBANK SA",
+    "recurring": true,
+    "description": "Monthly salary",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-04-27",
+    "amount": -3750,
+    "category": "rent",
+    "merchant": "RENT PAYMENT",
+    "recurring": true,
+    "description": "Rent",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-25",
+    "amount": -300,
+    "category": "utilities",
+    "merchant": "UTILITIES",
+    "recurring": true,
+    "description": "Utilities",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-23",
+    "amount": -2250,
+    "category": "savings",
+    "merchant": "SAVINGS TRANSFER",
+    "recurring": true,
+    "description": "Monthly savings",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-10",
+    "amount": -450,
+    "category": "transport",
+    "merchant": "UBER/99",
+    "recurring": true,
+    "description": "transport spend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-25",
+    "amount": -300,
+    "category": "cafes",
+    "merchant": "STARBUCKS",
+    "recurring": false,
+    "description": "cafes spend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-14",
+    "amount": -150,
+    "category": "fitness",
+    "merchant": "SMARTFIT",
+    "recurring": true,
+    "description": "fitness spend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-08",
+    "amount": -900,
+    "category": "groceries",
+    "merchant": "PAO DE ACUCAR",
+    "recurring": false,
+    "description": "groceries spend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-07",
+    "amount": -750,
+    "category": "dining",
+    "merchant": "IFOOD/RESTAURANTE",
+    "recurring": false,
+    "description": "dining spend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-29",
+    "amount": 15000,
+    "category": "salary",
+    "merchant": "NUBANK SA",
+    "recurring": true,
+    "description": "Monthly salary",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-03-28",
+    "amount": -3750,
+    "category": "rent",
+    "merchant": "RENT PAYMENT",
+    "recurring": true,
+    "description": "Rent",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-26",
+    "amount": -300,
+    "category": "utilities",
+    "merchant": "UTILITIES",
+    "recurring": true,
+    "description": "Utilities",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-24",
+    "amount": -2250,
+    "category": "savings",
+    "merchant": "SAVINGS TRANSFER",
+    "recurring": true,
+    "description": "Monthly savings",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-11",
+    "amount": -450,
+    "category": "transport",
+    "merchant": "UBER/99",
+    "recurring": true,
+    "description": "transport spend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-20",
+    "amount": -300,
+    "category": "cafes",
+    "merchant": "STARBUCKS",
+    "recurring": false,
+    "description": "cafes spend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-20",
+    "amount": -150,
+    "category": "fitness",
+    "merchant": "SMARTFIT",
+    "recurring": true,
+    "description": "fitness spend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-09",
+    "amount": -900,
+    "category": "groceries",
+    "merchant": "PAO DE ACUCAR",
+    "recurring": false,
+    "description": "groceries spend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-12",
+    "amount": -750,
+    "category": "dining",
+    "merchant": "IFOOD/RESTAURANTE",
+    "recurring": false,
+    "description": "dining spend",
+    "transaction_type": "DEBIT"
+  }
+]

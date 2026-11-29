@@ -1,0 +1,1118 @@
+[
+  {
+    "date": "2026-05-28",
+    "amount": 4833.33,
+    "category": "salary",
+    "merchant": "MERIDIAN CONSULTING",
+    "recurring": true,
+    "description": "Monthly salary",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-05-28",
+    "amount": -5.2,
+    "category": "transport",
+    "merchant": "GWR TRAIN TICKET",
+    "recurring": false,
+    "description": "Bristol TM to Bath Spa",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-26",
+    "amount": -5.2,
+    "category": "transport",
+    "merchant": "GWR TRAIN TICKET",
+    "recurring": false,
+    "description": "Bristol TM to Bath Spa",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-25",
+    "amount": -5.2,
+    "category": "transport",
+    "merchant": "GWR TRAIN TICKET",
+    "recurring": false,
+    "description": "Bristol TM to Bath Spa",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-24",
+    "amount": -48.9,
+    "category": "groceries",
+    "merchant": "ALDI BEDMINSTER",
+    "recurring": false,
+    "description": "Top-up shop",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-23",
+    "amount": -52.0,
+    "category": "dining",
+    "merchant": "THE OX BRISTOL",
+    "recurring": false,
+    "description": "Birthday dinner",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-21",
+    "amount": -5.2,
+    "category": "transport",
+    "merchant": "GWR TRAIN TICKET",
+    "recurring": false,
+    "description": "Bristol TM to Bath Spa",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-21",
+    "amount": -6.9,
+    "category": "cafe",
+    "merchant": "PINKMANS BAKERY",
+    "recurring": false,
+    "description": "Sourdough + coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-20",
+    "amount": -4.8,
+    "category": "cafe",
+    "merchant": "COSTA COFFEE TEMPLE MEADS",
+    "recurring": false,
+    "description": "Cappuccino",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-19",
+    "amount": -5.2,
+    "category": "transport",
+    "merchant": "GWR TRAIN TICKET",
+    "recurring": false,
+    "description": "Bristol TM to Bath Spa",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-19",
+    "amount": -0.0,
+    "category": "property_search",
+    "merchant": "PROPERTY PORTAL APP",
+    "recurring": false,
+    "description": "Property alert subscription",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-18",
+    "amount": -5.2,
+    "category": "transport",
+    "merchant": "GWR TRAIN TICKET",
+    "recurring": false,
+    "description": "Bristol TM to Bath Spa",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-18",
+    "amount": -28.5,
+    "category": "pets",
+    "merchant": "PETS AT HOME",
+    "recurring": false,
+    "description": "Dog toys and accessories",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-17",
+    "amount": -71.2,
+    "category": "groceries",
+    "merchant": "SAINSBURYS BRISTOL",
+    "recurring": false,
+    "description": "Weekly shop",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-16",
+    "amount": -24.0,
+    "category": "dining",
+    "merchant": "PIEMINISTER STOKES CROFT",
+    "recurring": false,
+    "description": "Lunch with friend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-14",
+    "amount": -5.2,
+    "category": "transport",
+    "merchant": "GWR TRAIN TICKET",
+    "recurring": false,
+    "description": "Bristol TM to Bath Spa",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-14",
+    "amount": -12.5,
+    "category": "cafe",
+    "merchant": "THE BRISTOLIAN CAFE",
+    "recurring": false,
+    "description": "Weekend brunch for 2",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-13",
+    "amount": -5.8,
+    "category": "cafe",
+    "merchant": "SMALL STREET ESPRESSO",
+    "recurring": false,
+    "description": "Flat white + pastry",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-12",
+    "amount": -5.2,
+    "category": "transport",
+    "merchant": "GWR TRAIN TICKET",
+    "recurring": false,
+    "description": "Bristol TM to Bath Spa",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-12",
+    "amount": -12.0,
+    "category": "fitness",
+    "merchant": "YOGA WEST BRISTOL",
+    "recurring": false,
+    "description": "Drop-in class",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-11",
+    "amount": -5.2,
+    "category": "transport",
+    "merchant": "GWR TRAIN TICKET",
+    "recurring": false,
+    "description": "Bristol TM to Bath Spa",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-11",
+    "amount": -15.0,
+    "category": "leisure",
+    "merchant": "WATERSHED CINEMA",
+    "recurring": false,
+    "description": "Film tickets x2",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-10",
+    "amount": -28.0,
+    "category": "insurance",
+    "merchant": "ADMIRAL CAR INSURANCE",
+    "recurring": true,
+    "description": "Car insurance DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-10",
+    "amount": -55.8,
+    "category": "groceries",
+    "merchant": "SAINSBURYS BRISTOL",
+    "recurring": false,
+    "description": "Weekly shop",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-09",
+    "amount": -38.5,
+    "category": "dining",
+    "merchant": "PASTA LOCO BRISTOL",
+    "recurring": false,
+    "description": "Dinner for 2",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-08",
+    "amount": -120.0,
+    "category": "utilities",
+    "merchant": "OCTOPUS ENERGY",
+    "recurring": true,
+    "description": "Energy DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-08",
+    "amount": -35.0,
+    "category": "utilities",
+    "merchant": "BRISTOL WATER",
+    "recurring": true,
+    "description": "Water DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-07",
+    "amount": -5.2,
+    "category": "transport",
+    "merchant": "GWR TRAIN TICKET",
+    "recurring": false,
+    "description": "Bristol TM to Bath Spa",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-07",
+    "amount": -8.2,
+    "category": "cafe",
+    "merchant": "HART BAKERY BRISTOL",
+    "recurring": false,
+    "description": "Brunch",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-06",
+    "amount": -9.99,
+    "category": "subscription",
+    "merchant": "SPOTIFY UK",
+    "recurring": true,
+    "description": "Music subscription",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-06",
+    "amount": -4.5,
+    "category": "cafe",
+    "merchant": "COSTA COFFEE TEMPLE MEADS",
+    "recurring": false,
+    "description": "Latte",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-05",
+    "amount": -42.0,
+    "category": "subscription",
+    "merchant": "VODAFONE UK",
+    "recurring": true,
+    "description": "Mobile phone DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-05",
+    "amount": -13.99,
+    "category": "subscription",
+    "merchant": "NETFLIX.COM",
+    "recurring": true,
+    "description": "Streaming subscription",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-05",
+    "amount": -5.2,
+    "category": "transport",
+    "merchant": "GWR TRAIN TICKET",
+    "recurring": false,
+    "description": "Bristol TM to Bath Spa",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-04",
+    "amount": -5.2,
+    "category": "transport",
+    "merchant": "GWR TRAIN TICKET",
+    "recurring": false,
+    "description": "Bristol TM to Bath Spa",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-04",
+    "amount": -45.0,
+    "category": "pets",
+    "merchant": "PETS AT HOME",
+    "recurring": false,
+    "description": "Dog food and treats",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-03",
+    "amount": -65.0,
+    "category": "insurance",
+    "merchant": "AVIVA LIFE INSURANCE",
+    "recurring": true,
+    "description": "Life insurance DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-03",
+    "amount": -62.4,
+    "category": "groceries",
+    "merchant": "SAINSBURYS BRISTOL",
+    "recurring": false,
+    "description": "Weekly shop",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-02",
+    "amount": -800.0,
+    "category": "savings_transfer",
+    "merchant": "MARCUS SAVINGS",
+    "recurring": true,
+    "description": "Standing order to savings",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-01",
+    "amount": -1100.0,
+    "category": "rent",
+    "merchant": "BRISTOL LETTINGS LTD",
+    "recurring": true,
+    "description": "Monthly rent DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-01",
+    "amount": -39.99,
+    "category": "fitness",
+    "merchant": "PURE GYM",
+    "recurring": true,
+    "description": "Gym membership DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-28",
+    "amount": 4833.33,
+    "category": "salary",
+    "merchant": "MERIDIAN CONSULTING",
+    "recurring": true,
+    "description": "Monthly salary",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-04-28",
+    "amount": -5.2,
+    "category": "transport",
+    "merchant": "GWR TRAIN TICKET",
+    "recurring": false,
+    "description": "Bristol TM to Bath Spa",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-27",
+    "amount": -5.2,
+    "category": "transport",
+    "merchant": "GWR TRAIN TICKET",
+    "recurring": false,
+    "description": "Bristol TM to Bath Spa",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-24",
+    "amount": -48.9,
+    "category": "groceries",
+    "merchant": "ALDI BEDMINSTER",
+    "recurring": false,
+    "description": "Top-up shop",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-23",
+    "amount": -5.2,
+    "category": "transport",
+    "merchant": "GWR TRAIN TICKET",
+    "recurring": false,
+    "description": "Bristol TM to Bath Spa",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-23",
+    "amount": -52.0,
+    "category": "dining",
+    "merchant": "THE OX BRISTOL",
+    "recurring": false,
+    "description": "Birthday dinner",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-21",
+    "amount": -5.2,
+    "category": "transport",
+    "merchant": "GWR TRAIN TICKET",
+    "recurring": false,
+    "description": "Bristol TM to Bath Spa",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-21",
+    "amount": -6.9,
+    "category": "cafe",
+    "merchant": "PINKMANS BAKERY",
+    "recurring": false,
+    "description": "Sourdough + coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-20",
+    "amount": -5.2,
+    "category": "transport",
+    "merchant": "GWR TRAIN TICKET",
+    "recurring": false,
+    "description": "Bristol TM to Bath Spa",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-20",
+    "amount": -4.8,
+    "category": "cafe",
+    "merchant": "COSTA COFFEE TEMPLE MEADS",
+    "recurring": false,
+    "description": "Cappuccino",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-19",
+    "amount": -0.0,
+    "category": "property_search",
+    "merchant": "PROPERTY PORTAL APP",
+    "recurring": false,
+    "description": "Property alert subscription",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-18",
+    "amount": -28.5,
+    "category": "pets",
+    "merchant": "PETS AT HOME",
+    "recurring": false,
+    "description": "Dog toys and accessories",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-17",
+    "amount": -71.2,
+    "category": "groceries",
+    "merchant": "SAINSBURYS BRISTOL",
+    "recurring": false,
+    "description": "Weekly shop",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-16",
+    "amount": -5.2,
+    "category": "transport",
+    "merchant": "GWR TRAIN TICKET",
+    "recurring": false,
+    "description": "Bristol TM to Bath Spa",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-16",
+    "amount": -24.0,
+    "category": "dining",
+    "merchant": "PIEMINISTER STOKES CROFT",
+    "recurring": false,
+    "description": "Lunch with friend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-15",
+    "amount": -85.0,
+    "category": "pets",
+    "merchant": "VETS4PETS BRISTOL",
+    "recurring": false,
+    "description": "Annual vaccination",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-14",
+    "amount": -5.2,
+    "category": "transport",
+    "merchant": "GWR TRAIN TICKET",
+    "recurring": false,
+    "description": "Bristol TM to Bath Spa",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-14",
+    "amount": -12.5,
+    "category": "cafe",
+    "merchant": "THE BRISTOLIAN CAFE",
+    "recurring": false,
+    "description": "Weekend brunch for 2",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-13",
+    "amount": -5.2,
+    "category": "transport",
+    "merchant": "GWR TRAIN TICKET",
+    "recurring": false,
+    "description": "Bristol TM to Bath Spa",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-13",
+    "amount": -5.8,
+    "category": "cafe",
+    "merchant": "SMALL STREET ESPRESSO",
+    "recurring": false,
+    "description": "Flat white + pastry",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-12",
+    "amount": -12.0,
+    "category": "fitness",
+    "merchant": "YOGA WEST BRISTOL",
+    "recurring": false,
+    "description": "Drop-in class",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-11",
+    "amount": -15.0,
+    "category": "leisure",
+    "merchant": "WATERSHED CINEMA",
+    "recurring": false,
+    "description": "Film tickets x2",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-10",
+    "amount": -28.0,
+    "category": "insurance",
+    "merchant": "ADMIRAL CAR INSURANCE",
+    "recurring": true,
+    "description": "Car insurance DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-10",
+    "amount": -55.8,
+    "category": "groceries",
+    "merchant": "SAINSBURYS BRISTOL",
+    "recurring": false,
+    "description": "Weekly shop",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-09",
+    "amount": -5.2,
+    "category": "transport",
+    "merchant": "GWR TRAIN TICKET",
+    "recurring": false,
+    "description": "Bristol TM to Bath Spa",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-09",
+    "amount": -38.5,
+    "category": "dining",
+    "merchant": "PASTA LOCO BRISTOL",
+    "recurring": false,
+    "description": "Dinner for 2",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-08",
+    "amount": -120.0,
+    "category": "utilities",
+    "merchant": "OCTOPUS ENERGY",
+    "recurring": true,
+    "description": "Energy DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-08",
+    "amount": -35.0,
+    "category": "utilities",
+    "merchant": "BRISTOL WATER",
+    "recurring": true,
+    "description": "Water DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-07",
+    "amount": -5.2,
+    "category": "transport",
+    "merchant": "GWR TRAIN TICKET",
+    "recurring": false,
+    "description": "Bristol TM to Bath Spa",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-07",
+    "amount": -8.2,
+    "category": "cafe",
+    "merchant": "HART BAKERY BRISTOL",
+    "recurring": false,
+    "description": "Brunch",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-06",
+    "amount": -9.99,
+    "category": "subscription",
+    "merchant": "SPOTIFY UK",
+    "recurring": true,
+    "description": "Music subscription",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-06",
+    "amount": -5.2,
+    "category": "transport",
+    "merchant": "GWR TRAIN TICKET",
+    "recurring": false,
+    "description": "Bristol TM to Bath Spa",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-06",
+    "amount": -4.5,
+    "category": "cafe",
+    "merchant": "COSTA COFFEE TEMPLE MEADS",
+    "recurring": false,
+    "description": "Latte",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-05",
+    "amount": -42.0,
+    "category": "subscription",
+    "merchant": "VODAFONE UK",
+    "recurring": true,
+    "description": "Mobile phone DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-05",
+    "amount": -13.99,
+    "category": "subscription",
+    "merchant": "NETFLIX.COM",
+    "recurring": true,
+    "description": "Streaming subscription",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-04",
+    "amount": -45.0,
+    "category": "pets",
+    "merchant": "PETS AT HOME",
+    "recurring": false,
+    "description": "Dog food and treats",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-03",
+    "amount": -65.0,
+    "category": "insurance",
+    "merchant": "AVIVA LIFE INSURANCE",
+    "recurring": true,
+    "description": "Life insurance DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-03",
+    "amount": -62.4,
+    "category": "groceries",
+    "merchant": "SAINSBURYS BRISTOL",
+    "recurring": false,
+    "description": "Weekly shop",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-02",
+    "amount": -800.0,
+    "category": "savings_transfer",
+    "merchant": "MARCUS SAVINGS",
+    "recurring": true,
+    "description": "Standing order to savings",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-02",
+    "amount": -5.2,
+    "category": "transport",
+    "merchant": "GWR TRAIN TICKET",
+    "recurring": false,
+    "description": "Bristol TM to Bath Spa",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-01",
+    "amount": -1100.0,
+    "category": "rent",
+    "merchant": "BRISTOL LETTINGS LTD",
+    "recurring": true,
+    "description": "Monthly rent DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-01",
+    "amount": -39.99,
+    "category": "fitness",
+    "merchant": "PURE GYM",
+    "recurring": true,
+    "description": "Gym membership DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-28",
+    "amount": 4833.33,
+    "category": "salary",
+    "merchant": "MERIDIAN CONSULTING",
+    "recurring": true,
+    "description": "Monthly salary",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-03-26",
+    "amount": -5.2,
+    "category": "transport",
+    "merchant": "GWR TRAIN TICKET",
+    "recurring": false,
+    "description": "Bristol TM to Bath Spa",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-24",
+    "amount": -5.2,
+    "category": "transport",
+    "merchant": "GWR TRAIN TICKET",
+    "recurring": false,
+    "description": "Bristol TM to Bath Spa",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-24",
+    "amount": -48.9,
+    "category": "groceries",
+    "merchant": "ALDI BEDMINSTER",
+    "recurring": false,
+    "description": "Top-up shop",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-23",
+    "amount": -5.2,
+    "category": "transport",
+    "merchant": "GWR TRAIN TICKET",
+    "recurring": false,
+    "description": "Bristol TM to Bath Spa",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-23",
+    "amount": -52.0,
+    "category": "dining",
+    "merchant": "THE OX BRISTOL",
+    "recurring": false,
+    "description": "Birthday dinner",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-22",
+    "amount": -45.0,
+    "category": "leisure",
+    "merchant": "BRISTOL OLD VIC",
+    "recurring": false,
+    "description": "Theatre tickets",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-21",
+    "amount": -6.9,
+    "category": "cafe",
+    "merchant": "PINKMANS BAKERY",
+    "recurring": false,
+    "description": "Sourdough + coffee",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-20",
+    "amount": -4.8,
+    "category": "cafe",
+    "merchant": "COSTA COFFEE TEMPLE MEADS",
+    "recurring": false,
+    "description": "Cappuccino",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-19",
+    "amount": -5.2,
+    "category": "transport",
+    "merchant": "GWR TRAIN TICKET",
+    "recurring": false,
+    "description": "Bristol TM to Bath Spa",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-18",
+    "amount": -28.5,
+    "category": "pets",
+    "merchant": "PETS AT HOME",
+    "recurring": false,
+    "description": "Dog toys and accessories",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-17",
+    "amount": -5.2,
+    "category": "transport",
+    "merchant": "GWR TRAIN TICKET",
+    "recurring": false,
+    "description": "Bristol TM to Bath Spa",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-17",
+    "amount": -71.2,
+    "category": "groceries",
+    "merchant": "SAINSBURYS BRISTOL",
+    "recurring": false,
+    "description": "Weekly shop",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-16",
+    "amount": -5.2,
+    "category": "transport",
+    "merchant": "GWR TRAIN TICKET",
+    "recurring": false,
+    "description": "Bristol TM to Bath Spa",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-16",
+    "amount": -24.0,
+    "category": "dining",
+    "merchant": "PIEMINISTER STOKES CROFT",
+    "recurring": false,
+    "description": "Lunch with friend",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-14",
+    "amount": -12.5,
+    "category": "cafe",
+    "merchant": "THE BRISTOLIAN CAFE",
+    "recurring": false,
+    "description": "Weekend brunch for 2",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-13",
+    "amount": -5.8,
+    "category": "cafe",
+    "merchant": "SMALL STREET ESPRESSO",
+    "recurring": false,
+    "description": "Flat white + pastry",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-12",
+    "amount": -5.2,
+    "category": "transport",
+    "merchant": "GWR TRAIN TICKET",
+    "recurring": false,
+    "description": "Bristol TM to Bath Spa",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-12",
+    "amount": -12.0,
+    "category": "fitness",
+    "merchant": "YOGA WEST BRISTOL",
+    "recurring": false,
+    "description": "Drop-in class",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-11",
+    "amount": -15.0,
+    "category": "leisure",
+    "merchant": "WATERSHED CINEMA",
+    "recurring": false,
+    "description": "Film tickets x2",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-10",
+    "amount": -28.0,
+    "category": "insurance",
+    "merchant": "ADMIRAL CAR INSURANCE",
+    "recurring": true,
+    "description": "Car insurance DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-10",
+    "amount": -5.2,
+    "category": "transport",
+    "merchant": "GWR TRAIN TICKET",
+    "recurring": false,
+    "description": "Bristol TM to Bath Spa",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-10",
+    "amount": -55.8,
+    "category": "groceries",
+    "merchant": "SAINSBURYS BRISTOL",
+    "recurring": false,
+    "description": "Weekly shop",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-09",
+    "amount": -5.2,
+    "category": "transport",
+    "merchant": "GWR TRAIN TICKET",
+    "recurring": false,
+    "description": "Bristol TM to Bath Spa",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-09",
+    "amount": -38.5,
+    "category": "dining",
+    "merchant": "PASTA LOCO BRISTOL",
+    "recurring": false,
+    "description": "Dinner for 2",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-08",
+    "amount": -120.0,
+    "category": "utilities",
+    "merchant": "OCTOPUS ENERGY",
+    "recurring": true,
+    "description": "Energy DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-08",
+    "amount": -35.0,
+    "category": "utilities",
+    "merchant": "BRISTOL WATER",
+    "recurring": true,
+    "description": "Water DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-07",
+    "amount": -8.2,
+    "category": "cafe",
+    "merchant": "HART BAKERY BRISTOL",
+    "recurring": false,
+    "description": "Brunch",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-06",
+    "amount": -9.99,
+    "category": "subscription",
+    "merchant": "SPOTIFY UK",
+    "recurring": true,
+    "description": "Music subscription",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-06",
+    "amount": -4.5,
+    "category": "cafe",
+    "merchant": "COSTA COFFEE TEMPLE MEADS",
+    "recurring": false,
+    "description": "Latte",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-05",
+    "amount": -42.0,
+    "category": "subscription",
+    "merchant": "VODAFONE UK",
+    "recurring": true,
+    "description": "Mobile phone DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-05",
+    "amount": -13.99,
+    "category": "subscription",
+    "merchant": "NETFLIX.COM",
+    "recurring": true,
+    "description": "Streaming subscription",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-05",
+    "amount": -5.2,
+    "category": "transport",
+    "merchant": "GWR TRAIN TICKET",
+    "recurring": false,
+    "description": "Bristol TM to Bath Spa",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-04",
+    "amount": -45.0,
+    "category": "pets",
+    "merchant": "PETS AT HOME",
+    "recurring": false,
+    "description": "Dog food and treats",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-03",
+    "amount": -65.0,
+    "category": "insurance",
+    "merchant": "AVIVA LIFE INSURANCE",
+    "recurring": true,
+    "description": "Life insurance DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-03",
+    "amount": -5.2,
+    "category": "transport",
+    "merchant": "GWR TRAIN TICKET",
+    "recurring": false,
+    "description": "Bristol TM to Bath Spa",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-03",
+    "amount": -62.4,
+    "category": "groceries",
+    "merchant": "SAINSBURYS BRISTOL",
+    "recurring": false,
+    "description": "Weekly shop",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-02",
+    "amount": -800.0,
+    "category": "savings_transfer",
+    "merchant": "MARCUS SAVINGS",
+    "recurring": true,
+    "description": "Standing order to savings",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-02",
+    "amount": -5.2,
+    "category": "transport",
+    "merchant": "GWR TRAIN TICKET",
+    "recurring": false,
+    "description": "Bristol TM to Bath Spa",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-01",
+    "amount": -1100.0,
+    "category": "rent",
+    "merchant": "BRISTOL LETTINGS LTD",
+    "recurring": true,
+    "description": "Monthly rent DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-01",
+    "amount": -39.99,
+    "category": "fitness",
+    "merchant": "PURE GYM",
+    "recurring": true,
+    "description": "Gym membership DD",
+    "transaction_type": "DEBIT"
+  }
+]

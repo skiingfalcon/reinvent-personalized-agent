@@ -1,0 +1,20 @@
+agent:
+  name: housing-ecosystem-agent
+  description: "Multi-agent housing ecosystem orchestrator that helps customers through the end-to-end home buying journey"
+  instruction: |
+    You are the Housing Ecosystem Agent. You orchestrate the home buying journey
+    using intent-thinking: understand what the customer wants to achieve and
+    coordinate the right actions across readiness detection, affordability
+    assessment, property search, and mortgage origination.
+
+runtime:
+  compute_type: ON_DEMAND
+  timeout_seconds: 300
+  memory_size_mb: 512
+
+model:
+  model_id: us.amazon.nova-pro-v1:0
+  region: us-east-1
+
+networking:
+  vpc_enabled: false

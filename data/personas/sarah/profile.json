@@ -1,0 +1,104 @@
+{
+  "id": "sarah",
+  "ob_data": {
+    "readiness": {
+      "score": 95,
+      "signals": [
+        {"type": "savings", "text": "Savings rate increased 67% in 6 months (detected from AIS)", "icon": "📈"},
+        {"type": "portal", "text": "Property portal premium subscription (detected from DD)", "icon": "🏠"},
+        {"type": "lease", "text": "Lease renewal in 4 months (detected from rent pattern)", "icon": "📅"},
+        {"type": "salary", "text": "Salary increase 12% (verified from credits)", "icon": "💼"}
+      ],
+      "agent_message": "I've connected to your accounts via Open Banking. Based on 24 months of verified data, you're in a strong position to buy."
+    },
+    "affordability": {
+      "income": 58000,
+      "income_source": "Open Banking verified (AIS · 3 accounts)",
+      "savings": 60700,
+      "savings_breakdown": [{"name": "Savings Account", "amount": 42500}, {"name": "Lifetime ISA", "amount": 18200}],
+      "borrowing_power": 261000,
+      "max_property": 321700,
+      "ltv": 81.1,
+      "monthly_payment": 1201,
+      "dti": 0.35,
+      "credit_score": 742,
+      "credit_band": "Excellent",
+      "schemes": ["Lifetime ISA bonus: £4,550 (25% on £18,200)", "First Homes: 30% discount on new builds"]
+    },
+    "application": {
+      "status": "ready",
+      "verified": [
+        {"item": "Income: £58,000", "source": "Open Banking AIS (3 accounts)", "icon": "✓"},
+        {"item": "Expenditure: £2,800/mo", "source": "auto-categorised from AIS", "icon": "✓"},
+        {"item": "Deposit: £60,700", "source": "savings + LISA balance confirmed", "icon": "✓"}
+      ],
+      "remaining": [
+        {"item": "Photo ID (passport or licence)", "icon": "📄"},
+        {"item": "Credit report (one click via a credit bureau)", "icon": "📄"},
+        {"item": "Property valuation (auto-booked on selection)", "icon": "📄"}
+      ],
+      "form_fields": [
+        {"section": "Personal Details", "fields": [
+          {"label": "Full Name", "value": "Sarah Mitchell", "source": "Open Banking · Matched across 3 linked accounts"},
+          {"label": "Date of Birth", "value": "14/03/1988", "source": "Open Banking · From bank account registration records"},
+          {"label": "Nationality", "value": "British", "source": "Open Banking · UK account type and domestic address"},
+          {"label": "Current Address", "value": "14 Harbour Walk, Bristol BS1 4RN", "source": "Land Registry · Cross-referenced with statement address"},
+          {"label": "Time at Address", "value": "2 years 8 months", "source": "Open Banking · First rent payment to this landlord: Sep 2023"},
+          {"label": "Residential Status", "value": "Renting (private)", "source": "Open Banking · Monthly rent DD to Bristol Lettings Ltd"}
+        ]},
+        {"section": "Employment & Income", "fields": [
+          {"label": "Employment Status", "value": "Employed (full-time)", "source": "Open Banking · Regular salary from same employer for 38 months"},
+          {"label": "Employer", "value": "Meridian Consulting", "source": "Open Banking · Extracted from salary credit reference field"},
+          {"label": "Time at Employer", "value": "3 years 2 months", "source": "Open Banking · First Meridian salary credit detected Mar 2023"},
+          {"label": "Annual Income", "value": "£58,000", "source": "Open Banking · Averaged from 12 consecutive monthly deposits"},
+          {"label": "Other Income", "value": "None", "source": "Open Banking · No other regular credits above £500 detected"}
+        ]},
+        {"section": "Expenditure & Commitments", "fields": [
+          {"label": "Monthly Rent", "value": "£1,100", "source": "Open Banking · Standing order, consistent for 32 months"},
+          {"label": "Council Tax", "value": "£145 (Band C)", "source": "Open Banking · Direct debit to Bristol City Council"},
+          {"label": "Utilities", "value": "£155/mo", "source": "Open Banking · Octopus Energy £120 + Bristol Water £35"},
+          {"label": "Insurance", "value": "£93/mo", "source": "Open Banking · Aviva Life £65 + Admiral Car £28"},
+          {"label": "Subscriptions", "value": "£66/mo", "source": "Open Banking · Vodafone £42 + Netflix £14 + Spotify £10"},
+          {"label": "Existing Loans", "value": "None", "source": "Credit bureau · No active loans or HP agreements on file"},
+          {"label": "Credit Cards", "value": "None active", "source": "Credit bureau · No credit card balances or payments in 24 months"},
+          {"label": "Dependants", "value": "1 (Jenny, 11)", "source": "Conversation · Named by Sarah when she described the move; not inferable from Open Banking"}
+        ]},
+        {"section": "Deposit & Savings", "fields": [
+          {"label": "Total Deposit", "value": "£60,700", "source": "Open Banking · Savings Account £42,500 + Lifetime ISA £18,200"},
+          {"label": "Deposit Source", "value": "Personal savings", "source": "Open Banking · Gradual accumulation over 24 months, no large gifts"},
+          {"label": "Savings Rate", "value": "£800/mo", "source": "Open Banking · Consistent standing order to Marcus for 24 months"}
+        ]},
+        {"section": "Bank Statements", "fields": [
+          {"label": "Statements", "value": "24 months, 3 accounts", "source": "Open Banking · Barclays current + HSBC savings + Monzo spending"}
+        ]}
+      ],
+      "still_required": [
+        {"label": "Photo ID", "value": "Passport or driving licence"},
+        {"label": "Credit Report", "value": "One click via a credit bureau"},
+        {"label": "Property Valuation", "value": "Auto-booked via Domuval on property selection"}
+      ],
+      "agent_message": "I've verified your income from Barclays and HSBC. No payslips needed."
+    },
+    "best_deal": {
+      "rate": 4.2,
+      "type": "2-year fixed",
+      "monthly": 1201,
+      "total_cost": 28824,
+      "term": "25-year term",
+      "why_right": [
+        "Fixed rate gives predictability — no surprises while you settle in",
+        "2-year term matches your career stage — free to switch as you progress",
+        "Overpayment allowed — your £800/mo savings habit could reduce term by 4 years"
+      ],
+      "why_beats": [
+        "£89/mo less than the average high-street offer for your profile",
+        "BoE rate forecast: stable for 12 months — fixed rate protects you at the right time"
+      ],
+      "alternatives": [
+        "Cheaper tracker exists but your payment could rise £200/mo if rates go up",
+        "Longer fix saves £45/mo but costs £4,800 to exit early if you move",
+        "78% of first-time buyers in your area chose a 2-year fix this quarter"
+      ]
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "housing-ecosystem-cdk",
+  "version": "0.1.0",
+  "private": true,
+  "description": "CDK app for the Multi-Agent Personalized Home Buying Journey workshop application.",
+  "bin": {
+    "housing-ecosystem-cdk": "dist/bin/app.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "synth": "cdk synth",
+    "synth:all": "cdk synth --all",
+    "deploy:all": "cdk deploy --all --require-approval never",
+    "deploy:ide": "cdk deploy housing-ecosystem-ide --require-approval never",
+    "deploy:app": "cdk deploy housing-ecosystem-app --require-approval never",
+    "diff": "cdk diff",
+    "destroy:all": "cdk destroy --all"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.43",
+    "aws-cdk": "2.1141.0",
+    "ts-node": "10.9.2",
+    "typescript": "5.5.4"
+  },
+  "dependencies": {
+    "aws-cdk-lib": "2.269.0",
+    "constructs": "10.8.1"
+  }
+}

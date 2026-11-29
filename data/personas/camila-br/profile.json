@@ -1,0 +1,84 @@
+{
+  "id": "camila-br",
+  "short_name": "Camila",
+  "region": "br",
+  "situation": "Family looking for more space in Rio zona sul",
+  "ob_data": {
+    "readiness": {
+      "score": 82,
+      "agent_message": "Connected via Open Finance Brasil. Your dual income and FGTS give you solid options in zona sul.",
+      "signals": [
+        {
+          "type": "equity",
+          "text": "Current apartment in Flamengo worth ~R50k"
+        },
+        {
+          "type": "savings",
+          "text": "Combined FGTS of R10k"
+        }
+      ]
+    },
+    "affordability": {
+      "income": 280000,
+      "income_source": "Open Finance Brasil (dual income · Bradesco + BTG)",
+      "savings": 280000,
+      "savings_breakdown": [
+        {
+          "name": "Poupança conjunta",
+          "amount": 80000
+        },
+        {
+          "name": "FGTS (ambos)",
+          "amount": 110000
+        },
+        {
+          "name": "Equity apartamento",
+          "amount": 200000
+        }
+      ],
+      "borrowing_power": 900000,
+      "max_property": 1180000,
+      "ltv": 76.3,
+      "monthly_payment": 9200,
+      "dti": 0.28,
+      "credit_score": 820,
+      "credit_band": "Excelente (credit bureau)",
+      "schemes": [
+        "FGTS duplo para entrada",
+        "Portabilidade de crédito",
+        "ITBI parcelado (Rio)"
+      ]
+    },
+    "application": {
+      "status": "ready",
+      "verified": [
+        {
+          "item": "Income: R80,000 (dual)",
+          "source": "Open Finance Brasil",
+          "icon": "✓"
+        },
+        {
+          "item": "Equity + FGTS: R10,000",
+          "source": "verified",
+          "icon": "✓"
+        }
+      ]
+    },
+    "best_deal": {
+      "rate": 9.49,
+      "type": "SAC (amortização constante)",
+      "monthly": 9200,
+      "total_cost": 2208000,
+      "term": "30-year term",
+      "why_right": [
+        "Best rate tier for your combined score",
+        "SAC + FGTS annual amortization reduces term significantly",
+        "Equity from current sale covers 20%+ entrada"
+      ],
+      "why_beats": [
+        "Exclusive rate for 76% LTV",
+        "Includes seguro prestamista bundle"
+      ]
+    }
+  }
+}

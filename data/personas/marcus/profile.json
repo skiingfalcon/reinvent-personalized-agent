@@ -1,0 +1,104 @@
+{
+  "id": "marcus",
+  "ob_data": {
+    "readiness": {
+      "score": 85,
+      "signals": [
+        {"type": "savings", "text": "Savings rate increased 38% in 12 months (detected from open banking)", "icon": "📈"},
+        {"type": "portal", "text": "Property portal app activity detected (weekly searches)", "icon": "🏠"},
+        {"type": "salary", "text": "Salary increase 15% (verified from direct deposits)", "icon": "💼"},
+        {"type": "credit", "text": "Credit score 740+ (excellent range)", "icon": "📊"}
+      ],
+      "agent_message": "I've connected to your accounts via open banking. Based on 24 months of verified data, you're in a strong position to buy."
+    },
+    "affordability": {
+      "income": 125000,
+      "income_source": "Open Banking verified (2 accounts)",
+      "savings": 85000,
+      "savings_breakdown": [{"name": "Ally High-Yield Savings", "amount": 62000}, {"name": "Roth IRA (first-time withdrawal)", "amount": 23000}],
+      "borrowing_power": 375000,
+      "max_property": 460000,
+      "ltv": 81.5,
+      "monthly_payment": 2650,
+      "dti": 0.36,
+      "credit_score": 742,
+      "credit_band": "Excellent",
+      "schemes": ["Conventional 97 (3% down, no PMI at 20%)", "FHA loan (3.5% down, 580+ credit score)", "First-time buyer: Roth IRA withdrawal ($10k penalty-free)"]
+    },
+    "application": {
+      "status": "ready",
+      "verified": [
+        {"item": "Income: $125,000", "source": "Open Banking (2 accounts)", "icon": "✓"},
+        {"item": "Expenditure: $4,500/mo", "source": "auto-categorised from open banking", "icon": "✓"},
+        {"item": "Down payment: $85,000", "source": "savings + Roth IRA confirmed", "icon": "✓"}
+      ],
+      "remaining": [
+        {"item": "Credit report (credit score via a credit bureau)", "icon": "📄"},
+        {"item": "Upload ID (driver's license or passport)", "icon": "📄"},
+        {"item": "Property appraisal (ordered on offer acceptance)", "icon": "📄"}
+      ],
+      "form_fields": [
+        {"section": "Personal Details", "fields": [
+          {"label": "Full Name", "value": "Marcus Johnson", "source": "Open Banking · Matched across 2 linked accounts"},
+          {"label": "Date of Birth", "value": "03/15/1997", "source": "Open Banking · From bank account registration records"},
+          {"label": "Citizenship", "value": "US citizen", "source": "Open Banking · US account type and SSN on file"},
+          {"label": "Current Address", "value": "2847 S Lamar Blvd, Apt 204, Austin TX 78704", "source": "USPS · Cross-referenced with statement address"},
+          {"label": "Time at Address", "value": "2 years 3 months", "source": "Open Banking · First rent payment to this landlord: Feb 2024"},
+          {"label": "Residential Status", "value": "Renting", "source": "Open Banking · Monthly rent payment to Greystar Properties"}
+        ]},
+        {"section": "Employment & Income", "fields": [
+          {"label": "Employment Status", "value": "Employed (full-time)", "source": "Open Banking · Regular direct deposit from same employer for 30 months"},
+          {"label": "Employer", "value": "Datastream Labs", "source": "Open Banking · Extracted from direct deposit reference"},
+          {"label": "Time at Employer", "value": "2 years 6 months", "source": "Open Banking · First Datastream deposit detected Nov 2023"},
+          {"label": "Annual Income", "value": "$125,000", "source": "Open Banking · Averaged from 12 consecutive bi-weekly deposits"},
+          {"label": "Other Income", "value": "None", "source": "Open Banking · No other regular deposits above $500 detected"}
+        ]},
+        {"section": "Monthly Obligations", "fields": [
+          {"label": "Monthly Rent", "value": "$1,850", "source": "Open Banking · ACH payment, consistent for 27 months"},
+          {"label": "Utilities", "value": "$180/mo", "source": "Open Banking · Austin Energy $130 + AT&T Fiber $50"},
+          {"label": "Insurance", "value": "$195/mo", "source": "Open Banking · GEICO Auto $145 + Renters $50"},
+          {"label": "Subscriptions", "value": "$75/mo", "source": "Open Banking · T-Mobile $45 + Spotify $11 + YouTube Premium $14 + iCloud $5"},
+          {"label": "Student Loans", "value": "$0 (paid off)", "source": "Credit score · No active student loan balance"},
+          {"label": "Credit Cards", "value": "$0 revolving", "source": "Credit score · Chase Sapphire paid in full monthly"},
+          {"label": "Auto Loan", "value": "$0", "source": "Credit score · No active auto loan"},
+          {"label": "Dependants", "value": "None", "source": "Open Banking · No childcare or dependent payments detected"}
+        ]},
+        {"section": "Down Payment & Assets", "fields": [
+          {"label": "Total Down Payment", "value": "$85,000", "source": "Open Banking · Ally Savings $62,000 + Roth IRA $23,000"},
+          {"label": "Source of Funds", "value": "Personal savings + Roth IRA", "source": "Open Banking · Gradual accumulation, no large gifts in 60 days"},
+          {"label": "Savings Rate", "value": "$3,200/mo", "source": "Open Banking · Consistent transfer to Ally for 18 months"}
+        ]},
+        {"section": "Bank Statements", "fields": [
+          {"label": "Statements", "value": "24 months, 2 accounts", "source": "Open Banking · Chase checking + Ally savings"}
+        ]}
+      ],
+      "still_required": [
+        {"label": "Photo ID", "value": "Driver's license or passport"},
+        {"label": "Credit Report", "value": "Tri-merge report via three credit bureaus"},
+        {"label": "Property Appraisal", "value": "Ordered by lender on offer acceptance"}
+      ],
+      "agent_message": "I've verified your income from Chase via open banking. No pay stubs needed."
+    },
+    "best_deal": {
+      "rate": 6.625,
+      "type": "30-year fixed",
+      "monthly": 2650,
+      "total_cost": 95400,
+      "term": "30-year term",
+      "why_right": [
+        "30-year fixed locks in your payment for the life of the loan — no surprises",
+        "Your 742 credit score qualifies you for the best conventional rates",
+        "18.5% down avoids PMI — saving you $180/mo vs 3% down"
+      ],
+      "why_beats": [
+        "$95/mo less than the national average (6.95%) for your credit tier",
+        "Fed rate forecast: potential cuts in 2026 — you can refinance later without penalty"
+      ],
+      "alternatives": [
+        "FHA at 6.25% saves $85/mo but adds $165/mo in MIP (mortgage insurance)",
+        "15-year fixed at 5.875% saves $142k in interest but payment is $3,450/mo",
+        "ARM 5/1 at 5.99% saves $120/mo for 5 years but could jump $400/mo after"
+      ]
+    }
+  }
+}

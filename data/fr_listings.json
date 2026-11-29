@@ -1,0 +1,4908 @@
+[
+  {
+    "listing_id": "FR-001",
+    "region": "fr",
+    "address": "29 Impasse Faubourg, Le Marais (3e/4e)",
+    "price": 353000,
+    "type": "Chambre de bonne",
+    "bedrooms": 1,
+    "commute_mins": 8,
+    "match_score": 66,
+    "tags": [
+      "Within budget",
+      "First home",
+      "Energy efficient",
+      "Modern"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Saint-Germain",
+      "type": "primary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Buttes-Chaumont",
+      "walk_mins": 9
+    },
+    "parking": "garage",
+    "garden_sqm": 15,
+    "build_year": 1993,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "FR-002",
+    "region": "fr",
+    "address": "3 All\u00e9e Parmentier, Le Marais (3e/4e)",
+    "price": 349000,
+    "type": "Petit appartement",
+    "bedrooms": 1,
+    "commute_mins": 43,
+    "match_score": 98,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "First home",
+      "Low maintenance"
+    ],
+    "school_rating": "Correct",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Louis-le-Grand",
+      "type": "secondary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Belleville",
+      "walk_mins": 5
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 0,
+    "build_year": 1947,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "FR-003",
+    "region": "fr",
+    "address": "87 Avenue Hugo, Le Marais (3e/4e)",
+    "price": 458000,
+    "type": "Appartement haussmannien",
+    "bedrooms": 2,
+    "commute_mins": 50,
+    "match_score": 75,
+    "tags": [
+      "Within budget",
+      "Garden",
+      "Period features",
+      "Near station"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Louis-le-Grand",
+      "type": "secondary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Nation",
+      "walk_mins": 15
+    },
+    "parking": "garage",
+    "garden_sqm": 20,
+    "build_year": 1908,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "FR-004",
+    "region": "fr",
+    "address": "111 Square Temple, Le Marais (3e/4e)",
+    "price": 532000,
+    "type": "Loft",
+    "bedrooms": 3,
+    "commute_mins": 29,
+    "match_score": 68,
+    "tags": [
+      "Garden",
+      "Quiet street",
+      "Character"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Alsacienne",
+      "type": "primary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Nation",
+      "walk_mins": 17
+    },
+    "parking": "garage",
+    "garden_sqm": 60,
+    "build_year": 1955,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "FR-005",
+    "region": "fr",
+    "address": "10 Rue Oberkampf, Le Marais (3e/4e)",
+    "price": 617000,
+    "type": "Maison de ville",
+    "bedrooms": 4,
+    "commute_mins": 48,
+    "match_score": 75,
+    "tags": [
+      "Above budget",
+      "Quiet street",
+      "Garden",
+      "Parking"
+    ],
+    "school_rating": "Correct",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Janson de Sailly",
+      "type": "secondary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "R\u00e9publique",
+      "walk_mins": 18
+    },
+    "parking": null,
+    "garden_sqm": 100,
+    "build_year": 2005,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "FR-006",
+    "region": "fr",
+    "address": "4 Place Rivoli, Le Marais (3e/4e)",
+    "price": 609000,
+    "type": "Haussmannien r\u00e9nov\u00e9",
+    "bedrooms": 3,
+    "commute_mins": 36,
+    "match_score": 93,
+    "tags": [
+      "Above budget",
+      "Renovated",
+      "Quiet street",
+      "Parking"
+    ],
+    "school_rating": "Correct",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Saint-Germain",
+      "type": "primary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Nation",
+      "walk_mins": 10
+    },
+    "parking": null,
+    "garden_sqm": 150,
+    "build_year": 2006,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "FR-007",
+    "region": "fr",
+    "address": "29 Place Temple, Le Marais (3e/4e)",
+    "price": 812000,
+    "type": "H\u00f4tel particulier",
+    "bedrooms": 5,
+    "commute_mins": 36,
+    "match_score": 75,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Garden",
+      "Pool"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Bilingue",
+      "type": "primary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Buttes-Chaumont",
+      "walk_mins": 3
+    },
+    "parking": "garage",
+    "garden_sqm": 250,
+    "build_year": 1973,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "FR-008",
+    "region": "fr",
+    "address": "80 Square Archives, Le Marais (3e/4e)",
+    "price": 1037000,
+    "type": "H\u00f4tel particulier",
+    "bedrooms": 4,
+    "commute_mins": 38,
+    "match_score": 83,
+    "tags": [
+      "Above budget",
+      "Period features",
+      "Pool",
+      "Architect-designed"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Louis-le-Grand",
+      "type": "secondary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "R\u00e9publique",
+      "walk_mins": 13
+    },
+    "parking": null,
+    "garden_sqm": 600,
+    "build_year": 1920,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "FR-009",
+    "region": "fr",
+    "address": "46 Boulevard Rivoli, Oberkampf (11e)",
+    "price": 282000,
+    "type": "2-pi\u00e8ces",
+    "bedrooms": 2,
+    "commute_mins": 24,
+    "match_score": 90,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "First home",
+      "Low maintenance"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Montessori",
+      "type": "primary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Batignolles",
+      "walk_mins": 5
+    },
+    "parking": "garage",
+    "garden_sqm": 15,
+    "build_year": 2002,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 2",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "FR-010",
+    "region": "fr",
+    "address": "41 Villa Bretagne, Oberkampf (11e)",
+    "price": 248000,
+    "type": "Petit appartement",
+    "bedrooms": 2,
+    "commute_mins": 45,
+    "match_score": 77,
+    "tags": [
+      "Within budget",
+      "First home",
+      "Low maintenance",
+      "Modern"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Saint-Germain",
+      "type": "primary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Canal Saint-Martin",
+      "walk_mins": 15
+    },
+    "parking": "underground",
+    "garden_sqm": 15,
+    "build_year": 1889,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "FR-011",
+    "region": "fr",
+    "address": "116 Villa Libert\u00e9, Oberkampf (11e)",
+    "price": 323000,
+    "type": "Appartement haussmannien",
+    "bedrooms": 3,
+    "commute_mins": 6,
+    "match_score": 86,
+    "tags": [
+      "Within budget",
+      "Near station",
+      "Period features",
+      "Garden"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Montessori",
+      "type": "primary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Buttes-Chaumont",
+      "walk_mins": 13
+    },
+    "parking": "driveway",
+    "garden_sqm": 20,
+    "build_year": 1944,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "FR-012",
+    "region": "fr",
+    "address": "11 Place Libert\u00e9, Oberkampf (11e)",
+    "price": 368000,
+    "type": "Duplex",
+    "bedrooms": 2,
+    "commute_mins": 16,
+    "match_score": 86,
+    "tags": [
+      "Within budget",
+      "Parking",
+      "Near station",
+      "Garden"
+    ],
+    "school_rating": "Correct",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Bilingue",
+      "type": "primary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Saint-Lazare",
+      "walk_mins": 15
+    },
+    "parking": "garage",
+    "garden_sqm": 80,
+    "build_year": 1925,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 1",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "FR-013",
+    "region": "fr",
+    "address": "67 Impasse Marais, Oberkampf (11e)",
+    "price": 492000,
+    "type": "Haussmannien r\u00e9nov\u00e9",
+    "bedrooms": 3,
+    "commute_mins": 38,
+    "match_score": 85,
+    "tags": [
+      "Above budget",
+      "Quiet street",
+      "Views",
+      "Schools"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Montessori",
+      "type": "primary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "R\u00e9publique",
+      "walk_mins": 6
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 60,
+    "build_year": 1962,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "FR-014",
+    "region": "fr",
+    "address": "108 Place Rivoli, Oberkampf (11e)",
+    "price": 454000,
+    "type": "Haussmannien r\u00e9nov\u00e9",
+    "bedrooms": 3,
+    "commute_mins": 35,
+    "match_score": 90,
+    "tags": [
+      "Above budget",
+      "Quiet street",
+      "Views",
+      "Garage"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Saint-Germain",
+      "type": "primary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Saint-Lazare",
+      "walk_mins": 9
+    },
+    "parking": null,
+    "garden_sqm": 60,
+    "build_year": 1963,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 1",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "FR-015",
+    "region": "fr",
+    "address": "109 Boulevard Charonne, Oberkampf (11e)",
+    "price": 582000,
+    "type": "Duplex d'exception",
+    "bedrooms": 4,
+    "commute_mins": 28,
+    "match_score": 71,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Pool",
+      "Architect-designed"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Bilingue",
+      "type": "primary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Buttes-Chaumont",
+      "walk_mins": 6
+    },
+    "parking": null,
+    "garden_sqm": 400,
+    "build_year": 1889,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "FR-016",
+    "region": "fr",
+    "address": "54 Rue Temple, Bastille (11e/12e)",
+    "price": 277000,
+    "type": "Studio",
+    "bedrooms": 2,
+    "commute_mins": 5,
+    "match_score": 97,
+    "tags": [
+      "Within budget",
+      "First home",
+      "Modern",
+      "Low maintenance"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Janson de Sailly",
+      "type": "secondary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Belleville",
+      "walk_mins": 10
+    },
+    "parking": "garage",
+    "garden_sqm": 0,
+    "build_year": 2017,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "FR-017",
+    "region": "fr",
+    "address": "104 All\u00e9e Temple, Bastille (11e/12e)",
+    "price": 305000,
+    "type": "2-pi\u00e8ces",
+    "bedrooms": 2,
+    "commute_mins": 39,
+    "match_score": 66,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "First home",
+      "Compact"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Montessori",
+      "type": "primary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Batignolles",
+      "walk_mins": 14
+    },
+    "parking": null,
+    "garden_sqm": 0,
+    "build_year": 1890,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "FR-018",
+    "region": "fr",
+    "address": "82 All\u00e9e Archives, Bastille (11e/12e)",
+    "price": 362000,
+    "type": "Appartement haussmannien",
+    "bedrooms": 2,
+    "commute_mins": 46,
+    "match_score": 76,
+    "tags": [
+      "Within budget",
+      "Parking",
+      "Garden",
+      "Character"
+    ],
+    "school_rating": "Correct",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Alsacienne",
+      "type": "primary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Belleville",
+      "walk_mins": 5
+    },
+    "parking": null,
+    "garden_sqm": 80,
+    "build_year": 1952,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "FR-019",
+    "region": "fr",
+    "address": "109 Villa Charonne, Bastille (11e/12e)",
+    "price": 391000,
+    "type": "Duplex",
+    "bedrooms": 3,
+    "commute_mins": 49,
+    "match_score": 75,
+    "tags": [
+      "Within budget",
+      "Near station",
+      "Character",
+      "Period features"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Bilingue",
+      "type": "primary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Buttes-Chaumont",
+      "walk_mins": 17
+    },
+    "parking": "driveway",
+    "garden_sqm": 20,
+    "build_year": 1933,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "FR-020",
+    "region": "fr",
+    "address": "114 Avenue Archives, Bastille (11e/12e)",
+    "price": 504000,
+    "type": "Haussmannien r\u00e9nov\u00e9",
+    "bedrooms": 3,
+    "commute_mins": 13,
+    "match_score": 80,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Garage",
+      "Quiet street"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Bilingue",
+      "type": "primary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Batignolles",
+      "walk_mins": 3
+    },
+    "parking": "driveway",
+    "garden_sqm": 200,
+    "build_year": 2005,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "FR-021",
+    "region": "fr",
+    "address": "18 All\u00e9e Libert\u00e9, Bastille (11e/12e)",
+    "price": 497000,
+    "type": "4-pi\u00e8ces",
+    "bedrooms": 4,
+    "commute_mins": 47,
+    "match_score": 67,
+    "tags": [
+      "Above budget",
+      "Schools",
+      "Renovated",
+      "Garage"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Saint-Germain",
+      "type": "primary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Saint-Lazare",
+      "walk_mins": 14
+    },
+    "parking": "street",
+    "garden_sqm": 150,
+    "build_year": 1903,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "FR-022",
+    "region": "fr",
+    "address": "108 Rue Temple, Bastille (11e/12e)",
+    "price": 704000,
+    "type": "Appartement avec terrasse",
+    "bedrooms": 4,
+    "commute_mins": 50,
+    "match_score": 76,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Pool",
+      "Garage"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Saint-Germain",
+      "type": "primary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "R\u00e9publique",
+      "walk_mins": 8
+    },
+    "parking": "street",
+    "garden_sqm": 250,
+    "build_year": 2025,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "FR-023",
+    "region": "fr",
+    "address": "54 Avenue Rosiers, Bastille (11e/12e)",
+    "price": 776000,
+    "type": "H\u00f4tel particulier",
+    "bedrooms": 5,
+    "commute_mins": 20,
+    "match_score": 94,
+    "tags": [
+      "Above budget",
+      "Architect-designed",
+      "Views",
+      "Garage"
+    ],
+    "school_rating": "Correct",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Louis-le-Grand",
+      "type": "secondary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Nation",
+      "walk_mins": 13
+    },
+    "parking": "underground",
+    "garden_sqm": 400,
+    "build_year": 2006,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "FR-024",
+    "region": "fr",
+    "address": "8 Place Rivoli, Montmartre (18e)",
+    "price": 229000,
+    "type": "Studio",
+    "bedrooms": 2,
+    "commute_mins": 44,
+    "match_score": 94,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Low maintenance",
+      "Modern"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Alsacienne",
+      "type": "primary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Saint-Lazare",
+      "walk_mins": 17
+    },
+    "parking": "garage",
+    "garden_sqm": 0,
+    "build_year": 1908,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "FR-025",
+    "region": "fr",
+    "address": "45 Passage Charonne, Montmartre (18e)",
+    "price": 240000,
+    "type": "2-pi\u00e8ces",
+    "bedrooms": 1,
+    "commute_mins": 13,
+    "match_score": 88,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "Compact",
+      "Energy efficient"
+    ],
+    "school_rating": "Correct",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Montessori",
+      "type": "primary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Buttes-Chaumont",
+      "walk_mins": 9
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 10,
+    "build_year": 1971,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "FR-026",
+    "region": "fr",
+    "address": "3 Boulevard Turenne, Montmartre (18e)",
+    "price": 327000,
+    "type": "3-pi\u00e8ces",
+    "bedrooms": 2,
+    "commute_mins": 24,
+    "match_score": 75,
+    "tags": [
+      "Within budget",
+      "Garden",
+      "Period features",
+      "Near station"
+    ],
+    "school_rating": "Correct",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Bilingue",
+      "type": "primary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Buttes-Chaumont",
+      "walk_mins": 13
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 40,
+    "build_year": 1969,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "FR-027",
+    "region": "fr",
+    "address": "7 Boulevard Charonne, Montmartre (18e)",
+    "price": 335000,
+    "type": "Loft",
+    "bedrooms": 2,
+    "commute_mins": 41,
+    "match_score": 74,
+    "tags": [
+      "Within budget",
+      "Near station",
+      "Quiet street",
+      "Period features"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coll\u00e8ge Stanislas",
+      "type": "secondary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Canal Saint-Martin",
+      "walk_mins": 9
+    },
+    "parking": "street",
+    "garden_sqm": 20,
+    "build_year": 1920,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "FR-028",
+    "region": "fr",
+    "address": "85 Villa Roquette, Montmartre (18e)",
+    "price": 430000,
+    "type": "Haussmannien r\u00e9nov\u00e9",
+    "bedrooms": 3,
+    "commute_mins": 12,
+    "match_score": 93,
+    "tags": [
+      "Above budget",
+      "Parking",
+      "Garden",
+      "Views"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coll\u00e8ge Stanislas",
+      "type": "secondary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Buttes-Chaumont",
+      "walk_mins": 7
+    },
+    "parking": "street",
+    "garden_sqm": 100,
+    "build_year": 1934,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "FR-029",
+    "region": "fr",
+    "address": "102 Villa Turenne, Montmartre (18e)",
+    "price": 428000,
+    "type": "Penthouse",
+    "bedrooms": 3,
+    "commute_mins": 34,
+    "match_score": 90,
+    "tags": [
+      "Above budget",
+      "Renovated",
+      "Garage",
+      "Parking"
+    ],
+    "school_rating": "Correct",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Janson de Sailly",
+      "type": "secondary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Montmartre",
+      "walk_mins": 7
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 150,
+    "build_year": 1915,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "FR-030",
+    "region": "fr",
+    "address": "106 Rue Roquette, Montmartre (18e)",
+    "price": 600000,
+    "type": "Appartement avec terrasse",
+    "bedrooms": 4,
+    "commute_mins": 6,
+    "match_score": 71,
+    "tags": [
+      "Above budget",
+      "Gated",
+      "Garden",
+      "Architect-designed"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Bilingue",
+      "type": "primary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Belleville",
+      "walk_mins": 15
+    },
+    "parking": "garage",
+    "garden_sqm": 600,
+    "build_year": 1910,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "FR-031",
+    "region": "fr",
+    "address": "16 Place Bretagne, Montmartre (18e)",
+    "price": 616000,
+    "type": "Duplex d'exception",
+    "bedrooms": 5,
+    "commute_mins": 13,
+    "match_score": 75,
+    "tags": [
+      "Above budget",
+      "Architect-designed",
+      "Garage",
+      "Garden"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Bilingue",
+      "type": "primary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Bastille",
+      "walk_mins": 5
+    },
+    "parking": "street",
+    "garden_sqm": 600,
+    "build_year": 2022,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "FR-032",
+    "region": "fr",
+    "address": "111 Boulevard Oberkampf, Canal Saint-Martin (10e)",
+    "price": 255000,
+    "type": "Studio",
+    "bedrooms": 2,
+    "commute_mins": 42,
+    "match_score": 65,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "Modern",
+      "Energy efficient"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Henri IV",
+      "type": "secondary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Buttes-Chaumont",
+      "walk_mins": 7
+    },
+    "parking": "underground",
+    "garden_sqm": 0,
+    "build_year": 1953,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "FR-033",
+    "region": "fr",
+    "address": "33 Cit\u00e9 Oberkampf, Canal Saint-Martin (10e)",
+    "price": 246000,
+    "type": "Chambre de bonne",
+    "bedrooms": 2,
+    "commute_mins": 32,
+    "match_score": 71,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Modern",
+      "Low maintenance"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Janson de Sailly",
+      "type": "secondary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Batignolles",
+      "walk_mins": 14
+    },
+    "parking": "driveway",
+    "garden_sqm": 10,
+    "build_year": 1998,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "FR-034",
+    "region": "fr",
+    "address": "67 Rue Archives, Canal Saint-Martin (10e)",
+    "price": 317000,
+    "type": "3-pi\u00e8ces",
+    "bedrooms": 2,
+    "commute_mins": 6,
+    "match_score": 65,
+    "tags": [
+      "Within budget",
+      "Period features",
+      "Near station",
+      "Character"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coll\u00e8ge Stanislas",
+      "type": "secondary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Montmartre",
+      "walk_mins": 6
+    },
+    "parking": null,
+    "garden_sqm": 80,
+    "build_year": 1973,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "FR-035",
+    "region": "fr",
+    "address": "105 Impasse Temple, Canal Saint-Martin (10e)",
+    "price": 366000,
+    "type": "3-pi\u00e8ces",
+    "bedrooms": 2,
+    "commute_mins": 17,
+    "match_score": 98,
+    "tags": [
+      "Within budget",
+      "Parking",
+      "Garden",
+      "Period features"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Henri IV",
+      "type": "secondary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Buttes-Chaumont",
+      "walk_mins": 6
+    },
+    "parking": "garage",
+    "garden_sqm": 60,
+    "build_year": 1956,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "FR-036",
+    "region": "fr",
+    "address": "43 Passage Turenne, Canal Saint-Martin (10e)",
+    "price": 415000,
+    "type": "Haussmannien r\u00e9nov\u00e9",
+    "bedrooms": 4,
+    "commute_mins": 27,
+    "match_score": 77,
+    "tags": [
+      "Above budget",
+      "Quiet street",
+      "Garage",
+      "Schools"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Montessori",
+      "type": "primary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Canal Saint-Martin",
+      "walk_mins": 16
+    },
+    "parking": "garage",
+    "garden_sqm": 60,
+    "build_year": 1920,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "FR-037",
+    "region": "fr",
+    "address": "40 Place Turenne, Canal Saint-Martin (10e)",
+    "price": 491000,
+    "type": "Penthouse",
+    "bedrooms": 4,
+    "commute_mins": 38,
+    "match_score": 66,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Renovated",
+      "Garage"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Bilingue",
+      "type": "primary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Saint-Lazare",
+      "walk_mins": 3
+    },
+    "parking": null,
+    "garden_sqm": 200,
+    "build_year": 1892,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "FR-038",
+    "region": "fr",
+    "address": "6 Impasse Bretagne, Canal Saint-Martin (10e)",
+    "price": 617000,
+    "type": "H\u00f4tel particulier",
+    "bedrooms": 5,
+    "commute_mins": 42,
+    "match_score": 97,
+    "tags": [
+      "Above budget",
+      "Period features",
+      "Garden",
+      "Views"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Bilingue",
+      "type": "primary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Montmartre",
+      "walk_mins": 11
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 250,
+    "build_year": 1956,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "FR-039",
+    "region": "fr",
+    "address": "7 Cit\u00e9 Rosiers, Batignolles (17e)",
+    "price": 292000,
+    "type": "Studio",
+    "bedrooms": 1,
+    "commute_mins": 31,
+    "match_score": 82,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "First home",
+      "Compact"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coll\u00e8ge Stanislas",
+      "type": "secondary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Batignolles",
+      "walk_mins": 6
+    },
+    "parking": "street",
+    "garden_sqm": 0,
+    "build_year": 1924,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 1",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "FR-040",
+    "region": "fr",
+    "address": "12 All\u00e9e Voltaire, Batignolles (17e)",
+    "price": 285000,
+    "type": "Chambre de bonne",
+    "bedrooms": 1,
+    "commute_mins": 50,
+    "match_score": 75,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Low maintenance",
+      "Energy efficient"
+    ],
+    "school_rating": "Correct",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Janson de Sailly",
+      "type": "secondary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Saint-Lazare",
+      "walk_mins": 7
+    },
+    "parking": "underground",
+    "garden_sqm": 0,
+    "build_year": 1887,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "FR-041",
+    "region": "fr",
+    "address": "69 Boulevard Libert\u00e9, Batignolles (17e)",
+    "price": 416000,
+    "type": "3-pi\u00e8ces",
+    "bedrooms": 3,
+    "commute_mins": 12,
+    "match_score": 72,
+    "tags": [
+      "Within budget",
+      "Near station",
+      "Quiet street",
+      "Garden"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Alsacienne",
+      "type": "primary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Canal Saint-Martin",
+      "walk_mins": 12
+    },
+    "parking": "driveway",
+    "garden_sqm": 80,
+    "build_year": 2013,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "FR-042",
+    "region": "fr",
+    "address": "73 Avenue Faubourg, Batignolles (17e)",
+    "price": 440000,
+    "type": "Loft",
+    "bedrooms": 2,
+    "commute_mins": 6,
+    "match_score": 90,
+    "tags": [
+      "Period features",
+      "Character",
+      "Near station"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Janson de Sailly",
+      "type": "secondary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Montmartre",
+      "walk_mins": 16
+    },
+    "parking": "underground",
+    "garden_sqm": 40,
+    "build_year": 1901,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "FR-043",
+    "region": "fr",
+    "address": "15 Place Marais, Batignolles (17e)",
+    "price": 519000,
+    "type": "Maison de ville",
+    "bedrooms": 3,
+    "commute_mins": 30,
+    "match_score": 67,
+    "tags": [
+      "Above budget",
+      "Quiet street",
+      "Garage",
+      "Parking"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Saint-Germain",
+      "type": "primary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Bastille",
+      "walk_mins": 4
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 60,
+    "build_year": 1943,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "FR-044",
+    "region": "fr",
+    "address": "120 Square Marais, Batignolles (17e)",
+    "price": 540000,
+    "type": "Haussmannien r\u00e9nov\u00e9",
+    "bedrooms": 4,
+    "commute_mins": 34,
+    "match_score": 66,
+    "tags": [
+      "Above budget",
+      "Quiet street",
+      "Schools",
+      "Garage"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coll\u00e8ge Stanislas",
+      "type": "secondary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Saint-Lazare",
+      "walk_mins": 4
+    },
+    "parking": "garage",
+    "garden_sqm": 100,
+    "build_year": 2010,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "FR-045",
+    "region": "fr",
+    "address": "69 All\u00e9e Archives, Batignolles (17e)",
+    "price": 663000,
+    "type": "Appartement avec terrasse",
+    "bedrooms": 4,
+    "commute_mins": 15,
+    "match_score": 97,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Period features",
+      "Architect-designed"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Montessori",
+      "type": "primary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Batignolles",
+      "walk_mins": 16
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 400,
+    "build_year": 1890,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "FR-046",
+    "region": "fr",
+    "address": "92 All\u00e9e Hugo, Batignolles (17e)",
+    "price": 713000,
+    "type": "Appartement avec terrasse",
+    "bedrooms": 4,
+    "commute_mins": 44,
+    "match_score": 79,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Garden",
+      "Period features"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Alsacienne",
+      "type": "primary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "R\u00e9publique",
+      "walk_mins": 5
+    },
+    "parking": "garage",
+    "garden_sqm": 250,
+    "build_year": 1984,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "FR-047",
+    "region": "fr",
+    "address": "41 Rue Oberkampf, Buttes-Chaumont (19e)",
+    "price": 206000,
+    "type": "Chambre de bonne",
+    "bedrooms": 2,
+    "commute_mins": 49,
+    "match_score": 77,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "Energy efficient",
+      "Compact"
+    ],
+    "school_rating": "Correct",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Henri IV",
+      "type": "secondary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Saint-Lazare",
+      "walk_mins": 11
+    },
+    "parking": "driveway",
+    "garden_sqm": 10,
+    "build_year": 1950,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "FR-048",
+    "region": "fr",
+    "address": "57 Impasse Marais, Buttes-Chaumont (19e)",
+    "price": 239000,
+    "type": "Studio",
+    "bedrooms": 2,
+    "commute_mins": 49,
+    "match_score": 98,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "First home",
+      "Modern"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Janson de Sailly",
+      "type": "secondary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Batignolles",
+      "walk_mins": 3
+    },
+    "parking": "street",
+    "garden_sqm": 0,
+    "build_year": 1963,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "FR-049",
+    "region": "fr",
+    "address": "79 Boulevard Charonne, Buttes-Chaumont (19e)",
+    "price": 321000,
+    "type": "Loft",
+    "bedrooms": 2,
+    "commute_mins": 24,
+    "match_score": 76,
+    "tags": [
+      "Within budget",
+      "Character",
+      "Near station",
+      "Quiet street"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coll\u00e8ge Stanislas",
+      "type": "secondary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Batignolles",
+      "walk_mins": 5
+    },
+    "parking": "underground",
+    "garden_sqm": 20,
+    "build_year": 2002,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "FR-050",
+    "region": "fr",
+    "address": "66 Square Faubourg, Buttes-Chaumont (19e)",
+    "price": 351000,
+    "type": "3-pi\u00e8ces",
+    "bedrooms": 2,
+    "commute_mins": 10,
+    "match_score": 85,
+    "tags": [
+      "Parking",
+      "Period features",
+      "Character"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coll\u00e8ge Stanislas",
+      "type": "secondary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Bastille",
+      "walk_mins": 15
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 80,
+    "build_year": 1894,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 1",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "FR-051",
+    "region": "fr",
+    "address": "7 Place Roquette, Buttes-Chaumont (19e)",
+    "price": 377000,
+    "type": "Maison de ville",
+    "bedrooms": 4,
+    "commute_mins": 8,
+    "match_score": 92,
+    "tags": [
+      "Above budget",
+      "Renovated",
+      "Views",
+      "Quiet street"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Janson de Sailly",
+      "type": "secondary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Buttes-Chaumont",
+      "walk_mins": 11
+    },
+    "parking": "street",
+    "garden_sqm": 200,
+    "build_year": 1883,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "FR-052",
+    "region": "fr",
+    "address": "101 Boulevard Oberkampf, Buttes-Chaumont (19e)",
+    "price": 450000,
+    "type": "Penthouse",
+    "bedrooms": 3,
+    "commute_mins": 24,
+    "match_score": 76,
+    "tags": [
+      "Above budget",
+      "Schools",
+      "Parking",
+      "Views"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Montessori",
+      "type": "primary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Nation",
+      "walk_mins": 3
+    },
+    "parking": "driveway",
+    "garden_sqm": 200,
+    "build_year": 1954,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "FR-053",
+    "region": "fr",
+    "address": "52 Boulevard Roquette, Buttes-Chaumont (19e)",
+    "price": 562000,
+    "type": "Duplex d'exception",
+    "bedrooms": 5,
+    "commute_mins": 15,
+    "match_score": 85,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Garage",
+      "Pool"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Louis-le-Grand",
+      "type": "secondary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "R\u00e9publique",
+      "walk_mins": 7
+    },
+    "parking": null,
+    "garden_sqm": 400,
+    "build_year": 1979,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "FR-054",
+    "region": "fr",
+    "address": "23 Square Bretagne, Versailles",
+    "price": 398000,
+    "type": "Studio",
+    "bedrooms": 1,
+    "commute_mins": 8,
+    "match_score": 87,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "First home",
+      "Low maintenance"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Henri IV",
+      "type": "secondary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Montmartre",
+      "walk_mins": 6
+    },
+    "parking": null,
+    "garden_sqm": 15,
+    "build_year": 1949,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "FR-055",
+    "region": "fr",
+    "address": "60 Villa Temple, Versailles",
+    "price": 467000,
+    "type": "2-pi\u00e8ces",
+    "bedrooms": 2,
+    "commute_mins": 15,
+    "match_score": 75,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Modern",
+      "Compact"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Henri IV",
+      "type": "secondary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Nation",
+      "walk_mins": 10
+    },
+    "parking": "driveway",
+    "garden_sqm": 15,
+    "build_year": 2011,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "FR-056",
+    "region": "fr",
+    "address": "109 Avenue Hugo, Versailles",
+    "price": 538000,
+    "type": "Appartement haussmannien",
+    "bedrooms": 3,
+    "commute_mins": 8,
+    "match_score": 73,
+    "tags": [
+      "Within budget",
+      "Near station",
+      "Character",
+      "Quiet street"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Henri IV",
+      "type": "secondary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Buttes-Chaumont",
+      "walk_mins": 12
+    },
+    "parking": "street",
+    "garden_sqm": 60,
+    "build_year": 1994,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "FR-057",
+    "region": "fr",
+    "address": "46 Rue Turenne, Versailles",
+    "price": 629000,
+    "type": "Duplex",
+    "bedrooms": 3,
+    "commute_mins": 18,
+    "match_score": 68,
+    "tags": [
+      "Parking",
+      "Garden",
+      "Near station"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Bilingue",
+      "type": "primary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Oberkampf",
+      "walk_mins": 18
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 40,
+    "build_year": 1979,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "FR-058",
+    "region": "fr",
+    "address": "92 All\u00e9e Rosiers, Versailles",
+    "price": 723000,
+    "type": "Haussmannien r\u00e9nov\u00e9",
+    "bedrooms": 3,
+    "commute_mins": 39,
+    "match_score": 95,
+    "tags": [
+      "Above budget",
+      "Renovated",
+      "Parking",
+      "Garage"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Louis-le-Grand",
+      "type": "secondary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Oberkampf",
+      "walk_mins": 13
+    },
+    "parking": "driveway",
+    "garden_sqm": 60,
+    "build_year": 2011,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "FR-059",
+    "region": "fr",
+    "address": "83 Place Rivoli, Versailles",
+    "price": 836000,
+    "type": "Maison de ville",
+    "bedrooms": 4,
+    "commute_mins": 21,
+    "match_score": 72,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Garden",
+      "Schools"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coll\u00e8ge Stanislas",
+      "type": "secondary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Bastille",
+      "walk_mins": 14
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 60,
+    "build_year": 1996,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "FR-060",
+    "region": "fr",
+    "address": "5 Avenue Oberkampf, Versailles",
+    "price": 1085000,
+    "type": "Maison avec jardin",
+    "bedrooms": 5,
+    "commute_mins": 25,
+    "match_score": 89,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Views",
+      "Pool"
+    ],
+    "school_rating": "Correct",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Saint-Germain",
+      "type": "primary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Batignolles",
+      "walk_mins": 18
+    },
+    "parking": "driveway",
+    "garden_sqm": 250,
+    "build_year": 1924,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "FR-061",
+    "region": "fr",
+    "address": "16 Rue Oberkampf, Saint-Cloud",
+    "price": 448000,
+    "type": "2-pi\u00e8ces",
+    "bedrooms": 1,
+    "commute_mins": 12,
+    "match_score": 72,
+    "tags": [
+      "Within budget",
+      "First home",
+      "Low maintenance",
+      "Compact"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Saint-Germain",
+      "type": "primary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Bastille",
+      "walk_mins": 8
+    },
+    "parking": "street",
+    "garden_sqm": 0,
+    "build_year": 1938,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "FR-062",
+    "region": "fr",
+    "address": "50 Avenue Faubourg, Saint-Cloud",
+    "price": 428000,
+    "type": "Petit appartement",
+    "bedrooms": 2,
+    "commute_mins": 7,
+    "match_score": 68,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "First home",
+      "Modern"
+    ],
+    "school_rating": "Correct",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Henri IV",
+      "type": "secondary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Montmartre",
+      "walk_mins": 15
+    },
+    "parking": "street",
+    "garden_sqm": 0,
+    "build_year": 2021,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "FR-063",
+    "region": "fr",
+    "address": "94 Rue Rosiers, Saint-Cloud",
+    "price": 615000,
+    "type": "3-pi\u00e8ces",
+    "bedrooms": 3,
+    "commute_mins": 40,
+    "match_score": 90,
+    "tags": [
+      "Within budget",
+      "Period features",
+      "Quiet street",
+      "Character"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Louis-le-Grand",
+      "type": "secondary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Nation",
+      "walk_mins": 12
+    },
+    "parking": null,
+    "garden_sqm": 20,
+    "build_year": 1974,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "FR-064",
+    "region": "fr",
+    "address": "91 Passage Faubourg, Saint-Cloud",
+    "price": 622000,
+    "type": "3-pi\u00e8ces",
+    "bedrooms": 2,
+    "commute_mins": 32,
+    "match_score": 65,
+    "tags": [
+      "Within budget",
+      "Garden",
+      "Near station",
+      "Period features"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coll\u00e8ge Stanislas",
+      "type": "secondary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Buttes-Chaumont",
+      "walk_mins": 5
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 60,
+    "build_year": 1962,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "FR-065",
+    "region": "fr",
+    "address": "78 Cit\u00e9 Roquette, Saint-Cloud",
+    "price": 821000,
+    "type": "Maison de ville",
+    "bedrooms": 3,
+    "commute_mins": 40,
+    "match_score": 65,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Quiet street",
+      "Parking"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Bilingue",
+      "type": "primary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Buttes-Chaumont",
+      "walk_mins": 9
+    },
+    "parking": "street",
+    "garden_sqm": 100,
+    "build_year": 2018,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "FR-066",
+    "region": "fr",
+    "address": "17 Rue Hugo, Saint-Cloud",
+    "price": 815000,
+    "type": "4-pi\u00e8ces",
+    "bedrooms": 3,
+    "commute_mins": 6,
+    "match_score": 73,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Schools",
+      "Garden"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Montessori",
+      "type": "primary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Batignolles",
+      "walk_mins": 8
+    },
+    "parking": "underground",
+    "garden_sqm": 60,
+    "build_year": 1971,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "FR-067",
+    "region": "fr",
+    "address": "63 Cit\u00e9 Faubourg, Saint-Cloud",
+    "price": 1055000,
+    "type": "Appartement avec terrasse",
+    "bedrooms": 4,
+    "commute_mins": 40,
+    "match_score": 70,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Pool",
+      "Views"
+    ],
+    "school_rating": "Correct",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Henri IV",
+      "type": "secondary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Batignolles",
+      "walk_mins": 7
+    },
+    "parking": "underground",
+    "garden_sqm": 600,
+    "build_year": 1915,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "FR-068",
+    "region": "fr",
+    "address": "93 Place Faubourg, Boulogne-Billancourt",
+    "price": 344000,
+    "type": "Studio",
+    "bedrooms": 1,
+    "commute_mins": 13,
+    "match_score": 73,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "Energy efficient",
+      "First home"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coll\u00e8ge Stanislas",
+      "type": "secondary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Oberkampf",
+      "walk_mins": 8
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 0,
+    "build_year": 1968,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "FR-069",
+    "region": "fr",
+    "address": "119 Place Marais, Boulogne-Billancourt",
+    "price": 364000,
+    "type": "Studio",
+    "bedrooms": 2,
+    "commute_mins": 41,
+    "match_score": 82,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "First home",
+      "Modern"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Louis-le-Grand",
+      "type": "secondary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Saint-Lazare",
+      "walk_mins": 18
+    },
+    "parking": "garage",
+    "garden_sqm": 0,
+    "build_year": 1923,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "FR-070",
+    "region": "fr",
+    "address": "10 All\u00e9e Parmentier, Boulogne-Billancourt",
+    "price": 469000,
+    "type": "Duplex",
+    "bedrooms": 2,
+    "commute_mins": 5,
+    "match_score": 88,
+    "tags": [
+      "Within budget",
+      "Parking",
+      "Character",
+      "Period features"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Henri IV",
+      "type": "secondary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "R\u00e9publique",
+      "walk_mins": 8
+    },
+    "parking": "garage",
+    "garden_sqm": 20,
+    "build_year": 1896,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "FR-071",
+    "region": "fr",
+    "address": "105 Cit\u00e9 Voltaire, Boulogne-Billancourt",
+    "price": 478000,
+    "type": "3-pi\u00e8ces",
+    "bedrooms": 2,
+    "commute_mins": 44,
+    "match_score": 73,
+    "tags": [
+      "Within budget",
+      "Character",
+      "Parking",
+      "Period features"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Louis-le-Grand",
+      "type": "secondary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Canal Saint-Martin",
+      "walk_mins": 5
+    },
+    "parking": null,
+    "garden_sqm": 20,
+    "build_year": 1888,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "FR-072",
+    "region": "fr",
+    "address": "45 Boulevard Bretagne, Boulogne-Billancourt",
+    "price": 585000,
+    "type": "4-pi\u00e8ces",
+    "bedrooms": 4,
+    "commute_mins": 37,
+    "match_score": 81,
+    "tags": [
+      "Above budget",
+      "Parking",
+      "Views",
+      "Renovated"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Janson de Sailly",
+      "type": "secondary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Montmartre",
+      "walk_mins": 12
+    },
+    "parking": "garage",
+    "garden_sqm": 100,
+    "build_year": 1909,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "FR-073",
+    "region": "fr",
+    "address": "60 Impasse Rivoli, Boulogne-Billancourt",
+    "price": 628000,
+    "type": "Haussmannien r\u00e9nov\u00e9",
+    "bedrooms": 4,
+    "commute_mins": 18,
+    "match_score": 88,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Parking",
+      "Garage"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Alsacienne",
+      "type": "primary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Bastille",
+      "walk_mins": 13
+    },
+    "parking": "driveway",
+    "garden_sqm": 100,
+    "build_year": 2014,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "FR-074",
+    "region": "fr",
+    "address": "103 Passage Marais, Boulogne-Billancourt",
+    "price": 753000,
+    "type": "H\u00f4tel particulier",
+    "bedrooms": 4,
+    "commute_mins": 32,
+    "match_score": 84,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Period features",
+      "Architect-designed"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Saint-Germain",
+      "type": "primary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Nation",
+      "walk_mins": 11
+    },
+    "parking": "street",
+    "garden_sqm": 400,
+    "build_year": 2018,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "FR-075",
+    "region": "fr",
+    "address": "116 Place Hugo, Saint-Germain-en-Laye",
+    "price": 387000,
+    "type": "Petit appartement",
+    "bedrooms": 2,
+    "commute_mins": 33,
+    "match_score": 67,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Low maintenance",
+      "Compact"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Montessori",
+      "type": "primary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Belleville",
+      "walk_mins": 14
+    },
+    "parking": "underground",
+    "garden_sqm": 0,
+    "build_year": 1959,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "FR-076",
+    "region": "fr",
+    "address": "92 Square Temple, Saint-Germain-en-Laye",
+    "price": 444000,
+    "type": "Studio",
+    "bedrooms": 1,
+    "commute_mins": 11,
+    "match_score": 79,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "First home",
+      "Compact"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Henri IV",
+      "type": "secondary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Saint-Lazare",
+      "walk_mins": 12
+    },
+    "parking": "driveway",
+    "garden_sqm": 0,
+    "build_year": 1901,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "FR-077",
+    "region": "fr",
+    "address": "57 Square Temple, Saint-Germain-en-Laye",
+    "price": 551000,
+    "type": "Appartement haussmannien",
+    "bedrooms": 3,
+    "commute_mins": 5,
+    "match_score": 67,
+    "tags": [
+      "Within budget",
+      "Character",
+      "Garden",
+      "Near station"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Louis-le-Grand",
+      "type": "secondary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Buttes-Chaumont",
+      "walk_mins": 5
+    },
+    "parking": "driveway",
+    "garden_sqm": 40,
+    "build_year": 1891,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "FR-078",
+    "region": "fr",
+    "address": "89 Square Hugo, Saint-Germain-en-Laye",
+    "price": 583000,
+    "type": "Appartement haussmannien",
+    "bedrooms": 2,
+    "commute_mins": 46,
+    "match_score": 65,
+    "tags": [
+      "Garden",
+      "Period features",
+      "Character"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Henri IV",
+      "type": "secondary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Nation",
+      "walk_mins": 4
+    },
+    "parking": "driveway",
+    "garden_sqm": 60,
+    "build_year": 1912,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "FR-079",
+    "region": "fr",
+    "address": "50 Avenue Voltaire, Saint-Germain-en-Laye",
+    "price": 643000,
+    "type": "Maison de ville",
+    "bedrooms": 4,
+    "commute_mins": 19,
+    "match_score": 68,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Parking",
+      "Renovated"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Montessori",
+      "type": "primary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Batignolles",
+      "walk_mins": 14
+    },
+    "parking": "garage",
+    "garden_sqm": 60,
+    "build_year": 2025,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "FR-080",
+    "region": "fr",
+    "address": "75 Place Oberkampf, Saint-Germain-en-Laye",
+    "price": 713000,
+    "type": "Penthouse",
+    "bedrooms": 4,
+    "commute_mins": 35,
+    "match_score": 79,
+    "tags": [
+      "Above budget",
+      "Quiet street",
+      "Garage",
+      "Parking"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Janson de Sailly",
+      "type": "secondary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Bastille",
+      "walk_mins": 18
+    },
+    "parking": null,
+    "garden_sqm": 150,
+    "build_year": 1980,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "FR-081",
+    "region": "fr",
+    "address": "37 Avenue Rosiers, Saint-Germain-en-Laye",
+    "price": 988000,
+    "type": "Appartement avec terrasse",
+    "bedrooms": 4,
+    "commute_mins": 15,
+    "match_score": 81,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Pool",
+      "Views"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Montessori",
+      "type": "primary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Bastille",
+      "walk_mins": 18
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 250,
+    "build_year": 1895,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 2",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "FR-082",
+    "region": "fr",
+    "address": "20 Avenue Hugo, Vincennes",
+    "price": 323000,
+    "type": "Chambre de bonne",
+    "bedrooms": 2,
+    "commute_mins": 7,
+    "match_score": 89,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "Compact",
+      "Modern"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Henri IV",
+      "type": "secondary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Buttes-Chaumont",
+      "walk_mins": 14
+    },
+    "parking": "garage",
+    "garden_sqm": 15,
+    "build_year": 1936,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 2",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "FR-083",
+    "region": "fr",
+    "address": "86 Boulevard Roquette, Vincennes",
+    "price": 309000,
+    "type": "Chambre de bonne",
+    "bedrooms": 2,
+    "commute_mins": 41,
+    "match_score": 65,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "Low maintenance",
+      "Energy efficient"
+    ],
+    "school_rating": "Correct",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Louis-le-Grand",
+      "type": "secondary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "R\u00e9publique",
+      "walk_mins": 16
+    },
+    "parking": "street",
+    "garden_sqm": 0,
+    "build_year": 1997,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "FR-084",
+    "region": "fr",
+    "address": "13 Square Charonne, Vincennes",
+    "price": 395000,
+    "type": "Loft",
+    "bedrooms": 3,
+    "commute_mins": 5,
+    "match_score": 75,
+    "tags": [
+      "Within budget",
+      "Parking",
+      "Near station",
+      "Garden"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Saint-Germain",
+      "type": "primary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "R\u00e9publique",
+      "walk_mins": 14
+    },
+    "parking": "driveway",
+    "garden_sqm": 40,
+    "build_year": 2014,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "FR-085",
+    "region": "fr",
+    "address": "91 Avenue Marais, Vincennes",
+    "price": 466000,
+    "type": "3-pi\u00e8ces",
+    "bedrooms": 2,
+    "commute_mins": 12,
+    "match_score": 98,
+    "tags": [
+      "Quiet street",
+      "Near station",
+      "Garden"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coll\u00e8ge Stanislas",
+      "type": "secondary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Nation",
+      "walk_mins": 13
+    },
+    "parking": "underground",
+    "garden_sqm": 80,
+    "build_year": 1892,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "FR-086",
+    "region": "fr",
+    "address": "1 Rue Libert\u00e9, Vincennes",
+    "price": 543000,
+    "type": "Haussmannien r\u00e9nov\u00e9",
+    "bedrooms": 3,
+    "commute_mins": 16,
+    "match_score": 78,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Garden",
+      "Quiet street"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Janson de Sailly",
+      "type": "secondary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Belleville",
+      "walk_mins": 4
+    },
+    "parking": "driveway",
+    "garden_sqm": 200,
+    "build_year": 2017,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "FR-087",
+    "region": "fr",
+    "address": "90 Rue Turenne, Vincennes",
+    "price": 577000,
+    "type": "Haussmannien r\u00e9nov\u00e9",
+    "bedrooms": 3,
+    "commute_mins": 22,
+    "match_score": 73,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Quiet street",
+      "Garden"
+    ],
+    "school_rating": "Correct",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Saint-Germain",
+      "type": "primary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Oberkampf",
+      "walk_mins": 7
+    },
+    "parking": "underground",
+    "garden_sqm": 150,
+    "build_year": 1883,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "FR-088",
+    "region": "fr",
+    "address": "65 Avenue Marais, Vincennes",
+    "price": 806000,
+    "type": "Duplex d'exception",
+    "bedrooms": 4,
+    "commute_mins": 50,
+    "match_score": 86,
+    "tags": [
+      "Above budget",
+      "Architect-designed",
+      "Garden",
+      "Garage"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Saint-Germain",
+      "type": "primary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Canal Saint-Martin",
+      "walk_mins": 7
+    },
+    "parking": "garage",
+    "garden_sqm": 250,
+    "build_year": 1944,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "FR-089",
+    "region": "fr",
+    "address": "61 Impasse Marais, Neuilly-sur-Seine",
+    "price": 443000,
+    "type": "2-pi\u00e8ces",
+    "bedrooms": 2,
+    "commute_mins": 30,
+    "match_score": 67,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "First home",
+      "Modern"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Alsacienne",
+      "type": "primary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Batignolles",
+      "walk_mins": 7
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 0,
+    "build_year": 2015,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "FR-090",
+    "region": "fr",
+    "address": "108 All\u00e9e Oberkampf, Neuilly-sur-Seine",
+    "price": 465000,
+    "type": "Chambre de bonne",
+    "bedrooms": 1,
+    "commute_mins": 14,
+    "match_score": 90,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Compact",
+      "Modern"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Alsacienne",
+      "type": "primary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Nation",
+      "walk_mins": 16
+    },
+    "parking": null,
+    "garden_sqm": 0,
+    "build_year": 1978,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "FR-091",
+    "region": "fr",
+    "address": "73 All\u00e9e Temple, Neuilly-sur-Seine",
+    "price": 587000,
+    "type": "Duplex",
+    "bedrooms": 3,
+    "commute_mins": 42,
+    "match_score": 65,
+    "tags": [
+      "Within budget",
+      "Period features",
+      "Near station",
+      "Quiet street"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Janson de Sailly",
+      "type": "secondary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Oberkampf",
+      "walk_mins": 4
+    },
+    "parking": "underground",
+    "garden_sqm": 60,
+    "build_year": 1976,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "FR-092",
+    "region": "fr",
+    "address": "87 Villa Oberkampf, Neuilly-sur-Seine",
+    "price": 625000,
+    "type": "Appartement haussmannien",
+    "bedrooms": 2,
+    "commute_mins": 10,
+    "match_score": 97,
+    "tags": [
+      "Within budget",
+      "Period features",
+      "Parking",
+      "Character"
+    ],
+    "school_rating": "Correct",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Janson de Sailly",
+      "type": "secondary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Saint-Lazare",
+      "walk_mins": 9
+    },
+    "parking": null,
+    "garden_sqm": 60,
+    "build_year": 2016,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "FR-093",
+    "region": "fr",
+    "address": "114 Place Turenne, Neuilly-sur-Seine",
+    "price": 761000,
+    "type": "Penthouse",
+    "bedrooms": 4,
+    "commute_mins": 47,
+    "match_score": 68,
+    "tags": [
+      "Above budget",
+      "Quiet street",
+      "Garage",
+      "Parking"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coll\u00e8ge Stanislas",
+      "type": "secondary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Oberkampf",
+      "walk_mins": 9
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 200,
+    "build_year": 1940,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "FR-094",
+    "region": "fr",
+    "address": "43 Cit\u00e9 Marais, Neuilly-sur-Seine",
+    "price": 911000,
+    "type": "4-pi\u00e8ces",
+    "bedrooms": 3,
+    "commute_mins": 47,
+    "match_score": 82,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Garage",
+      "Renovated"
+    ],
+    "school_rating": "Correct",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Saint-Germain",
+      "type": "primary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Buttes-Chaumont",
+      "walk_mins": 14
+    },
+    "parking": "underground",
+    "garden_sqm": 150,
+    "build_year": 1965,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "FR-095",
+    "region": "fr",
+    "address": "74 Place Parmentier, Neuilly-sur-Seine",
+    "price": 1071000,
+    "type": "Maison avec jardin",
+    "bedrooms": 5,
+    "commute_mins": 9,
+    "match_score": 84,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Garage",
+      "Views"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coll\u00e8ge Stanislas",
+      "type": "secondary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Nation",
+      "walk_mins": 7
+    },
+    "parking": null,
+    "garden_sqm": 150,
+    "build_year": 1967,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "FR-096",
+    "region": "fr",
+    "address": "50 Avenue Parmentier, Levallois-Perret",
+    "price": 285000,
+    "type": "Chambre de bonne",
+    "bedrooms": 2,
+    "commute_mins": 16,
+    "match_score": 83,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "Low maintenance",
+      "Compact"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Alsacienne",
+      "type": "primary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Nation",
+      "walk_mins": 17
+    },
+    "parking": "underground",
+    "garden_sqm": 10,
+    "build_year": 1947,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "FR-097",
+    "region": "fr",
+    "address": "64 Villa Oberkampf, Levallois-Perret",
+    "price": 300000,
+    "type": "2-pi\u00e8ces",
+    "bedrooms": 2,
+    "commute_mins": 24,
+    "match_score": 87,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "Energy efficient",
+      "Compact"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Bilingue",
+      "type": "primary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Bastille",
+      "walk_mins": 16
+    },
+    "parking": "street",
+    "garden_sqm": 0,
+    "build_year": 1910,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "FR-098",
+    "region": "fr",
+    "address": "83 Boulevard Oberkampf, Levallois-Perret",
+    "price": 403000,
+    "type": "Loft",
+    "bedrooms": 2,
+    "commute_mins": 47,
+    "match_score": 66,
+    "tags": [
+      "Within budget",
+      "Character",
+      "Near station",
+      "Period features"
+    ],
+    "school_rating": "Correct",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Janson de Sailly",
+      "type": "secondary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Saint-Lazare",
+      "walk_mins": 17
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 20,
+    "build_year": 1985,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "FR-099",
+    "region": "fr",
+    "address": "105 Boulevard Oberkampf, Levallois-Perret",
+    "price": 456000,
+    "type": "Duplex",
+    "bedrooms": 2,
+    "commute_mins": 48,
+    "match_score": 93,
+    "tags": [
+      "Period features",
+      "Garden",
+      "Quiet street"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Montessori",
+      "type": "primary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Buttes-Chaumont",
+      "walk_mins": 9
+    },
+    "parking": null,
+    "garden_sqm": 20,
+    "build_year": 1886,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "FR-100",
+    "region": "fr",
+    "address": "78 Impasse Rivoli, Levallois-Perret",
+    "price": 542000,
+    "type": "4-pi\u00e8ces",
+    "bedrooms": 3,
+    "commute_mins": 48,
+    "match_score": 72,
+    "tags": [
+      "Above budget",
+      "Parking",
+      "Garage",
+      "Schools"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Louis-le-Grand",
+      "type": "secondary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Saint-Lazare",
+      "walk_mins": 12
+    },
+    "parking": "garage",
+    "garden_sqm": 200,
+    "build_year": 2015,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "FR-101",
+    "region": "fr",
+    "address": "17 Place Bretagne, Levallois-Perret",
+    "price": 586000,
+    "type": "Haussmannien r\u00e9nov\u00e9",
+    "bedrooms": 4,
+    "commute_mins": 27,
+    "match_score": 87,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Garden",
+      "Quiet street"
+    ],
+    "school_rating": "Correct",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Louis-le-Grand",
+      "type": "secondary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Montmartre",
+      "walk_mins": 8
+    },
+    "parking": "underground",
+    "garden_sqm": 100,
+    "build_year": 1934,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "FR-102",
+    "region": "fr",
+    "address": "5 Cit\u00e9 Marais, Levallois-Perret",
+    "price": 643000,
+    "type": "Maison avec jardin",
+    "bedrooms": 4,
+    "commute_mins": 23,
+    "match_score": 70,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Gated",
+      "Architect-designed"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Montessori",
+      "type": "primary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Canal Saint-Martin",
+      "walk_mins": 14
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 400,
+    "build_year": 1997,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "FR-103",
+    "region": "fr",
+    "address": "86 All\u00e9e Parmentier, Issy-les-Moulineaux",
+    "price": 297000,
+    "type": "Studio",
+    "bedrooms": 1,
+    "commute_mins": 11,
+    "match_score": 81,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Compact",
+      "Low maintenance"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Henri IV",
+      "type": "secondary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Canal Saint-Martin",
+      "walk_mins": 7
+    },
+    "parking": "driveway",
+    "garden_sqm": 0,
+    "build_year": 1983,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "FR-104",
+    "region": "fr",
+    "address": "23 Place Marais, Issy-les-Moulineaux",
+    "price": 304000,
+    "type": "Chambre de bonne",
+    "bedrooms": 1,
+    "commute_mins": 49,
+    "match_score": 68,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Modern",
+      "Low maintenance"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Louis-le-Grand",
+      "type": "secondary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Saint-Lazare",
+      "walk_mins": 3
+    },
+    "parking": "street",
+    "garden_sqm": 0,
+    "build_year": 1966,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "FR-105",
+    "region": "fr",
+    "address": "110 Villa Faubourg, Issy-les-Moulineaux",
+    "price": 424000,
+    "type": "Appartement haussmannien",
+    "bedrooms": 2,
+    "commute_mins": 39,
+    "match_score": 72,
+    "tags": [
+      "Within budget",
+      "Character",
+      "Garden",
+      "Parking"
+    ],
+    "school_rating": "Correct",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Henri IV",
+      "type": "secondary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Oberkampf",
+      "walk_mins": 18
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 80,
+    "build_year": 1962,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "FR-106",
+    "region": "fr",
+    "address": "41 Impasse Bretagne, Issy-les-Moulineaux",
+    "price": 401000,
+    "type": "Duplex",
+    "bedrooms": 3,
+    "commute_mins": 47,
+    "match_score": 69,
+    "tags": [
+      "Within budget",
+      "Period features",
+      "Garden",
+      "Character"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coll\u00e8ge Stanislas",
+      "type": "secondary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Nation",
+      "walk_mins": 14
+    },
+    "parking": "underground",
+    "garden_sqm": 80,
+    "build_year": 1897,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "FR-107",
+    "region": "fr",
+    "address": "104 Boulevard Voltaire, Issy-les-Moulineaux",
+    "price": 557000,
+    "type": "Maison de ville",
+    "bedrooms": 4,
+    "commute_mins": 32,
+    "match_score": 95,
+    "tags": [
+      "Above budget",
+      "Quiet street",
+      "Parking",
+      "Renovated"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Janson de Sailly",
+      "type": "secondary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Bastille",
+      "walk_mins": 15
+    },
+    "parking": "street",
+    "garden_sqm": 200,
+    "build_year": 1884,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "FR-108",
+    "region": "fr",
+    "address": "52 Rue Bretagne, Issy-les-Moulineaux",
+    "price": 578000,
+    "type": "4-pi\u00e8ces",
+    "bedrooms": 3,
+    "commute_mins": 47,
+    "match_score": 98,
+    "tags": [
+      "Above budget",
+      "Parking",
+      "Quiet street",
+      "Renovated"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Alsacienne",
+      "type": "primary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Saint-Lazare",
+      "walk_mins": 5
+    },
+    "parking": "street",
+    "garden_sqm": 200,
+    "build_year": 1898,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "FR-109",
+    "region": "fr",
+    "address": "108 Passage Turenne, Issy-les-Moulineaux",
+    "price": 756000,
+    "type": "Appartement avec terrasse",
+    "bedrooms": 5,
+    "commute_mins": 46,
+    "match_score": 84,
+    "tags": [
+      "Above budget",
+      "Architect-designed",
+      "Period features",
+      "Gated"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coll\u00e8ge Stanislas",
+      "type": "secondary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Bastille",
+      "walk_mins": 13
+    },
+    "parking": null,
+    "garden_sqm": 250,
+    "build_year": 1903,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "FR-110",
+    "region": "fr",
+    "address": "73 Cit\u00e9 Roquette, Issy-les-Moulineaux",
+    "price": 686000,
+    "type": "Duplex d'exception",
+    "bedrooms": 4,
+    "commute_mins": 7,
+    "match_score": 83,
+    "tags": [
+      "Above budget",
+      "Gated",
+      "Garden",
+      "Views"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Louis-le-Grand",
+      "type": "secondary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "R\u00e9publique",
+      "walk_mins": 14
+    },
+    "parking": null,
+    "garden_sqm": 400,
+    "build_year": 1892,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "FR-111",
+    "region": "fr",
+    "address": "33 Place Voltaire, Meudon",
+    "price": 316000,
+    "type": "Chambre de bonne",
+    "bedrooms": 2,
+    "commute_mins": 41,
+    "match_score": 66,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Energy efficient",
+      "First home"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Saint-Germain",
+      "type": "primary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Batignolles",
+      "walk_mins": 12
+    },
+    "parking": "street",
+    "garden_sqm": 15,
+    "build_year": 1970,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "FR-112",
+    "region": "fr",
+    "address": "76 Cit\u00e9 Charonne, Meudon",
+    "price": 324000,
+    "type": "Petit appartement",
+    "bedrooms": 2,
+    "commute_mins": 33,
+    "match_score": 65,
+    "tags": [
+      "Within budget",
+      "First home",
+      "Energy efficient",
+      "Compact"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Alsacienne",
+      "type": "primary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "R\u00e9publique",
+      "walk_mins": 7
+    },
+    "parking": "driveway",
+    "garden_sqm": 10,
+    "build_year": 1969,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "FR-113",
+    "region": "fr",
+    "address": "39 Place Roquette, Meudon",
+    "price": 420000,
+    "type": "Duplex",
+    "bedrooms": 3,
+    "commute_mins": 10,
+    "match_score": 81,
+    "tags": [
+      "Within budget",
+      "Quiet street",
+      "Period features",
+      "Character"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Montessori",
+      "type": "primary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Batignolles",
+      "walk_mins": 13
+    },
+    "parking": "underground",
+    "garden_sqm": 80,
+    "build_year": 1936,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "FR-114",
+    "region": "fr",
+    "address": "19 Passage Voltaire, Meudon",
+    "price": 489000,
+    "type": "Loft",
+    "bedrooms": 3,
+    "commute_mins": 50,
+    "match_score": 86,
+    "tags": [
+      "Parking",
+      "Quiet street",
+      "Character"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Janson de Sailly",
+      "type": "secondary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Oberkampf",
+      "walk_mins": 12
+    },
+    "parking": "garage",
+    "garden_sqm": 60,
+    "build_year": 1912,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 1",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "FR-115",
+    "region": "fr",
+    "address": "25 Impasse Turenne, Meudon",
+    "price": 623000,
+    "type": "Maison de ville",
+    "bedrooms": 3,
+    "commute_mins": 5,
+    "match_score": 91,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Schools",
+      "Renovated"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Saint-Germain",
+      "type": "primary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Saint-Lazare",
+      "walk_mins": 8
+    },
+    "parking": "driveway",
+    "garden_sqm": 150,
+    "build_year": 2000,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "FR-116",
+    "region": "fr",
+    "address": "100 Avenue Rivoli, Meudon",
+    "price": 556000,
+    "type": "4-pi\u00e8ces",
+    "bedrooms": 4,
+    "commute_mins": 24,
+    "match_score": 94,
+    "tags": [
+      "Above budget",
+      "Quiet street",
+      "Garden",
+      "Views"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coll\u00e8ge Stanislas",
+      "type": "secondary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "R\u00e9publique",
+      "walk_mins": 10
+    },
+    "parking": "garage",
+    "garden_sqm": 60,
+    "build_year": 1971,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "FR-117",
+    "region": "fr",
+    "address": "29 Avenue Hugo, Meudon",
+    "price": 709000,
+    "type": "Duplex d'exception",
+    "bedrooms": 4,
+    "commute_mins": 41,
+    "match_score": 79,
+    "tags": [
+      "Above budget",
+      "Period features",
+      "Views",
+      "Garage"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Bilingue",
+      "type": "primary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "R\u00e9publique",
+      "walk_mins": 14
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 600,
+    "build_year": 1974,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "FR-118",
+    "region": "fr",
+    "address": "30 Cit\u00e9 Charonne, Meudon",
+    "price": 934000,
+    "type": "Appartement avec terrasse",
+    "bedrooms": 4,
+    "commute_mins": 20,
+    "match_score": 91,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Views",
+      "Pool"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Bilingue",
+      "type": "primary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Oberkampf",
+      "walk_mins": 12
+    },
+    "parking": "underground",
+    "garden_sqm": 400,
+    "build_year": 1981,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "FR-119",
+    "region": "fr",
+    "address": "108 Place Voltaire, Le Pecq",
+    "price": 367000,
+    "type": "2-pi\u00e8ces",
+    "bedrooms": 2,
+    "commute_mins": 46,
+    "match_score": 74,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Energy efficient",
+      "Low maintenance"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Alsacienne",
+      "type": "primary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Canal Saint-Martin",
+      "walk_mins": 12
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 0,
+    "build_year": 1973,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "FR-120",
+    "region": "fr",
+    "address": "18 Place Marais, Le Pecq",
+    "price": 393000,
+    "type": "Chambre de bonne",
+    "bedrooms": 2,
+    "commute_mins": 33,
+    "match_score": 71,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "First home",
+      "Modern"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Montessori",
+      "type": "primary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Saint-Lazare",
+      "walk_mins": 9
+    },
+    "parking": "street",
+    "garden_sqm": 0,
+    "build_year": 1882,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "FR-121",
+    "region": "fr",
+    "address": "116 Rue Libert\u00e9, Le Pecq",
+    "price": 457000,
+    "type": "Duplex",
+    "bedrooms": 3,
+    "commute_mins": 47,
+    "match_score": 82,
+    "tags": [
+      "Within budget",
+      "Period features",
+      "Near station",
+      "Parking"
+    ],
+    "school_rating": "Correct",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coll\u00e8ge Stanislas",
+      "type": "secondary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Canal Saint-Martin",
+      "walk_mins": 3
+    },
+    "parking": "driveway",
+    "garden_sqm": 60,
+    "build_year": 1933,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "FR-122",
+    "region": "fr",
+    "address": "92 Boulevard Libert\u00e9, Le Pecq",
+    "price": 539000,
+    "type": "Loft",
+    "bedrooms": 2,
+    "commute_mins": 18,
+    "match_score": 73,
+    "tags": [
+      "Quiet street",
+      "Character",
+      "Period features"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Janson de Sailly",
+      "type": "secondary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Saint-Lazare",
+      "walk_mins": 7
+    },
+    "parking": null,
+    "garden_sqm": 20,
+    "build_year": 1975,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "FR-123",
+    "region": "fr",
+    "address": "101 Cit\u00e9 Turenne, Le Pecq",
+    "price": 667000,
+    "type": "Maison de ville",
+    "bedrooms": 4,
+    "commute_mins": 25,
+    "match_score": 74,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Garden",
+      "Schools"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Janson de Sailly",
+      "type": "secondary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Buttes-Chaumont",
+      "walk_mins": 8
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 200,
+    "build_year": 1896,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "FR-124",
+    "region": "fr",
+    "address": "11 Avenue Voltaire, Le Pecq",
+    "price": 660000,
+    "type": "Maison de ville",
+    "bedrooms": 4,
+    "commute_mins": 37,
+    "match_score": 72,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Parking",
+      "Schools"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Louis-le-Grand",
+      "type": "secondary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Nation",
+      "walk_mins": 10
+    },
+    "parking": "garage",
+    "garden_sqm": 60,
+    "build_year": 2011,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "FR-125",
+    "region": "fr",
+    "address": "95 Avenue Rosiers, Le Pecq",
+    "price": 932000,
+    "type": "Maison avec jardin",
+    "bedrooms": 4,
+    "commute_mins": 36,
+    "match_score": 71,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Garden",
+      "Period features"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Janson de Sailly",
+      "type": "secondary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Bastille",
+      "walk_mins": 7
+    },
+    "parking": "street",
+    "garden_sqm": 400,
+    "build_year": 1916,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 1",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "FR-126",
+    "region": "fr",
+    "address": "95 Rue Charonne, Le Pecq",
+    "price": 845000,
+    "type": "Maison avec jardin",
+    "bedrooms": 5,
+    "commute_mins": 23,
+    "match_score": 77,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Pool",
+      "Views"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Louis-le-Grand",
+      "type": "secondary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Saint-Lazare",
+      "walk_mins": 15
+    },
+    "parking": "driveway",
+    "garden_sqm": 250,
+    "build_year": 1955,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 1",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "FR-127",
+    "region": "fr",
+    "address": "33 Square Charonne, Chatou",
+    "price": 304000,
+    "type": "Petit appartement",
+    "bedrooms": 2,
+    "commute_mins": 6,
+    "match_score": 76,
+    "tags": [
+      "Within budget",
+      "First home",
+      "Modern",
+      "Compact"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Louis-le-Grand",
+      "type": "secondary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Bastille",
+      "walk_mins": 15
+    },
+    "parking": "garage",
+    "garden_sqm": 10,
+    "build_year": 1933,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 2",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "FR-128",
+    "region": "fr",
+    "address": "104 Square Libert\u00e9, Chatou",
+    "price": 317000,
+    "type": "Chambre de bonne",
+    "bedrooms": 1,
+    "commute_mins": 25,
+    "match_score": 66,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Energy efficient",
+      "First home"
+    ],
+    "school_rating": "Correct",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Louis-le-Grand",
+      "type": "secondary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Saint-Lazare",
+      "walk_mins": 7
+    },
+    "parking": "driveway",
+    "garden_sqm": 15,
+    "build_year": 1920,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 2",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "FR-129",
+    "region": "fr",
+    "address": "86 Boulevard Voltaire, Chatou",
+    "price": 390000,
+    "type": "Loft",
+    "bedrooms": 2,
+    "commute_mins": 42,
+    "match_score": 92,
+    "tags": [
+      "Within budget",
+      "Period features",
+      "Parking",
+      "Near station"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Montessori",
+      "type": "primary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Belleville",
+      "walk_mins": 10
+    },
+    "parking": null,
+    "garden_sqm": 80,
+    "build_year": 1965,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "FR-130",
+    "region": "fr",
+    "address": "107 Boulevard Roquette, Chatou",
+    "price": 407000,
+    "type": "Loft",
+    "bedrooms": 2,
+    "commute_mins": 19,
+    "match_score": 69,
+    "tags": [
+      "Within budget",
+      "Near station",
+      "Parking",
+      "Garden"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Henri IV",
+      "type": "secondary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Bastille",
+      "walk_mins": 10
+    },
+    "parking": "underground",
+    "garden_sqm": 40,
+    "build_year": 1955,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "FR-131",
+    "region": "fr",
+    "address": "97 Boulevard Oberkampf, Chatou",
+    "price": 543000,
+    "type": "Penthouse",
+    "bedrooms": 4,
+    "commute_mins": 5,
+    "match_score": 65,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Quiet street",
+      "Views"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Alsacienne",
+      "type": "primary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Batignolles",
+      "walk_mins": 13
+    },
+    "parking": "garage",
+    "garden_sqm": 150,
+    "build_year": 1925,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "FR-132",
+    "region": "fr",
+    "address": "85 Boulevard Hugo, Chatou",
+    "price": 557000,
+    "type": "Penthouse",
+    "bedrooms": 4,
+    "commute_mins": 45,
+    "match_score": 74,
+    "tags": [
+      "Above budget",
+      "Renovated",
+      "Views",
+      "Garden"
+    ],
+    "school_rating": "Correct",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coll\u00e8ge Stanislas",
+      "type": "secondary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Oberkampf",
+      "walk_mins": 12
+    },
+    "parking": "garage",
+    "garden_sqm": 100,
+    "build_year": 1917,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "FR-133",
+    "region": "fr",
+    "address": "20 All\u00e9e Bretagne, Chatou",
+    "price": 663000,
+    "type": "Duplex d'exception",
+    "bedrooms": 4,
+    "commute_mins": 44,
+    "match_score": 82,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Architect-designed",
+      "Pool"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Janson de Sailly",
+      "type": "secondary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Montmartre",
+      "walk_mins": 6
+    },
+    "parking": "underground",
+    "garden_sqm": 600,
+    "build_year": 2014,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "FR-134",
+    "region": "fr",
+    "address": "70 All\u00e9e Rivoli, Chatou",
+    "price": 832000,
+    "type": "H\u00f4tel particulier",
+    "bedrooms": 5,
+    "commute_mins": 32,
+    "match_score": 71,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Gated",
+      "Views"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coll\u00e8ge Stanislas",
+      "type": "secondary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Bastille",
+      "walk_mins": 3
+    },
+    "parking": "driveway",
+    "garden_sqm": 250,
+    "build_year": 1891,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "FR-135",
+    "region": "fr",
+    "address": "120 Passage Oberkampf, Fontenay-sous-Bois",
+    "price": 257000,
+    "type": "2-pi\u00e8ces",
+    "bedrooms": 1,
+    "commute_mins": 44,
+    "match_score": 79,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "First home",
+      "Modern"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Louis-le-Grand",
+      "type": "secondary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Batignolles",
+      "walk_mins": 4
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 15,
+    "build_year": 1932,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "FR-136",
+    "region": "fr",
+    "address": "1 Avenue Rivoli, Fontenay-sous-Bois",
+    "price": 258000,
+    "type": "2-pi\u00e8ces",
+    "bedrooms": 1,
+    "commute_mins": 37,
+    "match_score": 74,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "First home",
+      "Compact"
+    ],
+    "school_rating": "Correct",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Montessori",
+      "type": "primary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "R\u00e9publique",
+      "walk_mins": 8
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 0,
+    "build_year": 1920,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "FR-137",
+    "region": "fr",
+    "address": "106 Square Libert\u00e9, Fontenay-sous-Bois",
+    "price": 305000,
+    "type": "Appartement haussmannien",
+    "bedrooms": 2,
+    "commute_mins": 38,
+    "match_score": 65,
+    "tags": [
+      "Within budget",
+      "Period features",
+      "Near station",
+      "Quiet street"
+    ],
+    "school_rating": "Correct",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Saint-Germain",
+      "type": "primary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Belleville",
+      "walk_mins": 15
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 20,
+    "build_year": 2013,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "FR-138",
+    "region": "fr",
+    "address": "90 All\u00e9e Marais, Fontenay-sous-Bois",
+    "price": 355000,
+    "type": "Appartement haussmannien",
+    "bedrooms": 3,
+    "commute_mins": 34,
+    "match_score": 88,
+    "tags": [
+      "Quiet street",
+      "Character",
+      "Near station"
+    ],
+    "school_rating": "Correct",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Alsacienne",
+      "type": "primary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Belleville",
+      "walk_mins": 10
+    },
+    "parking": "garage",
+    "garden_sqm": 40,
+    "build_year": 2016,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "FR-139",
+    "region": "fr",
+    "address": "75 Square Voltaire, Fontenay-sous-Bois",
+    "price": 446000,
+    "type": "4-pi\u00e8ces",
+    "bedrooms": 4,
+    "commute_mins": 24,
+    "match_score": 93,
+    "tags": [
+      "Above budget",
+      "Quiet street",
+      "Garage",
+      "Schools"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Louis-le-Grand",
+      "type": "secondary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Belleville",
+      "walk_mins": 10
+    },
+    "parking": "underground",
+    "garden_sqm": 150,
+    "build_year": 2001,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "FR-140",
+    "region": "fr",
+    "address": "36 Avenue Archives, Fontenay-sous-Bois",
+    "price": 432000,
+    "type": "Maison de ville",
+    "bedrooms": 4,
+    "commute_mins": 6,
+    "match_score": 77,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Renovated",
+      "Schools"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Henri IV",
+      "type": "secondary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Montmartre",
+      "walk_mins": 12
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 150,
+    "build_year": 1957,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "FR-141",
+    "region": "fr",
+    "address": "22 Avenue Oberkampf, Fontenay-sous-Bois",
+    "price": 524000,
+    "type": "Maison avec jardin",
+    "bedrooms": 4,
+    "commute_mins": 29,
+    "match_score": 67,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Gated",
+      "Garden"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Janson de Sailly",
+      "type": "secondary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Batignolles",
+      "walk_mins": 11
+    },
+    "parking": "garage",
+    "garden_sqm": 400,
+    "build_year": 1915,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "FR-142",
+    "region": "fr",
+    "address": "107 Avenue Archives, Sceaux",
+    "price": 335000,
+    "type": "Studio",
+    "bedrooms": 1,
+    "commute_mins": 27,
+    "match_score": 87,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Modern",
+      "Low maintenance"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Alsacienne",
+      "type": "primary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Nation",
+      "walk_mins": 9
+    },
+    "parking": "street",
+    "garden_sqm": 10,
+    "build_year": 1883,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "FR-143",
+    "region": "fr",
+    "address": "106 Cit\u00e9 Archives, Sceaux",
+    "price": 400000,
+    "type": "Studio",
+    "bedrooms": 1,
+    "commute_mins": 29,
+    "match_score": 83,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Modern",
+      "Low maintenance"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coll\u00e8ge Stanislas",
+      "type": "secondary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "R\u00e9publique",
+      "walk_mins": 9
+    },
+    "parking": "garage",
+    "garden_sqm": 10,
+    "build_year": 2025,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "FR-144",
+    "region": "fr",
+    "address": "39 Impasse Libert\u00e9, Sceaux",
+    "price": 513000,
+    "type": "3-pi\u00e8ces",
+    "bedrooms": 3,
+    "commute_mins": 46,
+    "match_score": 67,
+    "tags": [
+      "Within budget",
+      "Period features",
+      "Character",
+      "Garden"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Henri IV",
+      "type": "secondary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Bastille",
+      "walk_mins": 9
+    },
+    "parking": "garage",
+    "garden_sqm": 40,
+    "build_year": 1950,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 1",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "FR-145",
+    "region": "fr",
+    "address": "99 Boulevard Libert\u00e9, Sceaux",
+    "price": 538000,
+    "type": "Duplex",
+    "bedrooms": 2,
+    "commute_mins": 29,
+    "match_score": 76,
+    "tags": [
+      "Character",
+      "Quiet street",
+      "Period features"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Lyc\u00e9e Louis-le-Grand",
+      "type": "secondary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Saint-Lazare",
+      "walk_mins": 13
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 40,
+    "build_year": 1882,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "FR-146",
+    "region": "fr",
+    "address": "13 Passage Archives, Sceaux",
+    "price": 669000,
+    "type": "Maison de ville",
+    "bedrooms": 4,
+    "commute_mins": 24,
+    "match_score": 79,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Garage",
+      "Renovated"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Saint-Germain",
+      "type": "primary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Buttes-Chaumont",
+      "walk_mins": 12
+    },
+    "parking": null,
+    "garden_sqm": 150,
+    "build_year": 2005,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "FR-147",
+    "region": "fr",
+    "address": "21 All\u00e9e Roquette, Sceaux",
+    "price": 633000,
+    "type": "Maison de ville",
+    "bedrooms": 3,
+    "commute_mins": 5,
+    "match_score": 82,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Renovated",
+      "Schools"
+    ],
+    "school_rating": "Bien",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Bilingue",
+      "type": "primary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Buttes-Chaumont",
+      "walk_mins": 8
+    },
+    "parking": "underground",
+    "garden_sqm": 200,
+    "build_year": 2019,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 2",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "FR-148",
+    "region": "fr",
+    "address": "58 Avenue Voltaire, Sceaux",
+    "price": 844000,
+    "type": "Duplex d'exception",
+    "bedrooms": 5,
+    "commute_mins": 15,
+    "match_score": 86,
+    "tags": [
+      "Above budget",
+      "Pool",
+      "Garden",
+      "Period features"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Montessori",
+      "type": "primary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Saint-Lazare",
+      "walk_mins": 6
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 150,
+    "build_year": 1892,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "FR-149",
+    "region": "fr",
+    "address": "46 Square Faubourg, Sceaux",
+    "price": 804000,
+    "type": "Maison avec jardin",
+    "bedrooms": 5,
+    "commute_mins": 19,
+    "match_score": 94,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Pool",
+      "Period features"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "\u00c9cole Montessori",
+      "type": "primary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Nation",
+      "walk_mins": 7
+    },
+    "parking": "driveway",
+    "garden_sqm": 150,
+    "build_year": 1954,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  }
+]

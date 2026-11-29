@@ -1,0 +1,542 @@
+[
+  {
+    "date": "2026-05-25",
+    "amount": 5200.0,
+    "category": "salary",
+    "merchant": "AVONDALE HEALTH GROUP",
+    "recurring": true,
+    "description": "Priya salary",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-05-24",
+    "amount": -88.0,
+    "category": "groceries",
+    "merchant": "ALDI FISHPONDS",
+    "recurring": false,
+    "description": "Top-up shop",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-19",
+    "amount": -55.0,
+    "category": "transport",
+    "merchant": "BP FISHPONDS",
+    "recurring": false,
+    "description": "Fuel",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-17",
+    "amount": -125.0,
+    "category": "groceries",
+    "merchant": "OCADO DELIVERY",
+    "recurring": false,
+    "description": "Online delivery",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-15",
+    "amount": 3800.0,
+    "category": "salary",
+    "merchant": "PATEL DESIGN STUDIO",
+    "recurring": true,
+    "description": "James self-employed draw",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-05-15",
+    "amount": -18.5,
+    "category": "cafe",
+    "merchant": "BOSTON TEA PARTY",
+    "recurring": false,
+    "description": "Coffee and cake",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-14",
+    "amount": -18.0,
+    "category": "leisure",
+    "merchant": "WE THE CURIOUS",
+    "recurring": false,
+    "description": "Science museum",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-10",
+    "amount": -35.0,
+    "category": "childcare",
+    "merchant": "SWIMMING LESSONS BRISTOL",
+    "recurring": true,
+    "description": "Weekly swimming",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-10",
+    "amount": -95.0,
+    "category": "groceries",
+    "merchant": "SAINSBURYS EMERSONS GREEN",
+    "recurring": false,
+    "description": "Family weekly shop",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-08",
+    "amount": -22.0,
+    "category": "cafe",
+    "merchant": "THE GARDEN CAFE BRISTOL",
+    "recurring": false,
+    "description": "Family brunch",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-07",
+    "amount": -28.0,
+    "category": "leisure",
+    "merchant": "BRISTOL ZOO PROJECT",
+    "recurring": false,
+    "description": "Family day out",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-06",
+    "amount": -155.0,
+    "category": "utilities",
+    "merchant": "EDF ENERGY",
+    "recurring": true,
+    "description": "Energy DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-06",
+    "amount": -38.0,
+    "category": "utilities",
+    "merchant": "BRISTOL WATER",
+    "recurring": true,
+    "description": "Water DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-05",
+    "amount": -55.0,
+    "category": "transport",
+    "merchant": "BP FISHPONDS",
+    "recurring": false,
+    "description": "Fuel",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-04",
+    "amount": -15.99,
+    "category": "subscription",
+    "merchant": "DISNEY PLUS",
+    "recurring": true,
+    "description": "Streaming",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-04",
+    "amount": -7.99,
+    "category": "subscription",
+    "merchant": "APPLE ICLOUD",
+    "recurring": true,
+    "description": "Storage",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-03",
+    "amount": -110.0,
+    "category": "groceries",
+    "merchant": "SAINSBURYS EMERSONS GREEN",
+    "recurring": false,
+    "description": "Family weekly shop",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-02",
+    "amount": -1200.0,
+    "category": "savings_transfer",
+    "merchant": "NATIONWIDE SAVINGS",
+    "recurring": true,
+    "description": "Deposit savings SO",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-01",
+    "amount": -1680.0,
+    "category": "mortgage",
+    "merchant": "HSBC MORTGAGE",
+    "recurring": true,
+    "description": "Mortgage DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-01",
+    "amount": -450.0,
+    "category": "childcare",
+    "merchant": "LITTLE STARS AFTER SCHOOL",
+    "recurring": true,
+    "description": "After school club",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-25",
+    "amount": 5200.0,
+    "category": "salary",
+    "merchant": "AVONDALE HEALTH GROUP",
+    "recurring": true,
+    "description": "Priya salary",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-04-24",
+    "amount": -88.0,
+    "category": "groceries",
+    "merchant": "ALDI FISHPONDS",
+    "recurring": false,
+    "description": "Top-up shop",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-19",
+    "amount": -55.0,
+    "category": "transport",
+    "merchant": "BP FISHPONDS",
+    "recurring": false,
+    "description": "Fuel",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-17",
+    "amount": -125.0,
+    "category": "groceries",
+    "merchant": "OCADO DELIVERY",
+    "recurring": false,
+    "description": "Online delivery",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-15",
+    "amount": 3800.0,
+    "category": "salary",
+    "merchant": "PATEL DESIGN STUDIO",
+    "recurring": true,
+    "description": "James self-employed draw",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-04-15",
+    "amount": -18.5,
+    "category": "cafe",
+    "merchant": "BOSTON TEA PARTY",
+    "recurring": false,
+    "description": "Coffee and cake",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-14",
+    "amount": -18.0,
+    "category": "leisure",
+    "merchant": "WE THE CURIOUS",
+    "recurring": false,
+    "description": "Science museum",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-10",
+    "amount": -35.0,
+    "category": "childcare",
+    "merchant": "SWIMMING LESSONS BRISTOL",
+    "recurring": true,
+    "description": "Weekly swimming",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-10",
+    "amount": -95.0,
+    "category": "groceries",
+    "merchant": "SAINSBURYS EMERSONS GREEN",
+    "recurring": false,
+    "description": "Family weekly shop",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-08",
+    "amount": -22.0,
+    "category": "cafe",
+    "merchant": "THE GARDEN CAFE BRISTOL",
+    "recurring": false,
+    "description": "Family brunch",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-07",
+    "amount": -28.0,
+    "category": "leisure",
+    "merchant": "BRISTOL ZOO PROJECT",
+    "recurring": false,
+    "description": "Family day out",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-06",
+    "amount": -155.0,
+    "category": "utilities",
+    "merchant": "EDF ENERGY",
+    "recurring": true,
+    "description": "Energy DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-06",
+    "amount": -38.0,
+    "category": "utilities",
+    "merchant": "BRISTOL WATER",
+    "recurring": true,
+    "description": "Water DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-05",
+    "amount": -55.0,
+    "category": "transport",
+    "merchant": "BP FISHPONDS",
+    "recurring": false,
+    "description": "Fuel",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-04",
+    "amount": -15.99,
+    "category": "subscription",
+    "merchant": "DISNEY PLUS",
+    "recurring": true,
+    "description": "Streaming",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-04",
+    "amount": -7.99,
+    "category": "subscription",
+    "merchant": "APPLE ICLOUD",
+    "recurring": true,
+    "description": "Storage",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-03",
+    "amount": -110.0,
+    "category": "groceries",
+    "merchant": "SAINSBURYS EMERSONS GREEN",
+    "recurring": false,
+    "description": "Family weekly shop",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-02",
+    "amount": -1200.0,
+    "category": "savings_transfer",
+    "merchant": "NATIONWIDE SAVINGS",
+    "recurring": true,
+    "description": "Deposit savings SO",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-01",
+    "amount": -1680.0,
+    "category": "mortgage",
+    "merchant": "HSBC MORTGAGE",
+    "recurring": true,
+    "description": "Mortgage DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-01",
+    "amount": -450.0,
+    "category": "childcare",
+    "merchant": "LITTLE STARS AFTER SCHOOL",
+    "recurring": true,
+    "description": "After school club",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-25",
+    "amount": 5200.0,
+    "category": "salary",
+    "merchant": "AVONDALE HEALTH GROUP",
+    "recurring": true,
+    "description": "Priya salary",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-03-24",
+    "amount": -88.0,
+    "category": "groceries",
+    "merchant": "ALDI FISHPONDS",
+    "recurring": false,
+    "description": "Top-up shop",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-19",
+    "amount": -55.0,
+    "category": "transport",
+    "merchant": "BP FISHPONDS",
+    "recurring": false,
+    "description": "Fuel",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-17",
+    "amount": -125.0,
+    "category": "groceries",
+    "merchant": "OCADO DELIVERY",
+    "recurring": false,
+    "description": "Online delivery",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-15",
+    "amount": 3800.0,
+    "category": "salary",
+    "merchant": "PATEL DESIGN STUDIO",
+    "recurring": true,
+    "description": "James self-employed draw",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-03-15",
+    "amount": -18.5,
+    "category": "cafe",
+    "merchant": "BOSTON TEA PARTY",
+    "recurring": false,
+    "description": "Coffee and cake",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-14",
+    "amount": -18.0,
+    "category": "leisure",
+    "merchant": "WE THE CURIOUS",
+    "recurring": false,
+    "description": "Science museum",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-10",
+    "amount": -35.0,
+    "category": "childcare",
+    "merchant": "SWIMMING LESSONS BRISTOL",
+    "recurring": true,
+    "description": "Weekly swimming",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-10",
+    "amount": -95.0,
+    "category": "groceries",
+    "merchant": "SAINSBURYS EMERSONS GREEN",
+    "recurring": false,
+    "description": "Family weekly shop",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-08",
+    "amount": -22.0,
+    "category": "cafe",
+    "merchant": "THE GARDEN CAFE BRISTOL",
+    "recurring": false,
+    "description": "Family brunch",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-07",
+    "amount": -28.0,
+    "category": "leisure",
+    "merchant": "BRISTOL ZOO PROJECT",
+    "recurring": false,
+    "description": "Family day out",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-06",
+    "amount": -155.0,
+    "category": "utilities",
+    "merchant": "EDF ENERGY",
+    "recurring": true,
+    "description": "Energy DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-06",
+    "amount": -38.0,
+    "category": "utilities",
+    "merchant": "BRISTOL WATER",
+    "recurring": true,
+    "description": "Water DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-05",
+    "amount": -55.0,
+    "category": "transport",
+    "merchant": "BP FISHPONDS",
+    "recurring": false,
+    "description": "Fuel",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-04",
+    "amount": -15.99,
+    "category": "subscription",
+    "merchant": "DISNEY PLUS",
+    "recurring": true,
+    "description": "Streaming",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-04",
+    "amount": -7.99,
+    "category": "subscription",
+    "merchant": "APPLE ICLOUD",
+    "recurring": true,
+    "description": "Storage",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-03",
+    "amount": -110.0,
+    "category": "groceries",
+    "merchant": "SAINSBURYS EMERSONS GREEN",
+    "recurring": false,
+    "description": "Family weekly shop",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-02",
+    "amount": -1200.0,
+    "category": "savings_transfer",
+    "merchant": "NATIONWIDE SAVINGS",
+    "recurring": true,
+    "description": "Deposit savings SO",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-01",
+    "amount": -1680.0,
+    "category": "mortgage",
+    "merchant": "HSBC MORTGAGE",
+    "recurring": true,
+    "description": "Mortgage DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-01",
+    "amount": -450.0,
+    "category": "childcare",
+    "merchant": "LITTLE STARS AFTER SCHOOL",
+    "recurring": true,
+    "description": "After school club",
+    "transaction_type": "DEBIT"
+  }
+]

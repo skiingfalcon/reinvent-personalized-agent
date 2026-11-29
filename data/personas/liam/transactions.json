@@ -1,0 +1,1091 @@
+[
+  {
+    "date": "2026-05-28",
+    "amount": -4.8,
+    "category": "transport",
+    "merchant": "OPAL CARD TOP UP",
+    "recurring": false,
+    "description": "Train to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-27",
+    "amount": -4.8,
+    "category": "transport",
+    "merchant": "OPAL CARD TOP UP",
+    "recurring": false,
+    "description": "Train to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-26",
+    "amount": -4.8,
+    "category": "transport",
+    "merchant": "OPAL CARD TOP UP",
+    "recurring": false,
+    "description": "Train to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-25",
+    "amount": -4.8,
+    "category": "transport",
+    "merchant": "OPAL CARD TOP UP",
+    "recurring": false,
+    "description": "Train to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-25",
+    "amount": -65.0,
+    "category": "groceries",
+    "merchant": "ALDI BONDI JUNCTION",
+    "recurring": false,
+    "description": "Top-up",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-21",
+    "amount": -4.8,
+    "category": "transport",
+    "merchant": "OPAL CARD TOP UP",
+    "recurring": false,
+    "description": "Train to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-21",
+    "amount": -5.5,
+    "category": "cafe",
+    "merchant": "MECCA COFFEE",
+    "recurring": false,
+    "description": "Flat white",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-20",
+    "amount": -4.8,
+    "category": "transport",
+    "merchant": "OPAL CARD TOP UP",
+    "recurring": false,
+    "description": "Train to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-19",
+    "amount": -4.8,
+    "category": "transport",
+    "merchant": "OPAL CARD TOP UP",
+    "recurring": false,
+    "description": "Train to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-18",
+    "amount": -4.8,
+    "category": "transport",
+    "merchant": "OPAL CARD TOP UP",
+    "recurring": false,
+    "description": "Train to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-18",
+    "amount": -95.0,
+    "category": "groceries",
+    "merchant": "HARRIS FARM MARKETS",
+    "recurring": false,
+    "description": "Fresh produce",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-17",
+    "amount": -18.0,
+    "category": "cafe",
+    "merchant": "THE GROUNDS ALEXANDRIA",
+    "recurring": false,
+    "description": "Weekend brunch",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-16",
+    "amount": -32.0,
+    "category": "dining",
+    "merchant": "THAI POTHONG NEWTOWN",
+    "recurring": false,
+    "description": "Dinner with mates",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-15",
+    "amount": 7916.67,
+    "category": "salary",
+    "merchant": "CANVA PTY LTD",
+    "recurring": true,
+    "description": "Monthly salary",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-05-14",
+    "amount": -4.8,
+    "category": "transport",
+    "merchant": "OPAL CARD TOP UP",
+    "recurring": false,
+    "description": "Train to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-14",
+    "amount": -5.5,
+    "category": "cafe",
+    "merchant": "SINGLE O SURRY HILLS",
+    "recurring": false,
+    "description": "Long black",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-13",
+    "amount": -4.8,
+    "category": "transport",
+    "merchant": "OPAL CARD TOP UP",
+    "recurring": false,
+    "description": "Train to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-12",
+    "amount": -4.8,
+    "category": "transport",
+    "merchant": "OPAL CARD TOP UP",
+    "recurring": false,
+    "description": "Train to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-11",
+    "amount": -4.8,
+    "category": "transport",
+    "merchant": "OPAL CARD TOP UP",
+    "recurring": false,
+    "description": "Train to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-11",
+    "amount": -72.0,
+    "category": "groceries",
+    "merchant": "WOOLWORTHS BONDI JUNCTION",
+    "recurring": false,
+    "description": "Weekly shop",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-10",
+    "amount": -12.0,
+    "category": "cafe",
+    "merchant": "BILLS BONDI",
+    "recurring": false,
+    "description": "Brunch",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-09",
+    "amount": -55.0,
+    "category": "dining",
+    "merchant": "ICEBERGS DINING BONDI",
+    "recurring": false,
+    "description": "Dinner",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-08",
+    "amount": -35.0,
+    "category": "leisure",
+    "merchant": "LET'S GO SURFING BONDI",
+    "recurring": false,
+    "description": "Board hire",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-07",
+    "amount": -4.8,
+    "category": "transport",
+    "merchant": "OPAL CARD TOP UP",
+    "recurring": false,
+    "description": "Train to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-07",
+    "amount": -5.5,
+    "category": "cafe",
+    "merchant": "CAMPOS COFFEE NEWTOWN",
+    "recurring": false,
+    "description": "Batch brew",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-06",
+    "amount": -95.0,
+    "category": "insurance",
+    "merchant": "NRMA INSURANCE",
+    "recurring": true,
+    "description": "Car insurance",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-06",
+    "amount": -4.8,
+    "category": "transport",
+    "merchant": "OPAL CARD TOP UP",
+    "recurring": false,
+    "description": "Train to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-05",
+    "amount": -180.0,
+    "category": "utilities",
+    "merchant": "ORIGIN ENERGY",
+    "recurring": true,
+    "description": "Energy DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-05",
+    "amount": -45.0,
+    "category": "utilities",
+    "merchant": "SYDNEY WATER",
+    "recurring": true,
+    "description": "Water DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-05",
+    "amount": -4.8,
+    "category": "transport",
+    "merchant": "OPAL CARD TOP UP",
+    "recurring": false,
+    "description": "Train to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-05",
+    "amount": -6.0,
+    "category": "cafe",
+    "merchant": "MECCA COFFEE",
+    "recurring": false,
+    "description": "Flat white",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-04",
+    "amount": -65.0,
+    "category": "subscription",
+    "merchant": "TELSTRA MOBILE",
+    "recurring": true,
+    "description": "Phone plan",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-04",
+    "amount": -16.99,
+    "category": "subscription",
+    "merchant": "STAN ENTERTAINMENT",
+    "recurring": true,
+    "description": "Streaming",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-04",
+    "amount": -4.8,
+    "category": "transport",
+    "merchant": "OPAL CARD TOP UP",
+    "recurring": false,
+    "description": "Train to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-04",
+    "amount": -85.0,
+    "category": "groceries",
+    "merchant": "WOOLWORTHS BONDI JUNCTION",
+    "recurring": false,
+    "description": "Weekly shop",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-03",
+    "amount": -59.99,
+    "category": "fitness",
+    "merchant": "FITNESS FIRST BONDI",
+    "recurring": true,
+    "description": "Gym membership",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-03",
+    "amount": -5.5,
+    "category": "cafe",
+    "merchant": "SINGLE O SURRY HILLS",
+    "recurring": false,
+    "description": "Long black",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-02",
+    "amount": -1500.0,
+    "category": "savings_transfer",
+    "merchant": "ING SAVINGS MAXIMISER",
+    "recurring": true,
+    "description": "Deposit savings",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-01",
+    "amount": -2400.0,
+    "category": "rent",
+    "merchant": "RAY WHITE BONDI",
+    "recurring": true,
+    "description": "Rent DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-05-01",
+    "amount": -1250.0,
+    "category": "savings_transfer",
+    "merchant": "AUSTRALIAN SUPER FHSS",
+    "recurring": true,
+    "description": "First Home Super Saver",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-28",
+    "amount": -4.8,
+    "category": "transport",
+    "merchant": "OPAL CARD TOP UP",
+    "recurring": false,
+    "description": "Train to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-27",
+    "amount": -4.8,
+    "category": "transport",
+    "merchant": "OPAL CARD TOP UP",
+    "recurring": false,
+    "description": "Train to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-25",
+    "amount": -65.0,
+    "category": "groceries",
+    "merchant": "ALDI BONDI JUNCTION",
+    "recurring": false,
+    "description": "Top-up",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-23",
+    "amount": -4.8,
+    "category": "transport",
+    "merchant": "OPAL CARD TOP UP",
+    "recurring": false,
+    "description": "Train to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-22",
+    "amount": -4.8,
+    "category": "transport",
+    "merchant": "OPAL CARD TOP UP",
+    "recurring": false,
+    "description": "Train to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-21",
+    "amount": -4.8,
+    "category": "transport",
+    "merchant": "OPAL CARD TOP UP",
+    "recurring": false,
+    "description": "Train to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-21",
+    "amount": -5.5,
+    "category": "cafe",
+    "merchant": "MECCA COFFEE",
+    "recurring": false,
+    "description": "Flat white",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-20",
+    "amount": -4.8,
+    "category": "transport",
+    "merchant": "OPAL CARD TOP UP",
+    "recurring": false,
+    "description": "Train to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-20",
+    "amount": -180.0,
+    "category": "leisure",
+    "merchant": "SURF DIVE N SKI",
+    "recurring": false,
+    "description": "Wetsuit",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-18",
+    "amount": -95.0,
+    "category": "groceries",
+    "merchant": "HARRIS FARM MARKETS",
+    "recurring": false,
+    "description": "Fresh produce",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-17",
+    "amount": -18.0,
+    "category": "cafe",
+    "merchant": "THE GROUNDS ALEXANDRIA",
+    "recurring": false,
+    "description": "Weekend brunch",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-16",
+    "amount": -4.8,
+    "category": "transport",
+    "merchant": "OPAL CARD TOP UP",
+    "recurring": false,
+    "description": "Train to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-16",
+    "amount": -32.0,
+    "category": "dining",
+    "merchant": "THAI POTHONG NEWTOWN",
+    "recurring": false,
+    "description": "Dinner with mates",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-15",
+    "amount": 7916.67,
+    "category": "salary",
+    "merchant": "CANVA PTY LTD",
+    "recurring": true,
+    "description": "Monthly salary",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-04-15",
+    "amount": -4.8,
+    "category": "transport",
+    "merchant": "OPAL CARD TOP UP",
+    "recurring": false,
+    "description": "Train to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-14",
+    "amount": -4.8,
+    "category": "transport",
+    "merchant": "OPAL CARD TOP UP",
+    "recurring": false,
+    "description": "Train to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-14",
+    "amount": -5.5,
+    "category": "cafe",
+    "merchant": "SINGLE O SURRY HILLS",
+    "recurring": false,
+    "description": "Long black",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-13",
+    "amount": -4.8,
+    "category": "transport",
+    "merchant": "OPAL CARD TOP UP",
+    "recurring": false,
+    "description": "Train to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-11",
+    "amount": -72.0,
+    "category": "groceries",
+    "merchant": "WOOLWORTHS BONDI JUNCTION",
+    "recurring": false,
+    "description": "Weekly shop",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-10",
+    "amount": -12.0,
+    "category": "cafe",
+    "merchant": "BILLS BONDI",
+    "recurring": false,
+    "description": "Brunch",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-09",
+    "amount": -4.8,
+    "category": "transport",
+    "merchant": "OPAL CARD TOP UP",
+    "recurring": false,
+    "description": "Train to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-09",
+    "amount": -55.0,
+    "category": "dining",
+    "merchant": "ICEBERGS DINING BONDI",
+    "recurring": false,
+    "description": "Dinner",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-08",
+    "amount": -4.8,
+    "category": "transport",
+    "merchant": "OPAL CARD TOP UP",
+    "recurring": false,
+    "description": "Train to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-08",
+    "amount": -35.0,
+    "category": "leisure",
+    "merchant": "LET'S GO SURFING BONDI",
+    "recurring": false,
+    "description": "Board hire",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-07",
+    "amount": -4.8,
+    "category": "transport",
+    "merchant": "OPAL CARD TOP UP",
+    "recurring": false,
+    "description": "Train to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-07",
+    "amount": -5.5,
+    "category": "cafe",
+    "merchant": "CAMPOS COFFEE NEWTOWN",
+    "recurring": false,
+    "description": "Batch brew",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-06",
+    "amount": -95.0,
+    "category": "insurance",
+    "merchant": "NRMA INSURANCE",
+    "recurring": true,
+    "description": "Car insurance",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-06",
+    "amount": -4.8,
+    "category": "transport",
+    "merchant": "OPAL CARD TOP UP",
+    "recurring": false,
+    "description": "Train to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-05",
+    "amount": -180.0,
+    "category": "utilities",
+    "merchant": "ORIGIN ENERGY",
+    "recurring": true,
+    "description": "Energy DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-05",
+    "amount": -45.0,
+    "category": "utilities",
+    "merchant": "SYDNEY WATER",
+    "recurring": true,
+    "description": "Water DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-05",
+    "amount": -6.0,
+    "category": "cafe",
+    "merchant": "MECCA COFFEE",
+    "recurring": false,
+    "description": "Flat white",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-04",
+    "amount": -65.0,
+    "category": "subscription",
+    "merchant": "TELSTRA MOBILE",
+    "recurring": true,
+    "description": "Phone plan",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-04",
+    "amount": -16.99,
+    "category": "subscription",
+    "merchant": "STAN ENTERTAINMENT",
+    "recurring": true,
+    "description": "Streaming",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-04",
+    "amount": -85.0,
+    "category": "groceries",
+    "merchant": "WOOLWORTHS BONDI JUNCTION",
+    "recurring": false,
+    "description": "Weekly shop",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-03",
+    "amount": -59.99,
+    "category": "fitness",
+    "merchant": "FITNESS FIRST BONDI",
+    "recurring": true,
+    "description": "Gym membership",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-03",
+    "amount": -5.5,
+    "category": "cafe",
+    "merchant": "SINGLE O SURRY HILLS",
+    "recurring": false,
+    "description": "Long black",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-02",
+    "amount": -1500.0,
+    "category": "savings_transfer",
+    "merchant": "ING SAVINGS MAXIMISER",
+    "recurring": true,
+    "description": "Deposit savings",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-02",
+    "amount": -4.8,
+    "category": "transport",
+    "merchant": "OPAL CARD TOP UP",
+    "recurring": false,
+    "description": "Train to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-01",
+    "amount": -2400.0,
+    "category": "rent",
+    "merchant": "RAY WHITE BONDI",
+    "recurring": true,
+    "description": "Rent DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-01",
+    "amount": -4.8,
+    "category": "transport",
+    "merchant": "OPAL CARD TOP UP",
+    "recurring": false,
+    "description": "Train to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-04-01",
+    "amount": -1250.0,
+    "category": "savings_transfer",
+    "merchant": "AUSTRALIAN SUPER FHSS",
+    "recurring": true,
+    "description": "First Home Super Saver",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-26",
+    "amount": -4.8,
+    "category": "transport",
+    "merchant": "OPAL CARD TOP UP",
+    "recurring": false,
+    "description": "Train to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-25",
+    "amount": -4.8,
+    "category": "transport",
+    "merchant": "OPAL CARD TOP UP",
+    "recurring": false,
+    "description": "Train to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-25",
+    "amount": -65.0,
+    "category": "groceries",
+    "merchant": "ALDI BONDI JUNCTION",
+    "recurring": false,
+    "description": "Top-up",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-24",
+    "amount": -4.8,
+    "category": "transport",
+    "merchant": "OPAL CARD TOP UP",
+    "recurring": false,
+    "description": "Train to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-23",
+    "amount": -4.8,
+    "category": "transport",
+    "merchant": "OPAL CARD TOP UP",
+    "recurring": false,
+    "description": "Train to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-21",
+    "amount": -5.5,
+    "category": "cafe",
+    "merchant": "MECCA COFFEE",
+    "recurring": false,
+    "description": "Flat white",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-19",
+    "amount": -4.8,
+    "category": "transport",
+    "merchant": "OPAL CARD TOP UP",
+    "recurring": false,
+    "description": "Train to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-18",
+    "amount": -4.8,
+    "category": "transport",
+    "merchant": "OPAL CARD TOP UP",
+    "recurring": false,
+    "description": "Train to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-18",
+    "amount": -95.0,
+    "category": "groceries",
+    "merchant": "HARRIS FARM MARKETS",
+    "recurring": false,
+    "description": "Fresh produce",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-17",
+    "amount": -4.8,
+    "category": "transport",
+    "merchant": "OPAL CARD TOP UP",
+    "recurring": false,
+    "description": "Train to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-17",
+    "amount": -18.0,
+    "category": "cafe",
+    "merchant": "THE GROUNDS ALEXANDRIA",
+    "recurring": false,
+    "description": "Weekend brunch",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-16",
+    "amount": -4.8,
+    "category": "transport",
+    "merchant": "OPAL CARD TOP UP",
+    "recurring": false,
+    "description": "Train to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-16",
+    "amount": -32.0,
+    "category": "dining",
+    "merchant": "THAI POTHONG NEWTOWN",
+    "recurring": false,
+    "description": "Dinner with mates",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-15",
+    "amount": 7916.67,
+    "category": "salary",
+    "merchant": "CANVA PTY LTD",
+    "recurring": true,
+    "description": "Monthly salary",
+    "transaction_type": "CREDIT"
+  },
+  {
+    "date": "2026-03-14",
+    "amount": -5.5,
+    "category": "cafe",
+    "merchant": "SINGLE O SURRY HILLS",
+    "recurring": false,
+    "description": "Long black",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-12",
+    "amount": -4.8,
+    "category": "transport",
+    "merchant": "OPAL CARD TOP UP",
+    "recurring": false,
+    "description": "Train to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-11",
+    "amount": -4.8,
+    "category": "transport",
+    "merchant": "OPAL CARD TOP UP",
+    "recurring": false,
+    "description": "Train to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-11",
+    "amount": -72.0,
+    "category": "groceries",
+    "merchant": "WOOLWORTHS BONDI JUNCTION",
+    "recurring": false,
+    "description": "Weekly shop",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-10",
+    "amount": -4.8,
+    "category": "transport",
+    "merchant": "OPAL CARD TOP UP",
+    "recurring": false,
+    "description": "Train to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-10",
+    "amount": -12.0,
+    "category": "cafe",
+    "merchant": "BILLS BONDI",
+    "recurring": false,
+    "description": "Brunch",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-09",
+    "amount": -4.8,
+    "category": "transport",
+    "merchant": "OPAL CARD TOP UP",
+    "recurring": false,
+    "description": "Train to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-09",
+    "amount": -55.0,
+    "category": "dining",
+    "merchant": "ICEBERGS DINING BONDI",
+    "recurring": false,
+    "description": "Dinner",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-08",
+    "amount": -35.0,
+    "category": "leisure",
+    "merchant": "LET'S GO SURFING BONDI",
+    "recurring": false,
+    "description": "Board hire",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-07",
+    "amount": -5.5,
+    "category": "cafe",
+    "merchant": "CAMPOS COFFEE NEWTOWN",
+    "recurring": false,
+    "description": "Batch brew",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-06",
+    "amount": -95.0,
+    "category": "insurance",
+    "merchant": "NRMA INSURANCE",
+    "recurring": true,
+    "description": "Car insurance",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-05",
+    "amount": -180.0,
+    "category": "utilities",
+    "merchant": "ORIGIN ENERGY",
+    "recurring": true,
+    "description": "Energy DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-05",
+    "amount": -45.0,
+    "category": "utilities",
+    "merchant": "SYDNEY WATER",
+    "recurring": true,
+    "description": "Water DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-05",
+    "amount": -4.8,
+    "category": "transport",
+    "merchant": "OPAL CARD TOP UP",
+    "recurring": false,
+    "description": "Train to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-05",
+    "amount": -6.0,
+    "category": "cafe",
+    "merchant": "MECCA COFFEE",
+    "recurring": false,
+    "description": "Flat white",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-04",
+    "amount": -65.0,
+    "category": "subscription",
+    "merchant": "TELSTRA MOBILE",
+    "recurring": true,
+    "description": "Phone plan",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-04",
+    "amount": -16.99,
+    "category": "subscription",
+    "merchant": "STAN ENTERTAINMENT",
+    "recurring": true,
+    "description": "Streaming",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-04",
+    "amount": -4.8,
+    "category": "transport",
+    "merchant": "OPAL CARD TOP UP",
+    "recurring": false,
+    "description": "Train to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-04",
+    "amount": -85.0,
+    "category": "groceries",
+    "merchant": "WOOLWORTHS BONDI JUNCTION",
+    "recurring": false,
+    "description": "Weekly shop",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-03",
+    "amount": -59.99,
+    "category": "fitness",
+    "merchant": "FITNESS FIRST BONDI",
+    "recurring": true,
+    "description": "Gym membership",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-03",
+    "amount": -4.8,
+    "category": "transport",
+    "merchant": "OPAL CARD TOP UP",
+    "recurring": false,
+    "description": "Train to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-03",
+    "amount": -5.5,
+    "category": "cafe",
+    "merchant": "SINGLE O SURRY HILLS",
+    "recurring": false,
+    "description": "Long black",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-02",
+    "amount": -1500.0,
+    "category": "savings_transfer",
+    "merchant": "ING SAVINGS MAXIMISER",
+    "recurring": true,
+    "description": "Deposit savings",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-02",
+    "amount": -4.8,
+    "category": "transport",
+    "merchant": "OPAL CARD TOP UP",
+    "recurring": false,
+    "description": "Train to CBD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-01",
+    "amount": -2400.0,
+    "category": "rent",
+    "merchant": "RAY WHITE BONDI",
+    "recurring": true,
+    "description": "Rent DD",
+    "transaction_type": "DEBIT"
+  },
+  {
+    "date": "2026-03-01",
+    "amount": -1250.0,
+    "category": "savings_transfer",
+    "merchant": "AUSTRALIAN SUPER FHSS",
+    "recurring": true,
+    "description": "First Home Super Saver",
+    "transaction_type": "DEBIT"
+  }
+]

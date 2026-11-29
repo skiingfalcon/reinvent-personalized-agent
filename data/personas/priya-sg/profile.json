@@ -1,0 +1,102 @@
+{
+  "id": "priya-sg",
+  "ob_data": {
+    "readiness": {
+      "score": 90,
+      "signals": [
+        {"type": "equity", "text": "HDB flat equity estimated S$320k (MOP completed)", "icon": "🏠"},
+        {"type": "savings", "text": "Combined CPF OA S$180k + cash S$150k", "icon": "📈"},
+        {"type": "salary", "text": "Dual income verified (S$195k combined)", "icon": "💼"},
+        {"type": "portal", "text": "Property portal condo searches (weekly, District 15)", "icon": "👀"}
+      ],
+      "agent_message": "I've connected via SGFinDex. With your HDB equity and dual CPF, you're well positioned to upgrade to private."
+    },
+    "affordability": {
+      "income": 195000,
+      "income_source": "Open Banking verified (SGFinDex · 4 accounts + CPF x2)",
+      "savings": 650000,
+      "savings_breakdown": [{"name": "CPF OA (combined)", "amount": 180000}, {"name": "Cash savings", "amount": 150000}, {"name": "HDB equity (est.)", "amount": 320000}],
+      "borrowing_power": 975000,
+      "max_property": 1625000,
+      "ltv": 75.0,
+      "monthly_payment": 5400,
+      "dti": 0.42,
+      "credit_score": null,
+      "credit_band": null,
+      "schemes": ["HDB equity: ~S$320k (sell existing flat)", "CPF OA for down payment (25% for private)", "No ABSD (first private property for SC)"]
+    },
+    "application": {
+      "status": "ready",
+      "verified": [
+        {"item": "Income: S$195,000 (dual)", "source": "SGFinDex (4 accounts + CPF x2)", "icon": "✓"},
+        {"item": "Expenditure: S$7,500/mo", "source": "auto-categorised from SGFinDex", "icon": "✓"},
+        {"item": "Deposit: S$650,000 (CPF + cash + HDB equity)", "source": "SGFinDex + HDB valuation", "icon": "✓"}
+      ],
+      "remaining": [
+        {"item": "CBS credit report (both applicants)", "icon": "📄"},
+        {"item": "Upload NRIC (both)", "icon": "📄"},
+        {"item": "HDB resale valuation (for equity release)", "icon": "📄"}
+      ],
+      "form_fields": [
+        {"section": "Personal Details", "fields": [
+          {"label": "Full Name (Primary)", "value": "Priya Nair", "source": "SGFinDex · Matched across 4 accounts"},
+          {"label": "Full Name (Joint)", "value": "Raj Nair", "source": "SGFinDex · Joint account holder verified"},
+          {"label": "Citizenship", "value": "Singapore Citizens (both)", "source": "SGFinDex · SC status confirmed (no ABSD)"},
+          {"label": "Current Address", "value": "Blk 456 Tampines St 42, #12-789", "source": "HDB · Existing flat ownership confirmed"},
+          {"label": "Time at Address", "value": "6 years (MOP completed)", "source": "HDB · MOP fulfilled, eligible to sell"},
+          {"label": "Residential Status", "value": "Owner-occupier (HDB, fully paid)", "source": "HDB · No outstanding HDB loan"}
+        ]},
+        {"section": "Employment & Income", "fields": [
+          {"label": "Employment (Primary)", "value": "Employed full-time — Senior PM", "source": "SGFinDex · Regular GIRO from Shopee for 4 years"},
+          {"label": "Income (Primary)", "value": "S$130,000", "source": "SGFinDex · Averaged from 12 monthly deposits"},
+          {"label": "Employment (Joint)", "value": "Employed full-time — UX Designer", "source": "SGFinDex · Regular GIRO from GovTech for 3 years"},
+          {"label": "Income (Joint)", "value": "S$65,000", "source": "SGFinDex · Averaged from 12 monthly deposits"},
+          {"label": "Combined Income", "value": "S$195,000", "source": "SGFinDex · Both incomes verified"}
+        ]},
+        {"section": "Monthly Obligations", "fields": [
+          {"label": "Existing Mortgage", "value": "S$0 (fully paid)", "source": "HDB · Loan fully repaid"},
+          {"label": "Conservancy Charges", "value": "S$85/mo", "source": "SGFinDex · Town Council GIRO"},
+          {"label": "Utilities", "value": "S$180/mo", "source": "SGFinDex · SP Group S$150 + Starhub S$30"},
+          {"label": "Childcare", "value": "S$1,200/mo", "source": "SGFinDex · My First Skool, full day"},
+          {"label": "Insurance", "value": "S$350/mo", "source": "SGFinDex · Prudential Life S$200 + AXA Car S$150"},
+          {"label": "Credit Cards", "value": "S$0 revolving", "source": "CBS · UOB One paid in full monthly"}
+        ]},
+        {"section": "Deposit & Savings", "fields": [
+          {"label": "CPF OA (Combined)", "value": "S$180,000", "source": "CPF · Both accounts verified via SGFinDex"},
+          {"label": "Cash Savings", "value": "S$150,000", "source": "SGFinDex · UOB One + OCBC 360"},
+          {"label": "HDB Equity", "value": "~S$320,000", "source": "SRX · Flat value S$580k, fully paid"}
+        ]},
+        {"section": "Bank Statements", "fields": [
+          {"label": "Statements", "value": "24 months, 4 accounts + CPF x2", "source": "SGFinDex · DBS + UOB + OCBC + CPF (both)"}
+        ]}
+      ],
+      "still_required": [
+        {"label": "NRIC (both)", "value": "Front and back for both applicants"},
+        {"label": "CBS Report", "value": "Both applicants"},
+        {"label": "HDB Valuation", "value": "For equity release on sale"}
+      ],
+      "agent_message": "I've verified both incomes and CPF balances via SGFinDex. HDB equity estimated from SRX."
+    },
+    "best_deal": {
+      "rate": 3.45,
+      "type": "3-year fixed (bank)",
+      "monthly": 5400,
+      "total_cost": 194400,
+      "term": "25-year term",
+      "why_right": [
+        "Low LVR (60%) qualifies you for the best bank rates",
+        "3-year fixed gives stability while selling HDB and settling in",
+        "TDSR compliant at 42% — comfortable buffer"
+      ],
+      "why_beats": [
+        "S$280/mo less than the average bank floating rate (3.8%)",
+        "No ABSD payable — first private property for Singapore Citizens"
+      ],
+      "alternatives": [
+        "2-year fixed at 3.3% — S$50/mo less but refinance sooner",
+        "Floating at 3.8% — flexible but S$280/mo more",
+        "71% of HDB upgraders chose a 3-year fixed this quarter"
+      ]
+    }
+  }
+}

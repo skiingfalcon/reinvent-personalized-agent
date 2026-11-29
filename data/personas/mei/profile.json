@@ -1,0 +1,105 @@
+{
+  "id": "mei",
+  "ob_data": {
+    "readiness": {
+      "score": 92,
+      "signals": [
+        {"type": "savings", "text": "Upgrade deposit fund growing steadily ($2.5k/mo)", "icon": "📈"},
+        {"type": "equity", "text": "Existing property equity estimated $310k (Valtrove AVM)", "icon": "🏠"},
+        {"type": "salary", "text": "Dual income verified ($185k combined)", "icon": "💼"},
+        {"type": "portal", "text": "Domain app browsing detected (weekly searches)", "icon": "👀"}
+      ],
+      "agent_message": "I've connected to your accounts via CDR. With your existing equity and dual income, you're well positioned to upgrade."
+    },
+    "affordability": {
+      "income": 185000,
+      "income_source": "Open Banking verified (CDR · 3 accounts, dual income)",
+      "savings": 210000,
+      "savings_breakdown": [{"name": "Westpac eSaver", "amount": 130000}, {"name": "Existing equity (est.)", "amount": 310000}],
+      "borrowing_power": 980000,
+      "max_property": 1190000,
+      "ltv": 68.5,
+      "monthly_payment": 5850,
+      "dti": 0.38,
+      "credit_score": null,
+      "credit_band": null,
+      "schemes": ["Existing property equity: ~$310k (Valtrove AVM)", "No first home concessions (upgrader)", "CGT main residence exemption applies"]
+    },
+    "application": {
+      "status": "ready",
+      "verified": [
+        {"item": "Income: $185,000 (dual)", "source": "CDR (3 accounts)", "icon": "✓"},
+        {"item": "Expenditure: $7,200/mo", "source": "auto-categorised from CDR", "icon": "✓"},
+        {"item": "Deposit: $210,000 + $310k equity", "source": "savings + Valtrove AVM estimate", "icon": "✓"}
+      ],
+      "remaining": [
+        {"item": "Credit check (a credit bureau, both applicants)", "icon": "📄"},
+        {"item": "Upload ID (both applicants)", "icon": "📄"},
+        {"item": "Existing property formal valuation", "icon": "📄"}
+      ],
+      "form_fields": [
+        {"section": "Personal Details", "fields": [
+          {"label": "Full Name (Primary)", "value": "Mei Zhang", "source": "CDR · Matched across 3 linked accounts"},
+          {"label": "Full Name (Joint)", "value": "David Zhang", "source": "CDR · Joint account holder, salary credits verified"},
+          {"label": "Date of Birth", "value": "15/11/1990", "source": "CDR · From bank account registration records"},
+          {"label": "Nationality", "value": "Australian citizen", "source": "CDR · AU account type and domestic address"},
+          {"label": "Current Address", "value": "12 Glenferrie Rd, Hawthorn VIC 3122", "source": "Valtrove · Existing property ownership confirmed"},
+          {"label": "Time at Address", "value": "4 years 6 months", "source": "CDR · Mortgage payments to this property since Jan 2022"},
+          {"label": "Residential Status", "value": "Owner-occupier (mortgaged)", "source": "CDR · Monthly mortgage DD to ANZ Home Loans"}
+        ]},
+        {"section": "Employment & Income", "fields": [
+          {"label": "Employment (Primary)", "value": "Employed full-time — Product Manager", "source": "CDR · Regular salary from Canva for 3 years"},
+          {"label": "Employer (Primary)", "value": "Canva", "source": "CDR · Extracted from salary credit reference"},
+          {"label": "Income (Primary)", "value": "$125,000", "source": "CDR · Averaged from 12 consecutive monthly deposits"},
+          {"label": "Employment (Joint)", "value": "Employed full-time — Civil Engineer", "source": "CDR · Regular salary from AECOM for 5 years"},
+          {"label": "Income (Joint)", "value": "$60,000", "source": "CDR · Averaged from 12 consecutive monthly deposits"},
+          {"label": "Combined Income", "value": "$185,000", "source": "CDR · Both salaries verified across 12 months"}
+        ]},
+        {"section": "Expenditure & Commitments", "fields": [
+          {"label": "Existing Mortgage", "value": "$2,450/mo", "source": "CDR · ANZ variable rate, $380k remaining"},
+          {"label": "Council Rates", "value": "$520/quarter", "source": "CDR · Direct debit to Boroondara Council"},
+          {"label": "Utilities", "value": "$310/mo", "source": "CDR · Origin Energy $220 + Yarra Valley Water $90"},
+          {"label": "Insurance", "value": "$280/mo", "source": "CDR · RACV Car x2 $160 + Medibank $120"},
+          {"label": "Childcare", "value": "$1,800/mo", "source": "CDR · Guardian Early Learning, 3 days/week"},
+          {"label": "Subscriptions", "value": "$110/mo", "source": "CDR · Optus $65 + Netflix $17 + Disney+ $14 + Spotify $14"},
+          {"label": "Credit Cards", "value": "$0 balance", "source": "Credit bureau · Amex cleared monthly, no revolving debt"}
+        ]},
+        {"section": "Deposit & Savings", "fields": [
+          {"label": "Cash Savings", "value": "$210,000", "source": "CDR · Westpac eSaver, accumulated over 3 years"},
+          {"label": "Existing Equity", "value": "~$310,000", "source": "Valtrove AVM · Property value $690k, mortgage $380k remaining"},
+          {"label": "Savings Rate", "value": "$2,500/mo", "source": "CDR · Consistent transfer to Westpac for 24 months"}
+        ]},
+        {"section": "Bank Statements", "fields": [
+          {"label": "Statements", "value": "24 months, 3 accounts", "source": "CDR · ANZ everyday + ANZ mortgage + Westpac savings"}
+        ]}
+      ],
+      "still_required": [
+        {"label": "Photo ID (both)", "value": "Passport or driver licence for both applicants"},
+        {"label": "Credit Check", "value": "One click via a credit bureau (both applicants)"},
+        {"label": "Property Valuation", "value": "Formal valuation of existing property (auto-booked)"}
+      ],
+      "agent_message": "I've verified both incomes and your existing mortgage via CDR. Equity estimate from Valtrove."
+    },
+    "best_deal": {
+      "rate": 5.79,
+      "type": "3-year fixed",
+      "monthly": 5850,
+      "total_cost": 210600,
+      "term": "25-year term",
+      "why_right": [
+        "Lower LVR (68%) unlocks sharper pricing — you're in the best rate tier",
+        "3-year fix gives stability while kids are young and costs are high",
+        "Offset on variable split — park your $2,500/mo savings against the loan"
+      ],
+      "why_beats": [
+        "$180/mo less than your current ANZ variable rate",
+        "Split loan structure: 60% fixed + 40% variable with offset"
+      ],
+      "alternatives": [
+        "2-year fix at 5.89% gives earlier refinance flexibility but $35/mo more",
+        "Full variable at 6.05% gives max flexibility but $95/mo more than the split",
+        "74% of upgraders in Melbourne chose a fixed/variable split this quarter"
+      ]
+    }
+  }
+}

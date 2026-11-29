@@ -1,0 +1,4845 @@
+[
+  {
+    "listing_id": "AU-001",
+    "region": "au",
+    "address": "118 Elm Circuit, Bondi",
+    "price": 900000,
+    "type": "Studio",
+    "bedrooms": 1,
+    "commute_mins": 19,
+    "match_score": 67,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "Low maintenance",
+      "Compact"
+    ],
+    "school_rating": "Average",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Neutral Bay Public",
+      "type": "primary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Town Hall",
+      "walk_mins": 11
+    },
+    "parking": "driveway",
+    "garden_sqm": 0,
+    "build_year": 1906,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "AU-002",
+    "region": "au",
+    "address": "22 Church Lane, Bondi",
+    "price": 979000,
+    "type": "Studio",
+    "bedrooms": 2,
+    "commute_mins": 38,
+    "match_score": 97,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "First home",
+      "Low maintenance"
+    ],
+    "school_rating": "Average",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Camberwell Grammar",
+      "type": "secondary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Camberwell",
+      "walk_mins": 15
+    },
+    "parking": "driveway",
+    "garden_sqm": 15,
+    "build_year": 1934,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "AU-003",
+    "region": "au",
+    "address": "18 Hill Close, Bondi",
+    "price": 1221000,
+    "type": "Terrace",
+    "bedrooms": 3,
+    "commute_mins": 35,
+    "match_score": 67,
+    "tags": [
+      "Within budget",
+      "Near station",
+      "Period features",
+      "Garden"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Neutral Bay Public",
+      "type": "primary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Flinders Street",
+      "walk_mins": 8
+    },
+    "parking": "street",
+    "garden_sqm": 20,
+    "build_year": 1894,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "AU-004",
+    "region": "au",
+    "address": "119 Forest Circuit, Bondi",
+    "price": 1320000,
+    "type": "Villa",
+    "bedrooms": 3,
+    "commute_mins": 33,
+    "match_score": 69,
+    "tags": [
+      "Within budget",
+      "Period features",
+      "Quiet street",
+      "Parking"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Neutral Bay Public",
+      "type": "primary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Flinders Street",
+      "walk_mins": 10
+    },
+    "parking": "garage",
+    "garden_sqm": 60,
+    "build_year": 1978,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "AU-005",
+    "region": "au",
+    "address": "112 Hill Street, Bondi",
+    "price": 1540000,
+    "type": "New build",
+    "bedrooms": 3,
+    "commute_mins": 44,
+    "match_score": 92,
+    "tags": [
+      "Above budget",
+      "Schools",
+      "Views",
+      "Parking"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Sydney Grammar",
+      "type": "secondary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Manly Ferry",
+      "walk_mins": 5
+    },
+    "parking": "garage",
+    "garden_sqm": 200,
+    "build_year": 1977,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "AU-006",
+    "region": "au",
+    "address": "89 Bay Drive, Bondi",
+    "price": 1579000,
+    "type": "Edwardian house",
+    "bedrooms": 3,
+    "commute_mins": 23,
+    "match_score": 88,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Renovated",
+      "Garden"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Fort Street High",
+      "type": "secondary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Hawthorn",
+      "walk_mins": 3
+    },
+    "parking": "street",
+    "garden_sqm": 200,
+    "build_year": 1989,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "AU-007",
+    "region": "au",
+    "address": "96 Harbour Lane, Bondi",
+    "price": 2352000,
+    "type": "Penthouse",
+    "bedrooms": 4,
+    "commute_mins": 31,
+    "match_score": 75,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Gated",
+      "Period features"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Neutral Bay Public",
+      "type": "primary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Redfern",
+      "walk_mins": 18
+    },
+    "parking": "street",
+    "garden_sqm": 150,
+    "build_year": 2010,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "AU-008",
+    "region": "au",
+    "address": "100 River Avenue, Newtown",
+    "price": 655000,
+    "type": "Apartment",
+    "bedrooms": 1,
+    "commute_mins": 10,
+    "match_score": 93,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "First home",
+      "Modern"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Bondi Beach Public",
+      "type": "primary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Hawthorn",
+      "walk_mins": 14
+    },
+    "parking": "street",
+    "garden_sqm": 15,
+    "build_year": 2012,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "AU-009",
+    "region": "au",
+    "address": "95 Church Boulevard, Newtown",
+    "price": 790000,
+    "type": "Studio",
+    "bedrooms": 1,
+    "commute_mins": 46,
+    "match_score": 70,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Modern",
+      "First home"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Sydney Grammar",
+      "type": "secondary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Redfern",
+      "walk_mins": 11
+    },
+    "parking": "driveway",
+    "garden_sqm": 15,
+    "build_year": 2023,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "AU-010",
+    "region": "au",
+    "address": "113 Meadow Crescent, Newtown",
+    "price": 1044000,
+    "type": "Townhouse",
+    "bedrooms": 2,
+    "commute_mins": 41,
+    "match_score": 81,
+    "tags": [
+      "Within budget",
+      "Quiet street",
+      "Garden",
+      "Near station"
+    ],
+    "school_rating": "Average",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Sydney Grammar",
+      "type": "secondary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Hawthorn",
+      "walk_mins": 16
+    },
+    "parking": "garage",
+    "garden_sqm": 60,
+    "build_year": 1976,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 1",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "AU-011",
+    "region": "au",
+    "address": "12 Albert Place, Newtown",
+    "price": 1064000,
+    "type": "Villa",
+    "bedrooms": 2,
+    "commute_mins": 21,
+    "match_score": 69,
+    "tags": [
+      "Character",
+      "Period features",
+      "Near station"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Bondi Beach Public",
+      "type": "primary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Camberwell",
+      "walk_mins": 10
+    },
+    "parking": "street",
+    "garden_sqm": 60,
+    "build_year": 2001,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "AU-012",
+    "region": "au",
+    "address": "118 River Road, Newtown",
+    "price": 1343000,
+    "type": "Federation home",
+    "bedrooms": 4,
+    "commute_mins": 20,
+    "match_score": 65,
+    "tags": [
+      "Above budget",
+      "Parking",
+      "Renovated",
+      "Quiet street"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Hawthorn West Primary",
+      "type": "primary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Hawthorn",
+      "walk_mins": 10
+    },
+    "parking": null,
+    "garden_sqm": 60,
+    "build_year": 2003,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 2",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "AU-013",
+    "region": "au",
+    "address": "16 Hill Boulevard, Newtown",
+    "price": 1311000,
+    "type": "Federation home",
+    "bedrooms": 4,
+    "commute_mins": 19,
+    "match_score": 94,
+    "tags": [
+      "Above budget",
+      "Quiet street",
+      "Garden",
+      "Renovated"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Melbourne Grammar",
+      "type": "secondary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Bondi Junction",
+      "walk_mins": 18
+    },
+    "parking": "underground",
+    "garden_sqm": 100,
+    "build_year": 1882,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "AU-014",
+    "region": "au",
+    "address": "110 Queens Place, Newtown",
+    "price": 1714000,
+    "type": "Architect-designed",
+    "bedrooms": 5,
+    "commute_mins": 20,
+    "match_score": 93,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Pool",
+      "Architect-designed"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Camberwell Grammar",
+      "type": "secondary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Flinders Street",
+      "walk_mins": 14
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 400,
+    "build_year": 1913,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "AU-015",
+    "region": "au",
+    "address": "13 Park Boulevard, Manly",
+    "price": 1081000,
+    "type": "Granny flat",
+    "bedrooms": 2,
+    "commute_mins": 35,
+    "match_score": 68,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "Modern",
+      "First home"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Sydney Grammar",
+      "type": "secondary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Redfern",
+      "walk_mins": 18
+    },
+    "parking": "driveway",
+    "garden_sqm": 10,
+    "build_year": 2001,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "AU-016",
+    "region": "au",
+    "address": "79 Harbour Parade, Manly",
+    "price": 1026000,
+    "type": "Unit",
+    "bedrooms": 2,
+    "commute_mins": 12,
+    "match_score": 74,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "First home",
+      "Low maintenance"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coogee Public School",
+      "type": "primary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Circular Quay",
+      "walk_mins": 8
+    },
+    "parking": "underground",
+    "garden_sqm": 15,
+    "build_year": 1966,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "AU-017",
+    "region": "au",
+    "address": "110 Mill Street, Manly",
+    "price": 1366000,
+    "type": "Terrace",
+    "bedrooms": 2,
+    "commute_mins": 25,
+    "match_score": 80,
+    "tags": [
+      "Within budget",
+      "Character",
+      "Period features",
+      "Near station"
+    ],
+    "school_rating": "Average",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coogee Public School",
+      "type": "primary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Hawthorn",
+      "walk_mins": 15
+    },
+    "parking": "driveway",
+    "garden_sqm": 80,
+    "build_year": 1900,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "AU-018",
+    "region": "au",
+    "address": "81 Mill Avenue, Manly",
+    "price": 1373000,
+    "type": "Terrace",
+    "bedrooms": 2,
+    "commute_mins": 38,
+    "match_score": 98,
+    "tags": [
+      "Within budget",
+      "Garden",
+      "Period features",
+      "Character"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Bondi Beach Public",
+      "type": "primary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Newtown",
+      "walk_mins": 7
+    },
+    "parking": null,
+    "garden_sqm": 40,
+    "build_year": 1888,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "AU-019",
+    "region": "au",
+    "address": "53 Mill Parade, Manly",
+    "price": 1790000,
+    "type": "Federation home",
+    "bedrooms": 3,
+    "commute_mins": 45,
+    "match_score": 84,
+    "tags": [
+      "Above budget",
+      "Schools",
+      "Quiet street",
+      "Parking"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Fort Street High",
+      "type": "secondary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Manly Ferry",
+      "walk_mins": 14
+    },
+    "parking": null,
+    "garden_sqm": 150,
+    "build_year": 2013,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "AU-020",
+    "region": "au",
+    "address": "21 Oxford Boulevard, Manly",
+    "price": 1866000,
+    "type": "Family home",
+    "bedrooms": 4,
+    "commute_mins": 32,
+    "match_score": 89,
+    "tags": [
+      "Above budget",
+      "Quiet street",
+      "Garage",
+      "Parking"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Camberwell Grammar",
+      "type": "secondary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Circular Quay",
+      "walk_mins": 3
+    },
+    "parking": "driveway",
+    "garden_sqm": 200,
+    "build_year": 1900,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "AU-021",
+    "region": "au",
+    "address": "42 Mill Street, Manly",
+    "price": 2559000,
+    "type": "Architect-designed",
+    "bedrooms": 4,
+    "commute_mins": 9,
+    "match_score": 68,
+    "tags": [
+      "Above budget",
+      "Architect-designed",
+      "Pool",
+      "Period features"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Melbourne Grammar",
+      "type": "secondary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Redfern",
+      "walk_mins": 6
+    },
+    "parking": null,
+    "garden_sqm": 250,
+    "build_year": 1927,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "AU-022",
+    "region": "au",
+    "address": "108 Elm Avenue, Manly",
+    "price": 2344000,
+    "type": "Penthouse",
+    "bedrooms": 4,
+    "commute_mins": 5,
+    "match_score": 82,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Pool",
+      "Gated"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Neutral Bay Public",
+      "type": "primary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Town Hall",
+      "walk_mins": 16
+    },
+    "parking": null,
+    "garden_sqm": 150,
+    "build_year": 2019,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "AU-023",
+    "region": "au",
+    "address": "81 Elm Boulevard, Hawthorn",
+    "price": 867000,
+    "type": "Apartment",
+    "bedrooms": 1,
+    "commute_mins": 20,
+    "match_score": 98,
+    "tags": [
+      "Within budget",
+      "First home",
+      "Low maintenance",
+      "Energy efficient"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Sydney Grammar",
+      "type": "secondary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Town Hall",
+      "walk_mins": 6
+    },
+    "parking": "driveway",
+    "garden_sqm": 15,
+    "build_year": 2003,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "AU-024",
+    "region": "au",
+    "address": "32 River Avenue, Hawthorn",
+    "price": 918000,
+    "type": "Studio",
+    "bedrooms": 1,
+    "commute_mins": 5,
+    "match_score": 70,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "Compact",
+      "Energy efficient"
+    ],
+    "school_rating": "Average",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Melbourne Grammar",
+      "type": "secondary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Hawthorn",
+      "walk_mins": 15
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 15,
+    "build_year": 1966,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "AU-025",
+    "region": "au",
+    "address": "91 Valley Circuit, Hawthorn",
+    "price": 1136000,
+    "type": "Terrace",
+    "bedrooms": 3,
+    "commute_mins": 40,
+    "match_score": 83,
+    "tags": [
+      "Within budget",
+      "Near station",
+      "Period features",
+      "Character"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coogee Public School",
+      "type": "primary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Flinders Street",
+      "walk_mins": 3
+    },
+    "parking": "underground",
+    "garden_sqm": 60,
+    "build_year": 2005,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 2",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "AU-026",
+    "region": "au",
+    "address": "80 Forest Drive, Hawthorn",
+    "price": 1178000,
+    "type": "Townhouse",
+    "bedrooms": 3,
+    "commute_mins": 38,
+    "match_score": 80,
+    "tags": [
+      "Within budget",
+      "Quiet street",
+      "Character",
+      "Period features"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Melbourne Grammar",
+      "type": "secondary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Flinders Street",
+      "walk_mins": 11
+    },
+    "parking": "underground",
+    "garden_sqm": 80,
+    "build_year": 1896,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 1",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "AU-027",
+    "region": "au",
+    "address": "25 Elm Road, Hawthorn",
+    "price": 1446000,
+    "type": "New build",
+    "bedrooms": 4,
+    "commute_mins": 46,
+    "match_score": 89,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Parking",
+      "Views"
+    ],
+    "school_rating": "Average",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coogee Public School",
+      "type": "primary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Newtown",
+      "walk_mins": 5
+    },
+    "parking": "garage",
+    "garden_sqm": 60,
+    "build_year": 2014,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "AU-028",
+    "region": "au",
+    "address": "10 Hill Lane, Hawthorn",
+    "price": 1392000,
+    "type": "Edwardian house",
+    "bedrooms": 3,
+    "commute_mins": 10,
+    "match_score": 71,
+    "tags": [
+      "Above budget",
+      "Renovated",
+      "Garage",
+      "Garden"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Neutral Bay Public",
+      "type": "primary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Bondi Junction",
+      "walk_mins": 16
+    },
+    "parking": "underground",
+    "garden_sqm": 60,
+    "build_year": 1939,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 1",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "AU-029",
+    "region": "au",
+    "address": "120 Albert Drive, Hawthorn",
+    "price": 1773000,
+    "type": "Heritage mansion",
+    "bedrooms": 5,
+    "commute_mins": 48,
+    "match_score": 85,
+    "tags": [
+      "Above budget",
+      "Gated",
+      "Garage",
+      "Period features"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Neutral Bay Public",
+      "type": "primary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Camberwell",
+      "walk_mins": 8
+    },
+    "parking": "garage",
+    "garden_sqm": 600,
+    "build_year": 1990,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 2",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "AU-030",
+    "region": "au",
+    "address": "29 Albert Lane, Hawthorn",
+    "price": 2138000,
+    "type": "Heritage mansion",
+    "bedrooms": 5,
+    "commute_mins": 33,
+    "match_score": 66,
+    "tags": [
+      "Above budget",
+      "Period features",
+      "Garden",
+      "Gated"
+    ],
+    "school_rating": "Average",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Fort Street High",
+      "type": "secondary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Bondi Junction",
+      "walk_mins": 12
+    },
+    "parking": "driveway",
+    "garden_sqm": 400,
+    "build_year": 2021,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "AU-031",
+    "region": "au",
+    "address": "23 Meadow Circuit, Marrickville",
+    "price": 663000,
+    "type": "Granny flat",
+    "bedrooms": 2,
+    "commute_mins": 28,
+    "match_score": 71,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Energy efficient",
+      "Modern"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Hawthorn West Primary",
+      "type": "primary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Town Hall",
+      "walk_mins": 12
+    },
+    "parking": "underground",
+    "garden_sqm": 0,
+    "build_year": 1956,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "AU-032",
+    "region": "au",
+    "address": "65 Kings Boulevard, Marrickville",
+    "price": 713000,
+    "type": "Apartment",
+    "bedrooms": 2,
+    "commute_mins": 12,
+    "match_score": 74,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Modern",
+      "Energy efficient"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Hawthorn West Primary",
+      "type": "primary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Circular Quay",
+      "walk_mins": 15
+    },
+    "parking": "underground",
+    "garden_sqm": 0,
+    "build_year": 1980,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "AU-033",
+    "region": "au",
+    "address": "98 River Avenue, Marrickville",
+    "price": 1000000,
+    "type": "Semi-detached",
+    "bedrooms": 3,
+    "commute_mins": 13,
+    "match_score": 77,
+    "tags": [
+      "Within budget",
+      "Quiet street",
+      "Period features",
+      "Character"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coogee Public School",
+      "type": "primary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Newtown",
+      "walk_mins": 4
+    },
+    "parking": "garage",
+    "garden_sqm": 80,
+    "build_year": 1930,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "AU-034",
+    "region": "au",
+    "address": "79 Forest Circuit, Marrickville",
+    "price": 1012000,
+    "type": "Terrace",
+    "bedrooms": 3,
+    "commute_mins": 12,
+    "match_score": 74,
+    "tags": [
+      "Within budget",
+      "Parking",
+      "Character",
+      "Quiet street"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Fort Street High",
+      "type": "secondary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Camberwell",
+      "walk_mins": 14
+    },
+    "parking": null,
+    "garden_sqm": 60,
+    "build_year": 1939,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "AU-035",
+    "region": "au",
+    "address": "70 Queens Crescent, Marrickville",
+    "price": 1352000,
+    "type": "Family home",
+    "bedrooms": 3,
+    "commute_mins": 23,
+    "match_score": 95,
+    "tags": [
+      "Above budget",
+      "Schools",
+      "Renovated",
+      "Garden"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Sydney Grammar",
+      "type": "secondary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Richmond",
+      "walk_mins": 12
+    },
+    "parking": "underground",
+    "garden_sqm": 100,
+    "build_year": 1916,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "AU-036",
+    "region": "au",
+    "address": "112 Oxford Close, Marrickville",
+    "price": 1438000,
+    "type": "Family home",
+    "bedrooms": 3,
+    "commute_mins": 17,
+    "match_score": 79,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Schools",
+      "Garage"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Camberwell Grammar",
+      "type": "secondary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Bondi Junction",
+      "walk_mins": 3
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 60,
+    "build_year": 1905,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 1",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "AU-037",
+    "region": "au",
+    "address": "31 Queens Crescent, Marrickville",
+    "price": 1742000,
+    "type": "Heritage mansion",
+    "bedrooms": 4,
+    "commute_mins": 20,
+    "match_score": 68,
+    "tags": [
+      "Above budget",
+      "Architect-designed",
+      "Garage",
+      "Garden"
+    ],
+    "school_rating": "Average",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Camberwell Grammar",
+      "type": "secondary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Richmond",
+      "walk_mins": 15
+    },
+    "parking": "driveway",
+    "garden_sqm": 400,
+    "build_year": 1979,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "AU-038",
+    "region": "au",
+    "address": "111 Victoria Avenue, Balmain",
+    "price": 903000,
+    "type": "Granny flat",
+    "bedrooms": 1,
+    "commute_mins": 31,
+    "match_score": 98,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "First home",
+      "Low maintenance"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Hawthorn West Primary",
+      "type": "primary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Circular Quay",
+      "walk_mins": 16
+    },
+    "parking": "garage",
+    "garden_sqm": 0,
+    "build_year": 1917,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "AU-039",
+    "region": "au",
+    "address": "98 Forest Way, Balmain",
+    "price": 955000,
+    "type": "Apartment",
+    "bedrooms": 1,
+    "commute_mins": 25,
+    "match_score": 82,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "Low maintenance",
+      "Compact"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Fort Street High",
+      "type": "secondary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Camberwell",
+      "walk_mins": 17
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 0,
+    "build_year": 1939,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "AU-040",
+    "region": "au",
+    "address": "98 Queens Street, Balmain",
+    "price": 1382000,
+    "type": "Townhouse",
+    "bedrooms": 3,
+    "commute_mins": 50,
+    "match_score": 91,
+    "tags": [
+      "Within budget",
+      "Period features",
+      "Parking",
+      "Quiet street"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coogee Public School",
+      "type": "primary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Redfern",
+      "walk_mins": 18
+    },
+    "parking": "underground",
+    "garden_sqm": 40,
+    "build_year": 1931,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "AU-041",
+    "region": "au",
+    "address": "113 Hill Lane, Balmain",
+    "price": 1507000,
+    "type": "Villa",
+    "bedrooms": 3,
+    "commute_mins": 32,
+    "match_score": 90,
+    "tags": [
+      "Period features",
+      "Quiet street",
+      "Garden"
+    ],
+    "school_rating": "Average",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Fort Street High",
+      "type": "secondary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Bondi Junction",
+      "walk_mins": 13
+    },
+    "parking": null,
+    "garden_sqm": 80,
+    "build_year": 2022,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 2",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "AU-042",
+    "region": "au",
+    "address": "51 Albert Place, Balmain",
+    "price": 1650000,
+    "type": "New build",
+    "bedrooms": 4,
+    "commute_mins": 15,
+    "match_score": 93,
+    "tags": [
+      "Above budget",
+      "Schools",
+      "Views",
+      "Renovated"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Fort Street High",
+      "type": "secondary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Hawthorn",
+      "walk_mins": 7
+    },
+    "parking": "street",
+    "garden_sqm": 100,
+    "build_year": 1996,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "AU-043",
+    "region": "au",
+    "address": "99 Albert Avenue, Balmain",
+    "price": 1694000,
+    "type": "Federation home",
+    "bedrooms": 3,
+    "commute_mins": 50,
+    "match_score": 74,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Quiet street",
+      "Renovated"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Neutral Bay Public",
+      "type": "primary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Richmond",
+      "walk_mins": 15
+    },
+    "parking": "street",
+    "garden_sqm": 200,
+    "build_year": 1925,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "AU-044",
+    "region": "au",
+    "address": "76 River Close, Balmain",
+    "price": 2210000,
+    "type": "Penthouse",
+    "bedrooms": 4,
+    "commute_mins": 17,
+    "match_score": 94,
+    "tags": [
+      "Above budget",
+      "Pool",
+      "Gated",
+      "Architect-designed"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Sydney Grammar",
+      "type": "secondary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Circular Quay",
+      "walk_mins": 3
+    },
+    "parking": "garage",
+    "garden_sqm": 250,
+    "build_year": 1900,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "AU-045",
+    "region": "au",
+    "address": "23 Victoria Avenue, Northcote",
+    "price": 806000,
+    "type": "Unit",
+    "bedrooms": 1,
+    "commute_mins": 8,
+    "match_score": 76,
+    "tags": [
+      "Within budget",
+      "First home",
+      "Modern",
+      "Low maintenance"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coogee Public School",
+      "type": "primary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Bondi Junction",
+      "walk_mins": 4
+    },
+    "parking": "underground",
+    "garden_sqm": 0,
+    "build_year": 1972,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "AU-046",
+    "region": "au",
+    "address": "74 Hill Boulevard, Northcote",
+    "price": 761000,
+    "type": "Granny flat",
+    "bedrooms": 1,
+    "commute_mins": 35,
+    "match_score": 70,
+    "tags": [
+      "Within budget",
+      "First home",
+      "Energy efficient",
+      "Modern"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Melbourne Grammar",
+      "type": "secondary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Newtown",
+      "walk_mins": 13
+    },
+    "parking": "underground",
+    "garden_sqm": 0,
+    "build_year": 1953,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 2",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "AU-047",
+    "region": "au",
+    "address": "6 Cambridge Drive, Northcote",
+    "price": 978000,
+    "type": "Townhouse",
+    "bedrooms": 3,
+    "commute_mins": 16,
+    "match_score": 78,
+    "tags": [
+      "Within budget",
+      "Garden",
+      "Near station",
+      "Period features"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Hawthorn West Primary",
+      "type": "primary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Hawthorn",
+      "walk_mins": 3
+    },
+    "parking": "underground",
+    "garden_sqm": 40,
+    "build_year": 1931,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "AU-048",
+    "region": "au",
+    "address": "81 Valley Circuit, Northcote",
+    "price": 1041000,
+    "type": "Townhouse",
+    "bedrooms": 2,
+    "commute_mins": 30,
+    "match_score": 86,
+    "tags": [
+      "Within budget",
+      "Character",
+      "Period features",
+      "Quiet street"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Sydney Grammar",
+      "type": "secondary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Redfern",
+      "walk_mins": 13
+    },
+    "parking": "garage",
+    "garden_sqm": 40,
+    "build_year": 1894,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "AU-049",
+    "region": "au",
+    "address": "111 Albert Parade, Northcote",
+    "price": 1369000,
+    "type": "Federation home",
+    "bedrooms": 4,
+    "commute_mins": 9,
+    "match_score": 67,
+    "tags": [
+      "Above budget",
+      "Schools",
+      "Views",
+      "Quiet street"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Melbourne Grammar",
+      "type": "secondary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Hawthorn",
+      "walk_mins": 13
+    },
+    "parking": "garage",
+    "garden_sqm": 100,
+    "build_year": 1902,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "AU-050",
+    "region": "au",
+    "address": "94 Victoria Crescent, Northcote",
+    "price": 1364000,
+    "type": "Federation home",
+    "bedrooms": 3,
+    "commute_mins": 28,
+    "match_score": 85,
+    "tags": [
+      "Above budget",
+      "Quiet street",
+      "Garden",
+      "Schools"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Sydney Grammar",
+      "type": "secondary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Town Hall",
+      "walk_mins": 17
+    },
+    "parking": null,
+    "garden_sqm": 150,
+    "build_year": 2012,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "AU-051",
+    "region": "au",
+    "address": "37 Valley Parade, Northcote",
+    "price": 1742000,
+    "type": "Waterfront home",
+    "bedrooms": 4,
+    "commute_mins": 26,
+    "match_score": 85,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Period features",
+      "Views"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Neutral Bay Public",
+      "type": "primary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Bondi Junction",
+      "walk_mins": 12
+    },
+    "parking": "underground",
+    "garden_sqm": 250,
+    "build_year": 1910,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "AU-052",
+    "region": "au",
+    "address": "4 Elm Circuit, Cronulla",
+    "price": 802000,
+    "type": "Apartment",
+    "bedrooms": 1,
+    "commute_mins": 14,
+    "match_score": 71,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Modern",
+      "Energy efficient"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Camberwell Grammar",
+      "type": "secondary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Circular Quay",
+      "walk_mins": 8
+    },
+    "parking": null,
+    "garden_sqm": 10,
+    "build_year": 1902,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 1",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "AU-053",
+    "region": "au",
+    "address": "29 Forest Avenue, Cronulla",
+    "price": 964000,
+    "type": "Granny flat",
+    "bedrooms": 2,
+    "commute_mins": 50,
+    "match_score": 81,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Compact",
+      "Low maintenance"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Bondi Beach Public",
+      "type": "primary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Flinders Street",
+      "walk_mins": 5
+    },
+    "parking": "garage",
+    "garden_sqm": 10,
+    "build_year": 1926,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "AU-054",
+    "region": "au",
+    "address": "69 Oxford Circuit, Cronulla",
+    "price": 1200000,
+    "type": "Terrace",
+    "bedrooms": 2,
+    "commute_mins": 34,
+    "match_score": 91,
+    "tags": [
+      "Within budget",
+      "Quiet street",
+      "Garden",
+      "Period features"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Melbourne Grammar",
+      "type": "secondary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Hawthorn",
+      "walk_mins": 7
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 60,
+    "build_year": 1942,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "AU-055",
+    "region": "au",
+    "address": "40 Church Place, Cronulla",
+    "price": 1245000,
+    "type": "Townhouse",
+    "bedrooms": 3,
+    "commute_mins": 39,
+    "match_score": 71,
+    "tags": [
+      "Within budget",
+      "Garden",
+      "Quiet street",
+      "Period features"
+    ],
+    "school_rating": "Average",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Hawthorn West Primary",
+      "type": "primary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Redfern",
+      "walk_mins": 18
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 20,
+    "build_year": 1977,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 1",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "AU-056",
+    "region": "au",
+    "address": "12 Oak Way, Cronulla",
+    "price": 1454000,
+    "type": "Edwardian house",
+    "bedrooms": 3,
+    "commute_mins": 39,
+    "match_score": 97,
+    "tags": [
+      "Above budget",
+      "Parking",
+      "Views",
+      "Garage"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Camberwell Grammar",
+      "type": "secondary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Camberwell",
+      "walk_mins": 9
+    },
+    "parking": "street",
+    "garden_sqm": 200,
+    "build_year": 1955,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "AU-057",
+    "region": "au",
+    "address": "61 High Avenue, Cronulla",
+    "price": 1747000,
+    "type": "Family home",
+    "bedrooms": 4,
+    "commute_mins": 20,
+    "match_score": 89,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Schools",
+      "Renovated"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Fort Street High",
+      "type": "secondary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Circular Quay",
+      "walk_mins": 13
+    },
+    "parking": "garage",
+    "garden_sqm": 100,
+    "build_year": 1919,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "AU-058",
+    "region": "au",
+    "address": "29 Bay Avenue, Cronulla",
+    "price": 1826000,
+    "type": "Waterfront home",
+    "bedrooms": 4,
+    "commute_mins": 10,
+    "match_score": 65,
+    "tags": [
+      "Above budget",
+      "Period features",
+      "Garage",
+      "Pool"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Melbourne Grammar",
+      "type": "secondary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Camberwell",
+      "walk_mins": 16
+    },
+    "parking": "garage",
+    "garden_sqm": 400,
+    "build_year": 1940,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "AU-059",
+    "region": "au",
+    "address": "88 Valley Close, Cronulla",
+    "price": 2552000,
+    "type": "Architect-designed",
+    "bedrooms": 5,
+    "commute_mins": 12,
+    "match_score": 84,
+    "tags": [
+      "Above budget",
+      "Pool",
+      "Period features",
+      "Garden"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Neutral Bay Public",
+      "type": "primary",
+      "walk_mins": 9
+    },
+    "nearest_station": {
+      "name": "Newtown",
+      "walk_mins": 11
+    },
+    "parking": null,
+    "garden_sqm": 150,
+    "build_year": 1967,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "AU-060",
+    "region": "au",
+    "address": "37 Church Circuit, Paddington",
+    "price": 1083000,
+    "type": "Granny flat",
+    "bedrooms": 2,
+    "commute_mins": 23,
+    "match_score": 73,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Energy efficient",
+      "Modern"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Melbourne Grammar",
+      "type": "secondary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Bondi Junction",
+      "walk_mins": 11
+    },
+    "parking": null,
+    "garden_sqm": 0,
+    "build_year": 1951,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "AU-061",
+    "region": "au",
+    "address": "77 River Avenue, Paddington",
+    "price": 1098000,
+    "type": "Unit",
+    "bedrooms": 1,
+    "commute_mins": 47,
+    "match_score": 91,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "Energy efficient",
+      "Compact"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Neutral Bay Public",
+      "type": "primary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Richmond",
+      "walk_mins": 11
+    },
+    "parking": "street",
+    "garden_sqm": 0,
+    "build_year": 1992,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "AU-062",
+    "region": "au",
+    "address": "19 Bay Crescent, Paddington",
+    "price": 1536000,
+    "type": "Townhouse",
+    "bedrooms": 3,
+    "commute_mins": 15,
+    "match_score": 65,
+    "tags": [
+      "Within budget",
+      "Period features",
+      "Quiet street",
+      "Parking"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Neutral Bay Public",
+      "type": "primary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Camberwell",
+      "walk_mins": 12
+    },
+    "parking": "garage",
+    "garden_sqm": 80,
+    "build_year": 1977,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 2",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "AU-063",
+    "region": "au",
+    "address": "87 Church Street, Paddington",
+    "price": 1463000,
+    "type": "Townhouse",
+    "bedrooms": 3,
+    "commute_mins": 22,
+    "match_score": 65,
+    "tags": [
+      "Within budget",
+      "Near station",
+      "Parking",
+      "Quiet street"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Bondi Beach Public",
+      "type": "primary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Hawthorn",
+      "walk_mins": 17
+    },
+    "parking": null,
+    "garden_sqm": 40,
+    "build_year": 2014,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "AU-064",
+    "region": "au",
+    "address": "90 Queens Avenue, Paddington",
+    "price": 1830000,
+    "type": "Federation home",
+    "bedrooms": 3,
+    "commute_mins": 44,
+    "match_score": 83,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Garden",
+      "Renovated"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Bondi Beach Public",
+      "type": "primary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Bondi Junction",
+      "walk_mins": 6
+    },
+    "parking": "underground",
+    "garden_sqm": 100,
+    "build_year": 1899,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "AU-065",
+    "region": "au",
+    "address": "79 Park Place, Paddington",
+    "price": 2062000,
+    "type": "Federation home",
+    "bedrooms": 3,
+    "commute_mins": 8,
+    "match_score": 96,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Renovated",
+      "Parking"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Fort Street High",
+      "type": "secondary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Camberwell",
+      "walk_mins": 4
+    },
+    "parking": "street",
+    "garden_sqm": 200,
+    "build_year": 2018,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "AU-066",
+    "region": "au",
+    "address": "90 Oxford Drive, Paddington",
+    "price": 2652000,
+    "type": "Penthouse",
+    "bedrooms": 4,
+    "commute_mins": 9,
+    "match_score": 65,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Architect-designed",
+      "Garden"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Camberwell Grammar",
+      "type": "secondary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Flinders Street",
+      "walk_mins": 18
+    },
+    "parking": "underground",
+    "garden_sqm": 250,
+    "build_year": 2005,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "AU-067",
+    "region": "au",
+    "address": "98 High Parade, Paddington",
+    "price": 3075000,
+    "type": "Waterfront home",
+    "bedrooms": 5,
+    "commute_mins": 12,
+    "match_score": 76,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Architect-designed",
+      "Gated"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coogee Public School",
+      "type": "primary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Richmond",
+      "walk_mins": 15
+    },
+    "parking": null,
+    "garden_sqm": 600,
+    "build_year": 1978,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "AU-068",
+    "region": "au",
+    "address": "5 Elm Drive, Brunswick",
+    "price": 681000,
+    "type": "Unit",
+    "bedrooms": 2,
+    "commute_mins": 13,
+    "match_score": 86,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "First home",
+      "Compact"
+    ],
+    "school_rating": "Average",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Sydney Grammar",
+      "type": "secondary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Town Hall",
+      "walk_mins": 10
+    },
+    "parking": null,
+    "garden_sqm": 10,
+    "build_year": 1983,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "AU-069",
+    "region": "au",
+    "address": "79 Meadow Avenue, Brunswick",
+    "price": 695000,
+    "type": "Studio",
+    "bedrooms": 1,
+    "commute_mins": 36,
+    "match_score": 69,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "Compact",
+      "Energy efficient"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Sydney Grammar",
+      "type": "secondary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Flinders Street",
+      "walk_mins": 10
+    },
+    "parking": null,
+    "garden_sqm": 0,
+    "build_year": 2007,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "AU-070",
+    "region": "au",
+    "address": "97 Park Place, Brunswick",
+    "price": 842000,
+    "type": "Semi-detached",
+    "bedrooms": 3,
+    "commute_mins": 12,
+    "match_score": 88,
+    "tags": [
+      "Within budget",
+      "Quiet street",
+      "Parking",
+      "Character"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Melbourne Grammar",
+      "type": "secondary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Richmond",
+      "walk_mins": 4
+    },
+    "parking": "street",
+    "garden_sqm": 20,
+    "build_year": 1992,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 2",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "AU-071",
+    "region": "au",
+    "address": "53 Park Lane, Brunswick",
+    "price": 902000,
+    "type": "Villa",
+    "bedrooms": 2,
+    "commute_mins": 5,
+    "match_score": 67,
+    "tags": [
+      "Within budget",
+      "Period features",
+      "Near station",
+      "Parking"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Sydney Grammar",
+      "type": "secondary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Redfern",
+      "walk_mins": 12
+    },
+    "parking": "street",
+    "garden_sqm": 40,
+    "build_year": 2007,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "AU-072",
+    "region": "au",
+    "address": "102 River Avenue, Brunswick",
+    "price": 1146000,
+    "type": "Family home",
+    "bedrooms": 3,
+    "commute_mins": 44,
+    "match_score": 96,
+    "tags": [
+      "Above budget",
+      "Renovated",
+      "Views",
+      "Parking"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coogee Public School",
+      "type": "primary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Manly Ferry",
+      "walk_mins": 17
+    },
+    "parking": "street",
+    "garden_sqm": 100,
+    "build_year": 1891,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "AU-073",
+    "region": "au",
+    "address": "26 Albert Boulevard, Brunswick",
+    "price": 1168000,
+    "type": "Federation home",
+    "bedrooms": 3,
+    "commute_mins": 8,
+    "match_score": 79,
+    "tags": [
+      "Above budget",
+      "Quiet street",
+      "Garden",
+      "Views"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Melbourne Grammar",
+      "type": "secondary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Redfern",
+      "walk_mins": 18
+    },
+    "parking": "driveway",
+    "garden_sqm": 150,
+    "build_year": 1938,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "AU-074",
+    "region": "au",
+    "address": "35 Albert Lane, Brunswick",
+    "price": 1713000,
+    "type": "Penthouse",
+    "bedrooms": 5,
+    "commute_mins": 8,
+    "match_score": 73,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Pool",
+      "Views"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Fort Street High",
+      "type": "secondary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Redfern",
+      "walk_mins": 17
+    },
+    "parking": "underground",
+    "garden_sqm": 400,
+    "build_year": 2025,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "AU-075",
+    "region": "au",
+    "address": "36 Bay Street, Surry Hills",
+    "price": 873000,
+    "type": "Granny flat",
+    "bedrooms": 2,
+    "commute_mins": 23,
+    "match_score": 80,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Energy efficient",
+      "Modern"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Melbourne Grammar",
+      "type": "secondary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Circular Quay",
+      "walk_mins": 10
+    },
+    "parking": "driveway",
+    "garden_sqm": 15,
+    "build_year": 1991,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "AU-076",
+    "region": "au",
+    "address": "28 Cambridge Avenue, Surry Hills",
+    "price": 928000,
+    "type": "Apartment",
+    "bedrooms": 2,
+    "commute_mins": 37,
+    "match_score": 83,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Energy efficient",
+      "Low maintenance"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Sydney Grammar",
+      "type": "secondary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Camberwell",
+      "walk_mins": 18
+    },
+    "parking": "underground",
+    "garden_sqm": 0,
+    "build_year": 1903,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "AU-077",
+    "region": "au",
+    "address": "55 Forest Parade, Surry Hills",
+    "price": 1049000,
+    "type": "Villa",
+    "bedrooms": 3,
+    "commute_mins": 50,
+    "match_score": 78,
+    "tags": [
+      "Within budget",
+      "Near station",
+      "Garden",
+      "Quiet street"
+    ],
+    "school_rating": "Average",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Fort Street High",
+      "type": "secondary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Redfern",
+      "walk_mins": 17
+    },
+    "parking": null,
+    "garden_sqm": 60,
+    "build_year": 1965,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "AU-078",
+    "region": "au",
+    "address": "42 Queens Drive, Surry Hills",
+    "price": 1240000,
+    "type": "Terrace",
+    "bedrooms": 3,
+    "commute_mins": 28,
+    "match_score": 97,
+    "tags": [
+      "Parking",
+      "Character",
+      "Near station"
+    ],
+    "school_rating": "Average",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coogee Public School",
+      "type": "primary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Redfern",
+      "walk_mins": 9
+    },
+    "parking": "garage",
+    "garden_sqm": 80,
+    "build_year": 1950,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "AU-079",
+    "region": "au",
+    "address": "22 Station Parade, Surry Hills",
+    "price": 1403000,
+    "type": "New build",
+    "bedrooms": 4,
+    "commute_mins": 44,
+    "match_score": 74,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Renovated",
+      "Schools"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coogee Public School",
+      "type": "primary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Newtown",
+      "walk_mins": 17
+    },
+    "parking": "street",
+    "garden_sqm": 60,
+    "build_year": 1932,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "AU-080",
+    "region": "au",
+    "address": "63 Hill Way, Surry Hills",
+    "price": 1480000,
+    "type": "Edwardian house",
+    "bedrooms": 4,
+    "commute_mins": 46,
+    "match_score": 93,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Parking",
+      "Quiet street"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Sydney Grammar",
+      "type": "secondary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Hawthorn",
+      "walk_mins": 5
+    },
+    "parking": "driveway",
+    "garden_sqm": 150,
+    "build_year": 2025,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "AU-081",
+    "region": "au",
+    "address": "21 Station Lane, Surry Hills",
+    "price": 2059000,
+    "type": "Heritage mansion",
+    "bedrooms": 4,
+    "commute_mins": 14,
+    "match_score": 67,
+    "tags": [
+      "Above budget",
+      "Period features",
+      "Garage",
+      "Gated"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coogee Public School",
+      "type": "primary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Hawthorn",
+      "walk_mins": 8
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 250,
+    "build_year": 1912,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "AU-082",
+    "region": "au",
+    "address": "1 Valley Boulevard, Mosman",
+    "price": 1198000,
+    "type": "Apartment",
+    "bedrooms": 2,
+    "commute_mins": 33,
+    "match_score": 97,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Energy efficient",
+      "Low maintenance"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Melbourne Grammar",
+      "type": "secondary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Manly Ferry",
+      "walk_mins": 6
+    },
+    "parking": "underground",
+    "garden_sqm": 0,
+    "build_year": 1955,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "AU-083",
+    "region": "au",
+    "address": "78 High Close, Mosman",
+    "price": 1400000,
+    "type": "Granny flat",
+    "bedrooms": 2,
+    "commute_mins": 13,
+    "match_score": 98,
+    "tags": [
+      "Within budget",
+      "First home",
+      "Low maintenance",
+      "Energy efficient"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Bondi Beach Public",
+      "type": "primary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Hawthorn",
+      "walk_mins": 15
+    },
+    "parking": "driveway",
+    "garden_sqm": 10,
+    "build_year": 1930,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "AU-084",
+    "region": "au",
+    "address": "45 Victoria Drive, Mosman",
+    "price": 1857000,
+    "type": "Terrace",
+    "bedrooms": 2,
+    "commute_mins": 43,
+    "match_score": 93,
+    "tags": [
+      "Within budget",
+      "Near station",
+      "Period features",
+      "Character"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Sydney Grammar",
+      "type": "secondary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Richmond",
+      "walk_mins": 7
+    },
+    "parking": null,
+    "garden_sqm": 60,
+    "build_year": 1935,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "AU-085",
+    "region": "au",
+    "address": "23 Harbour Crescent, Mosman",
+    "price": 1792000,
+    "type": "Villa",
+    "bedrooms": 2,
+    "commute_mins": 18,
+    "match_score": 73,
+    "tags": [
+      "Within budget",
+      "Quiet street",
+      "Period features",
+      "Garden"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Camberwell Grammar",
+      "type": "secondary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Flinders Street",
+      "walk_mins": 5
+    },
+    "parking": "street",
+    "garden_sqm": 80,
+    "build_year": 1977,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "AU-086",
+    "region": "au",
+    "address": "63 Kings Boulevard, Mosman",
+    "price": 2106000,
+    "type": "Federation home",
+    "bedrooms": 4,
+    "commute_mins": 6,
+    "match_score": 66,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Renovated",
+      "Schools"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Sydney Grammar",
+      "type": "secondary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Redfern",
+      "walk_mins": 12
+    },
+    "parking": "driveway",
+    "garden_sqm": 200,
+    "build_year": 2006,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "AU-087",
+    "region": "au",
+    "address": "35 Bay Drive, Mosman",
+    "price": 2406000,
+    "type": "New build",
+    "bedrooms": 3,
+    "commute_mins": 37,
+    "match_score": 87,
+    "tags": [
+      "Above budget",
+      "Parking",
+      "Garage",
+      "Schools"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Sydney Grammar",
+      "type": "secondary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Hawthorn",
+      "walk_mins": 4
+    },
+    "parking": "driveway",
+    "garden_sqm": 100,
+    "build_year": 1954,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "AU-088",
+    "region": "au",
+    "address": "48 Bay Circuit, Mosman",
+    "price": 2807000,
+    "type": "Heritage mansion",
+    "bedrooms": 5,
+    "commute_mins": 48,
+    "match_score": 86,
+    "tags": [
+      "Above budget",
+      "Period features",
+      "Gated",
+      "Views"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Camberwell Grammar",
+      "type": "secondary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Hawthorn",
+      "walk_mins": 6
+    },
+    "parking": null,
+    "garden_sqm": 400,
+    "build_year": 1935,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 2",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "AU-089",
+    "region": "au",
+    "address": "96 Kings Road, Fitzroy",
+    "price": 777000,
+    "type": "Apartment",
+    "bedrooms": 2,
+    "commute_mins": 13,
+    "match_score": 73,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "Low maintenance",
+      "Energy efficient"
+    ],
+    "school_rating": "Average",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Sydney Grammar",
+      "type": "secondary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Flinders Street",
+      "walk_mins": 12
+    },
+    "parking": "street",
+    "garden_sqm": 10,
+    "build_year": 1938,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "AU-090",
+    "region": "au",
+    "address": "39 Oak Close, Fitzroy",
+    "price": 720000,
+    "type": "Apartment",
+    "bedrooms": 2,
+    "commute_mins": 35,
+    "match_score": 71,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "First home",
+      "Low maintenance"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Fort Street High",
+      "type": "secondary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Bondi Junction",
+      "walk_mins": 6
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 0,
+    "build_year": 1932,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "AU-091",
+    "region": "au",
+    "address": "116 Oak Crescent, Fitzroy",
+    "price": 1027000,
+    "type": "Terrace",
+    "bedrooms": 2,
+    "commute_mins": 27,
+    "match_score": 71,
+    "tags": [
+      "Within budget",
+      "Garden",
+      "Quiet street",
+      "Near station"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Melbourne Grammar",
+      "type": "secondary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Manly Ferry",
+      "walk_mins": 5
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 40,
+    "build_year": 2001,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 2",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "AU-092",
+    "region": "au",
+    "address": "72 Elm Boulevard, Fitzroy",
+    "price": 1043000,
+    "type": "Terrace",
+    "bedrooms": 3,
+    "commute_mins": 18,
+    "match_score": 70,
+    "tags": [
+      "Within budget",
+      "Garden",
+      "Period features",
+      "Near station"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Hawthorn West Primary",
+      "type": "primary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Camberwell",
+      "walk_mins": 13
+    },
+    "parking": "garage",
+    "garden_sqm": 80,
+    "build_year": 1909,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "AU-093",
+    "region": "au",
+    "address": "16 Oxford Avenue, Fitzroy",
+    "price": 1318000,
+    "type": "Federation home",
+    "bedrooms": 4,
+    "commute_mins": 32,
+    "match_score": 90,
+    "tags": [
+      "Above budget",
+      "Parking",
+      "Garden",
+      "Schools"
+    ],
+    "school_rating": "Average",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Hawthorn West Primary",
+      "type": "primary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Newtown",
+      "walk_mins": 14
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 200,
+    "build_year": 1906,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "AU-094",
+    "region": "au",
+    "address": "99 Station Circuit, Fitzroy",
+    "price": 1453000,
+    "type": "Federation home",
+    "bedrooms": 3,
+    "commute_mins": 32,
+    "match_score": 72,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Schools",
+      "Quiet street"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Neutral Bay Public",
+      "type": "primary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Hawthorn",
+      "walk_mins": 15
+    },
+    "parking": "garage",
+    "garden_sqm": 150,
+    "build_year": 2007,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "AU-095",
+    "region": "au",
+    "address": "85 River Circuit, Fitzroy",
+    "price": 1555000,
+    "type": "Waterfront home",
+    "bedrooms": 4,
+    "commute_mins": 29,
+    "match_score": 97,
+    "tags": [
+      "Above budget",
+      "Gated",
+      "Garden",
+      "Period features"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coogee Public School",
+      "type": "primary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Redfern",
+      "walk_mins": 6
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 400,
+    "build_year": 1967,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "AU-096",
+    "region": "au",
+    "address": "40 Oxford Boulevard, Coogee",
+    "price": 1048000,
+    "type": "Apartment",
+    "bedrooms": 2,
+    "commute_mins": 33,
+    "match_score": 96,
+    "tags": [
+      "Within budget",
+      "First home",
+      "Modern",
+      "Energy efficient"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Neutral Bay Public",
+      "type": "primary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Bondi Junction",
+      "walk_mins": 8
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 0,
+    "build_year": 2005,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "AU-097",
+    "region": "au",
+    "address": "104 Meadow Boulevard, Coogee",
+    "price": 996000,
+    "type": "Studio",
+    "bedrooms": 1,
+    "commute_mins": 42,
+    "match_score": 66,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "Compact",
+      "Energy efficient"
+    ],
+    "school_rating": "Average",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Fort Street High",
+      "type": "secondary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Circular Quay",
+      "walk_mins": 12
+    },
+    "parking": "driveway",
+    "garden_sqm": 0,
+    "build_year": 1977,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "AU-098",
+    "region": "au",
+    "address": "59 Bay Close, Coogee",
+    "price": 1398000,
+    "type": "Villa",
+    "bedrooms": 2,
+    "commute_mins": 20,
+    "match_score": 97,
+    "tags": [
+      "Within budget",
+      "Character",
+      "Garden",
+      "Near station"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Camberwell Grammar",
+      "type": "secondary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Circular Quay",
+      "walk_mins": 5
+    },
+    "parking": "driveway",
+    "garden_sqm": 20,
+    "build_year": 1885,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 2",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "AU-099",
+    "region": "au",
+    "address": "82 Valley Road, Coogee",
+    "price": 1467000,
+    "type": "Villa",
+    "bedrooms": 3,
+    "commute_mins": 11,
+    "match_score": 78,
+    "tags": [
+      "Parking",
+      "Quiet street",
+      "Character"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Hawthorn West Primary",
+      "type": "primary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Richmond",
+      "walk_mins": 13
+    },
+    "parking": "driveway",
+    "garden_sqm": 80,
+    "build_year": 1892,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "AU-100",
+    "region": "au",
+    "address": "54 Queens Place, Coogee",
+    "price": 1765000,
+    "type": "Family home",
+    "bedrooms": 4,
+    "commute_mins": 41,
+    "match_score": 97,
+    "tags": [
+      "Above budget",
+      "Renovated",
+      "Garden",
+      "Garage"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Neutral Bay Public",
+      "type": "primary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Camberwell",
+      "walk_mins": 14
+    },
+    "parking": "underground",
+    "garden_sqm": 150,
+    "build_year": 2020,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "AU-101",
+    "region": "au",
+    "address": "41 High Road, Coogee",
+    "price": 1852000,
+    "type": "New build",
+    "bedrooms": 4,
+    "commute_mins": 41,
+    "match_score": 91,
+    "tags": [
+      "Above budget",
+      "Schools",
+      "Parking",
+      "Views"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Sydney Grammar",
+      "type": "secondary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Manly Ferry",
+      "walk_mins": 14
+    },
+    "parking": "driveway",
+    "garden_sqm": 200,
+    "build_year": 1921,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 2",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "AU-102",
+    "region": "au",
+    "address": "34 Valley Parade, Coogee",
+    "price": 2187000,
+    "type": "Waterfront home",
+    "bedrooms": 4,
+    "commute_mins": 24,
+    "match_score": 76,
+    "tags": [
+      "Above budget",
+      "Architect-designed",
+      "Garden",
+      "Garage"
+    ],
+    "school_rating": "Average",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Neutral Bay Public",
+      "type": "primary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Flinders Street",
+      "walk_mins": 16
+    },
+    "parking": null,
+    "garden_sqm": 150,
+    "build_year": 2004,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "AU-103",
+    "region": "au",
+    "address": "104 Kings Boulevard, Richmond",
+    "price": 690000,
+    "type": "Apartment",
+    "bedrooms": 2,
+    "commute_mins": 13,
+    "match_score": 92,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Compact",
+      "First home"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Hawthorn West Primary",
+      "type": "primary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Newtown",
+      "walk_mins": 11
+    },
+    "parking": "street",
+    "garden_sqm": 0,
+    "build_year": 1907,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "AU-104",
+    "region": "au",
+    "address": "108 Elm Boulevard, Richmond",
+    "price": 707000,
+    "type": "Unit",
+    "bedrooms": 1,
+    "commute_mins": 25,
+    "match_score": 80,
+    "tags": [
+      "Within budget",
+      "Low maintenance",
+      "Modern",
+      "First home"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Fort Street High",
+      "type": "secondary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Flinders Street",
+      "walk_mins": 11
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 10,
+    "build_year": 1978,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "AU-105",
+    "region": "au",
+    "address": "111 River Road, Richmond",
+    "price": 930000,
+    "type": "Semi-detached",
+    "bedrooms": 3,
+    "commute_mins": 21,
+    "match_score": 95,
+    "tags": [
+      "Within budget",
+      "Parking",
+      "Near station",
+      "Period features"
+    ],
+    "school_rating": "Average",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Camberwell Grammar",
+      "type": "secondary",
+      "walk_mins": 12
+    },
+    "nearest_station": {
+      "name": "Newtown",
+      "walk_mins": 12
+    },
+    "parking": "garage",
+    "garden_sqm": 80,
+    "build_year": 1965,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "AU-106",
+    "region": "au",
+    "address": "74 Station Road, Richmond",
+    "price": 1005000,
+    "type": "Terrace",
+    "bedrooms": 3,
+    "commute_mins": 49,
+    "match_score": 75,
+    "tags": [
+      "Near station",
+      "Parking",
+      "Garden"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Sydney Grammar",
+      "type": "secondary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Bondi Junction",
+      "walk_mins": 17
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 40,
+    "build_year": 1913,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 1",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "AU-107",
+    "region": "au",
+    "address": "117 Harbour Road, Richmond",
+    "price": 1190000,
+    "type": "Edwardian house",
+    "bedrooms": 4,
+    "commute_mins": 17,
+    "match_score": 77,
+    "tags": [
+      "Above budget",
+      "Schools",
+      "Renovated",
+      "Quiet street"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Bondi Beach Public",
+      "type": "primary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Camberwell",
+      "walk_mins": 8
+    },
+    "parking": "underground",
+    "garden_sqm": 60,
+    "build_year": 1923,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "AU-108",
+    "region": "au",
+    "address": "111 Victoria Parade, Richmond",
+    "price": 1236000,
+    "type": "Federation home",
+    "bedrooms": 4,
+    "commute_mins": 41,
+    "match_score": 96,
+    "tags": [
+      "Above budget",
+      "Renovated",
+      "Views",
+      "Schools"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Bondi Beach Public",
+      "type": "primary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Bondi Junction",
+      "walk_mins": 17
+    },
+    "parking": "street",
+    "garden_sqm": 100,
+    "build_year": 1990,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 2",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "AU-109",
+    "region": "au",
+    "address": "61 Albert Avenue, Richmond",
+    "price": 1798000,
+    "type": "Architect-designed",
+    "bedrooms": 5,
+    "commute_mins": 14,
+    "match_score": 90,
+    "tags": [
+      "Above budget",
+      "Period features",
+      "Pool",
+      "Garage"
+    ],
+    "school_rating": "Average",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Sydney Grammar",
+      "type": "secondary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Hawthorn",
+      "walk_mins": 10
+    },
+    "parking": "street",
+    "garden_sqm": 150,
+    "build_year": 1978,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 2",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "AU-110",
+    "region": "au",
+    "address": "22 River Crescent, Richmond",
+    "price": 1537000,
+    "type": "Waterfront home",
+    "bedrooms": 5,
+    "commute_mins": 27,
+    "match_score": 86,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Pool",
+      "Gated"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Sydney Grammar",
+      "type": "secondary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Bondi Junction",
+      "walk_mins": 15
+    },
+    "parking": "street",
+    "garden_sqm": 400,
+    "build_year": 1902,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "AU-111",
+    "region": "au",
+    "address": "72 Harbour Close, Leichhardt",
+    "price": 799000,
+    "type": "Unit",
+    "bedrooms": 1,
+    "commute_mins": 28,
+    "match_score": 68,
+    "tags": [
+      "Within budget",
+      "First home",
+      "Modern",
+      "Low maintenance"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Fort Street High",
+      "type": "secondary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Hawthorn",
+      "walk_mins": 11
+    },
+    "parking": "street",
+    "garden_sqm": 0,
+    "build_year": 1893,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "AU-112",
+    "region": "au",
+    "address": "27 Park Parade, Leichhardt",
+    "price": 889000,
+    "type": "Studio",
+    "bedrooms": 2,
+    "commute_mins": 7,
+    "match_score": 75,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "Compact",
+      "Modern"
+    ],
+    "school_rating": "Average",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Neutral Bay Public",
+      "type": "primary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Richmond",
+      "walk_mins": 17
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 0,
+    "build_year": 1949,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "AU-113",
+    "region": "au",
+    "address": "4 Harbour Road, Leichhardt",
+    "price": 1172000,
+    "type": "Terrace",
+    "bedrooms": 3,
+    "commute_mins": 36,
+    "match_score": 95,
+    "tags": [
+      "Within budget",
+      "Near station",
+      "Garden",
+      "Period features"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Bondi Beach Public",
+      "type": "primary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Richmond",
+      "walk_mins": 12
+    },
+    "parking": "underground",
+    "garden_sqm": 20,
+    "build_year": 1948,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "AU-114",
+    "region": "au",
+    "address": "31 Church Place, Leichhardt",
+    "price": 1307000,
+    "type": "Villa",
+    "bedrooms": 2,
+    "commute_mins": 46,
+    "match_score": 66,
+    "tags": [
+      "Quiet street",
+      "Near station",
+      "Period features"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Camberwell Grammar",
+      "type": "secondary",
+      "walk_mins": 6
+    },
+    "nearest_station": {
+      "name": "Richmond",
+      "walk_mins": 5
+    },
+    "parking": "street",
+    "garden_sqm": 80,
+    "build_year": 1979,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "AU-115",
+    "region": "au",
+    "address": "104 Forest Drive, Leichhardt",
+    "price": 1405000,
+    "type": "New build",
+    "bedrooms": 3,
+    "commute_mins": 47,
+    "match_score": 76,
+    "tags": [
+      "Above budget",
+      "Schools",
+      "Renovated",
+      "Views"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Bondi Beach Public",
+      "type": "primary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Richmond",
+      "walk_mins": 18
+    },
+    "parking": "underground",
+    "garden_sqm": 60,
+    "build_year": 1989,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "AU-116",
+    "region": "au",
+    "address": "73 Valley Street, Leichhardt",
+    "price": 1523000,
+    "type": "New build",
+    "bedrooms": 4,
+    "commute_mins": 23,
+    "match_score": 69,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Parking",
+      "Views"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Neutral Bay Public",
+      "type": "primary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Camberwell",
+      "walk_mins": 18
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 200,
+    "build_year": 1907,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "AU-117",
+    "region": "au",
+    "address": "80 Albert Parade, Leichhardt",
+    "price": 1797000,
+    "type": "Architect-designed",
+    "bedrooms": 4,
+    "commute_mins": 12,
+    "match_score": 76,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Gated",
+      "Pool"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Neutral Bay Public",
+      "type": "primary",
+      "walk_mins": 10
+    },
+    "nearest_station": {
+      "name": "Redfern",
+      "walk_mins": 15
+    },
+    "parking": "street",
+    "garden_sqm": 600,
+    "build_year": 1900,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "AU-118",
+    "region": "au",
+    "address": "18 High Street, Camberwell",
+    "price": 918000,
+    "type": "Apartment",
+    "bedrooms": 2,
+    "commute_mins": 46,
+    "match_score": 72,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "First home",
+      "Energy efficient"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Neutral Bay Public",
+      "type": "primary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Flinders Street",
+      "walk_mins": 18
+    },
+    "parking": "underground",
+    "garden_sqm": 15,
+    "build_year": 1928,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "AU-119",
+    "region": "au",
+    "address": "111 Meadow Circuit, Camberwell",
+    "price": 991000,
+    "type": "Studio",
+    "bedrooms": 2,
+    "commute_mins": 34,
+    "match_score": 80,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Low maintenance",
+      "First home"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Melbourne Grammar",
+      "type": "secondary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Flinders Street",
+      "walk_mins": 3
+    },
+    "parking": "driveway",
+    "garden_sqm": 15,
+    "build_year": 2025,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "AU-120",
+    "region": "au",
+    "address": "115 Bay Close, Camberwell",
+    "price": 1149000,
+    "type": "Villa",
+    "bedrooms": 3,
+    "commute_mins": 36,
+    "match_score": 95,
+    "tags": [
+      "Within budget",
+      "Near station",
+      "Garden",
+      "Quiet street"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Fort Street High",
+      "type": "secondary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Flinders Street",
+      "walk_mins": 10
+    },
+    "parking": "garage",
+    "garden_sqm": 60,
+    "build_year": 1968,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 1",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "AU-121",
+    "region": "au",
+    "address": "80 Victoria Lane, Camberwell",
+    "price": 1248000,
+    "type": "Semi-detached",
+    "bedrooms": 3,
+    "commute_mins": 37,
+    "match_score": 70,
+    "tags": [
+      "Within budget",
+      "Parking",
+      "Character",
+      "Period features"
+    ],
+    "school_rating": "Average",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Hawthorn West Primary",
+      "type": "primary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Circular Quay",
+      "walk_mins": 17
+    },
+    "parking": "garage",
+    "garden_sqm": 60,
+    "build_year": 1913,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "AU-122",
+    "region": "au",
+    "address": "56 Forest Road, Camberwell",
+    "price": 1649000,
+    "type": "Family home",
+    "bedrooms": 4,
+    "commute_mins": 18,
+    "match_score": 79,
+    "tags": [
+      "Above budget",
+      "Garage",
+      "Views",
+      "Parking"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Sydney Grammar",
+      "type": "secondary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Bondi Junction",
+      "walk_mins": 11
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 60,
+    "build_year": 1937,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "AU-123",
+    "region": "au",
+    "address": "117 Park Drive, Camberwell",
+    "price": 1764000,
+    "type": "Family home",
+    "bedrooms": 3,
+    "commute_mins": 33,
+    "match_score": 83,
+    "tags": [
+      "Above budget",
+      "Renovated",
+      "Quiet street",
+      "Garden"
+    ],
+    "school_rating": "Average",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Neutral Bay Public",
+      "type": "primary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Newtown",
+      "walk_mins": 6
+    },
+    "parking": "garage",
+    "garden_sqm": 60,
+    "build_year": 2009,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "AU-124",
+    "region": "au",
+    "address": "47 Kings Close, Camberwell",
+    "price": 2239000,
+    "type": "Architect-designed",
+    "bedrooms": 5,
+    "commute_mins": 31,
+    "match_score": 74,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Period features",
+      "Garage"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Sydney Grammar",
+      "type": "secondary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Town Hall",
+      "walk_mins": 13
+    },
+    "parking": "garage",
+    "garden_sqm": 600,
+    "build_year": 1938,
+    "broadband_mbps": 100,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "AU-125",
+    "region": "au",
+    "address": "116 Elm Way, Camberwell",
+    "price": 2645000,
+    "type": "Penthouse",
+    "bedrooms": 4,
+    "commute_mins": 5,
+    "match_score": 98,
+    "tags": [
+      "Above budget",
+      "Pool",
+      "Garage",
+      "Gated"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Bondi Beach Public",
+      "type": "primary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Newtown",
+      "walk_mins": 13
+    },
+    "parking": "garage",
+    "garden_sqm": 250,
+    "build_year": 1982,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "AU-126",
+    "region": "au",
+    "address": "28 Hill Road, Dulwich Hill",
+    "price": 631000,
+    "type": "Unit",
+    "bedrooms": 1,
+    "commute_mins": 39,
+    "match_score": 84,
+    "tags": [
+      "Within budget",
+      "Modern",
+      "Compact",
+      "Energy efficient"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Neutral Bay Public",
+      "type": "primary",
+      "walk_mins": 17
+    },
+    "nearest_station": {
+      "name": "Richmond",
+      "walk_mins": 9
+    },
+    "parking": "driveway",
+    "garden_sqm": 10,
+    "build_year": 1920,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "AU-127",
+    "region": "au",
+    "address": "31 Meadow Boulevard, Dulwich Hill",
+    "price": 763000,
+    "type": "Studio",
+    "bedrooms": 2,
+    "commute_mins": 28,
+    "match_score": 79,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "First home",
+      "Low maintenance"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Camberwell Grammar",
+      "type": "secondary",
+      "walk_mins": 16
+    },
+    "nearest_station": {
+      "name": "Manly Ferry",
+      "walk_mins": 6
+    },
+    "parking": "driveway",
+    "garden_sqm": 10,
+    "build_year": 1952,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "AU-128",
+    "region": "au",
+    "address": "58 Cambridge Road, Dulwich Hill",
+    "price": 974000,
+    "type": "Semi-detached",
+    "bedrooms": 3,
+    "commute_mins": 34,
+    "match_score": 98,
+    "tags": [
+      "Within budget",
+      "Garden",
+      "Near station",
+      "Quiet street"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Bondi Beach Public",
+      "type": "primary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Redfern",
+      "walk_mins": 16
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 40,
+    "build_year": 2023,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 1",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "AU-129",
+    "region": "au",
+    "address": "96 Valley Avenue, Dulwich Hill",
+    "price": 1037000,
+    "type": "Villa",
+    "bedrooms": 3,
+    "commute_mins": 14,
+    "match_score": 88,
+    "tags": [
+      "Within budget",
+      "Near station",
+      "Quiet street",
+      "Garden"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Melbourne Grammar",
+      "type": "secondary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Flinders Street",
+      "walk_mins": 7
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 80,
+    "build_year": 1984,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "AU-130",
+    "region": "au",
+    "address": "28 River Avenue, Dulwich Hill",
+    "price": 1275000,
+    "type": "Family home",
+    "bedrooms": 4,
+    "commute_mins": 28,
+    "match_score": 65,
+    "tags": [
+      "Above budget",
+      "Renovated",
+      "Parking",
+      "Views"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Camberwell Grammar",
+      "type": "secondary",
+      "walk_mins": 20
+    },
+    "nearest_station": {
+      "name": "Hawthorn",
+      "walk_mins": 3
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 150,
+    "build_year": 1969,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "AU-131",
+    "region": "au",
+    "address": "30 Albert Place, Dulwich Hill",
+    "price": 1309000,
+    "type": "Federation home",
+    "bedrooms": 4,
+    "commute_mins": 43,
+    "match_score": 67,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Schools",
+      "Parking"
+    ],
+    "school_rating": "Average",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Melbourne Grammar",
+      "type": "secondary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Redfern",
+      "walk_mins": 17
+    },
+    "parking": "garage",
+    "garden_sqm": 200,
+    "build_year": 1951,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "AU-132",
+    "region": "au",
+    "address": "107 Meadow Boulevard, Dulwich Hill",
+    "price": 1710000,
+    "type": "Architect-designed",
+    "bedrooms": 4,
+    "commute_mins": 41,
+    "match_score": 93,
+    "tags": [
+      "Above budget",
+      "Architect-designed",
+      "Period features",
+      "Garage"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Hawthorn West Primary",
+      "type": "primary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Flinders Street",
+      "walk_mins": 6
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 250,
+    "build_year": 1962,
+    "broadband_mbps": 300,
+    "flood_zone": "zone 2",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "AU-133",
+    "region": "au",
+    "address": "33 Mill Road, Dulwich Hill",
+    "price": 1833000,
+    "type": "Waterfront home",
+    "bedrooms": 5,
+    "commute_mins": 6,
+    "match_score": 84,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Gated",
+      "Period features"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Coogee Public School",
+      "type": "primary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Camberwell",
+      "walk_mins": 5
+    },
+    "parking": "underground",
+    "garden_sqm": 250,
+    "build_year": 1923,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "AU-134",
+    "region": "au",
+    "address": "15 Elm Parade, Thornbury",
+    "price": 616000,
+    "type": "Apartment",
+    "bedrooms": 2,
+    "commute_mins": 14,
+    "match_score": 85,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "First home",
+      "Energy efficient"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Fort Street High",
+      "type": "secondary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Richmond",
+      "walk_mins": 15
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 0,
+    "build_year": 1984,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 1",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "AU-135",
+    "region": "au",
+    "address": "117 Harbour Crescent, Thornbury",
+    "price": 717000,
+    "type": "Studio",
+    "bedrooms": 1,
+    "commute_mins": 40,
+    "match_score": 67,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Low maintenance",
+      "First home"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Melbourne Grammar",
+      "type": "secondary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Hawthorn",
+      "walk_mins": 17
+    },
+    "parking": "garage",
+    "garden_sqm": 10,
+    "build_year": 1954,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "AU-136",
+    "region": "au",
+    "address": "107 Valley Avenue, Thornbury",
+    "price": 1010000,
+    "type": "Villa",
+    "bedrooms": 3,
+    "commute_mins": 45,
+    "match_score": 82,
+    "tags": [
+      "Within budget",
+      "Parking",
+      "Quiet street",
+      "Garden"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Hawthorn West Primary",
+      "type": "primary",
+      "walk_mins": 14
+    },
+    "nearest_station": {
+      "name": "Circular Quay",
+      "walk_mins": 4
+    },
+    "parking": "street",
+    "garden_sqm": 20,
+    "build_year": 2009,
+    "broadband_mbps": 150,
+    "flood_zone": "none",
+    "noise": "moderate"
+  },
+  {
+    "listing_id": "AU-137",
+    "region": "au",
+    "address": "53 River Crescent, Thornbury",
+    "price": 1068000,
+    "type": "Villa",
+    "bedrooms": 2,
+    "commute_mins": 18,
+    "match_score": 90,
+    "tags": [
+      "Near station",
+      "Parking",
+      "Garden"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Neutral Bay Public",
+      "type": "primary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Circular Quay",
+      "walk_mins": 3
+    },
+    "parking": null,
+    "garden_sqm": 20,
+    "build_year": 1899,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "AU-138",
+    "region": "au",
+    "address": "25 Forest Road, Thornbury",
+    "price": 1259000,
+    "type": "Federation home",
+    "bedrooms": 4,
+    "commute_mins": 49,
+    "match_score": 84,
+    "tags": [
+      "Above budget",
+      "Parking",
+      "Schools",
+      "Garden"
+    ],
+    "school_rating": "Average",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Sydney Grammar",
+      "type": "secondary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Newtown",
+      "walk_mins": 14
+    },
+    "parking": "street",
+    "garden_sqm": 150,
+    "build_year": 1939,
+    "broadband_mbps": 300,
+    "flood_zone": "none",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "AU-139",
+    "region": "au",
+    "address": "113 Queens Crescent, Thornbury",
+    "price": 1230000,
+    "type": "Edwardian house",
+    "bedrooms": 4,
+    "commute_mins": 22,
+    "match_score": 77,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Quiet street",
+      "Parking"
+    ],
+    "school_rating": "Average",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Neutral Bay Public",
+      "type": "primary",
+      "walk_mins": 11
+    },
+    "nearest_station": {
+      "name": "Redfern",
+      "walk_mins": 8
+    },
+    "parking": null,
+    "garden_sqm": 150,
+    "build_year": 2016,
+    "broadband_mbps": 900,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "AU-140",
+    "region": "au",
+    "address": "69 Albert Circuit, Thornbury",
+    "price": 1788000,
+    "type": "Waterfront home",
+    "bedrooms": 5,
+    "commute_mins": 31,
+    "match_score": 65,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Period features",
+      "Garden"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Camberwell Grammar",
+      "type": "secondary",
+      "walk_mins": 19
+    },
+    "nearest_station": {
+      "name": "Newtown",
+      "walk_mins": 18
+    },
+    "parking": "street",
+    "garden_sqm": 600,
+    "build_year": 1965,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "quiet street"
+  },
+  {
+    "listing_id": "AU-141",
+    "region": "au",
+    "address": "61 Albert Lane, Wollongong",
+    "price": 612000,
+    "type": "Granny flat",
+    "bedrooms": 1,
+    "commute_mins": 26,
+    "match_score": 68,
+    "tags": [
+      "Within budget",
+      "Energy efficient",
+      "First home",
+      "Compact"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Camberwell Grammar",
+      "type": "secondary",
+      "walk_mins": 8
+    },
+    "nearest_station": {
+      "name": "Newtown",
+      "walk_mins": 3
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 10,
+    "build_year": 1940,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "AU-142",
+    "region": "au",
+    "address": "87 Valley Street, Wollongong",
+    "price": 580000,
+    "type": "Apartment",
+    "bedrooms": 2,
+    "commute_mins": 7,
+    "match_score": 68,
+    "tags": [
+      "Within budget",
+      "Compact",
+      "Energy efficient",
+      "First home"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Fort Street High",
+      "type": "secondary",
+      "walk_mins": 7
+    },
+    "nearest_station": {
+      "name": "Richmond",
+      "walk_mins": 7
+    },
+    "parking": "garage",
+    "garden_sqm": 10,
+    "build_year": 1982,
+    "broadband_mbps": 50,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "AU-143",
+    "region": "au",
+    "address": "76 Meadow Lane, Wollongong",
+    "price": 726000,
+    "type": "Terrace",
+    "bedrooms": 3,
+    "commute_mins": 44,
+    "match_score": 73,
+    "tags": [
+      "Within budget",
+      "Quiet street",
+      "Character",
+      "Parking"
+    ],
+    "school_rating": "Average",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Bondi Beach Public",
+      "type": "primary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Richmond",
+      "walk_mins": 17
+    },
+    "parking": "garage + driveway",
+    "garden_sqm": 20,
+    "build_year": 1945,
+    "broadband_mbps": 150,
+    "flood_zone": "zone 1",
+    "noise": "main road nearby"
+  },
+  {
+    "listing_id": "AU-144",
+    "region": "au",
+    "address": "38 Oak Drive, Wollongong",
+    "price": 827000,
+    "type": "Villa",
+    "bedrooms": 2,
+    "commute_mins": 8,
+    "match_score": 98,
+    "tags": [
+      "Character",
+      "Quiet street",
+      "Parking"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Melbourne Grammar",
+      "type": "secondary",
+      "walk_mins": 18
+    },
+    "nearest_station": {
+      "name": "Hawthorn",
+      "walk_mins": 14
+    },
+    "parking": "underground",
+    "garden_sqm": 80,
+    "build_year": 1917,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "very quiet"
+  },
+  {
+    "listing_id": "AU-145",
+    "region": "au",
+    "address": "43 Station Avenue, Wollongong",
+    "price": 1036000,
+    "type": "Family home",
+    "bedrooms": 3,
+    "commute_mins": 45,
+    "match_score": 94,
+    "tags": [
+      "Above budget",
+      "Views",
+      "Schools",
+      "Renovated"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Hawthorn West Primary",
+      "type": "primary",
+      "walk_mins": 15
+    },
+    "nearest_station": {
+      "name": "Newtown",
+      "walk_mins": 9
+    },
+    "parking": "garage",
+    "garden_sqm": 150,
+    "build_year": 1936,
+    "broadband_mbps": 50,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "AU-146",
+    "region": "au",
+    "address": "57 Meadow Lane, Wollongong",
+    "price": 1020000,
+    "type": "Edwardian house",
+    "bedrooms": 4,
+    "commute_mins": 18,
+    "match_score": 88,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Renovated",
+      "Garage"
+    ],
+    "school_rating": "Excellent",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Fort Street High",
+      "type": "secondary",
+      "walk_mins": 5
+    },
+    "nearest_station": {
+      "name": "Redfern",
+      "walk_mins": 14
+    },
+    "parking": null,
+    "garden_sqm": 100,
+    "build_year": 1930,
+    "broadband_mbps": 100,
+    "flood_zone": "none",
+    "noise": "quiet residential"
+  },
+  {
+    "listing_id": "AU-147",
+    "region": "au",
+    "address": "40 Kings Circuit, Wollongong",
+    "price": 1220000,
+    "type": "Architect-designed",
+    "bedrooms": 4,
+    "commute_mins": 17,
+    "match_score": 88,
+    "tags": [
+      "Above budget",
+      "Garden",
+      "Architect-designed",
+      "Garage"
+    ],
+    "school_rating": "Good",
+    "agent_insight": null,
+    "nearest_school": {
+      "name": "Sydney Grammar",
+      "type": "secondary",
+      "walk_mins": 13
+    },
+    "nearest_station": {
+      "name": "Redfern",
+      "walk_mins": 6
+    },
+    "parking": "underground",
+    "garden_sqm": 250,
+    "build_year": 1923,
+    "broadband_mbps": 900,
+    "flood_zone": "zone 2",
+    "noise": "main road nearby"
+  }
+]

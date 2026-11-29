@@ -1,0 +1,102 @@
+{
+  "id": "julien",
+  "ob_data": {
+    "readiness": {
+      "score": 78,
+      "signals": [
+        {"type": "savings", "text": "Livret A + PEL growing steadily (€45k total)", "icon": "📈"},
+        {"type": "portal", "text": "Property portal app activity detected (weekly)", "icon": "🏠"},
+        {"type": "salary", "text": "CDI contract verified (stable employment)", "icon": "💼"},
+        {"type": "credit", "text": "No FICP incidents (clean credit history)", "icon": "📊"}
+      ],
+      "agent_message": "J'ai connecte vos comptes via DSP2. Avec votre CDI et votre epargne, vous etes eligible au PTZ."
+    },
+    "affordability": {
+      "income": 52000,
+      "income_source": "Open Banking verified (Bankin' DSP2 · 2 accounts)",
+      "savings": 45000,
+      "savings_breakdown": [{"name": "Livret A", "amount": 22950}, {"name": "PEL (Plan Epargne Logement)", "amount": 22050}],
+      "borrowing_power": 286000,
+      "max_property": 331000,
+      "ltv": 86.4,
+      "monthly_payment": 1450,
+      "dti": 0.33,
+      "credit_score": null,
+      "credit_band": null,
+      "schemes": ["PTZ (Pret a Taux Zero) — up to €40k at 0% interest", "PEL rate guarantee (2.0% locked in)", "APL eligible (Aide Personnalisee au Logement)"]
+    },
+    "application": {
+      "status": "ready",
+      "verified": [
+        {"item": "Income: €52,000 (CDI)", "source": "Bankin' DSP2 (2 accounts)", "icon": "✓"},
+        {"item": "Expenditure: €2,100/mo", "source": "auto-categorised from DSP2", "icon": "✓"},
+        {"item": "Apport: €45,000", "source": "Livret A + PEL confirmed", "icon": "✓"}
+      ],
+      "remaining": [
+        {"item": "FICP check (Banque de France)", "icon": "📄"},
+        {"item": "Upload CNI or passport", "icon": "📄"},
+        {"item": "3 derniers bulletins de salaire", "icon": "📄"}
+      ],
+      "form_fields": [
+        {"section": "Etat Civil", "fields": [
+          {"label": "Nom Complet", "value": "Julien Moreau", "source": "DSP2 · Matched across 2 linked accounts"},
+          {"label": "Date de Naissance", "value": "12/06/1995", "source": "DSP2 · From bank registration records"},
+          {"label": "Nationalite", "value": "Francaise", "source": "DSP2 · FR account type and domestic address"},
+          {"label": "Adresse Actuelle", "value": "28 Rue de la Roquette, 75011 Paris", "source": "DSP2 · Cross-referenced with statement address"},
+          {"label": "Duree a l'Adresse", "value": "2 ans 6 mois", "source": "DSP2 · First rent payment detected Sep 2023"},
+          {"label": "Statut Residentiel", "value": "Locataire", "source": "DSP2 · Virement mensuel loyer detecte"}
+        ]},
+        {"section": "Emploi & Revenus", "fields": [
+          {"label": "Statut", "value": "CDI (Contrat a Duree Indeterminee)", "source": "DSP2 · Salaire regulier depuis 4 ans"},
+          {"label": "Employeur", "value": "Capgemini", "source": "DSP2 · Extracted from salary credit reference"},
+          {"label": "Anciennete", "value": "4 ans 2 mois", "source": "DSP2 · First Capgemini salary detected Mar 2022"},
+          {"label": "Revenu Annuel Brut", "value": "€52,000", "source": "DSP2 · Averaged from 12 monthly net deposits"},
+          {"label": "Autres Revenus", "value": "Aucun", "source": "DSP2 · No other regular credits detected"}
+        ]},
+        {"section": "Charges & Engagements", "fields": [
+          {"label": "Loyer Actuel", "value": "€1,100/mois", "source": "DSP2 · Virement permanent, 30 mois consecutifs"},
+          {"label": "Charges Locatives", "value": "€80/mois", "source": "DSP2 · Prelevement syndic"},
+          {"label": "Assurances", "value": "€95/mois", "source": "DSP2 · MAIF Auto €65 + MRH €30"},
+          {"label": "Abonnements", "value": "€75/mois", "source": "DSP2 · Free Mobile €20 + Canal+ €25 + Spotify €11 + Navigo €19"},
+          {"label": "Credits en Cours", "value": "Aucun", "source": "FICP · Aucun incident de paiement"},
+          {"label": "Personnes a Charge", "value": "Aucune", "source": "DSP2 · No childcare payments detected"}
+        ]},
+        {"section": "Apport & Epargne", "fields": [
+          {"label": "Apport Total", "value": "€45,000", "source": "DSP2 · Livret A €22,950 + PEL €22,050"},
+          {"label": "Source de l'Apport", "value": "Epargne personnelle", "source": "DSP2 · Accumulation progressive sur 4 ans"},
+          {"label": "Capacite d'Epargne", "value": "€800/mois", "source": "DSP2 · Virement regulier vers Livret A"}
+        ]},
+        {"section": "Releves Bancaires", "fields": [
+          {"label": "Releves", "value": "24 mois, 2 comptes", "source": "DSP2 · BNP Paribas courant + Livret A"}
+        ]}
+      ],
+      "still_required": [
+        {"label": "Piece d'Identite", "value": "CNI ou passeport en cours de validite"},
+        {"label": "Verification FICP", "value": "Consultation Banque de France"},
+        {"label": "Bulletins de Salaire", "value": "3 derniers mois"}
+      ],
+      "agent_message": "J'ai verifie vos revenus via DSP2. Vous etes eligible au PTZ."
+    },
+    "best_deal": {
+      "rate": 3.45,
+      "type": "20 ans fixe",
+      "monthly": 1450,
+      "total_cost": 52200,
+      "term": "20 ans",
+      "why_right": [
+        "Taux fixe sur toute la duree — aucune surprise (standard francais)",
+        "20 ans optimal: mensualite raisonnable et cout total maitrise",
+        "PTZ complementaire: €40k a 0% reduit le cout effectif a 2.9%"
+      ],
+      "why_beats": [
+        "€85/mois de moins que la moyenne du marche (3.75%) pour votre profil",
+        "Taux BCE stable — pas de risque de hausse sur votre credit"
+      ],
+      "alternatives": [
+        "25 ans a 3.65% — €180/mois de moins mais €18k d'interets supplementaires",
+        "15 ans a 3.25% — economise €12k mais mensualite a €1,850",
+        "76% des primo-accedants en Ile-de-France choisissent 20 ans fixe"
+      ]
+    }
+  }
+}

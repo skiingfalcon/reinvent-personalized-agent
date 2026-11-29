@@ -1,0 +1,102 @@
+{
+  "id": "wei",
+  "ob_data": {
+    "readiness": {
+      "score": 82,
+      "signals": [
+        {"type": "savings", "text": "CPF OA balance growing steadily (S$68k accumulated)", "icon": "📈"},
+        {"type": "portal", "text": "HDB InfoWEB and property portal activity detected", "icon": "🏠"},
+        {"type": "salary", "text": "Salary increase 12% (verified from GIRO credits)", "icon": "💼"},
+        {"type": "cpf", "text": "CPF contributions on track (employer + employee)", "icon": "🏦"}
+      ],
+      "agent_message": "I've connected to your accounts via SGFinDex. Your CPF OA and cash savings put you in a strong position for a BTO application."
+    },
+    "affordability": {
+      "income": 85000,
+      "income_source": "Open Banking verified (SGFinDex · 2 accounts + CPF)",
+      "savings": 128000,
+      "savings_breakdown": [{"name": "CPF Ordinary Account", "amount": 68000}, {"name": "OCBC 360 Savings", "amount": 60000}],
+      "borrowing_power": 425000,
+      "max_property": 553000,
+      "ltv": 75.0,
+      "monthly_payment": 1850,
+      "dti": 0.30,
+      "credit_score": null,
+      "credit_band": null,
+      "schemes": ["CPF OA for down payment (up to 100% for HDB)", "HDB Concessionary Loan (2.6% fixed)", "Enhanced CPF Housing Grant (up to S$80k)"]
+    },
+    "application": {
+      "status": "ready",
+      "verified": [
+        {"item": "Income: S$85,000", "source": "SGFinDex (2 accounts + CPF)", "icon": "✓"},
+        {"item": "Expenditure: S$3,200/mo", "source": "auto-categorised from SGFinDex", "icon": "✓"},
+        {"item": "Deposit: S$128,000 (CPF + cash)", "source": "CPF OA + OCBC savings confirmed", "icon": "✓"}
+      ],
+      "remaining": [
+        {"item": "CBS credit report", "icon": "📄"},
+        {"item": "Upload NRIC", "icon": "📄"},
+        {"item": "HDB eligibility check (citizenship, income ceiling)", "icon": "📄"}
+      ],
+      "form_fields": [
+        {"section": "Personal Details", "fields": [
+          {"label": "Full Name", "value": "Wei Lin", "source": "SGFinDex · Matched across bank + CPF records"},
+          {"label": "NRIC", "value": "S9XXXXXXD", "source": "SGFinDex · Verified via Singpass"},
+          {"label": "Citizenship", "value": "Singapore Citizen", "source": "SGFinDex · SC status confirmed (HDB eligible)"},
+          {"label": "Current Address", "value": "Blk 123 Toa Payoh Lorong 1, #08-456", "source": "HDB · Cross-referenced with NRIC address"},
+          {"label": "Time at Address", "value": "28 years (family home)", "source": "HDB · Parents' flat, registered occupier"},
+          {"label": "Residential Status", "value": "Living with parents (HDB)", "source": "HDB · No existing property ownership"}
+        ]},
+        {"section": "Employment & Income", "fields": [
+          {"label": "Employment Status", "value": "Employed (full-time, CDI equivalent)", "source": "SGFinDex · Regular GIRO salary for 36 months"},
+          {"label": "Employer", "value": "Grab Holdings", "source": "SGFinDex · Extracted from salary credit reference"},
+          {"label": "Time at Employer", "value": "3 years", "source": "SGFinDex · First Grab salary credit detected May 2023"},
+          {"label": "Annual Income", "value": "S$85,000", "source": "SGFinDex · Averaged from 12 consecutive monthly deposits"},
+          {"label": "CPF Contributions", "value": "S$1,700/mo (employee + employer)", "source": "CPF · Verified via SGFinDex"}
+        ]},
+        {"section": "Monthly Obligations", "fields": [
+          {"label": "Current Housing", "value": "S$0 (living with parents)", "source": "SGFinDex · No rent or mortgage payments detected"},
+          {"label": "Utilities", "value": "S$0 (parents' account)", "source": "SGFinDex · No SP Group payments detected"},
+          {"label": "Insurance", "value": "S$180/mo", "source": "SGFinDex · AIA Life S$120 + NTUC Car S$60"},
+          {"label": "Subscriptions", "value": "S$65/mo", "source": "SGFinDex · Singtel S$45 + Netflix S$13 + Spotify S$7"},
+          {"label": "Existing Loans", "value": "None", "source": "CBS · No active loans on file"},
+          {"label": "Credit Cards", "value": "S$0 revolving", "source": "CBS · DBS Altitude paid in full monthly"}
+        ]},
+        {"section": "Deposit & Savings", "fields": [
+          {"label": "CPF OA Balance", "value": "S$68,000", "source": "CPF · Verified via SGFinDex"},
+          {"label": "Cash Savings", "value": "S$60,000", "source": "SGFinDex · OCBC 360 account"},
+          {"label": "Savings Rate", "value": "S$2,500/mo", "source": "SGFinDex · Consistent transfer for 24 months"}
+        ]},
+        {"section": "Bank Statements", "fields": [
+          {"label": "Statements", "value": "24 months, 2 accounts + CPF", "source": "SGFinDex · DBS current + OCBC savings + CPF OA"}
+        ]}
+      ],
+      "still_required": [
+        {"label": "NRIC Copy", "value": "Front and back"},
+        {"label": "CBS Report", "value": "One click via Credit Bureau Singapore"},
+        {"label": "HDB Eligibility", "value": "Auto-checked on BTO application"}
+      ],
+      "agent_message": "I've verified your income and CPF via SGFinDex. No payslips needed."
+    },
+    "best_deal": {
+      "rate": 2.6,
+      "type": "HDB Concessionary (fixed)",
+      "monthly": 1850,
+      "total_cost": 66600,
+      "term": "25-year term",
+      "why_right": [
+        "HDB loan at 2.6% is significantly below bank rates (3.5-4%)",
+        "No lock-in period — can refinance to bank loan anytime",
+        "CPF OA covers monthly payments — zero cash outlay"
+      ],
+      "why_beats": [
+        "S$450/mo less than the average bank floating rate for your loan size",
+        "No need for TDSR assessment (HDB loan uses MSR: 30% of income)"
+      ],
+      "alternatives": [
+        "Bank fixed 2yr at 3.2% — lower if rates drop but S$300/mo more now",
+        "Bank floating at 3.5% — flexible but S$400/mo more than HDB loan",
+        "82% of first-time BTO buyers chose HDB Concessionary Loan this year"
+      ]
+    }
+  }
+}

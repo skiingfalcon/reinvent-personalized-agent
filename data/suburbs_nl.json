@@ -1,0 +1,1166 @@
+{
+  "nl": [
+    {
+      "name": "De Pijp",
+      "base_scores": {
+        "schools": 72,
+        "commute": 90,
+        "nature": 55,
+        "safety": 76,
+        "cafes": 95,
+        "community": 82
+      },
+      "median_price": 580000,
+      "growth_10yr": "8.2%",
+      "days_on_market": 18,
+      "narrative": "Amsterdam vibrant market neighborhood — Albert Cuyp, multicultural food, and young professional energy.",
+      "schools": [
+        {
+          "name": "Berlage Lyceum",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 8
+        },
+        {
+          "name": "Basisschool De Pijp",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 5
+        }
+      ],
+      "stations": [
+        {
+          "name": "De Pijp/Noord",
+          "walk_mins": 4,
+          "lines": [
+            "Metro 52"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "3",
+        "4"
+      ],
+      "parking": "very limited",
+      "noise_level": "moderate",
+      "flood_risk": "none",
+      "gp_surgeries": 3,
+      "supermarkets": [
+        "Albert Heijn",
+        "Marqt"
+      ],
+      "parks": [
+        "Sarphatipark",
+        "Albert Cuypmarkt"
+      ],
+      "broadband": "fibre",
+      "demographics": "young professionals",
+      "avg_garden_size": "none",
+      "crime_rate": "low"
+    },
+    {
+      "name": "Jordaan",
+      "base_scores": {
+        "schools": 75,
+        "commute": 92,
+        "nature": 52,
+        "safety": 78,
+        "cafes": 92,
+        "community": 85
+      },
+      "median_price": 650000,
+      "growth_10yr": "6.5%",
+      "days_on_market": 15,
+      "narrative": "Amsterdam iconic canal district with galleries, brown cafes, and quintessential Dutch charm.",
+      "schools": [
+        {
+          "name": "Barlaeus Gymnasium",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 10
+        },
+        {
+          "name": "De Jordaan School",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 5
+        }
+      ],
+      "stations": [
+        {
+          "name": "Amsterdam Centraal",
+          "walk_mins": 10,
+          "lines": [
+            "Metro/Train all lines"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "13",
+        "17"
+      ],
+      "parking": "none",
+      "noise_level": "moderate",
+      "flood_risk": "low",
+      "gp_surgeries": 2,
+      "supermarkets": [
+        "Albert Heijn",
+        "Ekoplaza"
+      ],
+      "parks": [
+        "Westerpark",
+        "Noordermarkt"
+      ],
+      "broadband": "fibre",
+      "demographics": "creative professionals",
+      "avg_garden_size": "none",
+      "crime_rate": "low"
+    },
+    {
+      "name": "Amsterdam-Zuid",
+      "base_scores": {
+        "schools": 88,
+        "commute": 85,
+        "nature": 62,
+        "safety": 88,
+        "cafes": 78,
+        "community": 78
+      },
+      "median_price": 750000,
+      "growth_10yr": "5.8%",
+      "days_on_market": 20,
+      "narrative": "Amsterdam premium south — Zuidas business district, international schools, and Vondelpark adjacent.",
+      "schools": [
+        {
+          "name": "International School",
+          "type": "secondary",
+          "rating": "Excellent",
+          "walk_mins": 5
+        },
+        {
+          "name": "Basisschool Elout",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 6
+        }
+      ],
+      "stations": [
+        {
+          "name": "Amsterdam Zuid",
+          "walk_mins": 4,
+          "lines": [
+            "Metro 50/51/52",
+            "NS Intercity"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "5",
+        "62"
+      ],
+      "parking": "underground",
+      "noise_level": "low",
+      "flood_risk": "none",
+      "gp_surgeries": 4,
+      "supermarkets": [
+        "Albert Heijn XL",
+        "Marqt"
+      ],
+      "parks": [
+        "Vondelpark",
+        "Beatrixpark"
+      ],
+      "broadband": "fibre",
+      "demographics": "expats and professionals",
+      "avg_garden_size": "small",
+      "crime_rate": "very low"
+    },
+    {
+      "name": "Amsterdam-Oost",
+      "base_scores": {
+        "schools": 74,
+        "commute": 85,
+        "nature": 72,
+        "safety": 74,
+        "cafes": 82,
+        "community": 80
+      },
+      "median_price": 520000,
+      "growth_10yr": "7.5%",
+      "days_on_market": 18,
+      "narrative": "Amsterdam east with Oosterpark, Dappermarkt, and diverse community. Rapidly improving.",
+      "schools": [
+        {
+          "name": "Montessori Lyceum",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 8
+        },
+        {
+          "name": "De Kraanvogel",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 5
+        }
+      ],
+      "stations": [
+        {
+          "name": "Wibautstraat",
+          "walk_mins": 4,
+          "lines": [
+            "Metro 51/53/54"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "7",
+        "14"
+      ],
+      "parking": "limited",
+      "noise_level": "moderate",
+      "flood_risk": "none",
+      "gp_surgeries": 3,
+      "supermarkets": [
+        "Albert Heijn",
+        "Lidl"
+      ],
+      "parks": [
+        "Oosterpark",
+        "Flevopark"
+      ],
+      "broadband": "fibre",
+      "demographics": "diverse young",
+      "avg_garden_size": "small",
+      "crime_rate": "moderate"
+    },
+    {
+      "name": "Amsterdam-Noord",
+      "base_scores": {
+        "schools": 70,
+        "commute": 78,
+        "nature": 80,
+        "safety": 72,
+        "cafes": 72,
+        "community": 75
+      },
+      "median_price": 420000,
+      "growth_10yr": "9.5%",
+      "days_on_market": 20,
+      "narrative": "Amsterdam across the IJ — NDSM wharf creativity, new developments, and spacious living.",
+      "schools": [
+        {
+          "name": "Over-Y College",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 12
+        },
+        {
+          "name": "Basisschool Buiksloot",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 8
+        }
+      ],
+      "stations": [
+        {
+          "name": "Noorderpark",
+          "walk_mins": 5,
+          "lines": [
+            "Metro 52"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "38",
+        "391"
+      ],
+      "parking": "driveways",
+      "noise_level": "low",
+      "flood_risk": "none",
+      "gp_surgeries": 2,
+      "supermarkets": [
+        "Albert Heijn",
+        "Dirk"
+      ],
+      "parks": [
+        "NDSM",
+        "Noorderpark"
+      ],
+      "broadband": "fibre",
+      "demographics": "pioneers and families",
+      "avg_garden_size": "medium",
+      "crime_rate": "low"
+    },
+    {
+      "name": "Haarlem",
+      "base_scores": {
+        "schools": 82,
+        "commute": 75,
+        "nature": 75,
+        "safety": 84,
+        "cafes": 80,
+        "community": 82
+      },
+      "median_price": 480000,
+      "growth_10yr": "6.2%",
+      "days_on_market": 22,
+      "narrative": "Historic city west of Amsterdam with own center, dunes nearby, and fast Sprinter connection.",
+      "schools": [
+        {
+          "name": "Coornhert Lyceum",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 8
+        },
+        {
+          "name": "Basisschool Molenwiek",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 5
+        }
+      ],
+      "stations": [
+        {
+          "name": "Haarlem",
+          "walk_mins": 6,
+          "lines": [
+            "Sprinter A dam 15min"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "2",
+        "300"
+      ],
+      "parking": "mostly street",
+      "noise_level": "low",
+      "flood_risk": "none",
+      "gp_surgeries": 4,
+      "supermarkets": [
+        "Albert Heijn",
+        "Jumbo"
+      ],
+      "parks": [
+        "Haarlemmerhout",
+        "Kennemerduinen"
+      ],
+      "broadband": "fibre",
+      "demographics": "commuter families",
+      "avg_garden_size": "medium",
+      "crime_rate": "low"
+    },
+    {
+      "name": "Utrecht Centrum",
+      "base_scores": {
+        "schools": 80,
+        "commute": 82,
+        "nature": 60,
+        "safety": 78,
+        "cafes": 90,
+        "community": 82
+      },
+      "median_price": 450000,
+      "growth_10yr": "7.0%",
+      "days_on_market": 18,
+      "narrative": "Netherlands 4th city center with Dom tower, canals, and vibrant young population.",
+      "schools": [
+        {
+          "name": "Utrechts Stedelijk Gymnasium",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 6
+        },
+        {
+          "name": "Basisschool Oog in Al",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 8
+        }
+      ],
+      "stations": [
+        {
+          "name": "Utrecht Centraal",
+          "walk_mins": 8,
+          "lines": [
+            "Intercity all directions"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "2",
+        "8"
+      ],
+      "parking": "very limited",
+      "noise_level": "moderate",
+      "flood_risk": "low",
+      "gp_surgeries": 3,
+      "supermarkets": [
+        "Albert Heijn",
+        "Jumbo"
+      ],
+      "parks": [
+        "Park Lepelenburg",
+        "Griftpark"
+      ],
+      "broadband": "fibre",
+      "demographics": "students and professionals",
+      "avg_garden_size": "none",
+      "crime_rate": "low"
+    },
+    {
+      "name": "Utrecht Leidsche Rijn",
+      "base_scores": {
+        "schools": 82,
+        "commute": 78,
+        "nature": 78,
+        "safety": 84,
+        "cafes": 62,
+        "community": 78
+      },
+      "median_price": 420000,
+      "growth_10yr": "5.5%",
+      "days_on_market": 22,
+      "narrative": "Netherlands largest new-build district with modern homes, parks, and family facilities.",
+      "schools": [
+        {
+          "name": "Leidsche Rijn College",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 5
+        },
+        {
+          "name": "Basisschool De Krullevaar",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 5
+        }
+      ],
+      "stations": [
+        {
+          "name": "Utrecht Leidsche Rijn",
+          "walk_mins": 5,
+          "lines": [
+            "Sprinter to Utrecht CS 5min"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "28",
+        "128"
+      ],
+      "parking": "driveways",
+      "noise_level": "low",
+      "flood_risk": "none",
+      "gp_surgeries": 3,
+      "supermarkets": [
+        "Jumbo",
+        "Albert Heijn"
+      ],
+      "parks": [
+        "Máximapark",
+        "Leidsche Rijn Park"
+      ],
+      "broadband": "fibre",
+      "demographics": "young families",
+      "avg_garden_size": "large",
+      "crime_rate": "very low"
+    },
+    {
+      "name": "Amstelveen",
+      "base_scores": {
+        "schools": 85,
+        "commute": 80,
+        "nature": 75,
+        "safety": 88,
+        "cafes": 65,
+        "community": 80
+      },
+      "median_price": 550000,
+      "growth_10yr": "5.8%",
+      "days_on_market": 22,
+      "narrative": "Amsterdam suburb with Cobra Museum, international schools, and excellent for expat families.",
+      "schools": [
+        {
+          "name": "International School",
+          "type": "secondary",
+          "rating": "Excellent",
+          "walk_mins": 5
+        },
+        {
+          "name": "Basisschool Amstelveen",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 6
+        }
+      ],
+      "stations": [
+        {
+          "name": "Amstelveen Stadshart",
+          "walk_mins": 5,
+          "lines": [
+            "Metro 51",
+            "Tram 5"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "174",
+        "199"
+      ],
+      "parking": "driveways",
+      "noise_level": "low",
+      "flood_risk": "none",
+      "gp_surgeries": 4,
+      "supermarkets": [
+        "Albert Heijn",
+        "Jumbo"
+      ],
+      "parks": [
+        "Amsterdamse Bos",
+        "Broersepark"
+      ],
+      "broadband": "fibre",
+      "demographics": "international families",
+      "avg_garden_size": "medium",
+      "crime_rate": "very low"
+    },
+    {
+      "name": "Leiden",
+      "base_scores": {
+        "schools": 82,
+        "commute": 72,
+        "nature": 70,
+        "safety": 82,
+        "cafes": 82,
+        "community": 80
+      },
+      "median_price": 430000,
+      "growth_10yr": "6.5%",
+      "days_on_market": 20,
+      "narrative": "Historic university city between Amsterdam and The Hague with canals, museums, and student life.",
+      "schools": [
+        {
+          "name": "Stedelijk Gymnasium",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 6
+        },
+        {
+          "name": "Basisschool Rapenburg",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 5
+        }
+      ],
+      "stations": [
+        {
+          "name": "Leiden Centraal",
+          "walk_mins": 5,
+          "lines": [
+            "Intercity AMS 25min, DH 10min"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "1",
+        "187"
+      ],
+      "parking": "limited",
+      "noise_level": "moderate",
+      "flood_risk": "low",
+      "gp_surgeries": 3,
+      "supermarkets": [
+        "Albert Heijn",
+        "Hoogvliet"
+      ],
+      "parks": [
+        "Plantsoen",
+        "Van der Werffpark"
+      ],
+      "broadband": "fibre",
+      "demographics": "academics and students",
+      "avg_garden_size": "small",
+      "crime_rate": "low"
+    },
+    {
+      "name": "Zaandam",
+      "base_scores": {
+        "schools": 74,
+        "commute": 80,
+        "nature": 72,
+        "safety": 74,
+        "cafes": 68,
+        "community": 76
+      },
+      "median_price": 380000,
+      "growth_10yr": "7.8%",
+      "days_on_market": 18,
+      "narrative": "Industrial heritage town north of Amsterdam with Zaanse Schans, affordable alternative, improving.",
+      "schools": [
+        {
+          "name": "Pascal Zuid",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 10
+        },
+        {
+          "name": "Basisschool Zaandam",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 6
+        }
+      ],
+      "stations": [
+        {
+          "name": "Zaandam",
+          "walk_mins": 5,
+          "lines": [
+            "Sprinter A dam 12min"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "64",
+        "391"
+      ],
+      "parking": "driveways",
+      "noise_level": "moderate",
+      "flood_risk": "medium",
+      "gp_surgeries": 2,
+      "supermarkets": [
+        "Albert Heijn",
+        "Aldi"
+      ],
+      "parks": [
+        "Zaanse Schans",
+        "Jagersveld"
+      ],
+      "broadband": "fibre",
+      "demographics": "first-time buyers",
+      "avg_garden_size": "medium",
+      "crime_rate": "moderate"
+    },
+    {
+      "name": "Hilversum",
+      "base_scores": {
+        "schools": 80,
+        "commute": 70,
+        "nature": 82,
+        "safety": 82,
+        "cafes": 72,
+        "community": 78
+      },
+      "median_price": 520000,
+      "growth_10yr": "5.0%",
+      "days_on_market": 25,
+      "narrative": "Media city in het Gooi region with heathlands, broadcasting heritage, and leafy residential streets.",
+      "schools": [
+        {
+          "name": "Comenius Lyceum",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 8
+        },
+        {
+          "name": "Basisschool Hilversum",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 5
+        }
+      ],
+      "stations": [
+        {
+          "name": "Hilversum",
+          "walk_mins": 6,
+          "lines": [
+            "Sprinter AMS 25min, UT 20min"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "1",
+        "108"
+      ],
+      "parking": "driveways",
+      "noise_level": "low",
+      "flood_risk": "none",
+      "gp_surgeries": 3,
+      "supermarkets": [
+        "Albert Heijn",
+        "Jumbo"
+      ],
+      "parks": [
+        "Spanderswoud",
+        "Corversbos"
+      ],
+      "broadband": "fibre",
+      "demographics": "media professionals",
+      "avg_garden_size": "large",
+      "crime_rate": "low"
+    },
+    {
+      "name": "Den Haag Centrum",
+      "base_scores": {
+        "schools": 78,
+        "commute": 78,
+        "nature": 60,
+        "safety": 74,
+        "cafes": 82,
+        "community": 76
+      },
+      "median_price": 420000,
+      "growth_10yr": "6.8%",
+      "days_on_market": 20,
+      "narrative": "Government city with Binnenhof, international courts, and multicultural urban life.",
+      "schools": [
+        {
+          "name": "Haags Montessori",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 8
+        },
+        {
+          "name": "Basisschool Archipel",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 5
+        }
+      ],
+      "stations": [
+        {
+          "name": "Den Haag Centraal",
+          "walk_mins": 5,
+          "lines": [
+            "Intercity AMS 50min"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "1",
+        "16"
+      ],
+      "parking": "limited",
+      "noise_level": "moderate",
+      "flood_risk": "none",
+      "gp_surgeries": 4,
+      "supermarkets": [
+        "Albert Heijn",
+        "Jumbo"
+      ],
+      "parks": [
+        "Haagse Bos",
+        "Westbroekpark"
+      ],
+      "broadband": "fibre",
+      "demographics": "government professionals",
+      "avg_garden_size": "small",
+      "crime_rate": "moderate"
+    },
+    {
+      "name": "Rotterdam Centrum",
+      "base_scores": {
+        "schools": 74,
+        "commute": 80,
+        "nature": 55,
+        "safety": 72,
+        "cafes": 82,
+        "community": 75
+      },
+      "median_price": 380000,
+      "growth_10yr": "8.0%",
+      "days_on_market": 18,
+      "narrative": "Architecture city — Erasmusbrug, Markthal, and modern living. Fastest growing Dutch city.",
+      "schools": [
+        {
+          "name": "Erasmiaans Gymnasium",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 8
+        },
+        {
+          "name": "Basisschool Laurens",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 6
+        }
+      ],
+      "stations": [
+        {
+          "name": "Rotterdam Centraal",
+          "walk_mins": 5,
+          "lines": [
+            "Intercity/Metro all lines"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "44",
+        "49"
+      ],
+      "parking": "underground",
+      "noise_level": "moderate",
+      "flood_risk": "none",
+      "gp_surgeries": 3,
+      "supermarkets": [
+        "Albert Heijn",
+        "Jumbo"
+      ],
+      "parks": [
+        "Het Park",
+        "Kralingse Bos"
+      ],
+      "broadband": "fibre",
+      "demographics": "young urban",
+      "avg_garden_size": "none",
+      "crime_rate": "moderate"
+    },
+    {
+      "name": "Delft",
+      "base_scores": {
+        "schools": 80,
+        "commute": 75,
+        "nature": 68,
+        "safety": 82,
+        "cafes": 80,
+        "community": 82
+      },
+      "median_price": 440000,
+      "growth_10yr": "6.2%",
+      "days_on_market": 20,
+      "narrative": "TU Delft university city with medieval old town, pottery heritage, and canal-side living.",
+      "schools": [
+        {
+          "name": "Grotius College",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 6
+        },
+        {
+          "name": "Basisschool De Horizon",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 5
+        }
+      ],
+      "stations": [
+        {
+          "name": "Delft",
+          "walk_mins": 5,
+          "lines": [
+            "Sprinter Rotterdam 12min, DH 8min"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "1",
+        "61"
+      ],
+      "parking": "limited",
+      "noise_level": "low",
+      "flood_risk": "low",
+      "gp_surgeries": 3,
+      "supermarkets": [
+        "Albert Heijn",
+        "Hoogvliet"
+      ],
+      "parks": [
+        "Delftse Hout",
+        "Agnetapark"
+      ],
+      "broadband": "fibre",
+      "demographics": "academics and students",
+      "avg_garden_size": "small",
+      "crime_rate": "low"
+    },
+    {
+      "name": "Eindhoven Centrum",
+      "base_scores": {
+        "schools": 76,
+        "commute": 72,
+        "nature": 62,
+        "safety": 76,
+        "cafes": 78,
+        "community": 74
+      },
+      "median_price": 350000,
+      "growth_10yr": "7.5%",
+      "days_on_market": 18,
+      "narrative": "Brabant tech capital — ASML/Philips cluster, design scene, and Strijp-S creative hub.",
+      "schools": [
+        {
+          "name": "Stedelijk College",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 8
+        },
+        {
+          "name": "Basisschool Eindhoven",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 6
+        }
+      ],
+      "stations": [
+        {
+          "name": "Eindhoven",
+          "walk_mins": 5,
+          "lines": [
+            "Intercity AMS 75min"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "1",
+        "401"
+      ],
+      "parking": "mixed",
+      "noise_level": "moderate",
+      "flood_risk": "none",
+      "gp_surgeries": 3,
+      "supermarkets": [
+        "Albert Heijn",
+        "Jumbo"
+      ],
+      "parks": [
+        "Stadswandelpark",
+        "Strijp-S"
+      ],
+      "broadband": "fibre",
+      "demographics": "tech professionals",
+      "avg_garden_size": "small",
+      "crime_rate": "moderate"
+    },
+    {
+      "name": "Groningen Centrum",
+      "base_scores": {
+        "schools": 78,
+        "commute": 65,
+        "nature": 65,
+        "safety": 78,
+        "cafes": 88,
+        "community": 85
+      },
+      "median_price": 320000,
+      "growth_10yr": "6.0%",
+      "days_on_market": 18,
+      "narrative": "Student city with youngest population in NL, vibrant nightlife, and affordable living.",
+      "schools": [
+        {
+          "name": "Praedinius Gymnasium",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 6
+        },
+        {
+          "name": "Basisschool De Starter",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 5
+        }
+      ],
+      "stations": [
+        {
+          "name": "Groningen",
+          "walk_mins": 8,
+          "lines": [
+            "Intercity AMS 2h15"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "1",
+        "5"
+      ],
+      "parking": "limited",
+      "noise_level": "moderate",
+      "flood_risk": "none",
+      "gp_surgeries": 3,
+      "supermarkets": [
+        "Albert Heijn",
+        "Jumbo"
+      ],
+      "parks": [
+        "Noorderplantsoen",
+        "Stadspark"
+      ],
+      "broadband": "fibre",
+      "demographics": "students",
+      "avg_garden_size": "small",
+      "crime_rate": "low"
+    },
+    {
+      "name": "Muiden",
+      "base_scores": {
+        "schools": 78,
+        "commute": 72,
+        "nature": 85,
+        "safety": 88,
+        "cafes": 55,
+        "community": 82
+      },
+      "median_price": 520000,
+      "growth_10yr": "5.5%",
+      "days_on_market": 25,
+      "narrative": "Castle town east of Amsterdam with IJmeer waterside, marina, and quiet family living.",
+      "schools": [
+        {
+          "name": "De Rede",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 15
+        },
+        {
+          "name": "De Wegwijzer",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 5
+        }
+      ],
+      "stations": [
+        {
+          "name": "Weesp",
+          "walk_mins": 10,
+          "lines": [
+            "Sprinter AMS 20min"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "110",
+        "327"
+      ],
+      "parking": "driveways",
+      "noise_level": "very low",
+      "flood_risk": "medium",
+      "gp_surgeries": 1,
+      "supermarkets": [
+        "Albert Heijn",
+        "Coop"
+      ],
+      "parks": [
+        "Muiderslot",
+        "IJmeer"
+      ],
+      "broadband": "fibre",
+      "demographics": "families",
+      "avg_garden_size": "large",
+      "crime_rate": "very low"
+    },
+    {
+      "name": "Amersfoort",
+      "base_scores": {
+        "schools": 80,
+        "commute": 75,
+        "nature": 75,
+        "safety": 82,
+        "cafes": 75,
+        "community": 80
+      },
+      "median_price": 400000,
+      "growth_10yr": "6.0%",
+      "days_on_market": 20,
+      "narrative": "Medieval city center with Koppelpoort, growing fast, excellent rail hub between AMS and UT.",
+      "schools": [
+        {
+          "name": "Marnix College",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 8
+        },
+        {
+          "name": "Basisschool Amersfoort",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 5
+        }
+      ],
+      "stations": [
+        {
+          "name": "Amersfoort Centraal",
+          "walk_mins": 5,
+          "lines": [
+            "Intercity AMS 35min, UT 15min"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "1",
+        "2"
+      ],
+      "parking": "mixed",
+      "noise_level": "low",
+      "flood_risk": "none",
+      "gp_surgeries": 3,
+      "supermarkets": [
+        "Albert Heijn",
+        "Jumbo"
+      ],
+      "parks": [
+        "Park Randenbroek",
+        "Stadsring"
+      ],
+      "broadband": "fibre",
+      "demographics": "commuter families",
+      "avg_garden_size": "medium",
+      "crime_rate": "low"
+    },
+    {
+      "name": "Blaricum",
+      "base_scores": {
+        "schools": 82,
+        "commute": 68,
+        "nature": 88,
+        "safety": 92,
+        "cafes": 50,
+        "community": 80
+      },
+      "median_price": 680000,
+      "growth_10yr": "4.0%",
+      "days_on_market": 35,
+      "narrative": "Het Gooi village — heathlands, horse paddocks, and exclusive residential character.",
+      "schools": [
+        {
+          "name": "Laarschool",
+          "type": "secondary",
+          "rating": "Good",
+          "walk_mins": 15
+        },
+        {
+          "name": "Basisschool Blaricum",
+          "type": "primary",
+          "rating": "Good",
+          "walk_mins": 5
+        }
+      ],
+      "stations": [
+        {
+          "name": "Naarden-Bussum",
+          "walk_mins": 10,
+          "lines": [
+            "Sprinter AMS 30min"
+          ]
+        }
+      ],
+      "bus_routes": [
+        "108",
+        "109"
+      ],
+      "parking": "driveways/garages",
+      "noise_level": "very low",
+      "flood_risk": "none",
+      "gp_surgeries": 1,
+      "supermarkets": [
+        "Albert Heijn",
+        "Ekoplaza"
+      ],
+      "parks": [
+        "Blaricummerheide",
+        "Tafelbergheide"
+      ],
+      "broadband": "fibre",
+      "demographics": "affluent families",
+      "avg_garden_size": "large",
+      "crime_rate": "very low"
+    }
+  ]
+}

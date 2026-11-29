@@ -1,0 +1,79 @@
+{
+  "id": "pablo-es",
+  "short_name": "Pablo",
+  "region": "es",
+  "situation": "First home buyer in Madrid, tech worker",
+  "ob_data": {
+    "readiness": {
+      "score": 72,
+      "agent_message": "Connected via Afterbanks. You have solid savings for a first buyer — let's explore what's available.",
+      "signals": [
+        {
+          "type": "savings",
+          "text": "Consistent savings of €700/mo"
+        },
+        {
+          "type": "income",
+          "text": "Tech salary growing 8% annually"
+        }
+      ]
+    },
+    "affordability": {
+      "income": 48000,
+      "income_source": "Open Banking verified (Afterbanks PSD2)",
+      "savings": 42000,
+      "savings_breakdown": [
+        {
+          "name": "Cuenta ahorro",
+          "amount": 32000
+        },
+        {
+          "name": "Fondos inversión",
+          "amount": 10000
+        }
+      ],
+      "borrowing_power": 192000,
+      "max_property": 234000,
+      "ltv": 82.1,
+      "monthly_payment": 890,
+      "dti": 0.32,
+      "credit_score": 0,
+      "credit_band": "Clean (ASNEF)",
+      "schemes": [
+        "ICO Aval Joven (government guarantee)",
+        "ITP reducido Madrid (6% vs 8%)"
+      ]
+    },
+    "application": {
+      "status": "ready",
+      "verified": [
+        {
+          "item": "Income: €48,000",
+          "source": "Afterbanks PSD2",
+          "icon": "✓"
+        },
+        {
+          "item": "Savings: €42,000",
+          "source": "auto-verified",
+          "icon": "✓"
+        }
+      ]
+    },
+    "best_deal": {
+      "rate": 2.95,
+      "type": "Fixed (tipo fijo)",
+      "monthly": 890,
+      "total_cost": 267000,
+      "term": "30-year term",
+      "why_right": [
+        "Spanish fixed rates at historic lows",
+        "30 years keeps monthly payment manageable",
+        "ICO guarantee reduces bank risk = better rate"
+      ],
+      "why_beats": [
+        "€45/mo less than Bankinter standard",
+        "No comisión de apertura"
+      ]
+    }
+  }
+}

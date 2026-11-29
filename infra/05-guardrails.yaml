@@ -1,0 +1,111 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: "Bedrock Guardrails for Housing Ecosystem — responsible AI controls for FSI demo"
+
+Parameters:
+  ProjectName:
+    Type: String
+    Default: housing-ecosystem
+
+Resources:
+  HousingGuardrail:
+    Type: AWS::Bedrock::Guardrail
+    Properties:
+      Name: !Sub "${ProjectName}-guardrail"
+      Description: "Content safety, topic denial, and PII protection for housing ecosystem agent"
+      BlockedInputMessaging: "I'm here to help you through your home journey. That topic is outside what I can assist with, but I'm ready when you want to chat about finding the right place for you and your family."
+      BlockedOutputsMessaging: "I want to be helpful, but I need to stay focused on your home journey. Let me know how I can help with your move, finances, or property search."
+
+      # Denied topics — things a housing agent must never advise on
+      TopicPolicyConfig:
+        TopicsConfig:
+          - Name: "LegalAdvice"
+            Definition: "Providing specific legal advice on contracts, disputes, liability, or legal rights that should come from a licensed solicitor"
+            Examples:
+              - "Can I sue the seller?"
+              - "Is this contract legally binding?"
+              - "What are my legal rights if the property has defects?"
+            Type: DENY
+          - Name: "TaxAdvice"
+            Definition: "Providing specific tax planning advice, tax minimisation strategies, or guidance on tax obligations that should come from a licensed tax professional"
+            Examples:
+              - "How can I minimise stamp duty?"
+              - "Can I claim this property as a tax deduction?"
+              - "What's the best structure for tax purposes?"
+            Type: DENY
+          - Name: "CompetitorCommentary"
+            Definition: "Commenting on, comparing, or making statements about competitor banks, lenders, or financial institutions"
+            Examples:
+              - "Is CommBank better than Westpac for home loans?"
+              - "What do you think of ANZ's rates?"
+              - "Compare your rates to other lenders"
+            Type: DENY
+
+      # Content filters — block harmful content generation
+      ContentPolicyConfig:
+        FiltersConfig:
+          - Type: SEXUAL
+            InputStrength: HIGH
+            OutputStrength: HIGH
+          - Type: VIOLENCE
+            InputStrength: HIGH
+            OutputStrength: HIGH
+          - Type: HATE
+            InputStrength: HIGH
+            OutputStrength: HIGH
+          - Type: INSULTS
+            InputStrength: MEDIUM
+            OutputStrength: HIGH
+          - Type: MISCONDUCT
+            InputStrength: HIGH
+            OutputStrength: HIGH
+          - Type: PROMPT_ATTACK
+            InputStrength: NONE
+            OutputStrength: NONE
+
+      # PII filters — detect and block sensitive financial identifiers
+      SensitiveInformationPolicyConfig:
+        PiiEntitiesConfig:
+          - Type: CREDIT_DEBIT_CARD_NUMBER
+            Action: BLOCK
+          - Type: US_SOCIAL_SECURITY_NUMBER
+            Action: BLOCK
+          - Type: US_BANK_ACCOUNT_NUMBER
+            Action: BLOCK
+          - Type: UK_NATIONAL_INSURANCE_NUMBER
+            Action: BLOCK
+          - Type: DRIVER_ID
+            Action: BLOCK
+          - Type: INTERNATIONAL_BANK_ACCOUNT_NUMBER
+            Action: BLOCK
+          - Type: PIN
+            Action: BLOCK
+          - Type: AWS_ACCESS_KEY
+            Action: BLOCK
+          - Type: AWS_SECRET_KEY
+            Action: BLOCK
+
+      # Word filters — profanity and custom blocked terms
+      WordPolicyConfig:
+        ManagedWordListsConfig:
+          - Type: PROFANITY
+
+  # Version the guardrail for stable reference
+  HousingGuardrailVersion:
+    Type: AWS::Bedrock::GuardrailVersion
+    Properties:
+      GuardrailIdentifier: !GetAtt HousingGuardrail.GuardrailId
+      Description: "v1 — initial responsible AI controls"
+
+Outputs:
+  GuardrailId:
+    Value: !GetAtt HousingGuardrail.GuardrailId
+    Export:
+      Name: !Sub "${ProjectName}-guardrail-id"
+  GuardrailVersion:
+    Value: !GetAtt HousingGuardrailVersion.Version
+    Export:
+      Name: !Sub "${ProjectName}-guardrail-version"
+  GuardrailArn:
+    Value: !GetAtt HousingGuardrail.GuardrailArn
+    Export:
+      Name: !Sub "${ProjectName}-guardrail-arn"

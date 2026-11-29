@@ -1,0 +1,41 @@
+[
+  {
+    "name": "get_open_banking_data",
+    "description": "Full financial profile via Open Banking",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "profile_id": {
+          "type": "string",
+          "description": "Profile ID"
+        }
+      }
+    }
+  },
+  {
+    "name": "get_readiness_score",
+    "description": "Transaction-based readiness analysis",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "profile_id": {
+          "type": "string",
+          "description": "Profile ID"
+        }
+      }
+    }
+  },
+  {
+    "name": "get_affordability",
+    "description": "Income verification and borrowing power",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "profile_id": {
+          "type": "string",
+          "description": "Profile ID"
+        }
+      }
+    }
+  }
+]

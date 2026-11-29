@@ -1,0 +1,11 @@
+# This stack is intentionally empty.
+# The housing ecosystem is fully serverless (Lambda, DynamoDB, API Gateway, CloudFront).
+# No VPC required. AgentCore runs with networkMode: PUBLIC.
+#
+# If a future requirement needs VPC (e.g. RDS, ElastiCache), add it here.
+AWSTemplateFormatVersion: '2010-09-09'
+Description: Housing Ecosystem - Network (reserved, not currently used)
+
+Resources:
+  Placeholder:
+    Type: AWS::CloudFormation::WaitConditionHandle
