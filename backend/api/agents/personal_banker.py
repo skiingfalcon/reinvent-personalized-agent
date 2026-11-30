@@ -119,9 +119,7 @@ def route(question: str, readiness: int) -> list:
         return [dream_agent, pfm_agent]
     if readiness < READINESS_QUALIFIED:
         return [dream_agent, pfm_agent, finance_agent]
-    # TODO Module 3.4: add property_agent to the list below. Specific homes become available
-    # only in the qualified band, once a budget ceiling and a neighborhood shortlist exist.
-    return [dream_agent, finance_agent, discover_agent]
+    return [dream_agent, finance_agent, discover_agent, property_agent]
 
 
 def is_stated_requirement(question: str) -> bool:
@@ -424,11 +422,14 @@ def build_banker(readiness: int = 100, mcp_client=None, monolith_prompt: str = "
     Two callers, and they want different things: agent.py builds one of these per session for
     the Runtime, and ask() in this file builds one per question for the Lambda fallback.
     """
-    # TODO Module 3.4: replace the whole return below with the orchestrator's own return.
-    # The Gateway remains behind specialist tools; only the banker's direct access goes away.
+ 
+2
+3
+4
+5
     return Agent(
-        system_prompt=monolith_prompt or BANKER_PROMPT,
-        tools=[mcp_client] if mcp_client else route("", readiness),
+        system_prompt=BANKER_PROMPT,
+        tools=route("", readiness),
         model=MODEL_ID,
     )
 

@@ -192,8 +192,7 @@ def _score_properties(collected: dict):
     return score_properties
 
 
-# TODO Module 3.3 (TOOLS): list the three tool factories above, in the order they are defined.
-PROPERTY_TOOLS: list = []
+PROPERTY_TOOLS = [_search_properties, _get_walk_times, _score_properties]
 
 
 # 3. The wrapper: how the orchestrator sees this agent ------------------------
@@ -205,9 +204,10 @@ def property_agent(
     budget_ceiling: float,
     neighborhoods: list,
 ) -> dict:
-    """TODO Module 3.3 (DESCRIPTION): say what this agent does and when to use it.
+    """Rank individual homes and explain why each listing fits the customer's constraints.
 
-    This docstring is the description the orchestrator reads when it chooses a specialist.
+    Use after Discover has chosen neighborhoods and Finance has supplied a ceiling. Not for
+    deciding which areas to explore or what the bank might lend.
     """
     narrative, collected = run(
         PROPERTY_PROMPT,

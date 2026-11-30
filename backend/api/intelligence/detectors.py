@@ -80,7 +80,7 @@ def transit_commuter(transactions: list, currency: str = "$") -> dict | None:
     return _attribute("Transit commuter", f"{len(txns)} transit payments", txns, {"commute": 85})
 
 
-def cafe_culture(transactions: list, currency: str = "$") -> dict | None:
+python3 -m pytest tests/test_property_agent.py tests/test_routing.pyafe_culture(transactions: list, currency: str = "$") -> dict | None:
     """Detect a cafe habit from frequent coffee-shop transactions."""
     txns = [
         transaction for transaction in transactions
